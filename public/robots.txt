@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://everything.sknl.dev/sitemap.xml
+
+# AI search, assistant and training crawlers are allowed under the wildcard above.
+# Machine-readable summary: https://everything.sknl.dev/llms.txt
+# Pricing facts: https://everything.sknl.dev/pricing.md

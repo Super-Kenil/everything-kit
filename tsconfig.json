@@ -1,0 +1,29 @@
+{
+  "extends": "./.one/types/tsconfig/app.json",
+  "compilerOptions": {
+    "paths": {
+      "@/*": ["./src/*"],
+      "one": ["./.one/types/packages/one/src/app/app.d.ts"],
+      "one/*": ["./.one/types/packages/one/src/app/*"],
+      "react": ["./node_modules/@types/react/index.d.ts"],
+      "react/*": ["./node_modules/@types/react/*"],
+      "csstype": ["./node_modules/csstype/index.d.ts"]
+    }
+  },
+  "include": [
+    "./.one/types/packages/one/env/universal.d.ts",
+    "generated/routes.d.ts",
+    "routes/**/*.ts",
+    "routes/**/*.tsx",
+    "src/**/*.ts",
+    "src/**/*.tsx",
+    "one.config.ts"
+  ],
+  "exclude": [
+    "node_modules",
+    "dist",
+    "out",
+    "**/*.web.*",
+    "tsconfig.web.json"
+  ]
+}

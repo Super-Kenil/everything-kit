@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" fill="none" class="logo">
+  <title>Everything Kit logo</title>
+  <style>
+    .logo {
+      --logo-bg: #ffffff;
+      --logo-fg: #000000;
+    }
+    @media (prefers-color-scheme: dark) {
+      .logo {
+        --logo-bg: #000000;
+        --logo-fg: #ffffff;
+      }
+    }
+  </style>
+  <defs>
+    <clipPath id="logo-clip">
+      <path d="M512.00,256.00 C512.00,491.32 491.32,512.00 256.00,512.00 C20.68,512.00 0.00,491.32 0.00,256.00 C0.00,20.68 20.68,0.00 256.00,0.00 C491.32,0.00 512.00,20.68 512.00,256.00Z"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#logo-clip)">
+    <rect width="512" height="512" fill="var(--logo-bg)"/>
+    <line x1="170" y1="300" x2="907.2" y2="816.2" stroke="var(--logo-fg)" stroke-width="96" stroke-linecap="round"/>
+    <line x1="330" y1="170" x2="1067.2" y2="686.2" stroke="var(--logo-fg)" stroke-width="96" stroke-linecap="round"/>
+  </g>
+</svg>

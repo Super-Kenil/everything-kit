@@ -1,0 +1,40 @@
+import "@fontsource-variable/geist";
+import "@fontsource-variable/geist-mono";
+import "../src/styles/globals.web.css";
+import { Slot } from "one";
+import { AppShell } from "@/components/shell/AppShell";
+import { JsonLd } from "@/components/seo/JsonLd";
+import { site } from "@/lib/site";
+import { siteJsonLd } from "@/lib/seo";
+
+const themeScript = `(function(){try{var r=localStorage.getItem("ek:theme");var p=r?JSON.parse(r):"system";var d=p==="dark"||(p!=="light"&&window.matchMedia("(prefers-color-scheme:dark)").matches);document.documentElement.setAttribute("data-theme",d?"dark":"light")}catch(e){}})();`;
+
+export default function RootLayout() {
+  return (
+    <html lang="en" data-theme="light" suppressHydrationWarning>
+      <head>
+        <meta charSet="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+        <meta name="application-name" content={site.name} />
+        <meta property="og:site_name" content={site.name} />
+        <meta property="og:locale" content="en_US" />
+        <meta name="twitter:card" content="summary" />
+        <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+        <meta name="theme-color" content="#0a0a0a" media="(prefers-color-scheme: dark)" />
+        <link rel="icon" href="/favicon.ico" sizes="any" />
+        <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+        <link rel="icon" href="/icons/favicon-32x32.png" type="image/png" sizes="32x32" />
+        <link rel="icon" href="/icons/favicon-16x16.png" type="image/png" sizes="16x16" />
+        <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png" sizes="180x180" />
+        <link rel="manifest" href="/manifest.webmanifest" />
+        <JsonLd data={siteJsonLd()} />
+        <script dangerouslySetInnerHTML={{ __html: themeScript }} />
+      </head>
+      <body className="antialiased">
+        <AppShell>
+          <Slot />
+        </AppShell>
+      </body>
+    </html>
+  );
+}
