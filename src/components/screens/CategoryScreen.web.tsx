@@ -25,7 +25,7 @@ export function CategoryScreen({ category }: { category: string }) {
       />
       <JsonLd data={categoryJsonLd(c, toolsIn(c.slug))} />
       <TopBar crumbs={[{ label: c.title }]} />
-      <main data-cat={c.slug} className="mx-auto w-full max-w-[var(--container)] px-4 sm:px-6 lg:px-10">
+      <main data-cat={c.slug} className="mx-auto flex w-full max-w-[var(--container)] flex-1 flex-col px-4 sm:px-6 lg:px-10">
         <section className="pt-8 pb-9">
           <div className="flex items-start justify-between gap-8">
             <div className="min-w-0">

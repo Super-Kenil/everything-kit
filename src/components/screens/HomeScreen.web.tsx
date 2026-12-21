@@ -27,7 +27,7 @@ export function HomeScreen() {
       <HeadInfo description={`${totalTools} free online tools for PDFs, images, data, code, text and more. No sign-up, no upload: everything runs in your browser.`} />
       <JsonLd data={homeJsonLd(categories)} />
       <TopBar />
-      <main className="w-full">
+      <main className="flex w-full flex-1 flex-col">
         <section className="relative overflow-hidden border-b border-border bg-muted/20 lg:flex lg:min-h-[min(calc(100dvh-var(--header-height)),640px)] lg:items-center">
           <div className="relative mx-auto w-full max-w-[var(--container)] px-4 py-10 sm:px-6 sm:py-12 lg:px-10 lg:py-12">
             <div className="grid w-full gap-10 lg:grid-cols-[minmax(0,1.1fr)_minmax(0,0.9fr)] lg:items-center lg:gap-12">
@@ -213,7 +213,7 @@ export function HomeScreen() {
           </Card>
         </section>
 
-        <div className="mx-auto w-full max-w-[var(--container)] px-4 sm:px-6 lg:px-10">
+        <div className="mx-auto mt-auto w-full max-w-[var(--container)] px-4 sm:px-6 lg:px-10">
           <Footer />
         </div>
       </main>

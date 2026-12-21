@@ -182,7 +182,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
           <Sidebar mobile onClose={() => setNav(false)} />
         </DrawerContent>
       </Drawer>
-      <div id="main" className={`min-w-0 ${hidden ? "" : "lg:pl-[var(--sidebar-width)]"}`}>
+      <div id="main" className={`flex min-h-dvh min-w-0 flex-col ${hidden ? "" : "lg:pl-[var(--sidebar-width)]"}`}>
         {children}
       </div>
       <FileInput

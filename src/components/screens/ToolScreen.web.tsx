@@ -41,7 +41,7 @@ export function ToolScreen({ slug }: { slug: string }) {
       <div data-cat={tool.cat}>
         <ToolLoader slug={tool.slug} />
       </div>
-      <main className="mx-auto w-full max-w-[1080px] px-4 pt-12 sm:px-6 lg:px-10">
+      <main className="mx-auto flex w-full max-w-[1080px] flex-1 flex-col px-4 pt-12 sm:px-6 lg:px-10">
         <div className="grid gap-10 lg:grid-cols-[minmax(0,1.4fr)_minmax(0,1fr)]">
           <article>
             <h2 className="max-w-[26ch] text-2xl font-bold tracking-tight text-foreground sm:text-3xl">

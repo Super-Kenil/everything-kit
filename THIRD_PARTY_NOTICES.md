@@ -1,6 +1,6 @@
 # Third-party notices
 
-Everything Kit is licensed under the Apache License, Version 2.0 (see `LICENSE`). It depends on and redistributes third-party software and assets under their respective licenses.
+Everything Kit is licensed under the GNU General Public License v3.0 (see `LICENSE`). It depends on and redistributes third-party software and assets under their respective licenses.
 
 Copies of the third-party license texts are in `public/licenses/` and are included with the exported site at `/licenses/`. The project `LICENSE` and this file are copied to the exported site as `/LICENSE.txt` and `/THIRD_PARTY_NOTICES.md` by `scripts/post-export.mjs`.
 

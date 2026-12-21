@@ -20,7 +20,7 @@ export function PrivacyScreen() {
       <HeadInfo title="Privacy" description={`How ${site.name} keeps your files on your device: no uploads, no account and no cloud processing.`} />
       <JsonLd data={privacyJsonLd()} />
       <TopBar crumbs={[{ label: "Privacy" }]} />
-      <main className="mx-auto w-full max-w-[860px] px-4 pt-10 sm:px-6">
+      <main className="mx-auto flex w-full max-w-[860px] flex-1 flex-col px-4 pt-10 sm:px-6">
         <h1 className="max-w-[16ch] text-3xl font-bold tracking-tight text-foreground sm:text-5xl">
           Privacy, by design.
         </h1>

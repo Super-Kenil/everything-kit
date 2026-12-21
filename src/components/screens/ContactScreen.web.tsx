@@ -1,4 +1,4 @@
-import { Bug, Code, MessageCircle } from "lucide-react";
+import { Bug, Code, Mail, MessageCircle } from "lucide-react";
 import { TopBar } from "@/components/shell/TopBar";
 import { Footer } from "@/components/shell/Footer";
 import { HeadInfo } from "@/components/screens/HeadInfo";
@@ -11,16 +11,30 @@ export function ContactScreen() {
     <>
       <HeadInfo
         title={`Contact ${site.author}`}
-        description={`Contact ${site.author}, the developer of ${site.name}. Report bugs, request tools or ask questions on GitHub.`}
+        description={`Contact ${site.author}, the developer of ${site.name}. Email ${site.email}, report bugs, request tools or ask questions on GitHub.`}
       />
       <JsonLd data={contactJsonLd()} />
       <TopBar crumbs={[{ label: "Contact" }]} />
-      <main className="mx-auto w-full max-w-[860px] px-4 pt-10 sm:px-6">
+      <main className="mx-auto flex w-full max-w-[860px] flex-1 flex-col px-4 pt-10 sm:px-6">
         <h1 className="max-w-[18ch] text-3xl font-bold tracking-tight text-foreground sm:text-5xl">Contact {site.author}.</h1>
         <p className="mt-3 max-w-[54ch] text-base leading-relaxed text-muted-foreground">
-          Found a bug, missing a feature, or want a tool built sooner? {site.name} is built by {site.author}. Reach out on GitHub.
+          Found a bug, missing a feature, or want a tool built sooner? {site.name} is built by {site.author}. Reach out by email or on GitHub.
         </p>
         <div className="mt-8 grid gap-3 sm:grid-cols-2">
+          <a
+            href={`mailto:${site.email}`}
+            className="card flex items-start gap-4 p-5 no-underline transition-colors hover:bg-accent/40"
+          >
+            <span className="grid size-10 shrink-0 place-items-center rounded-lg border border-border bg-muted text-foreground">
+              <Mail className="size-5" strokeWidth={1.75} aria-hidden="true" />
+            </span>
+            <span>
+              <span className="block text-sm font-semibold text-foreground">Email</span>
+              <span className="mt-1 block text-sm leading-relaxed text-muted-foreground">
+                {site.email}
+              </span>
+            </span>
+          </a>
           <a
             href={site.issuesUrl}
             target="_blank"
@@ -53,8 +67,6 @@ export function ContactScreen() {
               </span>
             </span>
           </a>
-        </div>
-        <div className="mt-3">
           <div className="card flex items-start gap-4 p-5">
             <span className="grid size-10 shrink-0 place-items-center rounded-lg border border-border bg-muted text-foreground">
               <MessageCircle className="size-5" strokeWidth={1.75} aria-hidden="true" />

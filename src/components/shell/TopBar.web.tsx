@@ -88,7 +88,7 @@ export function NavButtons() {
 export function TopBar({ crumbs }: { crumbs?: { label: string; href?: Href }[] }) {
   const shell = useShell();
   return (
-    <header className="sticky top-0 z-30 flex h-[var(--header-height)] items-center gap-3 border-b border-border bg-background/95 px-4 backdrop-blur supports-[backdrop-filter]:bg-background/80 sm:px-6">
+    <header className="sticky top-0 z-30 flex h-[var(--header-height)] shrink-0 items-center gap-3 border-b border-border bg-background/95 px-4 backdrop-blur supports-[backdrop-filter]:bg-background/80 sm:px-6">
       <NavButtons />
       <Link href="/" className="flex items-center no-underline lg:hidden" aria-label="Everything Kit home">
         <Logo compact />

@@ -27,7 +27,7 @@ export function ToolBar({
   return (
     <header
       data-cat={tool.cat}
-      className="sticky top-0 z-20 flex h-[var(--header-height)] items-center gap-2.5 border-b border-border bg-background/95 px-4 backdrop-blur-xs sm:gap-3 sm:px-6"
+      className="sticky top-0 z-20 flex h-[var(--header-height)] shrink-0 items-center gap-2.5 border-b border-border bg-background/95 px-4 backdrop-blur-xs sm:gap-3 sm:px-6"
     >
       <NavButtons />
       <CatIcon cat={tool.cat} icon={tool.icon} size="lg" className="hidden sm:flex" />
