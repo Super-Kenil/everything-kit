@@ -12,31 +12,20 @@ import {
   Minimize2,
   Wand2,
 } from "lucide-react";
-import {
-  Button,
-  cn,
-  CodeEditor,
-  CopyButton,
-  Field,
-  IconButton,
-  PanelSection,
-  SegmentedControl,
-  Stat,
-  Switch,
-  Tabs,
-  toast,
-  ToolActions,
-  ToolLayout,
-  useAsync,
-  useDebounced,
-  useDropTarget,
-  useFilePicker,
-  useHotkey,
-  useTextHandoff,
-  useToolStatus,
-  readTextFile,
-  type CodeEditorHandle,
-} from "@/components/tool/design-kit";
+import { Button, CopyButton, IconButton } from "@/components/tool/kit/buttons";
+import { ToolActions, useToolStatus } from "@/components/tool/kit/chrome";
+import { CodeEditor, type CodeEditorHandle } from "@/components/tool/kit/code-editor";
+import { Stat } from "@/components/tool/kit/display";
+import { useDropTarget, useFilePicker, useTextHandoff, readTextFile } from "@/components/tool/kit/files";
+import { useAsync, useDebounced, useHotkey } from "@/components/tool/kit/hooks";
+import { Field } from "@/components/tool/kit/inputs";
+import { ToolLayout } from "@/components/tool/kit/layout";
+import { PanelSection } from "@/components/tool/kit/panel";
+import { SegmentedControl } from "@/components/tool/kit/segmented-control";
+import { Switch } from "@/components/tool/kit/switch";
+import { Tabs } from "@/components/tool/kit/tabs";
+import { toast } from "@/components/tool/kit/toast";
+import { cn } from "@/lib/utils";
 import { jsonWorker } from "@/lib/data/json-worker";
 import { findRecords, parseJson, parseJsonLines, toTable, type jsonStats } from "@/lib/data/json-utils";
 import { copyText, presetString } from "@/lib/design/helpers";

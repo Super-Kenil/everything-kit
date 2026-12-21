@@ -2,7 +2,12 @@
 
 import { useMemo, useState } from "react";
 import { Plus, X } from "lucide-react";
-import { Badge, Button, CopyButton, Field, IconButton, Input, Select, ToolPage, useToolStatus } from "@/components/tool/design-kit";
+import { Button, CopyButton, IconButton } from "@/components/tool/kit/buttons";
+import { useToolStatus } from "@/components/tool/kit/chrome";
+import { Badge } from "@/components/tool/kit/display";
+import { Field, Input } from "@/components/tool/kit/inputs";
+import { Select } from "@/components/tool/kit/select";
+import { ToolPage } from "@/components/tool/kit/tool-page";
 
 const FALLBACK_ZONES = ["UTC", "America/New_York", "America/Los_Angeles", "Europe/London", "Europe/Berlin", "Asia/Kolkata", "Asia/Tokyo", "Australia/Sydney"];
 

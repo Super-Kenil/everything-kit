@@ -1,7 +1,12 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import { CopyButton, Field, Input, SegmentedControl, Slider, ToolPage, useToolStatus } from "@/components/tool/design-kit";
+import { CopyButton } from "@/components/tool/kit/buttons";
+import { useToolStatus } from "@/components/tool/kit/chrome";
+import { Field, Input } from "@/components/tool/kit/inputs";
+import { SegmentedControl } from "@/components/tool/kit/segmented-control";
+import { Slider } from "@/components/tool/kit/slider";
+import { ToolPage } from "@/components/tool/kit/tool-page";
 import { presetString } from "@/lib/design/helpers";
 
 function parseIpv4Int(raw: string): number | null {

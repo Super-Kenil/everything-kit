@@ -4,7 +4,15 @@ import { useEffect, useRef, useState } from "react";
 import { PDFDocument } from "@cantoo/pdf-lib";
 import type { PDFDocumentProxy } from "pdfjs-dist";
 import { ChevronLeft, ChevronRight, Download, EyeOff, Search, Trash2, X } from "lucide-react";
-import { Button, Checkbox, FileDropZone, IconButton, Input, Notice, PanelSection, SegmentedControl, ToolActions, ToolLayout, useToolStatus } from "@/components/tool/design-kit";
+import { Button, IconButton } from "@/components/tool/kit/buttons";
+import { Checkbox } from "@/components/tool/kit/checkbox";
+import { ToolActions, useToolStatus } from "@/components/tool/kit/chrome";
+import { Notice } from "@/components/tool/kit/display";
+import { FileDropZone } from "@/components/tool/kit/files";
+import { Input } from "@/components/tool/kit/inputs";
+import { ToolLayout } from "@/components/tool/kit/layout";
+import { PanelSection } from "@/components/tool/kit/panel";
+import { SegmentedControl } from "@/components/tool/kit/segmented-control";
 import { baseName, download } from "@/lib/files";
 import { openPdf, pdfBlob, renderPage } from "@/lib/pdf";
 

@@ -2,21 +2,14 @@
 
 import { useState } from "react";
 import { Download, Eye, EyeOff, FileLock2, Lock, LockOpen, X } from "lucide-react";
-import {
-  Button,
-  CopyButton,
-  ErrorNotice,
-  Field,
-  FileDropZone,
-  Input,
-  Notice,
-  SegmentedControl,
-  Tabs,
-  Textarea,
-  ToolActions,
-  ToolPage,
-  useToolStatus,
-} from "@/components/tool/design-kit";
+import { Button, CopyButton } from "@/components/tool/kit/buttons";
+import { ToolActions, useToolStatus } from "@/components/tool/kit/chrome";
+import { ErrorNotice, Notice } from "@/components/tool/kit/display";
+import { FileDropZone } from "@/components/tool/kit/files";
+import { Field, Input, Textarea } from "@/components/tool/kit/inputs";
+import { SegmentedControl } from "@/components/tool/kit/segmented-control";
+import { Tabs } from "@/components/tool/kit/tabs";
+import { ToolPage } from "@/components/tool/kit/tool-page";
 import { downloadBlob, formatBytes, presetString, type ToolPreset } from "@/lib/text/helpers";
 import { useIncomingFiles } from "@/lib/use-files";
 

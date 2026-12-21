@@ -4,14 +4,12 @@ import { useMemo, useState } from "react";
 import emojiUnicodeData from "unicode-emoji-json";
 import emojiKeywords from "emojilib";
 import { Search } from "lucide-react";
-import {
-  Button,
-  Input,
-  ToolPage,
-  toast,
-  useDebounced,
-  useToolStatus,
-} from "@/components/tool/design-kit";
+import { Button } from "@/components/tool/kit/buttons";
+import { useToolStatus } from "@/components/tool/kit/chrome";
+import { useDebounced } from "@/components/tool/kit/hooks";
+import { Input } from "@/components/tool/kit/inputs";
+import { toast } from "@/components/tool/kit/toast";
+import { ToolPage } from "@/components/tool/kit/tool-page";
 import { Button as ShadcnButton } from "@/components/ui/button";
 import { Toggle, ToggleGroup } from "@/components/ui/toggle";
 import { copyText } from "@/lib/design/helpers";

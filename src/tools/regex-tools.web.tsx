@@ -1,23 +1,16 @@
 "use client";
 
 import * as React from "react";
-import {
-  Button,
-  Checkbox,
-  CodeEditor,
-  CopyButton,
-  ErrorNotice,
-  Field,
-  Input,
-  MiniTable,
-  Notice,
-  PanelSection,
-  SegmentedControl,
-  ToolActions,
-  ToolLayout,
-  useTextHandoff,
-  useToolStatus,
-} from "@/components/tool/design-kit";
+import { Button, CopyButton } from "@/components/tool/kit/buttons";
+import { Checkbox } from "@/components/tool/kit/checkbox";
+import { ToolActions, useToolStatus } from "@/components/tool/kit/chrome";
+import { CodeEditor } from "@/components/tool/kit/code-editor";
+import { ErrorNotice, MiniTable, Notice } from "@/components/tool/kit/display";
+import { useTextHandoff } from "@/components/tool/kit/files";
+import { Field, Input } from "@/components/tool/kit/inputs";
+import { ToolLayout } from "@/components/tool/kit/layout";
+import { PanelSection } from "@/components/tool/kit/panel";
+import { SegmentedControl } from "@/components/tool/kit/segmented-control";
 import { presetString } from "@/lib/design/helpers";
 import { createWorkerClient } from "@/lib/workers/client";
 import type { RegexRunResult } from "@/lib/dev/regex";

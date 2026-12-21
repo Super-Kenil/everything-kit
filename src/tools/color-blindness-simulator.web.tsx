@@ -2,15 +2,11 @@
 
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { Download, Image as ImageIcon, X } from "lucide-react";
-import {
-  Button,
-  Field,
-  FileDropZone,
-  Textarea,
-  ToolActions,
-  ToolPage,
-  useToolStatus,
-} from "@/components/tool/design-kit";
+import { Button } from "@/components/tool/kit/buttons";
+import { ToolActions, useToolStatus } from "@/components/tool/kit/chrome";
+import { FileDropZone } from "@/components/tool/kit/files";
+import { Field, Textarea } from "@/components/tool/kit/inputs";
+import { ToolPage } from "@/components/tool/kit/tool-page";
 import { simulateCvd, simulateCvdPixel, type CvdType } from "@/lib/design/cvd";
 import { downloadBlob } from "@/lib/design/helpers";
 import { useIncomingFiles } from "@/lib/use-files";

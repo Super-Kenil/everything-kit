@@ -4,18 +4,13 @@ import { useEffect, useState } from "react";
 import figlet, { type FontName } from "figlet";
 import standardFont from "figlet/importable-fonts/Standard.js";
 import { Download } from "lucide-react";
-import {
-  Button,
-  CopyButton,
-  Field,
-  NumberInput,
-  Pane,
-  Select,
-  Textarea,
-  ToolActions,
-  ToolPage,
-  useToolStatus,
-} from "@/components/tool/design-kit";
+import { Button, CopyButton } from "@/components/tool/kit/buttons";
+import { ToolActions, useToolStatus } from "@/components/tool/kit/chrome";
+import { Field, Textarea } from "@/components/tool/kit/inputs";
+import { NumberInput } from "@/components/tool/kit/number-input";
+import { Select } from "@/components/tool/kit/select";
+import { ToolPage } from "@/components/tool/kit/tool-page";
+import { Pane } from "@/components/tool/kit/transform";
 import { downloadText } from "@/lib/files/helpers";
 
 figlet.defaults({ fontPath: "/fonts/figlet" });

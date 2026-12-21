@@ -1,16 +1,11 @@
 "use client";
 
 import { useEffect, useMemo, useState } from "react";
-import {
-  Badge,
-  CopyButton,
-  Field,
-  Input,
-  KeyValue,
-  Notice,
-  ToolPage,
-  useToolStatus,
-} from "@/components/tool/design-kit";
+import { CopyButton } from "@/components/tool/kit/buttons";
+import { useToolStatus } from "@/components/tool/kit/chrome";
+import { Badge, KeyValue, Notice } from "@/components/tool/kit/display";
+import { Field, Input } from "@/components/tool/kit/inputs";
+import { ToolPage } from "@/components/tool/kit/tool-page";
 
 function normalizeMac(raw: string): { hex: string; oui: string; formatted: string } | null {
   const clean = raw.trim().replace(/[.:-\s]/g, "").toUpperCase();

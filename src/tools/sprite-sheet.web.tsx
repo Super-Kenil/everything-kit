@@ -2,24 +2,17 @@
 
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { Archive, Images, Plus, Trash2, X } from "lucide-react";
-import {
-  Button,
-  CopyButton,
-  Field,
-  FileDropZone,
-  IconButton,
-  Input,
-  NumberInput,
-  PanelSection,
-  SegmentedControl,
-  Slider,
-  Tabs,
-  ToolActions,
-  ToolLayout,
-  toast,
-  useFilePicker,
-  useToolStatus,
-} from "@/components/tool/design-kit";
+import { Button, CopyButton, IconButton } from "@/components/tool/kit/buttons";
+import { ToolActions, useToolStatus } from "@/components/tool/kit/chrome";
+import { FileDropZone, useFilePicker } from "@/components/tool/kit/files";
+import { Field, Input } from "@/components/tool/kit/inputs";
+import { ToolLayout } from "@/components/tool/kit/layout";
+import { NumberInput } from "@/components/tool/kit/number-input";
+import { PanelSection } from "@/components/tool/kit/panel";
+import { SegmentedControl } from "@/components/tool/kit/segmented-control";
+import { Slider } from "@/components/tool/kit/slider";
+import { Tabs } from "@/components/tool/kit/tabs";
+import { toast } from "@/components/tool/kit/toast";
 import { buildZip, downloadBlob } from "@/lib/design/helpers";
 import { cssName, packSprites, spriteCss } from "@/lib/design/sprite";
 import { useIncomingFiles } from "@/lib/use-files";

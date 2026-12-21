@@ -2,15 +2,12 @@
 
 import { useMemo, useState } from "react";
 import { HardDrive, X } from "lucide-react";
-import {
-  Button,
-  FileDropZone,
-  MiniTable,
-  SegmentedControl,
-  ToolActions,
-  ToolPage,
-  useToolStatus,
-} from "@/components/tool/design-kit";
+import { Button } from "@/components/tool/kit/buttons";
+import { ToolActions, useToolStatus } from "@/components/tool/kit/chrome";
+import { MiniTable } from "@/components/tool/kit/display";
+import { FileDropZone } from "@/components/tool/kit/files";
+import { SegmentedControl } from "@/components/tool/kit/segmented-control";
+import { ToolPage } from "@/components/tool/kit/tool-page";
 import { useIncomingFiles } from "@/lib/use-files";
 import { formatBytes } from "@/lib/text/helpers";
 import { formatPercent } from "@/lib/design/helpers";

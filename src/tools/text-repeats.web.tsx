@@ -1,7 +1,14 @@
 "use client";
 
 import { Fragment, useMemo, useState } from "react";
-import { Checkbox, Field, MiniTable, NumberInput, SegmentedControl, TransformLayout, useTextHandoff, useToolStatus } from "@/components/tool/design-kit";
+import { Checkbox } from "@/components/tool/kit/checkbox";
+import { useToolStatus } from "@/components/tool/kit/chrome";
+import { MiniTable } from "@/components/tool/kit/display";
+import { useTextHandoff } from "@/components/tool/kit/files";
+import { Field } from "@/components/tool/kit/inputs";
+import { NumberInput } from "@/components/tool/kit/number-input";
+import { SegmentedControl } from "@/components/tool/kit/segmented-control";
+import { TransformLayout } from "@/components/tool/kit/transform";
 import { presetString, type ToolPreset } from "@/lib/text/helpers";
 
 const STOP_WORDS = new Set(

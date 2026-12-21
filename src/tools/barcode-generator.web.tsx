@@ -2,18 +2,14 @@
 
 import { useMemo, useState } from "react";
 import { Download } from "lucide-react";
-import {
-  Button,
-  Checkbox,
-  ColorInput,
-  Field,
-  Input,
-  SegmentedControl,
-  Slider,
-  ToolActions,
-  ToolPage,
-  useToolStatus,
-} from "@/components/tool/design-kit";
+import { Button } from "@/components/tool/kit/buttons";
+import { Checkbox } from "@/components/tool/kit/checkbox";
+import { ToolActions, useToolStatus } from "@/components/tool/kit/chrome";
+import { ColorInput } from "@/components/tool/kit/color-input";
+import { Field, Input } from "@/components/tool/kit/inputs";
+import { SegmentedControl } from "@/components/tool/kit/segmented-control";
+import { Slider } from "@/components/tool/kit/slider";
+import { ToolPage } from "@/components/tool/kit/tool-page";
 import { downloadBlob, downloadText, presetString, type ToolPreset } from "@/lib/design/helpers";
 import { BarcodeError, barcodeSvg, encodeBarcode } from "@/lib/utilities/barcode";
 

@@ -94,24 +94,30 @@ export function TopBar({ crumbs }: { crumbs?: { label: string; href?: Href }[] }
         <Logo compact />
       </Link>
       {crumbs ? (
-        <nav aria-label="Breadcrumb" className="flex min-w-0 items-center gap-2 text-sm text-muted-foreground">
-          <Link href="/" className="hidden shrink-0 hover:text-foreground hover:underline sm:inline">
-            All tools
-          </Link>
-          {crumbs.map((c) => (
-            <span key={c.label} className="flex min-w-0 items-center gap-2">
-              <span aria-hidden="true" className="hidden text-muted-foreground sm:inline">
-                /
-              </span>
-              {c.href ? (
-                <Link href={c.href} className="truncate hover:text-foreground hover:underline">
-                  {c.label}
-                </Link>
-              ) : (
-                <span className="truncate font-medium text-foreground">{c.label}</span>
-              )}
-            </span>
-          ))}
+        <nav aria-label="Breadcrumb" className="min-w-0">
+          <ol className="flex min-w-0 items-center gap-2 text-sm text-muted-foreground">
+            <li className="hidden shrink-0 sm:inline">
+              <Link href="/" className="hover:text-foreground hover:underline">
+                All tools
+              </Link>
+            </li>
+            {crumbs.map((c) => (
+              <li key={c.label} className="flex min-w-0 items-center gap-2">
+                <span aria-hidden="true" className="hidden text-muted-foreground sm:inline">
+                  /
+                </span>
+                {c.href ? (
+                  <Link href={c.href} className="truncate hover:text-foreground hover:underline">
+                    {c.label}
+                  </Link>
+                ) : (
+                  <span aria-current="page" className="truncate font-medium text-foreground">
+                    {c.label}
+                  </span>
+                )}
+              </li>
+            ))}
+          </ol>
         </nav>
       ) : (
         <div className="hidden min-w-0 items-center gap-2 lg:flex">

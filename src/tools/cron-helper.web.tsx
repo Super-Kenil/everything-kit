@@ -1,7 +1,11 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import { cn, CopyButton, Input, ToolPage, useToolStatus } from "@/components/tool/design-kit";
+import { CopyButton } from "@/components/tool/kit/buttons";
+import { useToolStatus } from "@/components/tool/kit/chrome";
+import { Input } from "@/components/tool/kit/inputs";
+import { ToolPage } from "@/components/tool/kit/tool-page";
+import { cn } from "@/lib/utils";
 import { Button } from "@/components/ui/button";
 
 const MONTHS = ["JAN", "FEB", "MAR", "APR", "MAY", "JUN", "JUL", "AUG", "SEP", "OCT", "NOV", "DEC"];

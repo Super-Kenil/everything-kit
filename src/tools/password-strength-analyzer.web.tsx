@@ -2,18 +2,14 @@
 
 import { useMemo, useState } from "react";
 import { Eye, EyeOff } from "lucide-react";
-import {
-  Badge,
-  Field,
-  IconButton,
-  Input,
-  ResultCard,
-  ResultGrid,
-  Select,
-  ToolPage,
-  cn,
-  useToolStatus,
-} from "@/components/tool/design-kit";
+import { IconButton } from "@/components/tool/kit/buttons";
+import { ResultCard, ResultGrid } from "@/components/tool/kit/calc";
+import { useToolStatus } from "@/components/tool/kit/chrome";
+import { Badge } from "@/components/tool/kit/display";
+import { Field, Input } from "@/components/tool/kit/inputs";
+import { Select } from "@/components/tool/kit/select";
+import { ToolPage } from "@/components/tool/kit/tool-page";
+import { cn } from "@/lib/utils";
 
 function prettifyExp(n: number): string {
   const [base, exp] = n.toString().split("e");

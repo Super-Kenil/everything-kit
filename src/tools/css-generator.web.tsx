@@ -2,20 +2,15 @@
 
 import { useState } from "react";
 import { RotateCcw } from "lucide-react";
-import {
-  Button,
-  Checkbox,
-  ColorInput,
-  CopyButton,
-  Field,
-  Input,
-  PanelSection,
-  Select,
-  Slider,
-  ToolActions,
-  ToolLayout,
-  useToolStatus,
-} from "@/components/tool/design-kit";
+import { Button, CopyButton } from "@/components/tool/kit/buttons";
+import { Checkbox } from "@/components/tool/kit/checkbox";
+import { ToolActions, useToolStatus } from "@/components/tool/kit/chrome";
+import { ColorInput } from "@/components/tool/kit/color-input";
+import { Field, Input } from "@/components/tool/kit/inputs";
+import { ToolLayout } from "@/components/tool/kit/layout";
+import { PanelSection } from "@/components/tool/kit/panel";
+import { Select } from "@/components/tool/kit/select";
+import { Slider } from "@/components/tool/kit/slider";
 import { Button as ShadcnButton } from "@/components/ui/button";
 import {
   CSS_GENERATORS,

@@ -1,6 +1,6 @@
-# Everything Kit — Full tool reference
+# Everything Kit - Full tool reference
 
-> Free online tools for PDFs, images, data, code, text and more. No sign-up, no upload: everything runs in your browser. Free, no sign-up, no upload: everything runs in the browser.
+> Free online tools for PDFs, images, data, code, text and more. No sign-up, no upload: everything runs in your browser.
 
 ## Image Tools
 
@@ -2055,7 +2055,7 @@ Category page: https://everything.sknl.dev/data
 - Offline: Works after first visit
 - Live: Yes
 
-### YAML ⇄ JSON
+### YAML to JSON
 
 - URL: https://everything.sknl.dev/tools/yaml-json
 - Category: Data
@@ -2435,7 +2435,7 @@ Category page: https://everything.sknl.dev/developer
 - Offline: Works after first visit
 - Live: Yes
 
-### YAML ⇄ JSON
+### YAML to JSON
 
 - URL: https://everything.sknl.dev/tools/yaml-json
 - Category: Developer
@@ -2556,7 +2556,7 @@ Category page: https://everything.sknl.dev/developer
 - Offline: Works after first visit
 - Live: Yes
 
-### Text ⇄ Binary
+### Text to Binary
 
 - URL: https://everything.sknl.dev/tools/binary-converter
 - Category: Developer
@@ -2567,7 +2567,7 @@ Category page: https://everything.sknl.dev/developer
 - Offline: Works after first visit
 - Live: Yes
 
-### Text ⇄ ASCII Codes
+### Text to ASCII Codes
 
 - URL: https://everything.sknl.dev/tools/ascii-converter
 - Category: Developer
@@ -2578,7 +2578,7 @@ Category page: https://everything.sknl.dev/developer
 - Offline: Works after first visit
 - Live: Yes
 
-### Text ⇄ Octal
+### Text to Octal
 
 - URL: https://everything.sknl.dev/tools/octal-converter
 - Category: Developer
@@ -2600,7 +2600,7 @@ Category page: https://everything.sknl.dev/developer
 - Offline: Works after first visit
 - Live: Yes
 
-### Text ⇄ Unicode Code Points
+### Text to Unicode Code Points
 
 - URL: https://everything.sknl.dev/tools/code-point-converter
 - Category: Developer
@@ -3524,7 +3524,7 @@ Category page: https://everything.sknl.dev/developer
 - Offline: Works after first visit
 - Live: Yes
 
-### px ⇄ rem / em Converter
+### px to rem / em Converter
 
 - URL: https://everything.sknl.dev/tools/px-to-rem
 - Category: Developer
@@ -3656,7 +3656,7 @@ Category page: https://everything.sknl.dev/developer
 - Offline: Works after first visit
 - Live: Yes
 
-### Open Graph Image (1200×630)
+### Open Graph Image (1200x630)
 
 - URL: https://everything.sknl.dev/tools/og-image-maker
 - Category: Developer
@@ -4746,7 +4746,7 @@ Category page: https://everything.sknl.dev/design
 - Offline: Works after first visit
 - Live: Yes
 
-### px ⇄ rem / em Converter
+### px to rem / em Converter
 
 - URL: https://everything.sknl.dev/tools/px-to-rem
 - Category: Design
@@ -6001,7 +6001,7 @@ Category page: https://everything.sknl.dev/utilities
 - Offline: Works after first visit
 - Live: Yes
 
-### px ⇄ rem / em Converter
+### px to rem / em Converter
 
 - URL: https://everything.sknl.dev/tools/px-to-rem
 - Category: Utilities
@@ -6078,7 +6078,7 @@ Category page: https://everything.sknl.dev/utilities
 - Offline: Works after first visit
 - Live: Yes
 
-### Hourly ↔ Annual Salary
+### Hourly to Annual Salary
 
 - URL: https://everything.sknl.dev/tools/salary-calculator
 - Category: Utilities
@@ -6249,7 +6249,7 @@ Category page: https://everything.sknl.dev/business
 - Offline: Works after first visit
 - Live: Yes
 
-### Hourly ↔ Annual Salary
+### Hourly to Annual Salary
 
 - URL: https://everything.sknl.dev/tools/salary-calculator
 - Category: Business
@@ -6541,7 +6541,7 @@ Category page: https://everything.sknl.dev/social
 - Offline: Works after first visit
 - Live: Yes
 
-### Instagram Post (1080×1080)
+### Instagram Post (1080x1080)
 
 - URL: https://everything.sknl.dev/tools/instagram-post-image
 - Category: Social
@@ -6552,7 +6552,7 @@ Category page: https://everything.sknl.dev/social
 - Offline: Works after first visit
 - Live: Yes
 
-### Instagram Story (1080×1920)
+### Instagram Story (1080x1920)
 
 - URL: https://everything.sknl.dev/tools/instagram-story-image
 - Category: Social
@@ -6563,7 +6563,7 @@ Category page: https://everything.sknl.dev/social
 - Offline: Works after first visit
 - Live: Yes
 
-### X / Twitter Post Image (1600×900)
+### X / Twitter Post Image (1600x900)
 
 - URL: https://everything.sknl.dev/tools/x-post-image
 - Category: Social
@@ -6574,7 +6574,7 @@ Category page: https://everything.sknl.dev/social
 - Offline: Works after first visit
 - Live: Yes
 
-### X / Twitter Header (1500×500)
+### X / Twitter Header (1500x500)
 
 - URL: https://everything.sknl.dev/tools/x-header-image
 - Category: Social
@@ -6585,7 +6585,7 @@ Category page: https://everything.sknl.dev/social
 - Offline: Works after first visit
 - Live: Yes
 
-### LinkedIn Post (1200×627)
+### LinkedIn Post (1200x627)
 
 - URL: https://everything.sknl.dev/tools/linkedin-post-image
 - Category: Social
@@ -6596,7 +6596,7 @@ Category page: https://everything.sknl.dev/social
 - Offline: Works after first visit
 - Live: Yes
 
-### LinkedIn Banner (1584×396)
+### LinkedIn Banner (1584x396)
 
 - URL: https://everything.sknl.dev/tools/linkedin-banner-image
 - Category: Social
@@ -6607,7 +6607,7 @@ Category page: https://everything.sknl.dev/social
 - Offline: Works after first visit
 - Live: Yes
 
-### YouTube Thumbnail (1280×720)
+### YouTube Thumbnail (1280x720)
 
 - URL: https://everything.sknl.dev/tools/youtube-thumbnail-image
 - Category: Social
@@ -6618,7 +6618,7 @@ Category page: https://everything.sknl.dev/social
 - Offline: Works after first visit
 - Live: Yes
 
-### YouTube Banner (2560×1440)
+### YouTube Banner (2560x1440)
 
 - URL: https://everything.sknl.dev/tools/youtube-banner-image
 - Category: Social
@@ -6629,7 +6629,7 @@ Category page: https://everything.sknl.dev/social
 - Offline: Works after first visit
 - Live: Yes
 
-### Open Graph Image (1200×630)
+### Open Graph Image (1200x630)
 
 - URL: https://everything.sknl.dev/tools/og-image-maker
 - Category: Social
@@ -7554,7 +7554,7 @@ Category page: https://everything.sknl.dev/media
 - Offline: Works after first visit
 - Live: Yes
 
-### Stereo ↔ Mono
+### Stereo to Mono
 
 - URL: https://everything.sknl.dev/tools/stereo-to-mono
 - Category: Media

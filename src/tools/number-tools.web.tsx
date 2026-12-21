@@ -1,17 +1,14 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import {
-  Checkbox,
-  CopyButton,
-  Field,
-  Input,
-  NumberInput,
-  SegmentedControl,
-  Select,
-  ToolPage,
-  useToolStatus,
-} from "@/components/tool/design-kit";
+import { CopyButton } from "@/components/tool/kit/buttons";
+import { Checkbox } from "@/components/tool/kit/checkbox";
+import { useToolStatus } from "@/components/tool/kit/chrome";
+import { Field, Input } from "@/components/tool/kit/inputs";
+import { NumberInput } from "@/components/tool/kit/number-input";
+import { SegmentedControl } from "@/components/tool/kit/segmented-control";
+import { Select } from "@/components/tool/kit/select";
+import { ToolPage } from "@/components/tool/kit/tool-page";
 import { presetString, type ToolPreset } from "@/lib/design/helpers";
 
 const DIGITS = "0123456789abcdefghijklmnopqrstuvwxyz";

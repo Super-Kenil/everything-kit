@@ -2,17 +2,14 @@
 
 import { useMemo, useState } from "react";
 import Papa from "papaparse";
-import {
-  Checkbox,
-  Field,
-  Input,
-  NumberInput,
-  SegmentedControl,
-  Select,
-  TransformLayout,
-  useTextHandoff,
-  useToolStatus,
-} from "@/components/tool/design-kit";
+import { Checkbox } from "@/components/tool/kit/checkbox";
+import { useToolStatus } from "@/components/tool/kit/chrome";
+import { useTextHandoff } from "@/components/tool/kit/files";
+import { Field, Input } from "@/components/tool/kit/inputs";
+import { NumberInput } from "@/components/tool/kit/number-input";
+import { SegmentedControl } from "@/components/tool/kit/segmented-control";
+import { Select } from "@/components/tool/kit/select";
+import { TransformLayout } from "@/components/tool/kit/transform";
 import { presetString } from "@/lib/design/helpers";
 import { inClause, jsonToTable, toInserts, type SqlInsertDialect } from "@/lib/dev/sql-gen";
 

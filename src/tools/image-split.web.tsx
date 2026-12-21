@@ -2,22 +2,18 @@
 
 import { useEffect, useRef, useState } from "react";
 import { Columns3, Download, X } from "lucide-react";
-import {
-  Button,
-  ErrorNotice,
-  Field,
-  FileDropZone,
-  NumberInput,
-  PanelSection,
-  SegmentedControl,
-  Slider,
-  toast,
-  ToolActions,
-  ToolLayout,
-  useObjectUrl,
-  useToolStatus,
-  type ErrorInfo,
-} from "@/components/tool/design-kit";
+import { Button } from "@/components/tool/kit/buttons";
+import { ToolActions, useToolStatus } from "@/components/tool/kit/chrome";
+import { ErrorNotice, type ErrorInfo } from "@/components/tool/kit/display";
+import { FileDropZone } from "@/components/tool/kit/files";
+import { useObjectUrl } from "@/components/tool/kit/hooks";
+import { Field } from "@/components/tool/kit/inputs";
+import { ToolLayout } from "@/components/tool/kit/layout";
+import { NumberInput } from "@/components/tool/kit/number-input";
+import { PanelSection } from "@/components/tool/kit/panel";
+import { SegmentedControl } from "@/components/tool/kit/segmented-control";
+import { Slider } from "@/components/tool/kit/slider";
+import { toast } from "@/components/tool/kit/toast";
 import { Toggle, ToggleGroup } from "@/components/ui/toggle";
 import { baseName } from "@/lib/files";
 import { buildZip, COMMON_ERRORS, describeError, downloadBlob } from "@/lib/files/helpers";

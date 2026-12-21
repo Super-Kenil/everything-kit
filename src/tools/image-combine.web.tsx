@@ -2,25 +2,19 @@
 
 import { useEffect, useRef, useState } from "react";
 import { Download, Layers, Plus } from "lucide-react";
-import {
-  Button,
-  Checkbox,
-  ColorInput,
-  ErrorNotice,
-  Field,
-  FileDropZone,
-  PanelSection,
-  ReorderList,
-  SegmentedControl,
-  Slider,
-  ToolActions,
-  ToolLayout,
-  useDebounced,
-  useFilePicker,
-  useObjectUrl,
-  useToolStatus,
-  type ErrorInfo,
-} from "@/components/tool/design-kit";
+import { Button } from "@/components/tool/kit/buttons";
+import { Checkbox } from "@/components/tool/kit/checkbox";
+import { ToolActions, useToolStatus } from "@/components/tool/kit/chrome";
+import { ColorInput } from "@/components/tool/kit/color-input";
+import { ErrorNotice, type ErrorInfo } from "@/components/tool/kit/display";
+import { FileDropZone, useFilePicker } from "@/components/tool/kit/files";
+import { useDebounced, useObjectUrl } from "@/components/tool/kit/hooks";
+import { Field } from "@/components/tool/kit/inputs";
+import { ToolLayout } from "@/components/tool/kit/layout";
+import { PanelSection } from "@/components/tool/kit/panel";
+import { ReorderList } from "@/components/tool/kit/reorder-list";
+import { SegmentedControl } from "@/components/tool/kit/segmented-control";
+import { Slider } from "@/components/tool/kit/slider";
 import { presetString } from "@/lib/design/helpers";
 import { COMMON_ERRORS, describeError, downloadBlob, formatBytes, timestampSuffix } from "@/lib/files/helpers";
 import { imageEngine } from "@/lib/images/image-engine";

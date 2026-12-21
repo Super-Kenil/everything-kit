@@ -2,21 +2,17 @@
 
 import { useEffect, useRef, useState } from "react";
 import { Download, FileImage, X } from "lucide-react";
-import {
-  Button,
-  canEncode,
-  ErrorNotice,
-  Field,
-  FileDropZone,
-  Input,
-  ProgressCard,
-  SegmentedControl,
-  Slider,
-  toast,
-  ToolActions,
-  ToolPage,
-  useToolStatus,
-} from "@/components/tool/design-kit";
+import { Button } from "@/components/tool/kit/buttons";
+import { ToolActions, useToolStatus } from "@/components/tool/kit/chrome";
+import { ErrorNotice } from "@/components/tool/kit/display";
+import { FileDropZone } from "@/components/tool/kit/files";
+import { canEncode } from "@/components/tool/kit/hooks";
+import { Field, Input } from "@/components/tool/kit/inputs";
+import { ProgressCard } from "@/components/tool/kit/progress";
+import { SegmentedControl } from "@/components/tool/kit/segmented-control";
+import { Slider } from "@/components/tool/kit/slider";
+import { toast } from "@/components/tool/kit/toast";
+import { ToolPage } from "@/components/tool/kit/tool-page";
 import { useSinglePdf } from "@/components/tool/pdf-kit";
 import { presetString } from "@/lib/design/helpers";
 import { baseName } from "@/lib/files";

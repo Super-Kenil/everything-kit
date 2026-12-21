@@ -2,23 +2,18 @@
 
 import { useEffect, useRef, useState } from "react";
 import { Download, Plus, Stamp } from "lucide-react";
-import {
-  Button,
-  Checkbox,
-  ColorInput,
-  Field,
-  FileDropZone,
-  Input,
-  PanelSection,
-  ProgressCard,
-  SegmentedControl,
-  Slider,
-  toast,
-  ToolActions,
-  ToolLayout,
-  useFilePicker,
-  useToolStatus,
-} from "@/components/tool/design-kit";
+import { Button } from "@/components/tool/kit/buttons";
+import { Checkbox } from "@/components/tool/kit/checkbox";
+import { ToolActions, useToolStatus } from "@/components/tool/kit/chrome";
+import { ColorInput } from "@/components/tool/kit/color-input";
+import { FileDropZone, useFilePicker } from "@/components/tool/kit/files";
+import { Field, Input } from "@/components/tool/kit/inputs";
+import { ToolLayout } from "@/components/tool/kit/layout";
+import { PanelSection } from "@/components/tool/kit/panel";
+import { ProgressCard } from "@/components/tool/kit/progress";
+import { SegmentedControl } from "@/components/tool/kit/segmented-control";
+import { Slider } from "@/components/tool/kit/slider";
+import { toast } from "@/components/tool/kit/toast";
 import { Toggle, ToggleGroup } from "@/components/ui/toggle";
 import { baseName } from "@/lib/files";
 import { buildZip, downloadBlob, timestampSuffix } from "@/lib/files/helpers";

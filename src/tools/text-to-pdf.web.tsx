@@ -4,21 +4,16 @@ import { Fragment, useEffect, useRef, useState } from "react";
 import DOMPurify from "dompurify";
 import { marked } from "marked";
 import { Download, Printer } from "lucide-react";
-import {
-  Button,
-  Checkbox,
-  Field,
-  Input,
-  PanelSection,
-  SegmentedControl,
-  Slider,
-  Textarea,
-  ToolActions,
-  ToolLayout,
-  toast,
-  useTextHandoff,
-  useToolStatus,
-} from "@/components/tool/design-kit";
+import { Button } from "@/components/tool/kit/buttons";
+import { Checkbox } from "@/components/tool/kit/checkbox";
+import { ToolActions, useToolStatus } from "@/components/tool/kit/chrome";
+import { useTextHandoff } from "@/components/tool/kit/files";
+import { Field, Input, Textarea } from "@/components/tool/kit/inputs";
+import { ToolLayout } from "@/components/tool/kit/layout";
+import { PanelSection } from "@/components/tool/kit/panel";
+import { SegmentedControl } from "@/components/tool/kit/segmented-control";
+import { Slider } from "@/components/tool/kit/slider";
+import { toast } from "@/components/tool/kit/toast";
 import { pdfBlob } from "@/lib/pdf";
 import { downloadBlob, presetString, type ToolPreset } from "@/lib/text/helpers";
 import { textToPdf, type StampFont } from "@/lib/text/pdf-text";

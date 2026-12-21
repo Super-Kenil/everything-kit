@@ -2,7 +2,12 @@
 
 import { useEffect, useRef, useState } from "react";
 import { ArrowDown, ArrowUp, Download, ListMusic, Pause, Play, Plus, Trash2 } from "lucide-react";
-import { Button, FileDropZone, IconButton, SegmentedControl, Slider, ToolActions, ToolPage, useFilePicker, useToolStatus } from "@/components/tool/design-kit";
+import { Button, IconButton } from "@/components/tool/kit/buttons";
+import { ToolActions, useToolStatus } from "@/components/tool/kit/chrome";
+import { FileDropZone, useFilePicker } from "@/components/tool/kit/files";
+import { SegmentedControl } from "@/components/tool/kit/segmented-control";
+import { Slider } from "@/components/tool/kit/slider";
+import { ToolPage } from "@/components/tool/kit/tool-page";
 import { Waveform } from "@/components/media/Waveform";
 import { decodeAudio, encodeWav, formatTime, joinClips, pcmOf, toAudioBuffer, type Pcm } from "@/lib/media/audio";
 import { downloadBlob } from "@/lib/design/helpers";

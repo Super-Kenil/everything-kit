@@ -1,21 +1,16 @@
 "use client";
 
 import { Fragment, useMemo, useRef, useState } from "react";
-import {
-  CopyButton,
-  Input,
-  Pane,
-  PanelSection,
-  PlainTextArea,
-  Switch,
-  ToolLayout,
-  Tooltip,
-  cn,
-  useAsync,
-  useDebounced,
-  useTextHandoff,
-  useToolStatus,
-} from "@/components/tool/design-kit";
+import { CopyButton, Tooltip } from "@/components/tool/kit/buttons";
+import { useToolStatus } from "@/components/tool/kit/chrome";
+import { useTextHandoff } from "@/components/tool/kit/files";
+import { useAsync, useDebounced } from "@/components/tool/kit/hooks";
+import { Input } from "@/components/tool/kit/inputs";
+import { ToolLayout } from "@/components/tool/kit/layout";
+import { PanelSection } from "@/components/tool/kit/panel";
+import { Switch } from "@/components/tool/kit/switch";
+import { Pane, PlainTextArea } from "@/components/tool/kit/transform";
+import { cn } from "@/lib/utils";
 import { Button as ShadcnButton } from "@/components/ui/button";
 import { Input as ShadcnInput } from "@/components/ui/input";
 import { Textarea as ShadcnTextarea } from "@/components/ui/textarea";

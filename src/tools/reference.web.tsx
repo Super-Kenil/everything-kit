@@ -2,7 +2,11 @@
 
 import { useMemo, useState } from "react";
 import { Search } from "lucide-react";
-import { Badge, cn, CopyButton, ToolPage, useToolStatus } from "@/components/tool/design-kit";
+import { CopyButton } from "@/components/tool/kit/buttons";
+import { useToolStatus } from "@/components/tool/kit/chrome";
+import { Badge } from "@/components/tool/kit/display";
+import { ToolPage } from "@/components/tool/kit/tool-page";
+import { cn } from "@/lib/utils";
 import { Input, InputClear, InputGroup } from "@/components/ui/input";
 import { Toggle, ToggleGroup } from "@/components/ui/toggle";
 import { presetString } from "@/lib/design/helpers";

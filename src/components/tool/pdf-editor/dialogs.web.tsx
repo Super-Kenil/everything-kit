@@ -1,19 +1,16 @@
 "use client";
 
 import { Fragment, useEffect, useState, type ReactNode } from "react";
-import {
-  Button,
-  Checkbox,
-  ColorInput,
-  Dialog,
-  Field,
-  Input,
-  Notice,
-  NumberInput,
-  SegmentedControl,
-  Slider,
-  Switch,
-} from "@/components/tool/design-kit";
+import { Button } from "@/components/tool/kit/buttons";
+import { Checkbox } from "@/components/tool/kit/checkbox";
+import { ColorInput } from "@/components/tool/kit/color-input";
+import { Dialog } from "@/components/tool/kit/dialog";
+import { Notice } from "@/components/tool/kit/display";
+import { Field, Input } from "@/components/tool/kit/inputs";
+import { NumberInput } from "@/components/tool/kit/number-input";
+import { SegmentedControl } from "@/components/tool/kit/segmented-control";
+import { Slider } from "@/components/tool/kit/slider";
+import { Switch } from "@/components/tool/kit/switch";
 import { formatBytes } from "@/lib/files/helpers";
 import type { PdfEditorSettings, PdfEditorState } from "@/lib/pdf/editor-helpers";
 import { parseRanges } from "@/lib/pdf/ranges";

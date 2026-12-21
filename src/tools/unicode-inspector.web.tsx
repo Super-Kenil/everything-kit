@@ -1,7 +1,10 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import { MiniTable, TransformLayout, useTextHandoff, useToolStatus } from "@/components/tool/design-kit";
+import { useToolStatus } from "@/components/tool/kit/chrome";
+import { MiniTable } from "@/components/tool/kit/display";
+import { useTextHandoff } from "@/components/tool/kit/files";
+import { TransformLayout } from "@/components/tool/kit/transform";
 
 const enc = new TextEncoder();
 

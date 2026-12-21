@@ -2,16 +2,11 @@
 
 import { useMemo, useState } from "react";
 import { Plus, RotateCcw, Trash2 } from "lucide-react";
-import {
-  Button,
-  CopyButton,
-  Field,
-  IconButton,
-  Input,
-  MiniTable,
-  ToolPage,
-  useToolStatus,
-} from "@/components/tool/design-kit";
+import { Button, CopyButton, IconButton } from "@/components/tool/kit/buttons";
+import { useToolStatus } from "@/components/tool/kit/chrome";
+import { MiniTable } from "@/components/tool/kit/display";
+import { Field, Input } from "@/components/tool/kit/inputs";
+import { ToolPage } from "@/components/tool/kit/tool-page";
 
 interface Suite {
   id: number;

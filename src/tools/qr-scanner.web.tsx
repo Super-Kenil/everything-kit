@@ -4,7 +4,10 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import { Camera, CameraOff, ExternalLink, ScanLine } from "lucide-react";
 import jsQR from "jsqr";
 import { Button as UiButton } from "@/components/ui/button";
-import { Button, CopyButton, FileDropZone, ToolActions, ToolPage, useToolStatus } from "@/components/tool/design-kit";
+import { Button, CopyButton } from "@/components/tool/kit/buttons";
+import { ToolActions, useToolStatus } from "@/components/tool/kit/chrome";
+import { FileDropZone } from "@/components/tool/kit/files";
+import { ToolPage } from "@/components/tool/kit/tool-page";
 
 type ScanSource = HTMLVideoElement | ImageBitmap;
 

@@ -81,9 +81,9 @@ ${categories
   .join("\n\n")}
 `;
 
-  const full = `# ${site.name} — Full tool reference
+  const full = `# ${site.name} - Full tool reference
 
-> ${site.description} Free, no sign-up, no upload: everything runs in the browser.
+> ${site.description}
 
 ${categories
   .map(
@@ -98,7 +98,7 @@ ${categories
   .join("\n\n")}
 `;
 
-  const pricing = `# Pricing — ${site.name}
+  const pricing = `# Pricing - ${site.name}
 
 ${site.name} is free to use. There are no paid plans, subscriptions, accounts, watermarks or per-file limits.
 

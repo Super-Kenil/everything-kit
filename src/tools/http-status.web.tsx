@@ -1,7 +1,11 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import { cn, Input, SegmentedControl, ToolPage, useToolStatus } from "@/components/tool/design-kit";
+import { useToolStatus } from "@/components/tool/kit/chrome";
+import { Input } from "@/components/tool/kit/inputs";
+import { SegmentedControl } from "@/components/tool/kit/segmented-control";
+import { ToolPage } from "@/components/tool/kit/tool-page";
+import { cn } from "@/lib/utils";
 import { HTTP_STATUS, STATUS_CLASS } from "@/lib/dev/http-ref";
 
 const CLASS_BG: Record<number, string> = {

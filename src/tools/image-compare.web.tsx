@@ -2,18 +2,15 @@
 
 import { useEffect, useRef, useState } from "react";
 import { ArrowLeftRight, GitCompare, X } from "lucide-react";
-import {
-  Badge,
-  Button,
-  CompareView,
-  FileDropZone,
-  SegmentedControl,
-  Slider,
-  ToolActions,
-  ToolPage,
-  useObjectUrl,
-  useToolStatus,
-} from "@/components/tool/design-kit";
+import { Button } from "@/components/tool/kit/buttons";
+import { ToolActions, useToolStatus } from "@/components/tool/kit/chrome";
+import { CompareView } from "@/components/tool/kit/compare-view";
+import { Badge } from "@/components/tool/kit/display";
+import { FileDropZone } from "@/components/tool/kit/files";
+import { useObjectUrl } from "@/components/tool/kit/hooks";
+import { SegmentedControl } from "@/components/tool/kit/segmented-control";
+import { Slider } from "@/components/tool/kit/slider";
+import { ToolPage } from "@/components/tool/kit/tool-page";
 import { formatBytes } from "@/lib/files/helpers";
 import { imageEngine } from "@/lib/images/image-engine";
 

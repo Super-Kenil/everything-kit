@@ -3,18 +3,14 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import type { PDFDocumentProxy } from "pdfjs-dist";
 import { BookOpen, Camera, ChevronDown, ChevronUp, Maximize2, Minus, Plus, Search, X } from "lucide-react";
-import {
-  Button,
-  cn,
-  ErrorNotice,
-  FileDropZone,
-  IconButton,
-  Input,
-  toast,
-  ToolActions,
-  useHotkey,
-  useToolStatus,
-} from "@/components/tool/design-kit";
+import { Button, IconButton } from "@/components/tool/kit/buttons";
+import { ToolActions, useToolStatus } from "@/components/tool/kit/chrome";
+import { ErrorNotice } from "@/components/tool/kit/display";
+import { FileDropZone } from "@/components/tool/kit/files";
+import { useHotkey } from "@/components/tool/kit/hooks";
+import { Input } from "@/components/tool/kit/inputs";
+import { toast } from "@/components/tool/kit/toast";
+import { cn } from "@/lib/utils";
 import { Button as ShadcnButton } from "@/components/ui/button";
 import { useSinglePdf } from "@/components/tool/pdf-kit";
 import { copyImageBlob, presetFlag } from "@/lib/design/helpers";

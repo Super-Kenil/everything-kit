@@ -13,18 +13,13 @@ import { wordlist as japanese } from "@scure/bip39/wordlists/japanese.js";
 import { wordlist as korean } from "@scure/bip39/wordlists/korean.js";
 import { wordlist as portuguese } from "@scure/bip39/wordlists/portuguese.js";
 import { wordlist as spanish } from "@scure/bip39/wordlists/spanish.js";
-import {
-  Badge,
-  Button,
-  CopyButton,
-  Field,
-  Input,
-  SegmentedControl,
-  Select,
-  Textarea,
-  ToolPage,
-  useToolStatus,
-} from "@/components/tool/design-kit";
+import { Button, CopyButton } from "@/components/tool/kit/buttons";
+import { useToolStatus } from "@/components/tool/kit/chrome";
+import { Badge } from "@/components/tool/kit/display";
+import { Field, Input, Textarea } from "@/components/tool/kit/inputs";
+import { SegmentedControl } from "@/components/tool/kit/segmented-control";
+import { Select } from "@/components/tool/kit/select";
+import { ToolPage } from "@/components/tool/kit/tool-page";
 import { toHex } from "@/lib/utilities/generators";
 
 const WORDLISTS = {

@@ -2,19 +2,13 @@
 
 import { Fragment, useMemo, useState } from "react";
 import { Plus, Trash2 } from "lucide-react";
-import {
-  Button,
-  Checkbox,
-  CopyButton,
-  Field,
-  IconButton,
-  Input,
-  Textarea,
-  ToolPage,
-  cn,
-  useTextHandoff,
-  useToolStatus,
-} from "@/components/tool/design-kit";
+import { Button, CopyButton, IconButton } from "@/components/tool/kit/buttons";
+import { Checkbox } from "@/components/tool/kit/checkbox";
+import { useToolStatus } from "@/components/tool/kit/chrome";
+import { useTextHandoff } from "@/components/tool/kit/files";
+import { Field, Input, Textarea } from "@/components/tool/kit/inputs";
+import { ToolPage } from "@/components/tool/kit/tool-page";
+import { cn } from "@/lib/utils";
 import { presetString, type ToolPreset } from "@/lib/design/helpers";
 
 const TRACKING_PATTERNS = [

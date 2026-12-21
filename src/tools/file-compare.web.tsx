@@ -2,16 +2,13 @@
 
 import { useEffect, useState } from "react";
 import { GitCompareArrows, X } from "lucide-react";
-import {
-  Badge,
-  Button,
-  FileDropZone,
-  ProgressBar,
-  ToolActions,
-  ToolPage,
-  cn,
-  useToolStatus,
-} from "@/components/tool/design-kit";
+import { Button } from "@/components/tool/kit/buttons";
+import { ToolActions, useToolStatus } from "@/components/tool/kit/chrome";
+import { Badge } from "@/components/tool/kit/display";
+import { FileDropZone } from "@/components/tool/kit/files";
+import { ProgressBar } from "@/components/tool/kit/progress";
+import { ToolPage } from "@/components/tool/kit/tool-page";
+import { cn } from "@/lib/utils";
 import { useIncomingFiles } from "@/lib/use-files";
 import { formatBytes, hashBytes } from "@/lib/files/helpers";
 

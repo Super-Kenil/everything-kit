@@ -2,15 +2,12 @@
 
 import { useState } from "react";
 import { ArrowLeftRight, Check, X } from "lucide-react";
-import {
-  Button,
-  ColorInput,
-  Field,
-  ToolActions,
-  ToolPage,
-  cn,
-  useToolStatus,
-} from "@/components/tool/design-kit";
+import { Button } from "@/components/tool/kit/buttons";
+import { ToolActions, useToolStatus } from "@/components/tool/kit/chrome";
+import { ColorInput } from "@/components/tool/kit/color-input";
+import { Field } from "@/components/tool/kit/inputs";
+import { ToolPage } from "@/components/tool/kit/tool-page";
+import { cn } from "@/lib/utils";
 import { Button as ShadcnButton } from "@/components/ui/button";
 import { parseColor, rgbToHex, suggestAccessible, wcag } from "@/lib/design/color";
 

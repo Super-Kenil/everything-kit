@@ -1,7 +1,10 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import { CalcLayout, Field, ResultCard, ResultGrid, Textarea, fmt, useTextHandoff, useToolStatus } from "@/components/tool/design-kit";
+import { CalcLayout, ResultCard, ResultGrid, fmt } from "@/components/tool/kit/calc";
+import { useToolStatus } from "@/components/tool/kit/chrome";
+import { useTextHandoff } from "@/components/tool/kit/files";
+import { Field, Textarea } from "@/components/tool/kit/inputs";
 
 const parseList = (text: string) =>
   text

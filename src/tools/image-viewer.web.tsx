@@ -2,18 +2,11 @@
 
 import { useEffect, useRef, useState } from "react";
 import { ChevronLeft, ChevronRight, ImageIcon, Maximize, Minus, Plus, X } from "lucide-react";
-import {
-  Button,
-  FileDropZone,
-  IconButton,
-  SegmentedControl,
-  ToolActions,
-  useDropTarget,
-  useFilePicker,
-  useHotkey,
-  useObjectUrl,
-  useToolStatus,
-} from "@/components/tool/design-kit";
+import { Button, IconButton } from "@/components/tool/kit/buttons";
+import { ToolActions, useToolStatus } from "@/components/tool/kit/chrome";
+import { FileDropZone, useDropTarget, useFilePicker } from "@/components/tool/kit/files";
+import { useHotkey, useObjectUrl } from "@/components/tool/kit/hooks";
+import { SegmentedControl } from "@/components/tool/kit/segmented-control";
 import { Button as ShadcnButton } from "@/components/ui/button";
 import { formatBytes } from "@/lib/files/helpers";
 

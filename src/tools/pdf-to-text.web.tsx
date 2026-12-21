@@ -3,19 +3,13 @@
 import { useEffect, useRef, useState } from "react";
 import { Download, FileText, X } from "lucide-react";
 import type { PDFDocumentProxy } from "pdfjs-dist";
-import {
-  Button,
-  Checkbox,
-  CopyButton,
-  ErrorNotice,
-  FileDropZone,
-  Notice,
-  ProgressBar,
-  ToolActions,
-  ToolPage,
-  type ErrorInfo,
-  useToolStatus,
-} from "@/components/tool/design-kit";
+import { Button, CopyButton } from "@/components/tool/kit/buttons";
+import { Checkbox } from "@/components/tool/kit/checkbox";
+import { ToolActions, useToolStatus } from "@/components/tool/kit/chrome";
+import { ErrorNotice, Notice, type ErrorInfo } from "@/components/tool/kit/display";
+import { FileDropZone } from "@/components/tool/kit/files";
+import { ProgressBar } from "@/components/tool/kit/progress";
+import { ToolPage } from "@/components/tool/kit/tool-page";
 import { Textarea } from "@/components/ui/textarea";
 import { openPdf } from "@/lib/pdf";
 import { baseName, downloadText } from "@/lib/text/helpers";

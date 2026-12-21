@@ -2,20 +2,16 @@
 
 import { useRef, useState } from "react";
 import { Download, Minimize2, X } from "lucide-react";
-import {
-  Button,
-  ErrorNotice,
-  Field,
-  FileDropZone,
-  Notice,
-  ProgressCard,
-  SegmentedControl,
-  Slider,
-  ToolActions,
-  ToolPage,
-  cn,
-  useToolStatus,
-} from "@/components/tool/design-kit";
+import { Button } from "@/components/tool/kit/buttons";
+import { ToolActions, useToolStatus } from "@/components/tool/kit/chrome";
+import { ErrorNotice, Notice } from "@/components/tool/kit/display";
+import { FileDropZone } from "@/components/tool/kit/files";
+import { Field } from "@/components/tool/kit/inputs";
+import { ProgressCard } from "@/components/tool/kit/progress";
+import { SegmentedControl } from "@/components/tool/kit/segmented-control";
+import { Slider } from "@/components/tool/kit/slider";
+import { ToolPage } from "@/components/tool/kit/tool-page";
+import { cn } from "@/lib/utils";
 import { Radio, RadioGroup } from "@/components/ui/radio-group";
 import { useSinglePdf } from "@/components/tool/pdf-kit";
 import { formatPercent } from "@/lib/design/helpers";

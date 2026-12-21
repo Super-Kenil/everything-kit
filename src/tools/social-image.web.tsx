@@ -2,24 +2,17 @@
 
 import { Fragment, useEffect, useRef, useState } from "react";
 import { Download, ImagePlus, X } from "lucide-react";
-import {
-  Button,
-  Checkbox,
-  ColorInput,
-  Field,
-  Input,
-  PanelSection,
-  SegmentedControl,
-  Select,
-  Slider,
-  Textarea,
-  ToolActions,
-  ToolLayout,
-  useDropTarget,
-  useFilePicker,
-  usePasteFiles,
-  useToolStatus,
-} from "@/components/tool/design-kit";
+import { Button } from "@/components/tool/kit/buttons";
+import { Checkbox } from "@/components/tool/kit/checkbox";
+import { ToolActions, useToolStatus } from "@/components/tool/kit/chrome";
+import { ColorInput } from "@/components/tool/kit/color-input";
+import { useDropTarget, useFilePicker, usePasteFiles } from "@/components/tool/kit/files";
+import { Field, Input, Textarea } from "@/components/tool/kit/inputs";
+import { ToolLayout } from "@/components/tool/kit/layout";
+import { PanelSection } from "@/components/tool/kit/panel";
+import { SegmentedControl } from "@/components/tool/kit/segmented-control";
+import { Select } from "@/components/tool/kit/select";
+import { Slider } from "@/components/tool/kit/slider";
 import { BACKGROUND_KINDS, paintBackground, type BackgroundKind } from "@/lib/design/background";
 import { downloadBlob, presetFlag, presetString, type ToolPreset } from "@/lib/design/helpers";
 import { useIncomingFiles } from "@/lib/use-files";

@@ -2,18 +2,14 @@
 
 import { useEffect, useRef, useState } from "react";
 import { Flag, Pause, Play, RotateCcw } from "lucide-react";
-import {
-  Button,
-  Checkbox,
-  CopyButton,
-  Field,
-  NumberInput,
-  SegmentedControl,
-  ToolPage,
-  ToolActions,
-  useHotkey,
-  useToolStatus,
-} from "@/components/tool/design-kit";
+import { Button, CopyButton } from "@/components/tool/kit/buttons";
+import { Checkbox } from "@/components/tool/kit/checkbox";
+import { ToolActions, useToolStatus } from "@/components/tool/kit/chrome";
+import { useHotkey } from "@/components/tool/kit/hooks";
+import { Field } from "@/components/tool/kit/inputs";
+import { NumberInput } from "@/components/tool/kit/number-input";
+import { SegmentedControl } from "@/components/tool/kit/segmented-control";
+import { ToolPage } from "@/components/tool/kit/tool-page";
 import { Button as ShadcnButton } from "@/components/ui/button";
 import { Progress, ProgressIndicator, ProgressTrack } from "@/components/ui/progress";
 import { presetString, type ToolPreset } from "@/lib/design/helpers";

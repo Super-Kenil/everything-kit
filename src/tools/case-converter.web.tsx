@@ -1,7 +1,13 @@
 "use client";
 
 import { useState } from "react";
-import { CopyButton, Pane, PlainTextArea, ToolPage, cn, useDebounced, useTextHandoff, useToolStatus } from "@/components/tool/design-kit";
+import { CopyButton } from "@/components/tool/kit/buttons";
+import { useToolStatus } from "@/components/tool/kit/chrome";
+import { useTextHandoff } from "@/components/tool/kit/files";
+import { useDebounced } from "@/components/tool/kit/hooks";
+import { ToolPage } from "@/components/tool/kit/tool-page";
+import { Pane, PlainTextArea } from "@/components/tool/kit/transform";
+import { cn } from "@/lib/utils";
 import { presetString, type ToolPreset } from "@/lib/text/helpers";
 
 const SMALL_WORDS = new Set("a an and as at but by for if in nor of on or per the to vs via with".split(" "));

@@ -1,18 +1,9 @@
 "use client";
 
 import { useEffect, useMemo, useState } from "react";
-import {
-  CalcLayout,
-  Field,
-  Input,
-  NumField,
-  ResultCard,
-  ResultGrid,
-  Textarea,
-  fmt,
-  num,
-  useToolStatus,
-} from "@/components/tool/design-kit";
+import { CalcLayout, NumField, ResultCard, ResultGrid, fmt, num } from "@/components/tool/kit/calc";
+import { useToolStatus } from "@/components/tool/kit/chrome";
+import { Field, Input, Textarea } from "@/components/tool/kit/inputs";
 import { presetString, type ToolPreset } from "@/lib/design/helpers";
 
 const isoWeek = (date: Date) => {

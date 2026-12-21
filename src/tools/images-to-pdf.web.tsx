@@ -2,25 +2,19 @@
 
 import { useEffect, useRef, useState } from "react";
 import { Download, Images, Plus } from "lucide-react";
-import {
-  Button,
-  ErrorNotice,
-  Field,
-  FileDropZone,
-  PanelSection,
-  ProgressCard,
-  ReorderList,
-  SegmentedControl,
-  Slider,
-  toast,
-  ToolActions,
-  ToolLayout,
-  useDropTarget,
-  useFilePicker,
-  useObjectUrl,
-  useToolStatus,
-  type ErrorInfo,
-} from "@/components/tool/design-kit";
+import { Button } from "@/components/tool/kit/buttons";
+import { ToolActions, useToolStatus } from "@/components/tool/kit/chrome";
+import { ErrorNotice, type ErrorInfo } from "@/components/tool/kit/display";
+import { FileDropZone, useDropTarget, useFilePicker } from "@/components/tool/kit/files";
+import { useObjectUrl } from "@/components/tool/kit/hooks";
+import { Field } from "@/components/tool/kit/inputs";
+import { ToolLayout } from "@/components/tool/kit/layout";
+import { PanelSection } from "@/components/tool/kit/panel";
+import { ProgressCard } from "@/components/tool/kit/progress";
+import { ReorderList } from "@/components/tool/kit/reorder-list";
+import { SegmentedControl } from "@/components/tool/kit/segmented-control";
+import { Slider } from "@/components/tool/kit/slider";
+import { toast } from "@/components/tool/kit/toast";
 import { COMMON_ERRORS, describeError, downloadBlob, formatBytes } from "@/lib/files/helpers";
 import { imageEngine } from "@/lib/images/image-engine";
 import { pdfBlob, pdfOps } from "@/lib/pdf/ops";

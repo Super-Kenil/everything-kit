@@ -1,4 +1,4 @@
-# Pricing — Everything Kit
+# Pricing - Everything Kit
 
 Everything Kit is free to use. There are no paid plans, subscriptions, accounts, watermarks or per-file limits.
 

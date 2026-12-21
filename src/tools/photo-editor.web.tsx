@@ -25,25 +25,14 @@ import {
   Type,
   Undo2,
 } from "lucide-react";
-import {
-  Button,
-  Divider,
-  ErrorNotice,
-  FileDropZone,
-  IconButton,
-  Notice,
-  RailButton,
-  ToolLayout,
-  ToolActions,
-  cn,
-  deviceMemoryGB,
-  toast,
-  useDropTarget,
-  useFilePicker,
-  useHistory,
-  useHotkey,
-  useToolStatus,
-} from "@/components/tool/design-kit";
+import { Button, IconButton, RailButton } from "@/components/tool/kit/buttons";
+import { ToolActions, useToolStatus } from "@/components/tool/kit/chrome";
+import { Divider, ErrorNotice, Notice } from "@/components/tool/kit/display";
+import { FileDropZone, useDropTarget, useFilePicker } from "@/components/tool/kit/files";
+import { deviceMemoryGB, useHistory, useHotkey } from "@/components/tool/kit/hooks";
+import { ToolLayout } from "@/components/tool/kit/layout";
+import { toast } from "@/components/tool/kit/toast";
+import { cn } from "@/lib/utils";
 import { Button as ShadcnButton } from "@/components/ui/button";
 import { ExportDialog, type ExportFormat } from "@/components/tool/export-dialog";
 import {

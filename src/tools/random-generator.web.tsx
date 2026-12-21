@@ -2,18 +2,13 @@
 
 import { useCallback, useEffect, useState } from "react";
 import { Dices, RefreshCw } from "lucide-react";
-import {
-  Button,
-  Checkbox,
-  CopyButton,
-  Field,
-  NumberInput,
-  SegmentedControl,
-  Textarea,
-  ToolActions,
-  ToolPage,
-  useToolStatus,
-} from "@/components/tool/design-kit";
+import { Button, CopyButton } from "@/components/tool/kit/buttons";
+import { Checkbox } from "@/components/tool/kit/checkbox";
+import { ToolActions, useToolStatus } from "@/components/tool/kit/chrome";
+import { Field, Textarea } from "@/components/tool/kit/inputs";
+import { NumberInput } from "@/components/tool/kit/number-input";
+import { SegmentedControl } from "@/components/tool/kit/segmented-control";
+import { ToolPage } from "@/components/tool/kit/tool-page";
 import { presetString, type ToolPreset } from "@/lib/design/helpers";
 
 function randomInt(min: number, max: number): number {

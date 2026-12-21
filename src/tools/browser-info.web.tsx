@@ -2,7 +2,9 @@
 
 import { useEffect, useState } from "react";
 import { Check, X } from "lucide-react";
-import { CopyButton, ToolPage, useToolStatus } from "@/components/tool/design-kit";
+import { CopyButton } from "@/components/tool/kit/buttons";
+import { useToolStatus } from "@/components/tool/kit/chrome";
+import { ToolPage } from "@/components/tool/kit/tool-page";
 import { parseUserAgent } from "@/lib/dev/ua";
 import { formatBytes } from "@/lib/files/helpers";
 

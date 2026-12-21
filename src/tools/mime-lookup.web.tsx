@@ -1,7 +1,12 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import { Button, CopyButton, Input, MiniTable, ToolPage, useDropTarget, useFilePicker, useToolStatus } from "@/components/tool/design-kit";
+import { Button, CopyButton } from "@/components/tool/kit/buttons";
+import { useToolStatus } from "@/components/tool/kit/chrome";
+import { MiniTable } from "@/components/tool/kit/display";
+import { useDropTarget, useFilePicker } from "@/components/tool/kit/files";
+import { Input } from "@/components/tool/kit/inputs";
+import { ToolPage } from "@/components/tool/kit/tool-page";
 import { detectFile } from "@/lib/files/detect";
 import { MIME_TYPES } from "@/lib/files/mime";
 

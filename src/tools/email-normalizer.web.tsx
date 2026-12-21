@@ -2,11 +2,9 @@
 
 import { useMemo, useState } from "react";
 import { normalizeEmail } from "email-normalizer";
-import {
-  TransformLayout,
-  useTextHandoff,
-  useToolStatus,
-} from "@/components/tool/design-kit";
+import { useToolStatus } from "@/components/tool/kit/chrome";
+import { useTextHandoff } from "@/components/tool/kit/files";
+import { TransformLayout } from "@/components/tool/kit/transform";
 
 const SAMPLE_EMAILS = `John.Doe+newsletter@gmail.com
 JANE.SMITH+work@googlemail.com

@@ -2,21 +2,15 @@
 
 import { useMemo, useState } from "react";
 import { ArrowLeftRight, Download } from "lucide-react";
-import {
-  Button,
-  ColorInput,
-  CopyButton,
-  Field,
-  IconButton,
-  NumberInput,
-  PanelSection,
-  SegmentedControl,
-  Textarea,
-  ToolActions,
-  ToolLayout,
-  toast,
-  useToolStatus,
-} from "@/components/tool/design-kit";
+import { Button, CopyButton, IconButton } from "@/components/tool/kit/buttons";
+import { ToolActions, useToolStatus } from "@/components/tool/kit/chrome";
+import { ColorInput } from "@/components/tool/kit/color-input";
+import { Field, Textarea } from "@/components/tool/kit/inputs";
+import { ToolLayout } from "@/components/tool/kit/layout";
+import { NumberInput } from "@/components/tool/kit/number-input";
+import { PanelSection } from "@/components/tool/kit/panel";
+import { SegmentedControl } from "@/components/tool/kit/segmented-control";
+import { toast } from "@/components/tool/kit/toast";
 import { Button as ShadcnButton } from "@/components/ui/button";
 import { downloadBlob, downloadText } from "@/lib/design/helpers";
 import { placeholderSvg } from "@/lib/design/sprite";

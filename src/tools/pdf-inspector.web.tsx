@@ -3,7 +3,13 @@
 import { useEffect, useRef, useState } from "react";
 import { PDFDocument, PDFName } from "@cantoo/pdf-lib";
 import { Download, FileSearch, ShieldCheck, X } from "lucide-react";
-import { Badge, Button, FileDropZone, Input, Notice, SegmentedControl, ToolActions, ToolPage, useToolStatus } from "@/components/tool/design-kit";
+import { Button } from "@/components/tool/kit/buttons";
+import { ToolActions, useToolStatus } from "@/components/tool/kit/chrome";
+import { Badge, Notice } from "@/components/tool/kit/display";
+import { FileDropZone } from "@/components/tool/kit/files";
+import { Input } from "@/components/tool/kit/inputs";
+import { SegmentedControl } from "@/components/tool/kit/segmented-control";
+import { ToolPage } from "@/components/tool/kit/tool-page";
 import { baseName, download } from "@/lib/files";
 import { formatBytes } from "@/lib/store";
 import { pdfBlob } from "@/lib/pdf";

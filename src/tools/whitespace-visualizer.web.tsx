@@ -2,7 +2,13 @@
 
 import { useMemo, useState } from "react";
 import { Sparkles } from "lucide-react";
-import { Badge, Button, Checkbox, CopyButton, Pane, PlainTextArea, ToolPage, useTextHandoff, useToolStatus } from "@/components/tool/design-kit";
+import { Button, CopyButton } from "@/components/tool/kit/buttons";
+import { Checkbox } from "@/components/tool/kit/checkbox";
+import { useToolStatus } from "@/components/tool/kit/chrome";
+import { Badge } from "@/components/tool/kit/display";
+import { useTextHandoff } from "@/components/tool/kit/files";
+import { ToolPage } from "@/components/tool/kit/tool-page";
+import { Pane, PlainTextArea } from "@/components/tool/kit/transform";
 import { cleanInvisibles, countInvisibles, invisibleInfo, trailingWhitespaceLines } from "@/lib/text/ops";
 
 export default function WhitespaceVisualizerTool() {

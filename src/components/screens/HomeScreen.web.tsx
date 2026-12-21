@@ -1,7 +1,7 @@
 import { Link } from "one";
 import { ArrowRight, CloudOff, ShieldCheck, UserX, WifiOff } from "lucide-react";
 import { categories, featuredIn, liveCount, mostUsed, quickActions, totalTools } from "@/lib/registry";
-import { homeJsonLd } from "@/lib/seo";
+import { homeJsonLd, homeUrl } from "@/lib/seo";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { TopBar } from "@/components/shell/TopBar";
 import { Footer } from "@/components/shell/Footer";
@@ -10,7 +10,7 @@ import { HomePersonal } from "@/components/home/Personal";
 import { CatIcon } from "@/components/ui/icons";
 import { Button } from "@/components/ui/button";
 import { QuickTile } from "@/components/ui/cards";
-import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from "@/components/ui/card";
+import { Card, CardContent, CardDescription, CardFooter } from "@/components/ui/card";
 import { Separator } from "@/components/ui/separator";
 import { HeadInfo } from "@/components/screens/HeadInfo";
 
@@ -22,10 +22,11 @@ const privacyPoints = [
 ] as const;
 
 export function HomeScreen() {
+  const description = `${totalTools} free online tools for PDFs, images, data, code, text and more. No sign-up, no upload: everything runs in your browser.`;
   return (
     <>
-      <HeadInfo description={`${totalTools} free online tools for PDFs, images, data, code, text and more. No sign-up, no upload: everything runs in your browser.`} />
-      <JsonLd data={homeJsonLd(categories)} />
+      <HeadInfo description={description} url={homeUrl} />
+      <JsonLd data={homeJsonLd(categories, description)} />
       <TopBar />
       <main className="flex w-full flex-1 flex-col">
         <section className="relative overflow-hidden border-b border-border bg-muted/20 lg:flex lg:min-h-[min(calc(100dvh-var(--header-height)),640px)] lg:items-center">
@@ -179,9 +180,9 @@ export function HomeScreen() {
           <Card className="gap-0 overflow-hidden p-0">
             <CardContent className="grid gap-10 p-6 sm:p-10 lg:grid-cols-[minmax(0,1.05fr)_minmax(0,1fr)]">
               <div className="space-y-3">
-                <CardTitle className="max-w-[16ch] text-2xl font-bold tracking-tight sm:text-3xl">
+                <h2 className="max-w-[16ch] text-2xl leading-none font-bold tracking-tight text-card-foreground sm:text-3xl">
                   Your files stay here.
-                </CardTitle>
+                </h2>
                 <CardDescription className="max-w-[46ch] text-sm leading-relaxed">
                   Every tool reads files with browser APIs in this tab. Nothing is uploaded, and there is nothing to sign in to.
                 </CardDescription>

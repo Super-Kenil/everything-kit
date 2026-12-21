@@ -2,19 +2,13 @@
 
 import { useMemo, useState } from "react";
 import { Download } from "lucide-react";
-import {
-  Button,
-  Checkbox,
-  cn,
-  CopyButton,
-  Field,
-  Input,
-  Select,
-  Textarea,
-  ToolActions,
-  ToolPage,
-  useToolStatus,
-} from "@/components/tool/design-kit";
+import { Button, CopyButton } from "@/components/tool/kit/buttons";
+import { Checkbox } from "@/components/tool/kit/checkbox";
+import { ToolActions, useToolStatus } from "@/components/tool/kit/chrome";
+import { Field, Input, Textarea } from "@/components/tool/kit/inputs";
+import { Select } from "@/components/tool/kit/select";
+import { ToolPage } from "@/components/tool/kit/tool-page";
+import { cn } from "@/lib/utils";
 import { Toggle, ToggleGroup } from "@/components/ui/toggle";
 import { presetString } from "@/lib/design/helpers";
 import { downloadText } from "@/lib/files/helpers";

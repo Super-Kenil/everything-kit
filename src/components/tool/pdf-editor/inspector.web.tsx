@@ -52,22 +52,17 @@ import {
   Type,
   Underline,
 } from "lucide-react";
-import {
-  Button,
-  Checkbox,
-  ColorInput,
-  Field,
-  IconButton,
-  Input,
-  Notice,
-  NumberInput,
-  PanelSection,
-  SegmentedControl,
-  Select,
-  Slider,
-  Textarea,
-  cn,
-} from "@/components/tool/design-kit";
+import { Button, IconButton } from "@/components/tool/kit/buttons";
+import { Checkbox } from "@/components/tool/kit/checkbox";
+import { ColorInput } from "@/components/tool/kit/color-input";
+import { Notice } from "@/components/tool/kit/display";
+import { Field, Input, Textarea } from "@/components/tool/kit/inputs";
+import { NumberInput } from "@/components/tool/kit/number-input";
+import { PanelSection } from "@/components/tool/kit/panel";
+import { SegmentedControl } from "@/components/tool/kit/segmented-control";
+import { Select } from "@/components/tool/kit/select";
+import { Slider } from "@/components/tool/kit/slider";
+import { cn } from "@/lib/utils";
 import { displayedSize, type PdfEditorElement, type PdfEditorPage, type PdfFontFamily } from "@/lib/pdf/editor-helpers";
 import { ThumbnailCache } from "@/lib/pdf/render";
 import { measureTailXs } from "./page-view";

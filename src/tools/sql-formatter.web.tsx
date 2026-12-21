@@ -3,24 +3,19 @@
 import { useState } from "react";
 import type { KeywordCase, SqlLanguage } from "sql-formatter";
 import { AlignLeft, Download, Minimize2 } from "lucide-react";
-import {
-  Button,
-  CodeEditor,
-  CopyButton,
-  Field,
-  NumberInput,
-  Pane,
-  PanelSection,
-  SegmentedControl,
-  Select,
-  Switch,
-  ToolActions,
-  ToolLayout,
-  useAsync,
-  useDebounced,
-  useTextHandoff,
-  useToolStatus,
-} from "@/components/tool/design-kit";
+import { Button, CopyButton } from "@/components/tool/kit/buttons";
+import { ToolActions, useToolStatus } from "@/components/tool/kit/chrome";
+import { CodeEditor } from "@/components/tool/kit/code-editor";
+import { useTextHandoff } from "@/components/tool/kit/files";
+import { useAsync, useDebounced } from "@/components/tool/kit/hooks";
+import { Field } from "@/components/tool/kit/inputs";
+import { ToolLayout } from "@/components/tool/kit/layout";
+import { NumberInput } from "@/components/tool/kit/number-input";
+import { PanelSection } from "@/components/tool/kit/panel";
+import { SegmentedControl } from "@/components/tool/kit/segmented-control";
+import { Select } from "@/components/tool/kit/select";
+import { Switch } from "@/components/tool/kit/switch";
+import { Pane } from "@/components/tool/kit/transform";
 import { Button as ShadcnButton } from "@/components/ui/button";
 import { presetString } from "@/lib/design/helpers";
 import { minifySql, SQL_DIALECTS } from "@/lib/dev/sql";

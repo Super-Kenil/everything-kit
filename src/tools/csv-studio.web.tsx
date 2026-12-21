@@ -13,33 +13,22 @@ import {
   Undo2,
   X,
 } from "lucide-react";
-import {
-  Badge,
-  Button,
-  Checkbox,
-  cn,
-  ErrorNotice,
-  Field,
-  FileDropZone,
-  IconButton,
-  Input,
-  Notice,
-  PanelSection,
-  ProgressCard,
-  SegmentedControl,
-  Select,
-  Stat,
-  Switch,
-  Tabs,
-  toast,
-  ToolActions,
-  ToolLayout,
-  useDebounced,
-  useFilePicker,
-  useHotkey,
-  useToolStatus,
-  type ErrorInfo,
-} from "@/components/tool/design-kit";
+import { Button, IconButton } from "@/components/tool/kit/buttons";
+import { Checkbox } from "@/components/tool/kit/checkbox";
+import { ToolActions, useToolStatus } from "@/components/tool/kit/chrome";
+import { Badge, ErrorNotice, Notice, Stat, type ErrorInfo } from "@/components/tool/kit/display";
+import { FileDropZone, useFilePicker } from "@/components/tool/kit/files";
+import { useDebounced, useHotkey } from "@/components/tool/kit/hooks";
+import { Field, Input } from "@/components/tool/kit/inputs";
+import { ToolLayout } from "@/components/tool/kit/layout";
+import { PanelSection } from "@/components/tool/kit/panel";
+import { ProgressCard } from "@/components/tool/kit/progress";
+import { SegmentedControl } from "@/components/tool/kit/segmented-control";
+import { Select } from "@/components/tool/kit/select";
+import { Switch } from "@/components/tool/kit/switch";
+import { Tabs } from "@/components/tool/kit/tabs";
+import { toast } from "@/components/tool/kit/toast";
+import { cn } from "@/lib/utils";
 import { Button as ShadcnButton } from "@/components/ui/button";
 import type {
   chartData,

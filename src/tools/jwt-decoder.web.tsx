@@ -2,7 +2,13 @@
 
 import { useEffect, useMemo, useState } from "react";
 import { AlertTriangle, ShieldAlert } from "lucide-react";
-import { Badge, CopyButton, Input, Notice, Pane, ToolPage, useTextHandoff, useToolStatus } from "@/components/tool/design-kit";
+import { CopyButton } from "@/components/tool/kit/buttons";
+import { useToolStatus } from "@/components/tool/kit/chrome";
+import { Badge, Notice } from "@/components/tool/kit/display";
+import { useTextHandoff } from "@/components/tool/kit/files";
+import { Input } from "@/components/tool/kit/inputs";
+import { ToolPage } from "@/components/tool/kit/tool-page";
+import { Pane } from "@/components/tool/kit/transform";
 import { Button as ShadcnButton } from "@/components/ui/button";
 import { Textarea } from "@/components/ui/textarea";
 import type { ToolPreset } from "@/lib/design/helpers";

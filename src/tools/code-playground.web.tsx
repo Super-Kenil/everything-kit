@@ -2,17 +2,13 @@
 
 import { useCallback, useEffect, useRef, useState } from "react";
 import { Play, RotateCcw, Terminal, Trash2 } from "lucide-react";
-import {
-  Button,
-  Checkbox,
-  CodeEditor,
-  IconButton,
-  Tabs,
-  ToolActions,
-  readTextFile,
-  useDebounced,
-  useToolStatus,
-} from "@/components/tool/design-kit";
+import { Button, IconButton } from "@/components/tool/kit/buttons";
+import { Checkbox } from "@/components/tool/kit/checkbox";
+import { ToolActions, useToolStatus } from "@/components/tool/kit/chrome";
+import { CodeEditor } from "@/components/tool/kit/code-editor";
+import { readTextFile } from "@/components/tool/kit/files";
+import { useDebounced } from "@/components/tool/kit/hooks";
+import { Tabs } from "@/components/tool/kit/tabs";
 import { presetString, type ToolPreset } from "@/lib/design/helpers";
 import { useIncomingFiles } from "@/lib/use-files";
 

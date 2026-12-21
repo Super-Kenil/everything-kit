@@ -2,20 +2,14 @@
 
 import { useMemo, useState } from "react";
 import { Download } from "lucide-react";
-import {
-  Button,
-  CopyButton,
-  Field,
-  Notice,
-  Pane,
-  PlainTextArea,
-  SegmentedControl,
-  Textarea,
-  ToolActions,
-  ToolPage,
-  useTextHandoff,
-  useToolStatus,
-} from "@/components/tool/design-kit";
+import { Button, CopyButton } from "@/components/tool/kit/buttons";
+import { ToolActions, useToolStatus } from "@/components/tool/kit/chrome";
+import { Notice } from "@/components/tool/kit/display";
+import { useTextHandoff } from "@/components/tool/kit/files";
+import { Field, Textarea } from "@/components/tool/kit/inputs";
+import { SegmentedControl } from "@/components/tool/kit/segmented-control";
+import { ToolPage } from "@/components/tool/kit/tool-page";
+import { Pane, PlainTextArea } from "@/components/tool/kit/transform";
 import { convertDockerRunToCompose } from "@/lib/dev/docker-compose";
 import { downloadText } from "@/lib/files/helpers";
 

@@ -1,7 +1,11 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { Badge, cn, Kbd, MiniTable, ToolPage, useToolStatus } from "@/components/tool/design-kit";
+import { Kbd } from "@/components/tool/kit/buttons";
+import { useToolStatus } from "@/components/tool/kit/chrome";
+import { Badge, MiniTable } from "@/components/tool/kit/display";
+import { ToolPage } from "@/components/tool/kit/tool-page";
+import { cn } from "@/lib/utils";
 
 interface KeyRecord {
   key: string;

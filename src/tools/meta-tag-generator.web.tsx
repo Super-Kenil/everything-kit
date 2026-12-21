@@ -2,18 +2,12 @@
 
 import { useMemo, useState } from "react";
 import { Download } from "lucide-react";
-import {
-  Button,
-  CopyButton,
-  Field,
-  Input,
-  Pane,
-  PlainTextArea,
-  Select,
-  ToolActions,
-  ToolPage,
-  useToolStatus,
-} from "@/components/tool/design-kit";
+import { Button, CopyButton } from "@/components/tool/kit/buttons";
+import { ToolActions, useToolStatus } from "@/components/tool/kit/chrome";
+import { Field, Input } from "@/components/tool/kit/inputs";
+import { Select } from "@/components/tool/kit/select";
+import { ToolPage } from "@/components/tool/kit/tool-page";
+import { Pane, PlainTextArea } from "@/components/tool/kit/transform";
 import { downloadText } from "@/lib/files/helpers";
 
 type FieldDef = {

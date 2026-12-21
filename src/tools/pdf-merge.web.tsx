@@ -2,20 +2,15 @@
 
 import { useEffect, useRef, useState } from "react";
 import { Download, Files, Plus } from "lucide-react";
-import {
-  Button,
-  ErrorNotice,
-  FileDropZone,
-  Input,
-  ProgressCard,
-  ReorderList,
-  ToolActions,
-  ToolPage,
-  toast,
-  useDropTarget,
-  useFilePicker,
-  useToolStatus,
-} from "@/components/tool/design-kit";
+import { Button } from "@/components/tool/kit/buttons";
+import { ToolActions, useToolStatus } from "@/components/tool/kit/chrome";
+import { ErrorNotice } from "@/components/tool/kit/display";
+import { FileDropZone, useDropTarget, useFilePicker } from "@/components/tool/kit/files";
+import { Input } from "@/components/tool/kit/inputs";
+import { ProgressCard } from "@/components/tool/kit/progress";
+import { ReorderList } from "@/components/tool/kit/reorder-list";
+import { toast } from "@/components/tool/kit/toast";
+import { ToolPage } from "@/components/tool/kit/tool-page";
 import { COMMON_ERRORS, describeError, downloadBlob, formatBytes, type ErrorInfo } from "@/lib/files/helpers";
 import { pdfBlob, pdfErrorInfo, pdfOps } from "@/lib/pdf/ops";
 import { parseRanges } from "@/lib/pdf/ranges";

@@ -1,7 +1,11 @@
 "use client";
 
 import { useEffect, useMemo, useState } from "react";
-import { Button, Textarea, ToolPage, useTextHandoff, useToolStatus } from "@/components/tool/design-kit";
+import { Button } from "@/components/tool/kit/buttons";
+import { useToolStatus } from "@/components/tool/kit/chrome";
+import { useTextHandoff } from "@/components/tool/kit/files";
+import { Textarea } from "@/components/tool/kit/inputs";
+import { ToolPage } from "@/components/tool/kit/tool-page";
 import { parseUserAgent } from "@/lib/dev/ua";
 
 interface NavWithUAData {

@@ -2,15 +2,22 @@
 
 import { lazy, Suspense, useEffect, useMemo, useSyncExternalStore, type ComponentType } from "react";
 import { ComingSoon } from "@/components/tool/ComingSoon";
-import { DesignToolShell } from "@/components/tool/design-kit";
+import { DesignToolShell } from "@/components/tool/kit/chrome";
 import type { ToolPreset } from "@/lib/design/helpers";
 import { clearPendingFiles, getPendingVersion, peekPendingFiles, subscribePending } from "@/lib/files";
 import { getTool, type Tool } from "@/lib/registry";
 import { useRecentTools } from "@/lib/store";
 
-const Loading = () => (
-  <div className="grid min-h-[calc(100dvh-var(--header-height))] place-items-center">
-    <span className="local-note animate-pulse">Loading tool…</span>
+const Loading = ({ tool }: { tool?: Tool }) => (
+  <div className="grid min-h-[calc(100dvh-var(--header-height))] place-items-center px-4 text-center">
+    <div className="max-w-md space-y-2">
+      <p className="local-note animate-pulse">
+        {tool ? `Loading ${tool.name}…` : "Loading tool…"}
+      </p>
+      {tool && (
+        <p className="text-xs leading-relaxed text-muted-foreground">{tool.desc}</p>
+      )}
+    </div>
   </div>
 );
 
@@ -826,11 +833,11 @@ export function ToolLoader({ slug }: { slug: string }) {
   return (
     <DesignToolShell tool={tool} key={instanceKey}>
       {mounted ? (
-        <Suspense fallback={<Loading />}>
+        <Suspense fallback={<Loading tool={tool} />}>
           <Component key={instanceKey} initial={initial} preset={spec.preset} tool={tool} />
         </Suspense>
       ) : (
-        <Loading />
+        <Loading tool={tool} />
       )}
     </DesignToolShell>
   );

@@ -1,17 +1,10 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import {
-  CalcLayout,
-  Field,
-  NumField,
-  ResultCard,
-  ResultGrid,
-  Switch,
-  money,
-  num,
-  useToolStatus,
-} from "@/components/tool/design-kit";
+import { CalcLayout, NumField, ResultCard, ResultGrid, money, num } from "@/components/tool/kit/calc";
+import { useToolStatus } from "@/components/tool/kit/chrome";
+import { Field } from "@/components/tool/kit/inputs";
+import { Switch } from "@/components/tool/kit/switch";
 import { Toggle, ToggleGroup } from "@/components/ui/toggle";
 import { tip as calcTip } from "@/lib/utilities/helpers";
 

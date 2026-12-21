@@ -2,20 +2,15 @@
 
 import { useEffect, useRef, useState } from "react";
 import { Clipboard, Download, Link2, Link2Off } from "lucide-react";
-import {
-  Button,
-  canEncode,
-  Dialog,
-  ErrorNotice,
-  Field,
-  IconButton,
-  NumberInput,
-  SegmentedControl,
-  Slider,
-  toast,
-  useDebounced,
-  type ErrorInfo,
-} from "@/components/tool/design-kit";
+import { Button, IconButton } from "@/components/tool/kit/buttons";
+import { Dialog } from "@/components/tool/kit/dialog";
+import { ErrorNotice, type ErrorInfo } from "@/components/tool/kit/display";
+import { canEncode, useDebounced } from "@/components/tool/kit/hooks";
+import { Field } from "@/components/tool/kit/inputs";
+import { NumberInput } from "@/components/tool/kit/number-input";
+import { SegmentedControl } from "@/components/tool/kit/segmented-control";
+import { Slider } from "@/components/tool/kit/slider";
+import { toast } from "@/components/tool/kit/toast";
 import { copyImageBlob } from "@/lib/design/helpers";
 import { COMMON_ERRORS, describeError, downloadBlob, formatBytes } from "@/lib/files/helpers";
 import { FORMATS } from "@/lib/images/core";

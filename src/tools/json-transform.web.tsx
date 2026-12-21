@@ -1,7 +1,12 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import { Field, Input, SegmentedControl, Select, TransformLayout, useTextHandoff, useToolStatus } from "@/components/tool/design-kit";
+import { useToolStatus } from "@/components/tool/kit/chrome";
+import { useTextHandoff } from "@/components/tool/kit/files";
+import { Field, Input } from "@/components/tool/kit/inputs";
+import { SegmentedControl } from "@/components/tool/kit/segmented-control";
+import { Select } from "@/components/tool/kit/select";
+import { TransformLayout } from "@/components/tool/kit/transform";
 import { presetString } from "@/lib/design/helpers";
 
 const OPS = [

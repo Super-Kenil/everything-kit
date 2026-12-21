@@ -2,16 +2,12 @@
 
 import { useMemo, useState } from "react";
 import { ArrowLeftRight, Lock, LockOpen } from "lucide-react";
-import {
-  Button,
-  CopyButton,
-  Field,
-  NumberInput,
-  ResultCard,
-  ResultGrid,
-  ToolPage,
-  useToolStatus,
-} from "@/components/tool/design-kit";
+import { Button, CopyButton } from "@/components/tool/kit/buttons";
+import { ResultCard, ResultGrid } from "@/components/tool/kit/calc";
+import { useToolStatus } from "@/components/tool/kit/chrome";
+import { Field } from "@/components/tool/kit/inputs";
+import { NumberInput } from "@/components/tool/kit/number-input";
+import { ToolPage } from "@/components/tool/kit/tool-page";
 import { Button as ShadcnButton } from "@/components/ui/button";
 import { nearestNamedRatio, simplifyRatio } from "@/lib/design/helpers";
 

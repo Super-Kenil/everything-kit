@@ -2,18 +2,14 @@
 
 import { useCallback, useEffect, useRef, useState } from "react";
 import { Pipette, X } from "lucide-react";
-import {
-  Button,
-  CopyButton,
-  FileDropZone,
-  SegmentedControl,
-  Slider,
-  ToolActions,
-  ToolPage,
-  toast,
-  useObjectUrl,
-  useToolStatus,
-} from "@/components/tool/design-kit";
+import { Button, CopyButton } from "@/components/tool/kit/buttons";
+import { ToolActions, useToolStatus } from "@/components/tool/kit/chrome";
+import { FileDropZone } from "@/components/tool/kit/files";
+import { useObjectUrl } from "@/components/tool/kit/hooks";
+import { SegmentedControl } from "@/components/tool/kit/segmented-control";
+import { Slider } from "@/components/tool/kit/slider";
+import { toast } from "@/components/tool/kit/toast";
+import { ToolPage } from "@/components/tool/kit/tool-page";
 import { Button as ShadcnButton } from "@/components/ui/button";
 import { copyText, presetNumber, type ToolPreset } from "@/lib/design/helpers";
 import { extractPaletteFromFile, type PaletteSwatch } from "@/lib/design/palette";

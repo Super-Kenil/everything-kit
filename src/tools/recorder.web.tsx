@@ -2,11 +2,18 @@
 
 import { useEffect, useRef, useState } from "react";
 import { Camera, Circle, Download, Mic, MonitorUp, Pause, Play, Square, Trash2, Webcam } from "lucide-react";
-import { Button, Checkbox, ErrorNotice, Field, Notice, SegmentedControl, Select, ToolActions, ToolPage, useToolStatus } from "@/components/tool/design-kit";
+import { Button } from "@/components/tool/kit/buttons";
+import { Checkbox } from "@/components/tool/kit/checkbox";
+import { ToolActions, useToolStatus } from "@/components/tool/kit/chrome";
+import { ErrorNotice, Notice } from "@/components/tool/kit/display";
+import { Field } from "@/components/tool/kit/inputs";
+import { SegmentedControl } from "@/components/tool/kit/segmented-control";
+import { Select } from "@/components/tool/kit/select";
+import { ToolPage } from "@/components/tool/kit/tool-page";
 import { decodeAudio, encodeWav, formatClock } from "@/lib/media/audio";
 import { downloadBlob, presetString, type ToolPreset } from "@/lib/design/helpers";
 import { formatBytes } from "@/lib/text/helpers";
-import type { ErrorInfo } from "@/components/tool/design-kit";
+import type { ErrorInfo } from "@/components/tool/kit/display";
 import { Meter, MeterIndicator, MeterTrack } from "@/components/ui/meter";
 
 type Mode = "screen" | "webcam" | "voice" | "photo";

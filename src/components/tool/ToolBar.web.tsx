@@ -32,9 +32,24 @@ export function ToolBar({
       <NavButtons />
       <CatIcon cat={tool.cat} icon={tool.icon} size="lg" className="hidden sm:flex" />
       <div className="min-w-0">
-        <Link href={`/${tool.cat}`} className="block text-xs leading-none text-muted-foreground hover:text-foreground hover:underline">
-          {catLabel}
-        </Link>
+        <nav aria-label="Breadcrumb">
+          <ol className="flex min-w-0 items-center gap-1.5 text-xs leading-none text-muted-foreground">
+            <li className="hidden shrink-0 items-center gap-1.5 sm:inline-flex">
+              <Link href="/" className="hover:text-foreground hover:underline">
+                All tools
+              </Link>
+              <span aria-hidden="true">/</span>
+            </li>
+            <li className="min-w-0 truncate">
+              <Link href={`/${tool.cat}`} className="hover:text-foreground hover:underline">
+                {catLabel}
+              </Link>
+            </li>
+            <li aria-current="page" className="sr-only">
+              {tool.name}
+            </li>
+          </ol>
+        </nav>
         <h1 className="mt-1 truncate text-[15px] leading-tight font-semibold tracking-tight text-foreground sm:text-base">
           {tool.name}
         </h1>

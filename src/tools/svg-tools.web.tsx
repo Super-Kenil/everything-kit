@@ -2,28 +2,20 @@
 
 import { useCallback, useMemo, useState } from "react";
 import { ChevronRight, Download, ImageDown, ShieldCheck } from "lucide-react";
-import {
-  Button,
-  Checkbox,
-  CopyButton,
-  Field,
-  FileDropZone,
-  KeyValue,
-  Notice,
-  NumberInput,
-  Pane,
-  PanelSection,
-  PlainTextArea,
-  SegmentedControl,
-  ToolActions,
-  ToolLayout,
-  cn,
-  readTextFile,
-  toast,
-  useDebounced,
-  useObjectUrl,
-  useToolStatus,
-} from "@/components/tool/design-kit";
+import { Button, CopyButton } from "@/components/tool/kit/buttons";
+import { Checkbox } from "@/components/tool/kit/checkbox";
+import { ToolActions, useToolStatus } from "@/components/tool/kit/chrome";
+import { KeyValue, Notice } from "@/components/tool/kit/display";
+import { FileDropZone, readTextFile } from "@/components/tool/kit/files";
+import { useDebounced, useObjectUrl } from "@/components/tool/kit/hooks";
+import { Field } from "@/components/tool/kit/inputs";
+import { ToolLayout } from "@/components/tool/kit/layout";
+import { NumberInput } from "@/components/tool/kit/number-input";
+import { PanelSection } from "@/components/tool/kit/panel";
+import { SegmentedControl } from "@/components/tool/kit/segmented-control";
+import { toast } from "@/components/tool/kit/toast";
+import { Pane, PlainTextArea } from "@/components/tool/kit/transform";
+import { cn } from "@/lib/utils";
 import { Collapsible, CollapsiblePanel, CollapsibleTrigger } from "@/components/ui/collapsible";
 import { formatPercent, downloadBlob, downloadText, presetString, type ToolPreset } from "@/lib/design/helpers";
 import {

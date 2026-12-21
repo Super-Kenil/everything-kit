@@ -3,21 +3,14 @@
 import { useEffect, useRef, useState } from "react";
 import { Link } from "one";
 import { Eye, EyeOff, KeyRound, Lock, LockOpen, ShieldCheck, X } from "lucide-react";
-import {
-  Badge,
-  Button,
-  Checkbox,
-  ErrorNotice,
-  Field,
-  FileDropZone,
-  Input,
-  Notice,
-  SegmentedControl,
-  ToolActions,
-  ToolPage,
-  useToolStatus,
-  type ErrorInfo,
-} from "@/components/tool/design-kit";
+import { Button } from "@/components/tool/kit/buttons";
+import { Checkbox } from "@/components/tool/kit/checkbox";
+import { ToolActions, useToolStatus } from "@/components/tool/kit/chrome";
+import { Badge, ErrorNotice, Notice, type ErrorInfo } from "@/components/tool/kit/display";
+import { FileDropZone } from "@/components/tool/kit/files";
+import { Field, Input } from "@/components/tool/kit/inputs";
+import { SegmentedControl } from "@/components/tool/kit/segmented-control";
+import { ToolPage } from "@/components/tool/kit/tool-page";
 import { presetString } from "@/lib/design/helpers";
 import { baseName } from "@/lib/files";
 import { downloadBlob, formatBytes } from "@/lib/files/helpers";

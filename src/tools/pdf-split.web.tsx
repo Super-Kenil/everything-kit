@@ -3,22 +3,18 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import type { PDFDocumentProxy } from "pdfjs-dist";
 import { Download, Scissors, X } from "lucide-react";
-import {
-  Button,
-  ErrorNotice,
-  Field,
-  FileDropZone,
-  Input,
-  NumberInput,
-  PanelSection,
-  ProgressCard,
-  SegmentedControl,
-  ToolActions,
-  ToolLayout,
-  cn,
-  toast,
-  useToolStatus,
-} from "@/components/tool/design-kit";
+import { Button } from "@/components/tool/kit/buttons";
+import { ToolActions, useToolStatus } from "@/components/tool/kit/chrome";
+import { ErrorNotice } from "@/components/tool/kit/display";
+import { FileDropZone } from "@/components/tool/kit/files";
+import { Field, Input } from "@/components/tool/kit/inputs";
+import { ToolLayout } from "@/components/tool/kit/layout";
+import { NumberInput } from "@/components/tool/kit/number-input";
+import { PanelSection } from "@/components/tool/kit/panel";
+import { ProgressCard } from "@/components/tool/kit/progress";
+import { SegmentedControl } from "@/components/tool/kit/segmented-control";
+import { toast } from "@/components/tool/kit/toast";
+import { cn } from "@/lib/utils";
 import { Button as ShadcnButton } from "@/components/ui/button";
 import { useSinglePdf } from "@/components/tool/pdf-kit";
 import { presetString, type ToolPreset } from "@/lib/design/helpers";

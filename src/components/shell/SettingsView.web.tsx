@@ -3,7 +3,6 @@
 import { Link } from "one";
 import { useEffect, useState } from "react";
 import { HardDrive, Monitor, Moon, Palette, Shield, Sun, Trash2 } from "lucide-react";
-import { Button, Switch, cn, toast } from "@/components/tool/design-kit";
 import {
   AlertDialog,
   AlertDialogBackdrop,
@@ -14,11 +13,14 @@ import {
   AlertDialogHeader,
   AlertDialogTitle,
 } from "@/components/ui/alert-dialog";
-import { Button as ShadcnButton } from "@/components/ui/button";
+import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Field, FieldLabel } from "@/components/ui/field";
 import { Radio, RadioGroup } from "@/components/ui/radio-group";
 import { Separator } from "@/components/ui/separator";
+import { Switch } from "@/components/ui/switch";
+import { toast } from "@/components/ui/toast";
+import { cn } from "@/lib/utils";
 import { site } from "@/lib/site";
 import { clearAllLocalData, estimateStorage } from "@/lib/storage/idb";
 import { loadPreferences, updatePreferences, usePreferences } from "@/lib/storage/preferences";
@@ -147,11 +149,14 @@ export function SettingsView() {
                   Clear ({recentCount})
                 </Button>
               )}
-              <Switch
-                checked={prefs.rememberFiles}
-                onChange={(rememberFiles) => void updatePreferences({ rememberFiles })}
-                label={<span className="w-6 text-right font-mono text-xs text-muted-foreground">{prefs.rememberFiles ? "On" : "Off"}</span>}
-              />
+              <label className="flex shrink-0 cursor-pointer items-center gap-3 select-none">
+                <span className="w-6 text-right font-mono text-xs text-muted-foreground">{prefs.rememberFiles ? "On" : "Off"}</span>
+                <Switch
+                  aria-label="Remember recent files"
+                  checked={prefs.rememberFiles}
+                  onCheckedChange={(rememberFiles) => void updatePreferences({ rememberFiles })}
+                />
+              </label>
             </div>
           </div>
 
@@ -165,14 +170,17 @@ export function SettingsView() {
                 {copiedCount > 0 ? ` Currently ${formatBytes(copiedBytes)} across ${copiedCount} file(s).` : ""}
               </p>
             </div>
-            <Switch
-              checked={prefs.keepFileCopies}
-              onChange={(keepFileCopies) => {
-                void updatePreferences({ keepFileCopies });
-                if (!keepFileCopies) void dropFileCopies();
-              }}
-              label={<span className="w-6 text-right font-mono text-xs text-muted-foreground">{prefs.keepFileCopies ? "On" : "Off"}</span>}
-            />
+            <label className="flex shrink-0 cursor-pointer items-center gap-3 select-none">
+              <span className="w-6 text-right font-mono text-xs text-muted-foreground">{prefs.keepFileCopies ? "On" : "Off"}</span>
+              <Switch
+                aria-label="Keep copies of recent files"
+                checked={prefs.keepFileCopies}
+                onCheckedChange={(keepFileCopies) => {
+                  void updatePreferences({ keepFileCopies });
+                  if (!keepFileCopies) void dropFileCopies();
+                }}
+              />
+            </label>
           </div>
 
           <Separator />
@@ -184,11 +192,14 @@ export function SettingsView() {
                 Choose whether the desktop category sidebar starts expanded or collapsed.
               </p>
             </div>
-            <Switch
-              checked={!prefs.sidebarCollapsed}
-              onChange={(expanded) => void updatePreferences({ sidebarCollapsed: !expanded })}
-              label={<span className="font-mono text-xs text-muted-foreground">{prefs.sidebarCollapsed ? "Collapsed" : "Expanded"}</span>}
-            />
+            <label className="flex shrink-0 cursor-pointer items-center gap-3 select-none">
+              <span className="font-mono text-xs text-muted-foreground">{prefs.sidebarCollapsed ? "Collapsed" : "Expanded"}</span>
+              <Switch
+                aria-label="Sidebar navigation"
+                checked={!prefs.sidebarCollapsed}
+                onCheckedChange={(expanded) => void updatePreferences({ sidebarCollapsed: !expanded })}
+              />
+            </label>
           </div>
 
           <Separator />
@@ -241,10 +252,10 @@ export function SettingsView() {
           <Button
             variant="secondary"
             size="sm"
-            icon={Trash2}
             className="border-destructive/30 text-destructive hover:bg-destructive/10 hover:text-destructive"
             onClick={() => setConfirmClear(true)}
           >
+            <Trash2 className="size-3.5" aria-hidden="true" />
             Erase all local data
           </Button>
         </CardContent>
@@ -261,12 +272,12 @@ export function SettingsView() {
             </AlertDialogDescription>
           </AlertDialogHeader>
           <AlertDialogFooter>
-            <AlertDialogClose render={<ShadcnButton variant="outline" size="sm" />}>
+            <AlertDialogClose render={<Button variant="outline" size="sm" />}>
               Cancel
             </AlertDialogClose>
-            <ShadcnButton variant="destructive" size="sm" onClick={() => void eraseAll()}>
+            <Button variant="destructive" size="sm" onClick={() => void eraseAll()}>
               Erase everything
-            </ShadcnButton>
+            </Button>
           </AlertDialogFooter>
         </AlertDialogContent>
       </AlertDialog>

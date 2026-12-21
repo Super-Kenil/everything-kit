@@ -2,22 +2,18 @@
 
 import { Fragment, useEffect, useRef, useState } from "react";
 import { Download, ImageIcon, RotateCcw } from "lucide-react";
-import {
-  Button,
-  Checkbox,
-  ColorInput,
-  Field,
-  FileDropZone,
-  PanelSection,
-  SegmentedControl,
-  Select,
-  Slider,
-  Textarea,
-  ToolActions,
-  ToolLayout,
-  cn,
-  useToolStatus,
-} from "@/components/tool/design-kit";
+import { Button } from "@/components/tool/kit/buttons";
+import { Checkbox } from "@/components/tool/kit/checkbox";
+import { ToolActions, useToolStatus } from "@/components/tool/kit/chrome";
+import { ColorInput } from "@/components/tool/kit/color-input";
+import { FileDropZone } from "@/components/tool/kit/files";
+import { Field, Textarea } from "@/components/tool/kit/inputs";
+import { ToolLayout } from "@/components/tool/kit/layout";
+import { PanelSection } from "@/components/tool/kit/panel";
+import { SegmentedControl } from "@/components/tool/kit/segmented-control";
+import { Select } from "@/components/tool/kit/select";
+import { Slider } from "@/components/tool/kit/slider";
+import { cn } from "@/lib/utils";
 import { Radio, RadioGroup } from "@/components/ui/radio-group";
 import { downloadBlob, presetString, type ToolPreset } from "@/lib/design/helpers";
 import { canvasToBlob } from "@/lib/image";

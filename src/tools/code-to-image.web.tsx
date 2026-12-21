@@ -2,22 +2,17 @@
 
 import { useEffect, useMemo, useRef, useState } from "react";
 import { Copy, Download } from "lucide-react";
-import {
-  Button,
-  Checkbox,
-  Field,
-  Input,
-  PanelSection,
-  SegmentedControl,
-  Select,
-  Slider,
-  Textarea,
-  ToolActions,
-  ToolLayout,
-  readTextFile,
-  toast,
-  useToolStatus,
-} from "@/components/tool/design-kit";
+import { Button } from "@/components/tool/kit/buttons";
+import { Checkbox } from "@/components/tool/kit/checkbox";
+import { ToolActions, useToolStatus } from "@/components/tool/kit/chrome";
+import { readTextFile } from "@/components/tool/kit/files";
+import { Field, Input, Textarea } from "@/components/tool/kit/inputs";
+import { ToolLayout } from "@/components/tool/kit/layout";
+import { PanelSection } from "@/components/tool/kit/panel";
+import { SegmentedControl } from "@/components/tool/kit/segmented-control";
+import { Select } from "@/components/tool/kit/select";
+import { Slider } from "@/components/tool/kit/slider";
+import { toast } from "@/components/tool/kit/toast";
 import { Toggle, ToggleGroup } from "@/components/ui/toggle";
 import { copyImageBlob, downloadBlob } from "@/lib/design/helpers";
 import { useIncomingFiles } from "@/lib/use-files";

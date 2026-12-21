@@ -1,15 +1,12 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import {
-  CopyButton,
-  Field,
-  Input,
-  KeyValue,
-  SegmentedControl,
-  ToolPage,
-  useToolStatus,
-} from "@/components/tool/design-kit";
+import { CopyButton } from "@/components/tool/kit/buttons";
+import { useToolStatus } from "@/components/tool/kit/chrome";
+import { KeyValue } from "@/components/tool/kit/display";
+import { Field, Input } from "@/components/tool/kit/inputs";
+import { SegmentedControl } from "@/components/tool/kit/segmented-control";
+import { ToolPage } from "@/components/tool/kit/tool-page";
 
 function encodeUtf8Base64(text: string): string {
   const bytes = new TextEncoder().encode(text);

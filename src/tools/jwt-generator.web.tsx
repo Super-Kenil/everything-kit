@@ -2,7 +2,13 @@
 
 import { useEffect, useState } from "react";
 import { KeyRound } from "lucide-react";
-import { CopyButton, Field, Input, Notice, Select, Textarea, ToolPage, useDebounced, useToolStatus } from "@/components/tool/design-kit";
+import { CopyButton } from "@/components/tool/kit/buttons";
+import { useToolStatus } from "@/components/tool/kit/chrome";
+import { Notice } from "@/components/tool/kit/display";
+import { useDebounced } from "@/components/tool/kit/hooks";
+import { Field, Input, Textarea } from "@/components/tool/kit/inputs";
+import { Select } from "@/components/tool/kit/select";
+import { ToolPage } from "@/components/tool/kit/tool-page";
 import { Button } from "@/components/ui/button";
 
 const ALGORITHMS = ["HS256", "HS384", "HS512", "RS256", "RS384", "RS512", "PS256", "ES256", "ES384", "EdDSA"];

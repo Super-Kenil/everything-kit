@@ -2,20 +2,15 @@
 
 import { useEffect, useRef, useState } from "react";
 import { Dices, Download, Plus, X } from "lucide-react";
-import {
-  Button,
-  ColorInput,
-  CopyButton,
-  Field,
-  IconButton,
-  NumberInput,
-  PanelSection,
-  Select,
-  Slider,
-  ToolActions,
-  ToolLayout,
-  useToolStatus,
-} from "@/components/tool/design-kit";
+import { Button, CopyButton, IconButton } from "@/components/tool/kit/buttons";
+import { ToolActions, useToolStatus } from "@/components/tool/kit/chrome";
+import { ColorInput } from "@/components/tool/kit/color-input";
+import { Field } from "@/components/tool/kit/inputs";
+import { ToolLayout } from "@/components/tool/kit/layout";
+import { NumberInput } from "@/components/tool/kit/number-input";
+import { PanelSection } from "@/components/tool/kit/panel";
+import { Select } from "@/components/tool/kit/select";
+import { Slider } from "@/components/tool/kit/slider";
 import { Button as ShadcnButton } from "@/components/ui/button";
 import {
   BACKGROUND_KINDS,

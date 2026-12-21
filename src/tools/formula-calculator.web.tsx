@@ -1,20 +1,10 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import {
-  CalcLayout,
-  Field,
-  Input,
-  NumField,
-  ResultCard,
-  ResultGrid,
-  Select,
-  Textarea,
-  fmt,
-  money,
-  num,
-  useToolStatus,
-} from "@/components/tool/design-kit";
+import { CalcLayout, NumField, ResultCard, ResultGrid, fmt, money, num } from "@/components/tool/kit/calc";
+import { useToolStatus } from "@/components/tool/kit/chrome";
+import { Field, Input, Textarea } from "@/components/tool/kit/inputs";
+import { Select } from "@/components/tool/kit/select";
 import { DESIGN_FORMULAS, parseList, type FormulaResultItem } from "@/lib/design/formulas";
 import { presetString, type ToolPreset } from "@/lib/design/helpers";
 import type { Tool } from "@/lib/registry";

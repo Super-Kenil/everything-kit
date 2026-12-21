@@ -2,7 +2,13 @@
 
 import { useEffect, useState } from "react";
 import { Download, KeySquare } from "lucide-react";
-import { Button, CopyButton, Field, Input, Notice, Select, Tabs, Textarea, ToolActions, ToolPage, useToolStatus } from "@/components/tool/design-kit";
+import { Button, CopyButton } from "@/components/tool/kit/buttons";
+import { ToolActions, useToolStatus } from "@/components/tool/kit/chrome";
+import { Notice } from "@/components/tool/kit/display";
+import { Field, Input, Textarea } from "@/components/tool/kit/inputs";
+import { Select } from "@/components/tool/kit/select";
+import { Tabs } from "@/components/tool/kit/tabs";
+import { ToolPage } from "@/components/tool/kit/tool-page";
 import { downloadText } from "@/lib/design/helpers";
 import { presetString, type ToolPreset } from "@/lib/design/helpers";
 

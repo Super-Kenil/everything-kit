@@ -2,17 +2,9 @@
 
 import { useMemo, useState } from "react";
 import { Plus, X } from "lucide-react";
-import {
-  Button,
-  CalcLayout,
-  IconButton,
-  NumField,
-  ResultCard,
-  ResultGrid,
-  money,
-  num,
-  useToolStatus,
-} from "@/components/tool/design-kit";
+import { Button, IconButton } from "@/components/tool/kit/buttons";
+import { CalcLayout, NumField, ResultCard, ResultGrid, money, num } from "@/components/tool/kit/calc";
+import { useToolStatus } from "@/components/tool/kit/chrome";
 import { stackedDiscount } from "@/lib/utilities/helpers";
 
 export default function DiscountCalculator() {

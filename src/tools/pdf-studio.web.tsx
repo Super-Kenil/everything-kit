@@ -41,34 +41,21 @@ import {
 } from "lucide-react";
 import { Button as ShadcnButton } from "@/components/ui/button";
 import { Listbox, ListboxItem } from "@/components/ui/listbox";
-import {
-  Button,
-  Checkbox,
-  cn,
-  ColorInput,
-  Divider,
-  ErrorNotice,
-  Field,
-  FileDropZone,
-  IconButton,
-  Input,
-  PanelSection,
-  ProgressCard,
-  RailButton,
-  Slider,
-  Switch,
-  Textarea,
-  toast,
-  ToolActions,
-  ToolLayout,
-  useDropTarget,
-  useFilePicker,
-  useHistory,
-  useHotkey,
-  useObjectUrl,
-  useToolStatus,
-  type ErrorInfo,
-} from "@/components/tool/design-kit";
+import { Button, IconButton, RailButton } from "@/components/tool/kit/buttons";
+import { Checkbox } from "@/components/tool/kit/checkbox";
+import { ToolActions, useToolStatus } from "@/components/tool/kit/chrome";
+import { ColorInput } from "@/components/tool/kit/color-input";
+import { Divider, ErrorNotice, type ErrorInfo } from "@/components/tool/kit/display";
+import { FileDropZone, useDropTarget, useFilePicker } from "@/components/tool/kit/files";
+import { useHistory, useHotkey, useObjectUrl } from "@/components/tool/kit/hooks";
+import { Field, Input, Textarea } from "@/components/tool/kit/inputs";
+import { ToolLayout } from "@/components/tool/kit/layout";
+import { PanelSection } from "@/components/tool/kit/panel";
+import { ProgressCard } from "@/components/tool/kit/progress";
+import { Slider } from "@/components/tool/kit/slider";
+import { Switch } from "@/components/tool/kit/switch";
+import { toast } from "@/components/tool/kit/toast";
+import { cn } from "@/lib/utils";
 import { SignaturePad } from "@/components/tool/pdf-kit";
 import { baseName } from "@/lib/files";
 import { COMMON_ERRORS, describeError, downloadBlob, formatBytes } from "@/lib/files/helpers";

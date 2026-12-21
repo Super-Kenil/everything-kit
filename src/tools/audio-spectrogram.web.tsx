@@ -2,7 +2,12 @@
 
 import { useEffect, useMemo, useRef, useState } from "react";
 import { AudioLines, Download, X } from "lucide-react";
-import { Button, FileDropZone, SegmentedControl, Slider, ToolActions, ToolPage, useToolStatus } from "@/components/tool/design-kit";
+import { Button } from "@/components/tool/kit/buttons";
+import { ToolActions, useToolStatus } from "@/components/tool/kit/chrome";
+import { FileDropZone } from "@/components/tool/kit/files";
+import { SegmentedControl } from "@/components/tool/kit/segmented-control";
+import { Slider } from "@/components/tool/kit/slider";
+import { ToolPage } from "@/components/tool/kit/tool-page";
 import { channelsOf, decodeAudio, formatTime } from "@/lib/media/audio";
 import { downloadBlob } from "@/lib/design/helpers";
 import { useIncomingFiles } from "@/lib/use-files";

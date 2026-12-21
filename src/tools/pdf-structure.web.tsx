@@ -2,16 +2,12 @@
 
 import { useEffect, useState } from "react";
 import { Download, FileSearch, X } from "lucide-react";
-import {
-  Button,
-  ErrorNotice,
-  FileDropZone,
-  MiniTable,
-  Tabs,
-  ToolActions,
-  ToolPage,
-  useToolStatus,
-} from "@/components/tool/design-kit";
+import { Button } from "@/components/tool/kit/buttons";
+import { ToolActions, useToolStatus } from "@/components/tool/kit/chrome";
+import { ErrorNotice, MiniTable } from "@/components/tool/kit/display";
+import { FileDropZone } from "@/components/tool/kit/files";
+import { Tabs } from "@/components/tool/kit/tabs";
+import { ToolPage } from "@/components/tool/kit/tool-page";
 import { usePdfFile } from "@/components/tool/pdf-kit";
 import { presetString } from "@/lib/design/helpers";
 import { downloadBlob, formatBytes, sanitizeFilename } from "@/lib/files/helpers";

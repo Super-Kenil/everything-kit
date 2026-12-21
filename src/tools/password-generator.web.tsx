@@ -2,20 +2,16 @@
 
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { RefreshCw } from "lucide-react";
-import {
-  Button,
-  Checkbox,
-  CopyButton,
-  Field,
-  Input,
-  NumberInput,
-  SegmentedControl,
-  Slider,
-  ToolPage,
-  cn,
-  useHotkey,
-  useToolStatus,
-} from "@/components/tool/design-kit";
+import { Button, CopyButton } from "@/components/tool/kit/buttons";
+import { Checkbox } from "@/components/tool/kit/checkbox";
+import { useToolStatus } from "@/components/tool/kit/chrome";
+import { useHotkey } from "@/components/tool/kit/hooks";
+import { Field, Input } from "@/components/tool/kit/inputs";
+import { NumberInput } from "@/components/tool/kit/number-input";
+import { SegmentedControl } from "@/components/tool/kit/segmented-control";
+import { Slider } from "@/components/tool/kit/slider";
+import { ToolPage } from "@/components/tool/kit/tool-page";
+import { cn } from "@/lib/utils";
 import { presetString, type ToolPreset } from "@/lib/design/helpers";
 import {
   crackTime,

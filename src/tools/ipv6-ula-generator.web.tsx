@@ -2,15 +2,11 @@
 
 import { useCallback, useEffect, useState } from "react";
 import { RefreshCw } from "lucide-react";
-import {
-  Button,
-  CopyButton,
-  Field,
-  Input,
-  Notice,
-  ToolPage,
-  useToolStatus,
-} from "@/components/tool/design-kit";
+import { Button, CopyButton } from "@/components/tool/kit/buttons";
+import { useToolStatus } from "@/components/tool/kit/chrome";
+import { Notice } from "@/components/tool/kit/display";
+import { Field, Input } from "@/components/tool/kit/inputs";
+import { ToolPage } from "@/components/tool/kit/tool-page";
 
 function isValidMac(raw: string): boolean {
   const clean = raw.trim().replace(/[.:-]/g, "");

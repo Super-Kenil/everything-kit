@@ -1,7 +1,7 @@
 import { Link } from "one";
 import { CheckCircle2 } from "lucide-react";
 import { getCategory, getTool, relatedTools } from "@/lib/registry";
-import { categoryNoun, faqsFor, sentence, toolJsonLd, toolMetaDescription, toolPath } from "@/lib/seo";
+import { categoryNoun, faqsFor, sentence, toolJsonLd, toolMetaDescription, toolPageTitle, toolPath } from "@/lib/seo";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { ToolBar } from "@/components/tool/ToolBar";
 import { ToolLoader } from "@/tools/loader";
@@ -33,7 +33,7 @@ export function ToolScreen({ slug }: { slug: string }) {
   return (
     <>
       <HeadInfo
-        title={tool.name}
+        title={toolPageTitle(tool)}
         description={toolMetaDescription(tool)}
         url={toolPath(tool.slug)}
       />

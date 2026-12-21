@@ -2,7 +2,17 @@
 
 import { useEffect, useRef, useState } from "react";
 import { Download, ImagePlay, X } from "lucide-react";
-import { Button, Checkbox, ErrorNotice, Field, FileDropZone, Input, ProgressCard, SegmentedControl, Slider, ToolActions, ToolPage, useObjectUrl, useToolStatus, type Progress } from "@/components/tool/design-kit";
+import { Button } from "@/components/tool/kit/buttons";
+import { Checkbox } from "@/components/tool/kit/checkbox";
+import { ToolActions, useToolStatus } from "@/components/tool/kit/chrome";
+import { ErrorNotice } from "@/components/tool/kit/display";
+import { FileDropZone } from "@/components/tool/kit/files";
+import { useObjectUrl } from "@/components/tool/kit/hooks";
+import { Field, Input } from "@/components/tool/kit/inputs";
+import { ProgressCard, type Progress } from "@/components/tool/kit/progress";
+import { SegmentedControl } from "@/components/tool/kit/segmented-control";
+import { Slider } from "@/components/tool/kit/slider";
+import { ToolPage } from "@/components/tool/kit/tool-page";
 import { ensureDuration, formatClock, loadVideo, seek } from "@/lib/media/audio";
 import { encodeGif } from "@/lib/media/gif";
 import { downloadBlob } from "@/lib/design/helpers";

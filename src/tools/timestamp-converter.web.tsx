@@ -2,17 +2,12 @@
 
 import { useEffect, useMemo, useState } from "react";
 import { Clock, Plus, X } from "lucide-react";
-import {
-  Button,
-  CopyButton,
-  Field,
-  IconButton,
-  Input,
-  SegmentedControl,
-  Select,
-  ToolPage,
-  useToolStatus,
-} from "@/components/tool/design-kit";
+import { Button, CopyButton, IconButton } from "@/components/tool/kit/buttons";
+import { useToolStatus } from "@/components/tool/kit/chrome";
+import { Field, Input } from "@/components/tool/kit/inputs";
+import { SegmentedControl } from "@/components/tool/kit/segmented-control";
+import { Select } from "@/components/tool/kit/select";
+import { ToolPage } from "@/components/tool/kit/tool-page";
 import {
   dayOfYear,
   formatInZone,

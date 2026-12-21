@@ -18,7 +18,7 @@
 - [Pricing](https://everything.sknl.dev/pricing.md): Machine-readable pricing facts.
 - [Sitemap](https://everything.sknl.dev/sitemap.xml): XML list of all category and tool URLs.
 - [Privacy](https://everything.sknl.dev/privacy): How local processing works and what leaves the browser.
-- [Contact](https://everything.sknl.dev/contact): Feedback and bug reports for Super-Kenil.
+- [Contact](https://everything.sknl.dev/contact): Feedback and bug reports for Super Kenil.
 - [GitHub](https://github.com/Super-Kenil/everything-kit): Source code and issue tracker.
 - [Report an issue](https://github.com/Super-Kenil/everything-kit/issues): Bug reports and tool requests.
 
@@ -233,7 +233,7 @@
 - [Statistics Calculator](https://everything.sknl.dev/tools/statistics-calculator): Mean, median, mode, standard deviation, percentiles and outliers
 - [Standard Deviation Calculator](https://everything.sknl.dev/tools/standard-deviation): Sample and population standard deviation and variance
 - [Percentile Calculator](https://everything.sknl.dev/tools/percentile-calculator): Quartiles, IQR and P10–P99
-- [YAML ⇄ JSON](https://everything.sknl.dev/tools/yaml-json): Convert between YAML and JSON both ways
+- [YAML to JSON](https://everything.sknl.dev/tools/yaml-json): Convert between YAML and JSON both ways
 - [JSON Minifier](https://everything.sknl.dev/tools/json-minifier): Remove whitespace and see the size saved
 - [JSON Sort Keys](https://everything.sknl.dev/tools/json-sort-keys): Alphabetize keys at every level
 - [JSON Flatten](https://everything.sknl.dev/tools/json-flatten): Nested objects to dot-path keys
@@ -270,7 +270,7 @@
 - [SQL Formatter](https://everything.sknl.dev/tools/sql-formatter): Format and highlight SQL for many dialects
 - [SQL Minifier](https://everything.sknl.dev/tools/sql-minifier): Collapse SQL onto a single line
 - [YAML Formatter](https://everything.sknl.dev/tools/yaml-formatter): Validate and format YAML, convert to JSON
-- [YAML ⇄ JSON](https://everything.sknl.dev/tools/yaml-json): Convert between YAML and JSON both ways
+- [YAML to JSON](https://everything.sknl.dev/tools/yaml-json): Convert between YAML and JSON both ways
 - [XML Formatter](https://everything.sknl.dev/tools/xml-formatter): Pretty-print, minify and validate XML
 - [XML Validator](https://everything.sknl.dev/tools/xml-validator): Check that XML is well-formed
 - [Cron Expression Helper](https://everything.sknl.dev/tools/cron-helper): Explain cron schedules and preview next runs
@@ -281,11 +281,11 @@
 - [Keyboard Inspector](https://everything.sknl.dev/tools/keyboard-tester): See key, code and modifiers for any keypress, plus app shortcuts
 - [Hex Encoder](https://everything.sknl.dev/tools/hex-encoder): Text to hexadecimal UTF-8 bytes
 - [Hex Decoder](https://everything.sknl.dev/tools/hex-decoder): Hexadecimal bytes back to text
-- [Text ⇄ Binary](https://everything.sknl.dev/tools/binary-converter): Text to 8-bit binary and back
-- [Text ⇄ ASCII Codes](https://everything.sknl.dev/tools/ascii-converter): Characters to decimal byte values and back
-- [Text ⇄ Octal](https://everything.sknl.dev/tools/octal-converter): Characters to octal byte values
+- [Text to Binary](https://everything.sknl.dev/tools/binary-converter): Text to 8-bit binary and back
+- [Text to ASCII Codes](https://everything.sknl.dev/tools/ascii-converter): Characters to decimal byte values and back
+- [Text to Octal](https://everything.sknl.dev/tools/octal-converter): Characters to octal byte values
 - [Unicode Escape Converter](https://everything.sknl.dev/tools/unicode-converter): Text ⇄ \u escapes, code points and back
-- [Text ⇄ Unicode Code Points](https://everything.sknl.dev/tools/code-point-converter): U+0041 notation for every character
+- [Text to Unicode Code Points](https://everything.sknl.dev/tools/code-point-converter): U+0041 notation for every character
 - [Base32 Encode / Decode](https://everything.sknl.dev/tools/base32-encoder): RFC 4648 Base32 (used by TOTP secrets)
 - [ROT13](https://everything.sknl.dev/tools/rot13): The classic letter-rotation cipher
 - [Morse Code Translator](https://everything.sknl.dev/tools/morse-code): Text ⇄ Morse code
@@ -369,7 +369,7 @@
 - [Sentence case](https://everything.sknl.dev/tools/sentence-case): Convert text to Sentence case
 - [CSS clamp() Generator](https://everything.sknl.dev/tools/clamp-generator): Fluid font sizes and spacing between two viewport widths
 - [Hex Viewer](https://everything.sknl.dev/tools/hex-viewer): Raw bytes of any file in hex and ASCII, with search and an inspector
-- [px ⇄ rem / em Converter](https://everything.sknl.dev/tools/px-to-rem): Pixels to rem and em (and back) for any root size
+- [px to rem / em Converter](https://everything.sknl.dev/tools/px-to-rem): Pixels to rem and em (and back) for any root size
 - [Viewport Unit Calculator](https://everything.sknl.dev/tools/viewport-calculator): vw, vh, vmin and vmax to pixels
 - [8px Grid Calculator](https://everything.sknl.dev/tools/grid-calculator): Snap sizes to an 8-point (or any) grid
 - [Golden Ratio Calculator](https://everything.sknl.dev/tools/golden-ratio): Split a size by φ and build a golden type scale
@@ -381,7 +381,7 @@
 - [Key Pair Generator](https://everything.sknl.dev/tools/key-pair-generator): Ed25519, RSA and ECDSA keys as OpenSSH, PEM and JWK
 - [SSH Key Generator](https://everything.sknl.dev/tools/ssh-key-generator): id_ed25519 / id_rsa key pairs ready for ~/.ssh and GitHub
 - [RSA Key Generator](https://everything.sknl.dev/tools/rsa-key-generator): 2048–4096-bit RSA keys in PEM (SPKI / PKCS#8)
-- [Open Graph Image (1200×630)](https://everything.sknl.dev/tools/og-image-maker): Link-preview images for websites and blogs
+- [Open Graph Image (1200x630)](https://everything.sknl.dev/tools/og-image-maker): Link-preview images for websites and blogs
 
 ### Text Tools (68 tools)
 
@@ -485,7 +485,7 @@
 - [Pattern Generator](https://everything.sknl.dev/tools/pattern-generator): Dots, grids, stripes, waves, checks and geometric patterns
 - [Noise Texture Generator](https://everything.sknl.dev/tools/noise-texture-generator): Grainy textures as PNG
 - [CSS Pattern Generator](https://everything.sknl.dev/tools/css-pattern-generator): Patterns you can copy as pure CSS backgrounds
-- [px ⇄ rem / em Converter](https://everything.sknl.dev/tools/px-to-rem): Pixels to rem and em (and back) for any root size
+- [px to rem / em Converter](https://everything.sknl.dev/tools/px-to-rem): Pixels to rem and em (and back) for any root size
 - [Viewport Unit Calculator](https://everything.sknl.dev/tools/viewport-calculator): vw, vh, vmin and vmax to pixels
 - [8px Grid Calculator](https://everything.sknl.dev/tools/grid-calculator): Snap sizes to an 8-point (or any) grid
 - [Golden Ratio Calculator](https://everything.sknl.dev/tools/golden-ratio): Split a size by φ and build a golden type scale
@@ -604,14 +604,14 @@
 - [Electricity Cost Calculator](https://everything.sknl.dev/tools/electricity-cost-calculator): Running cost of a device per day, month and year
 - [Running Pace Calculator](https://everything.sknl.dev/tools/pace-calculator): Pace, speed and race-time predictions
 - [Statistics Calculator](https://everything.sknl.dev/tools/statistics-calculator): Mean, median, mode, standard deviation, percentiles and outliers
-- [px ⇄ rem / em Converter](https://everything.sknl.dev/tools/px-to-rem): Pixels to rem and em (and back) for any root size
+- [px to rem / em Converter](https://everything.sknl.dev/tools/px-to-rem): Pixels to rem and em (and back) for any root size
 - [Viewport Unit Calculator](https://everything.sknl.dev/tools/viewport-calculator): vw, vh, vmin and vmax to pixels
 - [8px Grid Calculator](https://everything.sknl.dev/tools/grid-calculator): Snap sizes to an 8-point (or any) grid
 - [Golden Ratio Calculator](https://everything.sknl.dev/tools/golden-ratio): Split a size by φ and build a golden type scale
 - [Tone Generator](https://everything.sknl.dev/tools/tone-generator): Sine, square, saw and triangle tones at any frequency
 - [White / Pink / Brown Noise](https://everything.sknl.dev/tools/noise-generator): Noise for focus, sleep or acoustic testing
 - [Metronome](https://everything.sknl.dev/tools/metronome): Accurate clicks with accents, 30–260 BPM
-- [Hourly ↔ Annual Salary](https://everything.sknl.dev/tools/salary-calculator): Convert between hourly, weekly, monthly and yearly pay
+- [Hourly to Annual Salary](https://everything.sknl.dev/tools/salary-calculator): Convert between hourly, weekly, monthly and yearly pay
 - [ROI Calculator](https://everything.sknl.dev/tools/roi-calculator): Return on investment, with annualized return
 - [Freelance Rate Calculator](https://everything.sknl.dev/tools/freelance-rate-calculator): Hourly and day rate from your income goal, costs and tax
 
@@ -629,7 +629,7 @@
 - [Break-even Calculator](https://everything.sknl.dev/tools/break-even-calculator): Units and revenue needed to cover costs
 - [Revenue Calculator](https://everything.sknl.dev/tools/revenue-calculator): Revenue now and projected with monthly growth
 - [Commission Calculator](https://everything.sknl.dev/tools/commission-calculator): Sales commission and total earnings
-- [Hourly ↔ Annual Salary](https://everything.sknl.dev/tools/salary-calculator): Convert between hourly, weekly, monthly and yearly pay
+- [Hourly to Annual Salary](https://everything.sknl.dev/tools/salary-calculator): Convert between hourly, weekly, monthly and yearly pay
 - [ROI Calculator](https://everything.sknl.dev/tools/roi-calculator): Return on investment, with annualized return
 - [ROAS Calculator](https://everything.sknl.dev/tools/roas-calculator): Return on ad spend
 - [Conversion Rate Calculator](https://everything.sknl.dev/tools/conversion-rate): Conversions as a share of visitors
@@ -658,15 +658,15 @@
 - [QR Code Generator](https://everything.sknl.dev/tools/qr-generator): Links, text, Wi-Fi, contacts and more, PNG or SVG
 - [URL Cleaner](https://everything.sknl.dev/tools/url-cleaner): Strip utm_, fbclid, gclid and other tracking from links
 - [Social Image Resizer](https://everything.sknl.dev/tools/social-image-resizer): Fit a photo to any platform size with safe areas
-- [Instagram Post (1080×1080)](https://everything.sknl.dev/tools/instagram-post-image): Square posts
-- [Instagram Story (1080×1920)](https://everything.sknl.dev/tools/instagram-story-image): Stories and Reels covers with safe areas
-- [X / Twitter Post Image (1600×900)](https://everything.sknl.dev/tools/x-post-image): In-feed images that don’t get cropped
-- [X / Twitter Header (1500×500)](https://everything.sknl.dev/tools/x-header-image): Profile header with avatar overlap guide
-- [LinkedIn Post (1200×627)](https://everything.sknl.dev/tools/linkedin-post-image): Feed images and article covers
-- [LinkedIn Banner (1584×396)](https://everything.sknl.dev/tools/linkedin-banner-image): Profile background banner
-- [YouTube Thumbnail (1280×720)](https://everything.sknl.dev/tools/youtube-thumbnail-image): Bold thumbnails with big readable text
-- [YouTube Banner (2560×1440)](https://everything.sknl.dev/tools/youtube-banner-image): Channel art with the TV/desktop/mobile safe area
-- [Open Graph Image (1200×630)](https://everything.sknl.dev/tools/og-image-maker): Link-preview images for websites and blogs
+- [Instagram Post (1080x1080)](https://everything.sknl.dev/tools/instagram-post-image): Square posts
+- [Instagram Story (1080x1920)](https://everything.sknl.dev/tools/instagram-story-image): Stories and Reels covers with safe areas
+- [X / Twitter Post Image (1600x900)](https://everything.sknl.dev/tools/x-post-image): In-feed images that don’t get cropped
+- [X / Twitter Header (1500x500)](https://everything.sknl.dev/tools/x-header-image): Profile header with avatar overlap guide
+- [LinkedIn Post (1200x627)](https://everything.sknl.dev/tools/linkedin-post-image): Feed images and article covers
+- [LinkedIn Banner (1584x396)](https://everything.sknl.dev/tools/linkedin-banner-image): Profile background banner
+- [YouTube Thumbnail (1280x720)](https://everything.sknl.dev/tools/youtube-thumbnail-image): Bold thumbnails with big readable text
+- [YouTube Banner (2560x1440)](https://everything.sknl.dev/tools/youtube-banner-image): Channel art with the TV/desktop/mobile safe area
+- [Open Graph Image (1200x630)](https://everything.sknl.dev/tools/og-image-maker): Link-preview images for websites and blogs
 - [Profile Picture Maker](https://everything.sknl.dev/tools/profile-picture-maker): Square or round avatars from any photo
 - [Line Break Formatter](https://everything.sknl.dev/tools/line-break-formatter): Keep blank lines in Instagram and LinkedIn posts
 - [Hashtag Formatter](https://everything.sknl.dev/tools/hashtag-formatter): Turn words into clean, unique #CamelCase hashtags
@@ -755,7 +755,7 @@
 - [Reverse Audio](https://everything.sknl.dev/tools/reverse-audio): Play a recording backwards
 - [Normalize Audio](https://everything.sknl.dev/tools/normalize-audio): Raise the level so the loudest peak hits a target
 - [Remove Silence](https://everything.sknl.dev/tools/remove-silence): Cut long pauses and trim silent starts and ends
-- [Stereo ↔ Mono](https://everything.sknl.dev/tools/stereo-to-mono): Mix to mono, duplicate to stereo, swap or extract channels
+- [Stereo to Mono](https://everything.sknl.dev/tools/stereo-to-mono): Mix to mono, duplicate to stereo, swap or extract channels
 - [Audio to WAV Converter](https://everything.sknl.dev/tools/audio-converter): Convert MP3, M4A, Ogg, FLAC or video audio to WAV (16/24/32-bit, any sample rate)
 - [Audio Joiner](https://everything.sknl.dev/tools/audio-joiner): Merge several audio files into one, with gaps or crossfades
 - [Tone Generator](https://everything.sknl.dev/tools/tone-generator): Sine, square, saw and triangle tones at any frequency

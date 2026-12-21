@@ -2,24 +2,17 @@
 
 import { useEffect, useMemo, useRef, useState } from "react";
 import { Download, Plus, Send, Square, Trash2 } from "lucide-react";
-import {
-  Button,
-  Checkbox,
-  cn,
-  CopyButton,
-  Dialog,
-  Field,
-  IconButton,
-  Input,
-  SegmentedControl,
-  Select,
-  Tabs,
-  Textarea,
-  ToolActions,
-  ToolPage,
-  useDebounced,
-  useToolStatus,
-} from "@/components/tool/design-kit";
+import { Button, CopyButton, IconButton } from "@/components/tool/kit/buttons";
+import { Checkbox } from "@/components/tool/kit/checkbox";
+import { ToolActions, useToolStatus } from "@/components/tool/kit/chrome";
+import { Dialog } from "@/components/tool/kit/dialog";
+import { useDebounced } from "@/components/tool/kit/hooks";
+import { Field, Input, Textarea } from "@/components/tool/kit/inputs";
+import { SegmentedControl } from "@/components/tool/kit/segmented-control";
+import { Select } from "@/components/tool/kit/select";
+import { Tabs } from "@/components/tool/kit/tabs";
+import { ToolPage } from "@/components/tool/kit/tool-page";
+import { cn } from "@/lib/utils";
 import { presetString } from "@/lib/design/helpers";
 import { generateCode, parseCurl, type CodeTarget, type RequestSpec } from "@/lib/dev/http-url";
 import { highlightJson } from "@/lib/dev/sql";

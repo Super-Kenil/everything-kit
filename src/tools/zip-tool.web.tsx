@@ -3,26 +3,17 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { unzip } from "fflate";
 import { Archive, Download, File as FileIcon, FolderDown, FolderOpen, FolderPlus, Lock, Plus, Search, Trash2, X } from "lucide-react";
-import {
-  Badge,
-  Button,
-  ErrorNotice,
-  Field,
-  FileDropZone,
-  IconButton,
-  Input,
-  ProgressCard,
-  SegmentedControl,
-  Tabs,
-  ToolActions,
-  ToolPage,
-  cn,
-  toast,
-  useDropTarget,
-  useFilePicker,
-  useToolStatus,
-  type Progress,
-} from "@/components/tool/design-kit";
+import { Button, IconButton } from "@/components/tool/kit/buttons";
+import { ToolActions, useToolStatus } from "@/components/tool/kit/chrome";
+import { Badge, ErrorNotice } from "@/components/tool/kit/display";
+import { FileDropZone, useDropTarget, useFilePicker } from "@/components/tool/kit/files";
+import { Field, Input } from "@/components/tool/kit/inputs";
+import { ProgressCard, type Progress } from "@/components/tool/kit/progress";
+import { SegmentedControl } from "@/components/tool/kit/segmented-control";
+import { Tabs } from "@/components/tool/kit/tabs";
+import { toast } from "@/components/tool/kit/toast";
+import { ToolPage } from "@/components/tool/kit/tool-page";
+import { cn } from "@/lib/utils";
 import { Checkbox } from "@/components/ui/checkbox";
 import { FileInput, FileInputTrigger } from "@/components/ui/file-input";
 import { useIncomingFiles } from "@/lib/use-files";

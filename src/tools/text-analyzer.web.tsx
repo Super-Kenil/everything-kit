@@ -1,7 +1,15 @@
 "use client";
 
 import { Fragment, useMemo, useState } from "react";
-import { Field, NumberInput, Pane, PanelSection, PlainTextArea, Stat, ToolLayout, useDebounced, useTextHandoff, useToolStatus } from "@/components/tool/design-kit";
+import { useToolStatus } from "@/components/tool/kit/chrome";
+import { Stat } from "@/components/tool/kit/display";
+import { useTextHandoff } from "@/components/tool/kit/files";
+import { useDebounced } from "@/components/tool/kit/hooks";
+import { Field } from "@/components/tool/kit/inputs";
+import { ToolLayout } from "@/components/tool/kit/layout";
+import { NumberInput } from "@/components/tool/kit/number-input";
+import { PanelSection } from "@/components/tool/kit/panel";
+import { Pane, PlainTextArea } from "@/components/tool/kit/transform";
 import { analyzeText, formatMinutes } from "@/lib/text/analyze";
 import { formatNumber, presetString, type ToolPreset } from "@/lib/text/helpers";
 

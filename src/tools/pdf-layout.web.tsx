@@ -2,24 +2,17 @@
 
 import { useEffect, useMemo, useRef, useState } from "react";
 import { ArrowLeftRight, Download, LayoutGrid, ScanLine, X } from "lucide-react";
-import {
-  Button,
-  Checkbox,
-  ErrorNotice,
-  Field,
-  FileDropZone,
-  Input,
-  Notice,
-  NumberInput,
-  SegmentedControl,
-  Select,
-  ToolActions,
-  ToolPage,
-  useAsync,
-  useDebounced,
-  useToolStatus,
-  type ErrorInfo,
-} from "@/components/tool/design-kit";
+import { Button } from "@/components/tool/kit/buttons";
+import { Checkbox } from "@/components/tool/kit/checkbox";
+import { ToolActions, useToolStatus } from "@/components/tool/kit/chrome";
+import { ErrorNotice, Notice, type ErrorInfo } from "@/components/tool/kit/display";
+import { FileDropZone } from "@/components/tool/kit/files";
+import { useAsync, useDebounced } from "@/components/tool/kit/hooks";
+import { Field, Input } from "@/components/tool/kit/inputs";
+import { NumberInput } from "@/components/tool/kit/number-input";
+import { SegmentedControl } from "@/components/tool/kit/segmented-control";
+import { Select } from "@/components/tool/kit/select";
+import { ToolPage } from "@/components/tool/kit/tool-page";
 import { presetString } from "@/lib/design/helpers";
 import { baseName } from "@/lib/files";
 import { formatBytes, downloadBlob } from "@/lib/files/helpers";

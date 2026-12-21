@@ -3,14 +3,12 @@
 import { Fragment, useEffect, useMemo, useState } from "react";
 import DOMPurify from "dompurify";
 import { marked } from "marked";
-import {
-  Checkbox,
-  MiniTable,
-  SegmentedControl,
-  TransformLayout,
-  useTextHandoff,
-  useToolStatus,
-} from "@/components/tool/design-kit";
+import { Checkbox } from "@/components/tool/kit/checkbox";
+import { useToolStatus } from "@/components/tool/kit/chrome";
+import { MiniTable } from "@/components/tool/kit/display";
+import { useTextHandoff } from "@/components/tool/kit/files";
+import { SegmentedControl } from "@/components/tool/kit/segmented-control";
+import { TransformLayout } from "@/components/tool/kit/transform";
 import { presetString, type ToolPreset } from "@/lib/text/helpers";
 
 type Mode = "to-html" | "from-html" | "toc" | "links" | "format";

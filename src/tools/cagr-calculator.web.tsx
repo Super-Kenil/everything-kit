@@ -1,7 +1,8 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import { CalcLayout, NumField, ResultCard, ResultGrid, fmt, money, num, useToolStatus } from "@/components/tool/design-kit";
+import { CalcLayout, NumField, ResultCard, ResultGrid, fmt, money, num } from "@/components/tool/kit/calc";
+import { useToolStatus } from "@/components/tool/kit/chrome";
 import { cagr } from "@/lib/utilities/helpers";
 
 export default function CagrCalculator() {

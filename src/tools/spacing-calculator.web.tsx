@@ -1,18 +1,14 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import {
-  CopyButton,
-  Field,
-  Input,
-  MiniTable,
-  NumberInput,
-  SegmentedControl,
-  ToolPage,
-  fmt,
-  num,
-  useToolStatus,
-} from "@/components/tool/design-kit";
+import { CopyButton } from "@/components/tool/kit/buttons";
+import { fmt, num } from "@/components/tool/kit/calc";
+import { useToolStatus } from "@/components/tool/kit/chrome";
+import { MiniTable } from "@/components/tool/kit/display";
+import { Field, Input } from "@/components/tool/kit/inputs";
+import { NumberInput } from "@/components/tool/kit/number-input";
+import { SegmentedControl } from "@/components/tool/kit/segmented-control";
+import { ToolPage } from "@/components/tool/kit/tool-page";
 
 const TAILWIND_SCALE = [0, 0.5, 1, 1.5, 2, 2.5, 3, 4, 5, 6, 8, 10, 12, 16, 20, 24, 32, 40, 48, 64];
 

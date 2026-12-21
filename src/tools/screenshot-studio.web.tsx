@@ -16,28 +16,18 @@ import {
   Undo2,
   type LucideIcon,
 } from "lucide-react";
-import {
-  Button,
-  cn,
-  ColorInput,
-  Divider,
-  ErrorNotice,
-  Field,
-  FileDropZone,
-  IconButton,
-  Input,
-  PanelSection,
-  RailButton,
-  SegmentedControl,
-  Slider,
-  ToolActions,
-  ToolLayout,
-  useHistory,
-  useHotkey,
-  usePasteFiles,
-  useToolStatus,
-  type ErrorInfo,
-} from "@/components/tool/design-kit";
+import { Button, IconButton, RailButton } from "@/components/tool/kit/buttons";
+import { ToolActions, useToolStatus } from "@/components/tool/kit/chrome";
+import { ColorInput } from "@/components/tool/kit/color-input";
+import { Divider, ErrorNotice, type ErrorInfo } from "@/components/tool/kit/display";
+import { FileDropZone, usePasteFiles } from "@/components/tool/kit/files";
+import { useHistory, useHotkey } from "@/components/tool/kit/hooks";
+import { Field, Input } from "@/components/tool/kit/inputs";
+import { ToolLayout } from "@/components/tool/kit/layout";
+import { PanelSection } from "@/components/tool/kit/panel";
+import { SegmentedControl } from "@/components/tool/kit/segmented-control";
+import { Slider } from "@/components/tool/kit/slider";
+import { cn } from "@/lib/utils";
 import { Button as ShadcnButton } from "@/components/ui/button";
 import { Toggle, ToggleGroup } from "@/components/ui/toggle";
 import { ExportDialog } from "@/components/tool/export-dialog";

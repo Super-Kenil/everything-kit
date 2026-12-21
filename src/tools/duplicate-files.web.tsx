@@ -2,15 +2,11 @@
 
 import { useRef, useState } from "react";
 import { CopyCheck, Download, X } from "lucide-react";
-import {
-  Button,
-  FileDropZone,
-  ProgressCard,
-  ToolActions,
-  ToolPage,
-  useToolStatus,
-  type Progress,
-} from "@/components/tool/design-kit";
+import { Button } from "@/components/tool/kit/buttons";
+import { ToolActions, useToolStatus } from "@/components/tool/kit/chrome";
+import { FileDropZone } from "@/components/tool/kit/files";
+import { ProgressCard, type Progress } from "@/components/tool/kit/progress";
+import { ToolPage } from "@/components/tool/kit/tool-page";
 import { useIncomingFiles } from "@/lib/use-files";
 import { downloadText, formatBytes, hashBytes } from "@/lib/files/helpers";
 

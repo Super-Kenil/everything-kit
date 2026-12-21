@@ -2,16 +2,12 @@
 
 import { useEffect, useRef, useState } from "react";
 import { ChevronLeft, ChevronRight, Maximize, Presentation, X } from "lucide-react";
-import {
-  Button,
-  ErrorNotice,
-  FileDropZone,
-  IconButton,
-  ToolActions,
-  ToolPage,
-  useHotkey,
-  useToolStatus,
-} from "@/components/tool/design-kit";
+import { Button, IconButton } from "@/components/tool/kit/buttons";
+import { ToolActions, useToolStatus } from "@/components/tool/kit/chrome";
+import { ErrorNotice } from "@/components/tool/kit/display";
+import { FileDropZone } from "@/components/tool/kit/files";
+import { useHotkey } from "@/components/tool/kit/hooks";
+import { ToolPage } from "@/components/tool/kit/tool-page";
 import { useSinglePdf } from "@/components/tool/pdf-kit";
 import { renderPage } from "@/lib/pdf/render";
 

@@ -2,7 +2,11 @@
 
 import { useState } from "react";
 import { Download, Layers, X } from "lucide-react";
-import { Button, ErrorNotice, FileDropZone, ToolActions, ToolPage, useToolStatus } from "@/components/tool/design-kit";
+import { Button } from "@/components/tool/kit/buttons";
+import { ToolActions, useToolStatus } from "@/components/tool/kit/chrome";
+import { ErrorNotice } from "@/components/tool/kit/display";
+import { FileDropZone } from "@/components/tool/kit/files";
+import { ToolPage } from "@/components/tool/kit/tool-page";
 import { usePdfFile } from "@/components/tool/pdf-kit";
 import { baseName } from "@/lib/files";
 import { COMMON_ERRORS, describeError, downloadBlob, formatBytes } from "@/lib/files/helpers";

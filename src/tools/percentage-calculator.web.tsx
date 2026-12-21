@@ -1,7 +1,11 @@
 "use client";
 
 import { useState } from "react";
-import { CopyButton, Input, ToolPage, fmt, useToolStatus } from "@/components/tool/design-kit";
+import { CopyButton } from "@/components/tool/kit/buttons";
+import { fmt } from "@/components/tool/kit/calc";
+import { useToolStatus } from "@/components/tool/kit/chrome";
+import { Input } from "@/components/tool/kit/inputs";
+import { ToolPage } from "@/components/tool/kit/tool-page";
 import { pct } from "@/lib/utilities/helpers";
 
 function ValueInput({ label, value, onChange }: { label: string; value: string; onChange: (v: string) => void }) {

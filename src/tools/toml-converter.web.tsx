@@ -4,14 +4,12 @@ import { useMemo, useState } from "react";
 import { ArrowRightLeft } from "lucide-react";
 import { dump, JSON_SCHEMA, load } from "js-yaml";
 import { parse as parseToml, stringify as stringifyToml } from "smol-toml";
-import {
-  Button,
-  Field,
-  SegmentedControl,
-  TransformLayout,
-  useTextHandoff,
-  useToolStatus,
-} from "@/components/tool/design-kit";
+import { Button } from "@/components/tool/kit/buttons";
+import { useToolStatus } from "@/components/tool/kit/chrome";
+import { useTextHandoff } from "@/components/tool/kit/files";
+import { Field } from "@/components/tool/kit/inputs";
+import { SegmentedControl } from "@/components/tool/kit/segmented-control";
+import { TransformLayout } from "@/components/tool/kit/transform";
 import { presetString, type ToolPreset } from "@/lib/design/helpers";
 
 type Format = "toml" | "json" | "yaml";

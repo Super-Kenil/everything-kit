@@ -2,23 +2,16 @@
 
 import { useCallback, useEffect, useRef, useState } from "react";
 import { Trash2, Type } from "lucide-react";
-import {
-  Button,
-  ErrorNotice,
-  Field,
-  FileDropZone,
-  IconButton,
-  Input,
-  KeyValue,
-  PanelSection,
-  Slider,
-  Tabs,
-  ToolLayout,
-  cn,
-  useFilePicker,
-  useToolStatus,
-  type ErrorInfo,
-} from "@/components/tool/design-kit";
+import { Button, IconButton } from "@/components/tool/kit/buttons";
+import { useToolStatus } from "@/components/tool/kit/chrome";
+import { ErrorNotice, KeyValue, type ErrorInfo } from "@/components/tool/kit/display";
+import { FileDropZone, useFilePicker } from "@/components/tool/kit/files";
+import { Field, Input } from "@/components/tool/kit/inputs";
+import { ToolLayout } from "@/components/tool/kit/layout";
+import { PanelSection } from "@/components/tool/kit/panel";
+import { Slider } from "@/components/tool/kit/slider";
+import { Tabs } from "@/components/tool/kit/tabs";
+import { cn } from "@/lib/utils";
 import { Button as ShadcnButton } from "@/components/ui/button";
 import { readFontMeta, type FontMeta } from "@/lib/design/font";
 import { formatBytes } from "@/lib/store";

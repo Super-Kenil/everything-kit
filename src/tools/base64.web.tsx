@@ -2,19 +2,14 @@
 
 import { useEffect, useMemo, useRef, useState } from "react";
 import { ArrowDownUp, Download, FileUp } from "lucide-react";
-import {
-  Button,
-  CopyButton,
-  FileDropZone,
-  IconButton,
-  Pane,
-  PlainTextArea,
-  SegmentedControl,
-  Switch,
-  Tabs,
-  ToolPage,
-  useToolStatus,
-} from "@/components/tool/design-kit";
+import { Button, CopyButton, IconButton } from "@/components/tool/kit/buttons";
+import { useToolStatus } from "@/components/tool/kit/chrome";
+import { FileDropZone } from "@/components/tool/kit/files";
+import { SegmentedControl } from "@/components/tool/kit/segmented-control";
+import { Switch } from "@/components/tool/kit/switch";
+import { Tabs } from "@/components/tool/kit/tabs";
+import { ToolPage } from "@/components/tool/kit/tool-page";
+import { Pane, PlainTextArea } from "@/components/tool/kit/transform";
 import { presetString, type ToolPreset } from "@/lib/design/helpers";
 import { sniffSignature } from "@/lib/files/detect";
 import { downloadBlob, downloadText, formatBytes } from "@/lib/files/helpers";

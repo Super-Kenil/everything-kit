@@ -2,7 +2,14 @@
 
 import { useEffect, useRef, useState } from "react";
 import { ArrowDown, ArrowUp, Download, ImagePlus, Trash2 } from "lucide-react";
-import { Button, Checkbox, FileDropZone, IconButton, PanelSection, SegmentedControl, Slider, ToolActions, ToolLayout, useFilePicker, useToolStatus } from "@/components/tool/design-kit";
+import { Button, IconButton } from "@/components/tool/kit/buttons";
+import { Checkbox } from "@/components/tool/kit/checkbox";
+import { ToolActions, useToolStatus } from "@/components/tool/kit/chrome";
+import { FileDropZone, useFilePicker } from "@/components/tool/kit/files";
+import { ToolLayout } from "@/components/tool/kit/layout";
+import { PanelSection } from "@/components/tool/kit/panel";
+import { SegmentedControl } from "@/components/tool/kit/segmented-control";
+import { Slider } from "@/components/tool/kit/slider";
 import { encodeGif } from "@/lib/media/gif";
 import { downloadBlob } from "@/lib/design/helpers";
 import { formatBytes } from "@/lib/text/helpers";

@@ -1,15 +1,9 @@
 "use client";
 
 import { useState } from "react";
-import {
-  CalcLayout,
-  NumField,
-  ResultCard,
-  ResultGrid,
-  Slider,
-  num,
-  useToolStatus,
-} from "@/components/tool/design-kit";
+import { CalcLayout, NumField, ResultCard, ResultGrid, num } from "@/components/tool/kit/calc";
+import { useToolStatus } from "@/components/tool/kit/chrome";
+import { Slider } from "@/components/tool/kit/slider";
 import { clampCss } from "@/lib/design/css-generators";
 
 export default function ClampGenerator() {

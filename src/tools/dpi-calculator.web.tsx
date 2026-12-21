@@ -1,17 +1,10 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import {
-  CalcLayout,
-  Field,
-  NumField,
-  ResultCard,
-  ResultGrid,
-  SegmentedControl,
-  fmt,
-  num,
-  useToolStatus,
-} from "@/components/tool/design-kit";
+import { CalcLayout, NumField, ResultCard, ResultGrid, fmt, num } from "@/components/tool/kit/calc";
+import { useToolStatus } from "@/components/tool/kit/chrome";
+import { Field } from "@/components/tool/kit/inputs";
+import { SegmentedControl } from "@/components/tool/kit/segmented-control";
 import { Toggle, ToggleGroup } from "@/components/ui/toggle";
 import { nearestNamedRatio, ppi, printSize, presetString, simplifyRatio, type ToolPreset } from "@/lib/design/helpers";
 

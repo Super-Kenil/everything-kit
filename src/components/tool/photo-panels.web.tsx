@@ -17,21 +17,16 @@ import {
 } from "lucide-react";
 import { Button as UiButton } from "@/components/ui/button";
 import { Toggle, ToggleGroup } from "@/components/ui/toggle";
-import {
-  Button,
-  Checkbox,
-  ColorInput,
-  Field,
-  IconButton,
-  Input,
-  NumberInput,
-  PanelSection,
-  SegmentedControl,
-  Select,
-  Slider,
-  Textarea,
-  cn,
-} from "@/components/tool/design-kit";
+import { Button, IconButton } from "@/components/tool/kit/buttons";
+import { Checkbox } from "@/components/tool/kit/checkbox";
+import { ColorInput } from "@/components/tool/kit/color-input";
+import { Field, Input, Textarea } from "@/components/tool/kit/inputs";
+import { NumberInput } from "@/components/tool/kit/number-input";
+import { PanelSection } from "@/components/tool/kit/panel";
+import { SegmentedControl } from "@/components/tool/kit/segmented-control";
+import { Select } from "@/components/tool/kit/select";
+import { Slider } from "@/components/tool/kit/slider";
+import { cn } from "@/lib/utils";
 import { DEFAULT_ADJUSTMENTS, FILTERS, type Adjustments } from "@/lib/images/adjustments";
 import { DEFAULT_FRAME, type PhotoDocument } from "@/lib/images/document";
 import { DEFAULT_GEOMETRY } from "@/lib/images/geometry";

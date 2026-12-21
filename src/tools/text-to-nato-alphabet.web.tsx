@@ -1,15 +1,12 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import {
-  Checkbox,
-  CopyButton,
-  Field,
-  Textarea,
-  ToolPage,
-  useTextHandoff,
-  useToolStatus,
-} from "@/components/tool/design-kit";
+import { CopyButton } from "@/components/tool/kit/buttons";
+import { Checkbox } from "@/components/tool/kit/checkbox";
+import { useToolStatus } from "@/components/tool/kit/chrome";
+import { useTextHandoff } from "@/components/tool/kit/files";
+import { Field, Textarea } from "@/components/tool/kit/inputs";
+import { ToolPage } from "@/components/tool/kit/tool-page";
 
 const NATO_LETTERS: Record<string, string> = {
   A: "Alpha",

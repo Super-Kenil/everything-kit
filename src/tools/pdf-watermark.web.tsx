@@ -2,20 +2,15 @@
 
 import { useEffect, useRef, useState } from "react";
 import { Download, Stamp, X } from "lucide-react";
-import {
-  Button,
-  ColorInput,
-  ErrorNotice,
-  Field,
-  FileDropZone,
-  Input,
-  Slider,
-  toast,
-  ToolActions,
-  ToolPage,
-  useToolStatus,
-  type ErrorInfo,
-} from "@/components/tool/design-kit";
+import { Button } from "@/components/tool/kit/buttons";
+import { ToolActions, useToolStatus } from "@/components/tool/kit/chrome";
+import { ColorInput } from "@/components/tool/kit/color-input";
+import { ErrorNotice, type ErrorInfo } from "@/components/tool/kit/display";
+import { FileDropZone } from "@/components/tool/kit/files";
+import { Field, Input } from "@/components/tool/kit/inputs";
+import { Slider } from "@/components/tool/kit/slider";
+import { toast } from "@/components/tool/kit/toast";
+import { ToolPage } from "@/components/tool/kit/tool-page";
 import { Button as ShadcnButton } from "@/components/ui/button";
 import { baseName } from "@/lib/files";
 import { COMMON_ERRORS, describeError, downloadBlob } from "@/lib/files/helpers";

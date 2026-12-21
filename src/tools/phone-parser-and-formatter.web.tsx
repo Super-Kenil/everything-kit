@@ -8,15 +8,12 @@ import {
   type CountryCode,
   type NumberType,
 } from "libphonenumber-js/max";
-import {
-  Badge,
-  CopyButton,
-  Field,
-  Input,
-  Select,
-  ToolPage,
-  useToolStatus,
-} from "@/components/tool/design-kit";
+import { CopyButton } from "@/components/tool/kit/buttons";
+import { useToolStatus } from "@/components/tool/kit/chrome";
+import { Badge } from "@/components/tool/kit/display";
+import { Field, Input } from "@/components/tool/kit/inputs";
+import { Select } from "@/components/tool/kit/select";
+import { ToolPage } from "@/components/tool/kit/tool-page";
 
 const TYPE_LABELS: Record<NonNullable<NumberType>, string> = {
   MOBILE: "Mobile",

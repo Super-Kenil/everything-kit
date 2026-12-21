@@ -2,18 +2,15 @@
 
 import { useEffect, useMemo, useRef, useState } from "react";
 import { Download, Eye, ImageIcon, RotateCcw } from "lucide-react";
-import {
-  Button,
-  cn,
-  ColorInput,
-  FileDropZone,
-  PanelSection,
-  SegmentedControl,
-  Slider,
-  ToolActions,
-  ToolLayout,
-  useToolStatus,
-} from "@/components/tool/design-kit";
+import { Button } from "@/components/tool/kit/buttons";
+import { ToolActions, useToolStatus } from "@/components/tool/kit/chrome";
+import { ColorInput } from "@/components/tool/kit/color-input";
+import { FileDropZone } from "@/components/tool/kit/files";
+import { ToolLayout } from "@/components/tool/kit/layout";
+import { PanelSection } from "@/components/tool/kit/panel";
+import { SegmentedControl } from "@/components/tool/kit/segmented-control";
+import { Slider } from "@/components/tool/kit/slider";
+import { cn } from "@/lib/utils";
 import { Radio, RadioGroup } from "@/components/ui/radio-group";
 import { presetString } from "@/lib/design/helpers";
 import { downloadBlob } from "@/lib/files/helpers";

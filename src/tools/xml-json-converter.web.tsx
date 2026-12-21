@@ -2,15 +2,13 @@
 
 import { useMemo, useState } from "react";
 import { ArrowRightLeft } from "lucide-react";
-import {
-  Button,
-  Checkbox,
-  Field,
-  SegmentedControl,
-  TransformLayout,
-  useTextHandoff,
-  useToolStatus,
-} from "@/components/tool/design-kit";
+import { Button } from "@/components/tool/kit/buttons";
+import { Checkbox } from "@/components/tool/kit/checkbox";
+import { useToolStatus } from "@/components/tool/kit/chrome";
+import { useTextHandoff } from "@/components/tool/kit/files";
+import { Field } from "@/components/tool/kit/inputs";
+import { SegmentedControl } from "@/components/tool/kit/segmented-control";
+import { TransformLayout } from "@/components/tool/kit/transform";
 import { presetString, type ToolPreset } from "@/lib/design/helpers";
 
 type Direction = "xml-to-json" | "json-to-xml";

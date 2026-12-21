@@ -2,16 +2,13 @@
 
 import { useEffect, useRef, useState } from "react";
 import { Download, FileAudio, X } from "lucide-react";
-import {
-  Button,
-  ColorInput,
-  ErrorNotice,
-  FileDropZone,
-  ToolActions,
-  ToolPage,
-  useObjectUrl,
-  useToolStatus,
-} from "@/components/tool/design-kit";
+import { Button } from "@/components/tool/kit/buttons";
+import { ToolActions, useToolStatus } from "@/components/tool/kit/chrome";
+import { ColorInput } from "@/components/tool/kit/color-input";
+import { ErrorNotice } from "@/components/tool/kit/display";
+import { FileDropZone } from "@/components/tool/kit/files";
+import { useObjectUrl } from "@/components/tool/kit/hooks";
+import { ToolPage } from "@/components/tool/kit/tool-page";
 import { Waveform } from "@/components/media/Waveform";
 import { channelsOf, computePeaks, decodeAudio, formatTime, levels, parseId3, type Id3Tags } from "@/lib/media/audio";
 import { detectFile } from "@/lib/files/detect";

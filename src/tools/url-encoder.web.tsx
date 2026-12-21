@@ -1,16 +1,14 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import {
-  Checkbox,
-  CopyButton,
-  Field,
-  MiniTable,
-  SegmentedControl,
-  TransformLayout,
-  useTextHandoff,
-  useToolStatus,
-} from "@/components/tool/design-kit";
+import { CopyButton } from "@/components/tool/kit/buttons";
+import { Checkbox } from "@/components/tool/kit/checkbox";
+import { useToolStatus } from "@/components/tool/kit/chrome";
+import { MiniTable } from "@/components/tool/kit/display";
+import { useTextHandoff } from "@/components/tool/kit/files";
+import { Field } from "@/components/tool/kit/inputs";
+import { SegmentedControl } from "@/components/tool/kit/segmented-control";
+import { TransformLayout } from "@/components/tool/kit/transform";
 import { presetString } from "@/lib/design/helpers";
 import { parseUrl, urlDecode, urlEncode, type UrlEncodeMode } from "@/lib/dev/url-encode";
 

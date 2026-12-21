@@ -2,18 +2,14 @@
 
 import { useEffect, useRef, useState } from "react";
 import { Download, Pause, Play } from "lucide-react";
-import {
-  Button,
-  Field,
-  Input,
-  Notice,
-  NumberInput,
-  SegmentedControl,
-  Slider,
-  ToolActions,
-  ToolPage,
-  useToolStatus,
-} from "@/components/tool/design-kit";
+import { Button } from "@/components/tool/kit/buttons";
+import { ToolActions, useToolStatus } from "@/components/tool/kit/chrome";
+import { Notice } from "@/components/tool/kit/display";
+import { Field, Input } from "@/components/tool/kit/inputs";
+import { NumberInput } from "@/components/tool/kit/number-input";
+import { SegmentedControl } from "@/components/tool/kit/segmented-control";
+import { Slider } from "@/components/tool/kit/slider";
+import { ToolPage } from "@/components/tool/kit/tool-page";
 import { Button as ShadcnButton } from "@/components/ui/button";
 import { downloadBlob, presetString, type ToolPreset } from "@/lib/design/helpers";
 import { dtmf, encodeWavBits, noise, sweep, tone, type Waveform } from "@/lib/utilities/audio";

@@ -3,15 +3,16 @@ import { TopBar } from "@/components/shell/TopBar";
 import { Footer } from "@/components/shell/Footer";
 import { HeadInfo } from "@/components/screens/HeadInfo";
 import { JsonLd } from "@/components/seo/JsonLd";
-import { contactJsonLd } from "@/lib/seo";
+import { contactDescription, contactJsonLd, contactUrl } from "@/lib/seo";
 import { site } from "@/lib/site";
 
 export function ContactScreen() {
   return (
     <>
       <HeadInfo
-        title={`Contact ${site.author}`}
-        description={`Contact ${site.author}, the developer of ${site.name}. Email ${site.email}, report bugs, request tools or ask questions on GitHub.`}
+        title={`Contact ${site.author} & Report Issues`}
+        description={contactDescription}
+        url={contactUrl}
       />
       <JsonLd data={contactJsonLd()} />
       <TopBar crumbs={[{ label: "Contact" }]} />

@@ -2,7 +2,11 @@
 
 import { useEffect, useRef, useState } from "react";
 import { Download, Images, X } from "lucide-react";
-import { Button, ErrorNotice, FileDropZone, ToolActions, ToolPage, useToolStatus } from "@/components/tool/design-kit";
+import { Button } from "@/components/tool/kit/buttons";
+import { ToolActions, useToolStatus } from "@/components/tool/kit/chrome";
+import { ErrorNotice } from "@/components/tool/kit/display";
+import { FileDropZone } from "@/components/tool/kit/files";
+import { ToolPage } from "@/components/tool/kit/tool-page";
 import { Button as ShadcnButton } from "@/components/ui/button";
 import { decodeGif } from "@/lib/media/gif";
 import { buildZip, downloadBlob } from "@/lib/design/helpers";

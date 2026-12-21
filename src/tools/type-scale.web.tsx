@@ -1,18 +1,14 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import {
-  CopyButton,
-  Field,
-  Input,
-  NumberInput,
-  PanelSection,
-  Select,
-  Switch,
-  ToolActions,
-  ToolLayout,
-  useToolStatus,
-} from "@/components/tool/design-kit";
+import { CopyButton } from "@/components/tool/kit/buttons";
+import { ToolActions, useToolStatus } from "@/components/tool/kit/chrome";
+import { Field, Input } from "@/components/tool/kit/inputs";
+import { ToolLayout } from "@/components/tool/kit/layout";
+import { NumberInput } from "@/components/tool/kit/number-input";
+import { PanelSection } from "@/components/tool/kit/panel";
+import { Select } from "@/components/tool/kit/select";
+import { Switch } from "@/components/tool/kit/switch";
 
 const RATIOS = [
   { name: "Minor second", ratio: 1.067 },

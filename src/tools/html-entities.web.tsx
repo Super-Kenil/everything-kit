@@ -1,7 +1,11 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import { Checkbox, SegmentedControl, TransformLayout, useTextHandoff, useToolStatus } from "@/components/tool/design-kit";
+import { Checkbox } from "@/components/tool/kit/checkbox";
+import { useToolStatus } from "@/components/tool/kit/chrome";
+import { useTextHandoff } from "@/components/tool/kit/files";
+import { SegmentedControl } from "@/components/tool/kit/segmented-control";
+import { TransformLayout } from "@/components/tool/kit/transform";
 import { presetString } from "@/lib/design/helpers";
 import { htmlDecode, htmlEncode } from "@/lib/dev/url-encode";
 

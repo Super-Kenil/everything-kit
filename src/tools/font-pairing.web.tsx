@@ -2,18 +2,15 @@
 
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { Upload } from "lucide-react";
-import {
-  Button,
-  CopyButton,
-  Field,
-  PanelSection,
-  Select,
-  Slider,
-  ToolLayout,
-  toast,
-  useFilePicker,
-  useToolStatus,
-} from "@/components/tool/design-kit";
+import { Button, CopyButton } from "@/components/tool/kit/buttons";
+import { useToolStatus } from "@/components/tool/kit/chrome";
+import { useFilePicker } from "@/components/tool/kit/files";
+import { Field } from "@/components/tool/kit/inputs";
+import { ToolLayout } from "@/components/tool/kit/layout";
+import { PanelSection } from "@/components/tool/kit/panel";
+import { Select } from "@/components/tool/kit/select";
+import { Slider } from "@/components/tool/kit/slider";
+import { toast } from "@/components/tool/kit/toast";
 import { Button as ShadcnButton } from "@/components/ui/button";
 import { baseName } from "@/lib/files";
 import { useIncomingFiles } from "@/lib/use-files";
@@ -194,7 +191,7 @@ export default function FontPairing() {
         >
           Field notes · Issue 07
         </p>
-        <h1
+        <p
           style={{
             fontFamily: headingStack,
             fontWeight: headingWeight,
@@ -204,11 +201,11 @@ export default function FontPairing() {
           }}
         >
           The quiet craft of making useful things
-        </h1>
+        </p>
         <p style={{ fontSize: 1.2 * bodySize, opacity: 0.8 }}>
           Good tools disappear into the work. They are fast, predictable and honest about what they do.
         </p>
-        <h2
+        <p
           style={{
             fontFamily: headingStack,
             fontWeight: headingWeight,
@@ -218,7 +215,7 @@ export default function FontPairing() {
           }}
         >
           Everything, locally
-        </h2>
+        </p>
         <p>
           When software runs on your own device, a whole category of worries goes away. Files don’t travel.
           Nothing waits on a server across the world. The quick brown fox jumps over the lazy dog, and

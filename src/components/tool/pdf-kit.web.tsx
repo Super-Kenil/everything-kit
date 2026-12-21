@@ -3,7 +3,12 @@
 import { useEffect, useRef, useState } from "react";
 import { Eraser } from "lucide-react";
 import type { PDFDocumentProxy } from "pdfjs-dist";
-import { Button, ColorInput, Dialog, Input, SegmentedControl, type ErrorInfo } from "@/components/tool/design-kit";
+import { Button } from "@/components/tool/kit/buttons";
+import { ColorInput } from "@/components/tool/kit/color-input";
+import { Dialog } from "@/components/tool/kit/dialog";
+import { type ErrorInfo } from "@/components/tool/kit/display";
+import { Input } from "@/components/tool/kit/inputs";
+import { SegmentedControl } from "@/components/tool/kit/segmented-control";
 import { openPdf } from "@/lib/pdf/render";
 import { pdfErrorInfo, pdfOps } from "@/lib/pdf/ops";
 

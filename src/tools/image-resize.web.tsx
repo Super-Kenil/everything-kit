@@ -2,25 +2,17 @@
 
 import { useEffect, useState } from "react";
 import { Download, Link2, Link2Off, Scaling, X } from "lucide-react";
-import {
-  Button,
-  canEncode,
-  ErrorNotice,
-  Field,
-  FileDropZone,
-  IconButton,
-  Notice,
-  NumberInput,
-  PanelSection,
-  SegmentedControl,
-  Slider,
-  ToolActions,
-  ToolLayout,
-  useDebounced,
-  useObjectUrl,
-  useToolStatus,
-  type ErrorInfo,
-} from "@/components/tool/design-kit";
+import { Button, IconButton } from "@/components/tool/kit/buttons";
+import { ToolActions, useToolStatus } from "@/components/tool/kit/chrome";
+import { ErrorNotice, Notice, type ErrorInfo } from "@/components/tool/kit/display";
+import { FileDropZone } from "@/components/tool/kit/files";
+import { canEncode, useDebounced, useObjectUrl } from "@/components/tool/kit/hooks";
+import { Field } from "@/components/tool/kit/inputs";
+import { ToolLayout } from "@/components/tool/kit/layout";
+import { NumberInput } from "@/components/tool/kit/number-input";
+import { PanelSection } from "@/components/tool/kit/panel";
+import { SegmentedControl } from "@/components/tool/kit/segmented-control";
+import { Slider } from "@/components/tool/kit/slider";
 import { Button as ShadcnButton } from "@/components/ui/button";
 import { COMMON_ERRORS, describeError, downloadBlob, formatBytes } from "@/lib/files/helpers";
 import { outputName, processOne } from "@/lib/images/batch";

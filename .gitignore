@@ -52,3 +52,5 @@ next-env.d.ts
 
 # agent-readme
 /agent-memory
+.agents
+skills-lock.json

@@ -2,7 +2,12 @@
 
 import { useMemo, useState } from "react";
 import { dump, JSON_SCHEMA, loadAll } from "js-yaml";
-import { Checkbox, Field, SegmentedControl, TransformLayout, useTextHandoff, useToolStatus } from "@/components/tool/design-kit";
+import { Checkbox } from "@/components/tool/kit/checkbox";
+import { useToolStatus } from "@/components/tool/kit/chrome";
+import { useTextHandoff } from "@/components/tool/kit/files";
+import { Field } from "@/components/tool/kit/inputs";
+import { SegmentedControl } from "@/components/tool/kit/segmented-control";
+import { TransformLayout } from "@/components/tool/kit/transform";
 import { presetString } from "@/lib/design/helpers";
 
 const SAMPLE_YAML = `# Service configuration

@@ -2,18 +2,11 @@
 
 import { useMemo, useState } from "react";
 import { Download } from "lucide-react";
-import {
-  Button,
-  CalcLayout,
-  MiniTable,
-  NumField,
-  ResultCard,
-  ResultGrid,
-  SegmentedControl,
-  money,
-  num,
-  useToolStatus,
-} from "@/components/tool/design-kit";
+import { Button } from "@/components/tool/kit/buttons";
+import { CalcLayout, NumField, ResultCard, ResultGrid, money, num } from "@/components/tool/kit/calc";
+import { useToolStatus } from "@/components/tool/kit/chrome";
+import { MiniTable } from "@/components/tool/kit/display";
+import { SegmentedControl } from "@/components/tool/kit/segmented-control";
 import { downloadText, presetString, type ToolPreset } from "@/lib/design/helpers";
 import { loan } from "@/lib/utilities/helpers";
 

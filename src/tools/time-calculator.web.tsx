@@ -2,16 +2,10 @@
 
 import { useMemo, useState } from "react";
 import { Plus, X } from "lucide-react";
-import {
-  Button,
-  CalcLayout,
-  IconButton,
-  Input,
-  ResultCard,
-  ResultGrid,
-  fmt,
-  useToolStatus,
-} from "@/components/tool/design-kit";
+import { Button, IconButton } from "@/components/tool/kit/buttons";
+import { CalcLayout, ResultCard, ResultGrid, fmt } from "@/components/tool/kit/calc";
+import { useToolStatus } from "@/components/tool/kit/chrome";
+import { Input } from "@/components/tool/kit/inputs";
 import { Button as ShadcnButton } from "@/components/ui/button";
 import { formatHms, parseDuration } from "@/lib/utilities/helpers";
 

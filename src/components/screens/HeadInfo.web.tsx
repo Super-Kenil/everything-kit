@@ -1,6 +1,6 @@
 import { Head, usePathname } from "one";
 import { site } from "@/lib/site";
-import { totalTools } from "@/lib/registry";
+import { homeTitle } from "@/lib/seo";
 
 export function HeadInfo({
   title,
@@ -16,8 +16,7 @@ export function HeadInfo({
   const pathname = usePathname() || "/";
   const path = pathname === "/" ? "/" : pathname.replace(/\/+$/, "") || "/";
   const canonical = url ?? `${site.url}${path}`;
-  const defaultTitle = `${site.name}: ${totalTools} Free Online Tools, No Upload`;
-  const fullTitle = title ? `${title} | ${site.name}` : defaultTitle;
+  const fullTitle = title ? `${title} | ${site.name}` : homeTitle;
 
   return (
     <Head>

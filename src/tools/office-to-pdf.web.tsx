@@ -6,7 +6,10 @@
 
 import { useRef, useState } from "react";
 import { FileText, Printer, RotateCcw } from "lucide-react";
-import { Button, FileDropZone, toast, ToolActions, useToolStatus } from "@/components/tool/design-kit";
+import { Button } from "@/components/tool/kit/buttons";
+import { ToolActions, useToolStatus } from "@/components/tool/kit/chrome";
+import { FileDropZone } from "@/components/tool/kit/files";
+import { toast } from "@/components/tool/kit/toast";
 
 const DOCX_SPEC = {
   label: "Word document",

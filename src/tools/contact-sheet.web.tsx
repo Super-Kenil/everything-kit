@@ -2,25 +2,19 @@
 
 import { useEffect, useState } from "react";
 import { Download, LayoutGrid, Plus } from "lucide-react";
-import {
-  Button,
-  Checkbox,
-  ColorInput,
-  Field,
-  FileDropZone,
-  Input,
-  NumberInput,
-  PanelSection,
-  ProgressBar,
-  SegmentedControl,
-  Slider,
-  ToolActions,
-  ToolLayout,
-  useDebounced,
-  useFilePicker,
-  useObjectUrl,
-  useToolStatus,
-} from "@/components/tool/design-kit";
+import { Button } from "@/components/tool/kit/buttons";
+import { Checkbox } from "@/components/tool/kit/checkbox";
+import { ToolActions, useToolStatus } from "@/components/tool/kit/chrome";
+import { ColorInput } from "@/components/tool/kit/color-input";
+import { FileDropZone, useFilePicker } from "@/components/tool/kit/files";
+import { useDebounced, useObjectUrl } from "@/components/tool/kit/hooks";
+import { Field, Input } from "@/components/tool/kit/inputs";
+import { ToolLayout } from "@/components/tool/kit/layout";
+import { NumberInput } from "@/components/tool/kit/number-input";
+import { PanelSection } from "@/components/tool/kit/panel";
+import { ProgressBar } from "@/components/tool/kit/progress";
+import { SegmentedControl } from "@/components/tool/kit/segmented-control";
+import { Slider } from "@/components/tool/kit/slider";
 import { useIncomingFiles } from "@/lib/use-files";
 import { downloadBlob, formatBytes, timestampSuffix } from "@/lib/files/helpers";
 

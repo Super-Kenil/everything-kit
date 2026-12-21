@@ -25,22 +25,15 @@ import {
 } from "lucide-react";
 import { Menubar } from "@/components/ui/menubar";
 import { Toolbar, ToolbarButton, ToolbarSeparator } from "@/components/ui/toolbar";
-import {
-  Button,
-  ErrorNotice,
-  FileDropZone,
-  IconButton,
-  Input,
-  Notice,
-  ProgressBar,
-  Switch,
-  ToolActions,
-  cn,
-  toast,
-  useFilePicker,
-  usePasteFiles,
-  useToolStatus,
-} from "@/components/tool/design-kit";
+import { Button, IconButton } from "@/components/tool/kit/buttons";
+import { ToolActions, useToolStatus } from "@/components/tool/kit/chrome";
+import { ErrorNotice, Notice } from "@/components/tool/kit/display";
+import { FileDropZone, useFilePicker, usePasteFiles } from "@/components/tool/kit/files";
+import { Input } from "@/components/tool/kit/inputs";
+import { ProgressBar } from "@/components/tool/kit/progress";
+import { Switch } from "@/components/tool/kit/switch";
+import { toast } from "@/components/tool/kit/toast";
+import { cn } from "@/lib/utils";
 import { SignaturePad } from "@/components/tool/pdf-kit";
 import { COMMON_ERRORS, baseName, buildZip, downloadBlob, formatBytes, type ErrorInfo } from "@/lib/files/helpers";
 import { findInBoxes, pageText, type TextBox } from "@/lib/pdf/compare";

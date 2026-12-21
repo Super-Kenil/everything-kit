@@ -1,7 +1,8 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import { CalcLayout, NumField, ResultCard, ResultGrid, fmt, num, useToolStatus } from "@/components/tool/design-kit";
+import { CalcLayout, NumField, ResultCard, ResultGrid, fmt, num } from "@/components/tool/kit/calc";
+import { useToolStatus } from "@/components/tool/kit/chrome";
 import { simplifyRatio } from "@/lib/utilities/helpers";
 
 export default function RatioCalculator() {

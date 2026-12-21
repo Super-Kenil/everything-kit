@@ -3,21 +3,15 @@
 import { Fragment, useEffect, useMemo, useRef, useState } from "react";
 import { PDFDocument, StandardFonts, rgb } from "@cantoo/pdf-lib";
 import { Download, Plus, Printer, RotateCcw, Trash2 } from "lucide-react";
-import {
-  Button,
-  Field,
-  IconButton,
-  Input,
-  PanelSection,
-  SegmentedControl,
-  Select,
-  Textarea,
-  ToolActions,
-  ToolLayout,
-  toast,
-  useDebounced,
-  useToolStatus,
-} from "@/components/tool/design-kit";
+import { Button, IconButton } from "@/components/tool/kit/buttons";
+import { ToolActions, useToolStatus } from "@/components/tool/kit/chrome";
+import { useDebounced } from "@/components/tool/kit/hooks";
+import { Field, Input, Textarea } from "@/components/tool/kit/inputs";
+import { ToolLayout } from "@/components/tool/kit/layout";
+import { PanelSection } from "@/components/tool/kit/panel";
+import { SegmentedControl } from "@/components/tool/kit/segmented-control";
+import { Select } from "@/components/tool/kit/select";
+import { toast } from "@/components/tool/kit/toast";
 import { downloadBlob, presetFlag, presetString, type ToolPreset } from "@/lib/design/helpers";
 import { pdfBlob } from "@/lib/pdf";
 import { loadDraft, saveDraft } from "@/lib/text/drafts";

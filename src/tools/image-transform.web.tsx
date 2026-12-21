@@ -10,25 +10,20 @@ import {
   RotateCw,
   Trash2,
 } from "lucide-react";
-import {
-  Button,
-  canEncode,
-  Checkbox,
-  ColorInput,
-  Field,
-  FileDropZone,
-  IconButton,
-  PanelSection,
-  ProgressCard,
-  SegmentedControl,
-  Select,
-  Slider,
-  toast,
-  ToolActions,
-  ToolLayout,
-  useFilePicker,
-  useToolStatus,
-} from "@/components/tool/design-kit";
+import { Button, IconButton } from "@/components/tool/kit/buttons";
+import { Checkbox } from "@/components/tool/kit/checkbox";
+import { ToolActions, useToolStatus } from "@/components/tool/kit/chrome";
+import { ColorInput } from "@/components/tool/kit/color-input";
+import { FileDropZone, useFilePicker } from "@/components/tool/kit/files";
+import { canEncode } from "@/components/tool/kit/hooks";
+import { Field } from "@/components/tool/kit/inputs";
+import { ToolLayout } from "@/components/tool/kit/layout";
+import { PanelSection } from "@/components/tool/kit/panel";
+import { ProgressCard } from "@/components/tool/kit/progress";
+import { SegmentedControl } from "@/components/tool/kit/segmented-control";
+import { Select } from "@/components/tool/kit/select";
+import { Slider } from "@/components/tool/kit/slider";
+import { toast } from "@/components/tool/kit/toast";
 import { Toggle } from "@/components/ui/toggle";
 import { presetString } from "@/lib/design/helpers";
 import { baseName } from "@/lib/files";

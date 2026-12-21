@@ -1,19 +1,16 @@
 "use client";
 
 import { Fragment, useMemo, useState } from "react";
-import {
-  Checkbox,
-  CopyButton,
-  Field,
-  NumberInput,
-  SegmentedControl,
-  Textarea,
-  ToolPage,
-  TransformLayout,
-  cn,
-  useTextHandoff,
-  useToolStatus,
-} from "@/components/tool/design-kit";
+import { CopyButton } from "@/components/tool/kit/buttons";
+import { Checkbox } from "@/components/tool/kit/checkbox";
+import { useToolStatus } from "@/components/tool/kit/chrome";
+import { useTextHandoff } from "@/components/tool/kit/files";
+import { Field, Textarea } from "@/components/tool/kit/inputs";
+import { NumberInput } from "@/components/tool/kit/number-input";
+import { SegmentedControl } from "@/components/tool/kit/segmented-control";
+import { ToolPage } from "@/components/tool/kit/tool-page";
+import { TransformLayout } from "@/components/tool/kit/transform";
+import { cn } from "@/lib/utils";
 import { Meter, MeterIndicator, MeterTrack } from "@/components/ui/meter";
 import { presetString, type ToolPreset } from "@/lib/design/helpers";
 import { PLATFORM_LIMITS, formatCaption, formatHashtags, lengthFor } from "@/lib/social/text";

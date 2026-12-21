@@ -2,7 +2,17 @@
 
 import { useEffect, useRef, useState } from "react";
 import { Camera, Download, Film, LayoutGrid, X } from "lucide-react";
-import { Button, ErrorNotice, Field, FileDropZone, NumberInput, ProgressCard, SegmentedControl, ToolActions, ToolPage, useObjectUrl, useToolStatus, toast, type Progress } from "@/components/tool/design-kit";
+import { Button } from "@/components/tool/kit/buttons";
+import { ToolActions, useToolStatus } from "@/components/tool/kit/chrome";
+import { ErrorNotice } from "@/components/tool/kit/display";
+import { FileDropZone } from "@/components/tool/kit/files";
+import { useObjectUrl } from "@/components/tool/kit/hooks";
+import { Field } from "@/components/tool/kit/inputs";
+import { NumberInput } from "@/components/tool/kit/number-input";
+import { ProgressCard, type Progress } from "@/components/tool/kit/progress";
+import { SegmentedControl } from "@/components/tool/kit/segmented-control";
+import { toast } from "@/components/tool/kit/toast";
+import { ToolPage } from "@/components/tool/kit/tool-page";
 import { ensureDuration, formatClock, grabFrame, loadVideo, seek, toBlob } from "@/lib/media/audio";
 import { buildZip, downloadBlob, presetString, type ToolPreset } from "@/lib/design/helpers";
 import { formatBytes } from "@/lib/text/helpers";

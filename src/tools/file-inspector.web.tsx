@@ -2,17 +2,12 @@
 
 import { useEffect, useState, type ReactNode } from "react";
 import { AlertTriangle, FileSearch, MapPin, X } from "lucide-react";
-import {
-  Button,
-  CopyButton,
-  FileDropZone,
-  KeyValue,
-  Notice,
-  ToolPage,
-  useDropTarget,
-  useObjectUrl,
-  useToolStatus,
-} from "@/components/tool/design-kit";
+import { Button, CopyButton } from "@/components/tool/kit/buttons";
+import { useToolStatus } from "@/components/tool/kit/chrome";
+import { KeyValue, Notice } from "@/components/tool/kit/display";
+import { FileDropZone, useDropTarget } from "@/components/tool/kit/files";
+import { useObjectUrl } from "@/components/tool/kit/hooks";
+import { ToolPage } from "@/components/tool/kit/tool-page";
 import { useIncomingFiles } from "@/lib/use-files";
 import { detectFile, sniffSignature, FILE_KIND_LABEL, type Detection } from "@/lib/files/detect";
 import { extName, formatBytes, formatDate, formatNumber, hashBytes, readZipDirectory } from "@/lib/files/helpers";

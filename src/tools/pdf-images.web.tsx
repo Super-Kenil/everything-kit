@@ -2,19 +2,13 @@
 
 import { useEffect, useRef, useState } from "react";
 import { Download, Images, X } from "lucide-react";
-import {
-  Button,
-  ErrorNotice,
-  FileDropZone,
-  IconButton,
-  Notice,
-  ProgressCard,
-  ToolActions,
-  ToolPage,
-  useObjectUrl,
-  useToolStatus,
-  type ErrorInfo,
-} from "@/components/tool/design-kit";
+import { Button, IconButton } from "@/components/tool/kit/buttons";
+import { ToolActions, useToolStatus } from "@/components/tool/kit/chrome";
+import { ErrorNotice, Notice, type ErrorInfo } from "@/components/tool/kit/display";
+import { FileDropZone } from "@/components/tool/kit/files";
+import { useObjectUrl } from "@/components/tool/kit/hooks";
+import { ProgressCard } from "@/components/tool/kit/progress";
+import { ToolPage } from "@/components/tool/kit/tool-page";
 import { baseName } from "@/lib/files";
 import { buildZip, downloadBlob, formatBytes } from "@/lib/files/helpers";
 import { pdfErrorInfo, pdfOps } from "@/lib/pdf/ops";

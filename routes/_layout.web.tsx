@@ -6,7 +6,7 @@ import { AppShell } from "@/components/shell/AppShell";
 import { GoogleAnalytics } from "@/components/analytics/GoogleAnalytics";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { site } from "@/lib/site";
-import { siteJsonLd } from "@/lib/seo";
+import { ogImageAlt, ogImageUrl, siteJsonLd, twitterCreator } from "@/lib/seo";
 
 const themeScript = `(function(){try{var r=localStorage.getItem("ek:theme");var p=r?JSON.parse(r):"system";var d=p==="dark"||(p!=="light"&&window.matchMedia("(prefers-color-scheme:dark)").matches);document.documentElement.setAttribute("data-theme",d?"dark":"light")}catch(e){}})();`;
 
@@ -19,7 +19,15 @@ export default function RootLayout() {
         <meta name="application-name" content={site.name} />
         <meta property="og:site_name" content={site.name} />
         <meta property="og:locale" content="en_US" />
-        <meta name="twitter:card" content="summary" />
+        <meta property="og:image" content={ogImageUrl} />
+        <meta property="og:image:type" content="image/png" />
+        <meta property="og:image:width" content="1200" />
+        <meta property="og:image:height" content="630" />
+        <meta property="og:image:alt" content={ogImageAlt} />
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:image" content={ogImageUrl} />
+        <meta name="twitter:image:alt" content={ogImageAlt} />
+        {twitterCreator && <meta name="twitter:creator" content={twitterCreator} />}
         <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
         <meta name="theme-color" content="#0a0a0a" media="(prefers-color-scheme: dark)" />
         <link rel="icon" href="/favicon.ico" sizes="any" />

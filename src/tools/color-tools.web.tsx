@@ -2,20 +2,16 @@
 
 import { useEffect, useMemo, useState } from "react";
 import { Dices, Lock, LockOpen, Pipette } from "lucide-react";
-import {
-  Button,
-  CopyButton,
-  Input,
-  SegmentedControl,
-  Slider,
-  Tabs,
-  ToolActions,
-  ToolPage,
-  cn,
-  toast,
-  useHotkey,
-  useToolStatus,
-} from "@/components/tool/design-kit";
+import { Button, CopyButton } from "@/components/tool/kit/buttons";
+import { ToolActions, useToolStatus } from "@/components/tool/kit/chrome";
+import { useHotkey } from "@/components/tool/kit/hooks";
+import { Input } from "@/components/tool/kit/inputs";
+import { SegmentedControl } from "@/components/tool/kit/segmented-control";
+import { Slider } from "@/components/tool/kit/slider";
+import { Tabs } from "@/components/tool/kit/tabs";
+import { toast } from "@/components/tool/kit/toast";
+import { ToolPage } from "@/components/tool/kit/tool-page";
+import { cn } from "@/lib/utils";
 import { Button as ShadcnButton } from "@/components/ui/button";
 import {
   ColorPicker,

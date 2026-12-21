@@ -2,7 +2,12 @@
 
 import { useState } from "react";
 import { ArrowDownUp } from "lucide-react";
-import { CopyButton, Field, IconButton, Input, Select, ToolPage, cn, useToolStatus } from "@/components/tool/design-kit";
+import { CopyButton, IconButton } from "@/components/tool/kit/buttons";
+import { useToolStatus } from "@/components/tool/kit/chrome";
+import { Field, Input } from "@/components/tool/kit/inputs";
+import { Select } from "@/components/tool/kit/select";
+import { ToolPage } from "@/components/tool/kit/tool-page";
+import { cn } from "@/lib/utils";
 import { Tabs, TabsList, TabsPanel, TabsTab } from "@/components/ui/tabs";
 import { presetString, type ToolPreset } from "@/lib/design/helpers";
 

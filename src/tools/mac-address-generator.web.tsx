@@ -2,21 +2,15 @@
 
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { Download, RefreshCw } from "lucide-react";
-import {
-  Button,
-  CopyButton,
-  Field,
-  Input,
-  NumberInput,
-  Pane,
-  PlainTextArea,
-  SegmentedControl,
-  Switch,
-  ToolActions,
-  ToolPage,
-  useHotkey,
-  useToolStatus,
-} from "@/components/tool/design-kit";
+import { Button, CopyButton } from "@/components/tool/kit/buttons";
+import { ToolActions, useToolStatus } from "@/components/tool/kit/chrome";
+import { useHotkey } from "@/components/tool/kit/hooks";
+import { Field, Input } from "@/components/tool/kit/inputs";
+import { NumberInput } from "@/components/tool/kit/number-input";
+import { SegmentedControl } from "@/components/tool/kit/segmented-control";
+import { Switch } from "@/components/tool/kit/switch";
+import { ToolPage } from "@/components/tool/kit/tool-page";
+import { Pane, PlainTextArea } from "@/components/tool/kit/transform";
 import { downloadText } from "@/lib/files/helpers";
 
 function parsePrefixOctets(raw: string): { octets: string[]; valid: boolean } {

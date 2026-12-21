@@ -2,22 +2,17 @@
 
 import { useRef, useState } from "react";
 import { Download, Plus, Shuffle, Trash2 } from "lucide-react";
-import {
-  Button,
-  ColorInput,
-  Field,
-  IconButton,
-  NumberInput,
-  PanelSection,
-  SegmentedControl,
-  Slider,
-  ToolActions,
-  ToolLayout,
-  CopyButton,
-  cn,
-  toast,
-  useToolStatus,
-} from "@/components/tool/design-kit";
+import { Button, IconButton, CopyButton } from "@/components/tool/kit/buttons";
+import { ToolActions, useToolStatus } from "@/components/tool/kit/chrome";
+import { ColorInput } from "@/components/tool/kit/color-input";
+import { Field } from "@/components/tool/kit/inputs";
+import { ToolLayout } from "@/components/tool/kit/layout";
+import { NumberInput } from "@/components/tool/kit/number-input";
+import { PanelSection } from "@/components/tool/kit/panel";
+import { SegmentedControl } from "@/components/tool/kit/segmented-control";
+import { Slider } from "@/components/tool/kit/slider";
+import { toast } from "@/components/tool/kit/toast";
+import { cn } from "@/lib/utils";
 import { Button as ShadcnButton } from "@/components/ui/button";
 import { parseColor, randomColor, rgbToHex } from "@/lib/design/color";
 import {

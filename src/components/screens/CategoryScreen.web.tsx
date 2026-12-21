@@ -1,5 +1,5 @@
 import { categories, featuredIn, getCategory, toolsIn } from "@/lib/registry";
-import { categoryJsonLd, categoryMetaDescription, categoryNoun, categoryPath } from "@/lib/seo";
+import { categoryJsonLd, categoryMetaDescription, categoryNoun, categoryPageTitle, categoryPath } from "@/lib/seo";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { TopBar } from "@/components/shell/TopBar";
 import { Footer } from "@/components/shell/Footer";
@@ -19,7 +19,7 @@ export function CategoryScreen({ category }: { category: string }) {
   return (
     <>
       <HeadInfo
-        title={`Free ${c.title}`}
+        title={categoryPageTitle(c)}
         description={categoryMetaDescription(c, c.tools.length)}
         url={categoryPath(c.slug)}
       />

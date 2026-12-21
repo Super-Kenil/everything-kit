@@ -2,24 +2,18 @@
 
 import { useEffect, useState } from "react";
 import { Download, ImageDown, X } from "lucide-react";
-import {
-  Button,
-  CompareView,
-  ErrorNotice,
-  Field,
-  FileDropZone,
-  Notice,
-  PanelSection,
-  SegmentedControl,
-  Slider,
-  ToolActions,
-  ToolLayout,
-  canEncode,
-  cn,
-  useDebounced,
-  useObjectUrl,
-  useToolStatus,
-} from "@/components/tool/design-kit";
+import { Button } from "@/components/tool/kit/buttons";
+import { ToolActions, useToolStatus } from "@/components/tool/kit/chrome";
+import { CompareView } from "@/components/tool/kit/compare-view";
+import { ErrorNotice, Notice } from "@/components/tool/kit/display";
+import { FileDropZone } from "@/components/tool/kit/files";
+import { canEncode, useDebounced, useObjectUrl } from "@/components/tool/kit/hooks";
+import { Field } from "@/components/tool/kit/inputs";
+import { ToolLayout } from "@/components/tool/kit/layout";
+import { PanelSection } from "@/components/tool/kit/panel";
+import { SegmentedControl } from "@/components/tool/kit/segmented-control";
+import { Slider } from "@/components/tool/kit/slider";
+import { cn } from "@/lib/utils";
 import { formatPercent, presetNumber, presetString, type ToolPreset } from "@/lib/design/helpers";
 import { COMMON_ERRORS, describeError, downloadBlob, formatBytes, type ErrorInfo } from "@/lib/files/helpers";
 import { outputName, processOne, type BatchOptions, type ProcessResult } from "@/lib/images/batch";

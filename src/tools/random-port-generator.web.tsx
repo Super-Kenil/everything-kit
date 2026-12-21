@@ -2,16 +2,13 @@
 
 import { useCallback, useEffect, useState } from "react";
 import { RefreshCw } from "lucide-react";
-import {
-  Button,
-  CopyButton,
-  Field,
-  NumberInput,
-  ResultCard,
-  ToolPage,
-  useHotkey,
-  useToolStatus,
-} from "@/components/tool/design-kit";
+import { Button, CopyButton } from "@/components/tool/kit/buttons";
+import { ResultCard } from "@/components/tool/kit/calc";
+import { useToolStatus } from "@/components/tool/kit/chrome";
+import { useHotkey } from "@/components/tool/kit/hooks";
+import { Field } from "@/components/tool/kit/inputs";
+import { NumberInput } from "@/components/tool/kit/number-input";
+import { ToolPage } from "@/components/tool/kit/tool-page";
 
 function randomIntInclusive(min: number, max: number): number {
   const lo = Math.min(min, max);

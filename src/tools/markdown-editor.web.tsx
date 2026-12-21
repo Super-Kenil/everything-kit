@@ -3,21 +3,14 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { Columns2, Download, Eye, FileCode2, PenLine } from "lucide-react";
 import { marked } from "marked";
-import {
-  Button,
-  CopyButton,
-  Pane,
-  PlainTextArea,
-  SegmentedControl,
-  Switch,
-  ToolActions,
-  toast,
-  useDebounced,
-  useHotkey,
-  useIsDesktop,
-  useTextHandoff,
-  useToolStatus,
-} from "@/components/tool/design-kit";
+import { Button, CopyButton } from "@/components/tool/kit/buttons";
+import { ToolActions, useToolStatus } from "@/components/tool/kit/chrome";
+import { useTextHandoff } from "@/components/tool/kit/files";
+import { useDebounced, useHotkey, useIsDesktop } from "@/components/tool/kit/hooks";
+import { SegmentedControl } from "@/components/tool/kit/segmented-control";
+import { Switch } from "@/components/tool/kit/switch";
+import { toast } from "@/components/tool/kit/toast";
+import { Pane, PlainTextArea } from "@/components/tool/kit/transform";
 import { analyzeText } from "@/lib/text/analyze";
 import { loadDraft, saveDraft } from "@/lib/text/drafts";
 import { baseName, downloadText, presetString, type ToolPreset } from "@/lib/text/helpers";

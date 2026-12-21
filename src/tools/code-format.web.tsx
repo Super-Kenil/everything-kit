@@ -2,14 +2,12 @@
 
 import { useMemo, useState } from "react";
 import { Sparkles } from "lucide-react";
-import {
-  Button,
-  Field,
-  SegmentedControl,
-  TransformLayout,
-  readTextFile,
-  useToolStatus,
-} from "@/components/tool/design-kit";
+import { Button } from "@/components/tool/kit/buttons";
+import { useToolStatus } from "@/components/tool/kit/chrome";
+import { readTextFile } from "@/components/tool/kit/files";
+import { Field } from "@/components/tool/kit/inputs";
+import { SegmentedControl } from "@/components/tool/kit/segmented-control";
+import { TransformLayout } from "@/components/tool/kit/transform";
 import { presetString, type ToolPreset } from "@/lib/design/helpers";
 import { useIncomingFiles } from "@/lib/use-files";
 

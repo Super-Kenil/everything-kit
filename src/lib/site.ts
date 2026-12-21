@@ -2,7 +2,7 @@ export const site = {
   name: "Everything Kit",
   shortName: "EVERYTHING KIT",
   url: "https://everything.sknl.dev",
-  author: "Super-Kenil",
+  author: "Super Kenil",
   authorUrl: "https://github.com/Super-Kenil",
   authorX: "https://x.com/Super_kenil",
   projectsUrl: "https://sknl.dev/project/",

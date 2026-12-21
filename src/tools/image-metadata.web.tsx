@@ -2,7 +2,12 @@
 
 import { useEffect, useMemo, useRef, useState } from "react";
 import { AlertTriangle, Download, MapPin, ScanEye, ShieldCheck, X } from "lucide-react";
-import { Badge, Button, CopyButton, FileDropZone, Notice, ToolActions, ToolPage, useObjectUrl, useToolStatus } from "@/components/tool/design-kit";
+import { Button, CopyButton } from "@/components/tool/kit/buttons";
+import { ToolActions, useToolStatus } from "@/components/tool/kit/chrome";
+import { Badge, Notice } from "@/components/tool/kit/display";
+import { FileDropZone } from "@/components/tool/kit/files";
+import { useObjectUrl } from "@/components/tool/kit/hooks";
+import { ToolPage } from "@/components/tool/kit/tool-page";
 import { Accordion, AccordionHeader, AccordionItem, AccordionPanel, AccordionTrigger } from "@/components/ui/accordion";
 import { presetFlag, type ToolPreset } from "@/lib/design/helpers";
 import { downloadBlob, buildZip } from "@/lib/design/helpers";

@@ -2,7 +2,17 @@
 
 import { useEffect, useRef, useState } from "react";
 import { Clapperboard, Download, Square, X } from "lucide-react";
-import { Button, Checkbox, ErrorNotice, Field, FileDropZone, PanelSection, SegmentedControl, Slider, ToolActions, ToolLayout, useToolStatus, toast } from "@/components/tool/design-kit";
+import { Button } from "@/components/tool/kit/buttons";
+import { Checkbox } from "@/components/tool/kit/checkbox";
+import { ToolActions, useToolStatus } from "@/components/tool/kit/chrome";
+import { ErrorNotice } from "@/components/tool/kit/display";
+import { FileDropZone } from "@/components/tool/kit/files";
+import { Field } from "@/components/tool/kit/inputs";
+import { ToolLayout } from "@/components/tool/kit/layout";
+import { PanelSection } from "@/components/tool/kit/panel";
+import { SegmentedControl } from "@/components/tool/kit/segmented-control";
+import { Slider } from "@/components/tool/kit/slider";
+import { toast } from "@/components/tool/kit/toast";
 import { Progress, ProgressIndicator, ProgressTrack } from "@/components/ui/progress";
 import { Toggle, ToggleGroup } from "@/components/ui/toggle";
 import { ensureDuration, formatClock } from "@/lib/media/audio";

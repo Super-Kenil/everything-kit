@@ -1,17 +1,14 @@
 "use client";
 
 import { useState } from "react";
-import {
-  CopyButton,
-  Field,
-  Notice,
-  SegmentedControl,
-  Textarea,
-  ToolPage,
-  cn,
-  useTextHandoff,
-  useToolStatus,
-} from "@/components/tool/design-kit";
+import { CopyButton } from "@/components/tool/kit/buttons";
+import { useToolStatus } from "@/components/tool/kit/chrome";
+import { Notice } from "@/components/tool/kit/display";
+import { useTextHandoff } from "@/components/tool/kit/files";
+import { Field, Textarea } from "@/components/tool/kit/inputs";
+import { SegmentedControl } from "@/components/tool/kit/segmented-control";
+import { ToolPage } from "@/components/tool/kit/tool-page";
+import { cn } from "@/lib/utils";
 import { presetString, type ToolPreset } from "@/lib/text/helpers";
 
 const LOWER = "abcdefghijklmnopqrstuvwxyz";

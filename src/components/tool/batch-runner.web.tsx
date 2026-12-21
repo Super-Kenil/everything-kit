@@ -2,30 +2,23 @@
 
 import { useEffect, useRef, useState } from "react";
 import { AlertTriangle, CheckCircle2, Download, FolderArchive, Images, Plus, Trash2 } from "lucide-react";
-import {
-  Button,
-  ColorInput,
-  Field,
-  FileDropZone,
-  IconButton,
-  Input,
-  NumberInput,
-  PanelSection,
-  ProgressCard,
-  SegmentedControl,
-  Slider,
-  ToolActions,
-  ToolLayout,
-  toast,
-  useDropTarget,
-  useFilePicker,
-  useToolStatus,
-} from "@/components/tool/design-kit";
+import { Button, IconButton } from "@/components/tool/kit/buttons";
+import { ToolActions, useToolStatus } from "@/components/tool/kit/chrome";
+import { ColorInput } from "@/components/tool/kit/color-input";
+import { FileDropZone, useDropTarget, useFilePicker } from "@/components/tool/kit/files";
+import { Field, Input } from "@/components/tool/kit/inputs";
+import { ToolLayout } from "@/components/tool/kit/layout";
+import { NumberInput } from "@/components/tool/kit/number-input";
+import { PanelSection } from "@/components/tool/kit/panel";
+import { ProgressCard } from "@/components/tool/kit/progress";
+import { SegmentedControl } from "@/components/tool/kit/segmented-control";
+import { Slider } from "@/components/tool/kit/slider";
+import { toast } from "@/components/tool/kit/toast";
 import { buildZip, downloadBlob, formatBytes, timestampSuffix } from "@/lib/files/helpers";
 import { formatPercent } from "@/lib/design/helpers";
 import { FORMATS, type ImageMime } from "@/lib/images/core";
 import { runBatch, targetFormat, type BatchItemResult, type BatchOptions } from "@/lib/images/batch";
-import { canEncode } from "@/components/tool/design-kit";
+import { canEncode } from "@/components/tool/kit/hooks";
 import { isAbortError } from "@/lib/workers/client";
 
 type OutputFormat = "keep" | ImageMime;

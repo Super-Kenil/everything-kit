@@ -1,18 +1,11 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import {
-  CalcLayout,
-  Field,
-  MiniTable,
-  NumField,
-  ResultCard,
-  ResultGrid,
-  SegmentedControl,
-  money,
-  num,
-  useToolStatus,
-} from "@/components/tool/design-kit";
+import { CalcLayout, NumField, ResultCard, ResultGrid, money, num } from "@/components/tool/kit/calc";
+import { useToolStatus } from "@/components/tool/kit/chrome";
+import { MiniTable } from "@/components/tool/kit/display";
+import { Field } from "@/components/tool/kit/inputs";
+import { SegmentedControl } from "@/components/tool/kit/segmented-control";
 import { compoundInterest } from "@/lib/utilities/helpers";
 
 const FREQUENCIES = [

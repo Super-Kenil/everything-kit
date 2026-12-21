@@ -2,21 +2,16 @@
 
 import { useEffect, useRef, useState } from "react";
 import { Download, ListOrdered, X } from "lucide-react";
-import {
-  Button,
-  ColorInput,
-  ErrorNotice,
-  Field,
-  FileDropZone,
-  Input,
-  NumberInput,
-  Slider,
-  toast,
-  ToolActions,
-  ToolPage,
-  useToolStatus,
-  type ErrorInfo,
-} from "@/components/tool/design-kit";
+import { Button } from "@/components/tool/kit/buttons";
+import { ToolActions, useToolStatus } from "@/components/tool/kit/chrome";
+import { ColorInput } from "@/components/tool/kit/color-input";
+import { ErrorNotice, type ErrorInfo } from "@/components/tool/kit/display";
+import { FileDropZone } from "@/components/tool/kit/files";
+import { Field, Input } from "@/components/tool/kit/inputs";
+import { NumberInput } from "@/components/tool/kit/number-input";
+import { Slider } from "@/components/tool/kit/slider";
+import { toast } from "@/components/tool/kit/toast";
+import { ToolPage } from "@/components/tool/kit/tool-page";
 import { Button as ShadcnButton } from "@/components/ui/button";
 import { Radio, RadioGroup } from "@/components/ui/radio-group";
 import { baseName } from "@/lib/files";

@@ -1,7 +1,7 @@
 "use client";
 
 import { PDFDocument, StandardFonts, rgb, type PDFFont } from "@cantoo/pdf-lib";
-import type { ErrorInfo } from "@/components/tool/design-kit";
+import type { ErrorInfo } from "@/components/tool/kit/display";
 import { site } from "@/lib/site";
 
 export type StampFont = "Helvetica" | "Times" | "Courier";

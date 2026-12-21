@@ -1,18 +1,10 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import {
-  CalcLayout,
-  Field,
-  Input,
-  NumField,
-  ResultCard,
-  ResultGrid,
-  SegmentedControl,
-  fmt,
-  num,
-  useToolStatus,
-} from "@/components/tool/design-kit";
+import { CalcLayout, NumField, ResultCard, ResultGrid, fmt, num } from "@/components/tool/kit/calc";
+import { useToolStatus } from "@/components/tool/kit/chrome";
+import { Field, Input } from "@/components/tool/kit/inputs";
+import { SegmentedControl } from "@/components/tool/kit/segmented-control";
 import { presetString, type ToolPreset } from "@/lib/design/helpers";
 import { addDays, dateDiff } from "@/lib/utilities/helpers";
 

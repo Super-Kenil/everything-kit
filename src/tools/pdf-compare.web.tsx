@@ -3,21 +3,16 @@
 import { useEffect, useRef, useState } from "react";
 import type { PDFDocumentProxy } from "pdfjs-dist";
 import { ChevronLeft, ChevronRight, FileDiff, X } from "lucide-react";
-import {
-  Button,
-  cn,
-  ErrorNotice,
-  FileDropZone,
-  IconButton,
-  PanelSection,
-  SegmentedControl,
-  Slider,
-  ToolActions,
-  ToolLayout,
-  useHotkey,
-  useToolStatus,
-  type ErrorInfo,
-} from "@/components/tool/design-kit";
+import { Button, IconButton } from "@/components/tool/kit/buttons";
+import { ToolActions, useToolStatus } from "@/components/tool/kit/chrome";
+import { ErrorNotice, type ErrorInfo } from "@/components/tool/kit/display";
+import { FileDropZone } from "@/components/tool/kit/files";
+import { useHotkey } from "@/components/tool/kit/hooks";
+import { ToolLayout } from "@/components/tool/kit/layout";
+import { PanelSection } from "@/components/tool/kit/panel";
+import { SegmentedControl } from "@/components/tool/kit/segmented-control";
+import { Slider } from "@/components/tool/kit/slider";
+import { cn } from "@/lib/utils";
 import { Listbox, ListboxItem } from "@/components/ui/listbox";
 import { pdfErrorInfo } from "@/lib/pdf/ops";
 import { openPdf, renderPage } from "@/lib/pdf/render";

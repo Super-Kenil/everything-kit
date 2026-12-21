@@ -21,16 +21,10 @@ import {
   Underline,
   Undo2,
 } from "lucide-react";
-import {
-  Button,
-  CopyButton,
-  IconButton,
-  Pane,
-  PlainTextArea,
-  ToolActions,
-  ToolPage,
-  useToolStatus,
-} from "@/components/tool/design-kit";
+import { Button, CopyButton, IconButton } from "@/components/tool/kit/buttons";
+import { ToolActions, useToolStatus } from "@/components/tool/kit/chrome";
+import { ToolPage } from "@/components/tool/kit/tool-page";
+import { Pane, PlainTextArea } from "@/components/tool/kit/transform";
 import { downloadText } from "@/lib/files/helpers";
 
 const DEFAULT_HTML = `<h1>Hello!</h1><p>Welcome to the <strong>HTML WYSIWYG Editor</strong>. Edit visually on the left or inspect clean formatted HTML on the right.</p><ul><li>Format headings, lists, quotes, and code</li><li>Paste rich text safely (sanitized with DOMPurify)</li><li>Copy or download clean HTML</li></ul>`;

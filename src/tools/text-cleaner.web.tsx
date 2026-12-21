@@ -2,21 +2,16 @@
 
 import { Fragment, useMemo, useState } from "react";
 import { ArrowUp, Download, Shuffle } from "lucide-react";
-import {
-  Button,
-  Checkbox,
-  CopyButton,
-  Pane,
-  PanelSection,
-  PlainTextArea,
-  SegmentedControl,
-  Switch,
-  ToolActions,
-  ToolLayout,
-  useDebounced,
-  useTextHandoff,
-  useToolStatus,
-} from "@/components/tool/design-kit";
+import { Button, CopyButton } from "@/components/tool/kit/buttons";
+import { Checkbox } from "@/components/tool/kit/checkbox";
+import { ToolActions, useToolStatus } from "@/components/tool/kit/chrome";
+import { useTextHandoff } from "@/components/tool/kit/files";
+import { useDebounced } from "@/components/tool/kit/hooks";
+import { ToolLayout } from "@/components/tool/kit/layout";
+import { PanelSection } from "@/components/tool/kit/panel";
+import { SegmentedControl } from "@/components/tool/kit/segmented-control";
+import { Switch } from "@/components/tool/kit/switch";
+import { Pane, PlainTextArea } from "@/components/tool/kit/transform";
 import { Radio, RadioGroup } from "@/components/ui/radio-group";
 import { downloadText, presetString, type ToolPreset } from "@/lib/text/helpers";
 

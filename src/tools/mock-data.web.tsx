@@ -2,22 +2,16 @@
 
 import * as React from "react";
 import { Dices, Download, Plus, Trash2 } from "lucide-react";
-import {
-  Button,
-  CodeEditor,
-  CopyButton,
-  Field,
-  IconButton,
-  Input,
-  MiniTable,
-  NumberInput,
-  PanelSection,
-  SegmentedControl,
-  Select,
-  ToolActions,
-  ToolLayout,
-  useToolStatus,
-} from "@/components/tool/design-kit";
+import { Button, CopyButton, IconButton } from "@/components/tool/kit/buttons";
+import { ToolActions, useToolStatus } from "@/components/tool/kit/chrome";
+import { CodeEditor } from "@/components/tool/kit/code-editor";
+import { MiniTable } from "@/components/tool/kit/display";
+import { Field, Input } from "@/components/tool/kit/inputs";
+import { ToolLayout } from "@/components/tool/kit/layout";
+import { NumberInput } from "@/components/tool/kit/number-input";
+import { PanelSection } from "@/components/tool/kit/panel";
+import { SegmentedControl } from "@/components/tool/kit/segmented-control";
+import { Select } from "@/components/tool/kit/select";
 import { presetString } from "@/lib/design/helpers";
 import { download } from "@/lib/files";
 import {

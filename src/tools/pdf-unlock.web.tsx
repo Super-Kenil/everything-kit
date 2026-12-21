@@ -3,7 +3,10 @@
 import { useState } from "react";
 import { PDFDocument } from "@cantoo/pdf-lib";
 import { Loader2, Lock, LockOpen } from "lucide-react";
-import { Checkbox, Field, Notice, SegmentedControl } from "@/components/tool/design-kit";
+import { Checkbox } from "@/components/tool/kit/checkbox";
+import { Notice } from "@/components/tool/kit/display";
+import { Field } from "@/components/tool/kit/inputs";
+import { SegmentedControl } from "@/components/tool/kit/segmented-control";
 import { FileDrop, Section, Workspace } from "@/components/tool/kit";
 import { Button } from "@/components/ui/button";
 import { PasswordInput, PasswordInputControl, PasswordInputToggle } from "@/components/ui/password-input";

@@ -2,23 +2,18 @@
 
 import { useEffect, useState, type ReactNode } from "react";
 import { CheckCircle2, Download, XCircle } from "lucide-react";
-import {
-  Badge,
-  Button,
-  CopyButton,
-  FileDropZone,
-  Input,
-  Pane,
-  PlainTextArea,
-  ProgressCard,
-  SegmentedControl,
-  Switch,
-  Tabs,
-  ToolPage,
-  useDebounced,
-  useToolStatus,
-  type Progress,
-} from "@/components/tool/design-kit";
+import { Button, CopyButton } from "@/components/tool/kit/buttons";
+import { useToolStatus } from "@/components/tool/kit/chrome";
+import { Badge } from "@/components/tool/kit/display";
+import { FileDropZone } from "@/components/tool/kit/files";
+import { useDebounced } from "@/components/tool/kit/hooks";
+import { Input } from "@/components/tool/kit/inputs";
+import { ProgressCard, type Progress } from "@/components/tool/kit/progress";
+import { SegmentedControl } from "@/components/tool/kit/segmented-control";
+import { Switch } from "@/components/tool/kit/switch";
+import { Tabs } from "@/components/tool/kit/tabs";
+import { ToolPage } from "@/components/tool/kit/tool-page";
+import { Pane, PlainTextArea } from "@/components/tool/kit/transform";
 import { useIncomingFiles } from "@/lib/use-files";
 import { presetString } from "@/lib/design/helpers";
 import type { ToolPreset } from "@/lib/design/helpers";

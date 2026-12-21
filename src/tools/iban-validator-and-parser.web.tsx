@@ -8,15 +8,11 @@ import {
   validateIBAN,
   ValidationErrorsIBAN,
 } from "ibantools";
-import {
-  Badge,
-  Button,
-  CopyButton,
-  Field,
-  Input,
-  ToolPage,
-  useToolStatus,
-} from "@/components/tool/design-kit";
+import { Button, CopyButton } from "@/components/tool/kit/buttons";
+import { useToolStatus } from "@/components/tool/kit/chrome";
+import { Badge } from "@/components/tool/kit/display";
+import { Field, Input } from "@/components/tool/kit/inputs";
+import { ToolPage } from "@/components/tool/kit/tool-page";
 
 const IBAN_ERROR_MESSAGES: Record<number, string> = {
   [ValidationErrorsIBAN.NoIBANProvided]: "No IBAN provided",

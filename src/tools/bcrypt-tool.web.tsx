@@ -3,17 +3,14 @@
 import { useEffect, useState } from "react";
 import bcrypt from "bcryptjs";
 import { CheckCircle2, XCircle } from "lucide-react";
-import {
-  Badge,
-  CopyButton,
-  Field,
-  Input,
-  NumberInput,
-  Slider,
-  ToolPage,
-  useDebounced,
-  useToolStatus,
-} from "@/components/tool/design-kit";
+import { CopyButton } from "@/components/tool/kit/buttons";
+import { useToolStatus } from "@/components/tool/kit/chrome";
+import { Badge } from "@/components/tool/kit/display";
+import { useDebounced } from "@/components/tool/kit/hooks";
+import { Field, Input } from "@/components/tool/kit/inputs";
+import { NumberInput } from "@/components/tool/kit/number-input";
+import { Slider } from "@/components/tool/kit/slider";
+import { ToolPage } from "@/components/tool/kit/tool-page";
 
 export default function BcryptTool() {
   const [plain, setPlain] = useState("everything-kit");

@@ -2,22 +2,16 @@
 
 import { useState } from "react";
 import { ArrowLeftRight, Download } from "lucide-react";
-import {
-  Button,
-  CopyButton,
-  Field,
-  Pane,
-  PanelSection,
-  PlainTextArea,
-  SegmentedControl,
-  Switch,
-  ToolActions,
-  ToolLayout,
-  useAsync,
-  useDebounced,
-  useTextHandoff,
-  useToolStatus,
-} from "@/components/tool/design-kit";
+import { Button, CopyButton } from "@/components/tool/kit/buttons";
+import { ToolActions, useToolStatus } from "@/components/tool/kit/chrome";
+import { useTextHandoff } from "@/components/tool/kit/files";
+import { useAsync, useDebounced } from "@/components/tool/kit/hooks";
+import { Field } from "@/components/tool/kit/inputs";
+import { ToolLayout } from "@/components/tool/kit/layout";
+import { PanelSection } from "@/components/tool/kit/panel";
+import { SegmentedControl } from "@/components/tool/kit/segmented-control";
+import { Switch } from "@/components/tool/kit/switch";
+import { Pane, PlainTextArea } from "@/components/tool/kit/transform";
 import { jsonWorker } from "@/lib/data/json-worker";
 import { presetString } from "@/lib/design/helpers";
 import { baseName } from "@/lib/files";

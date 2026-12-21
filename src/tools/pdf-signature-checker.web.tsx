@@ -3,16 +3,11 @@
 import { useEffect, useState } from "react";
 import forge from "node-forge";
 import { CheckCircle2, FileCheck, ShieldAlert, XCircle } from "lucide-react";
-import {
-  Badge,
-  Button,
-  CopyButton,
-  FileDropZone,
-  KeyValue,
-  Notice,
-  ToolPage,
-  useToolStatus,
-} from "@/components/tool/design-kit";
+import { Button, CopyButton } from "@/components/tool/kit/buttons";
+import { useToolStatus } from "@/components/tool/kit/chrome";
+import { Badge, KeyValue, Notice } from "@/components/tool/kit/display";
+import { FileDropZone } from "@/components/tool/kit/files";
+import { ToolPage } from "@/components/tool/kit/tool-page";
 import { formatBytes } from "@/lib/files/helpers";
 import { useIncomingFiles } from "@/lib/use-files";
 

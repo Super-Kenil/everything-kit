@@ -2,7 +2,14 @@
 
 import { useEffect, useRef, useState } from "react";
 import { Download, Grid3x3, Droplets, Square, Trash2, Undo2, Redo2, X } from "lucide-react";
-import { Button, ColorInput, ErrorNotice, FileDropZone, IconButton, PanelSection, Slider, ToolActions, ToolLayout, useToolStatus } from "@/components/tool/design-kit";
+import { Button, IconButton } from "@/components/tool/kit/buttons";
+import { ToolActions, useToolStatus } from "@/components/tool/kit/chrome";
+import { ColorInput } from "@/components/tool/kit/color-input";
+import { ErrorNotice } from "@/components/tool/kit/display";
+import { FileDropZone } from "@/components/tool/kit/files";
+import { ToolLayout } from "@/components/tool/kit/layout";
+import { PanelSection } from "@/components/tool/kit/panel";
+import { Slider } from "@/components/tool/kit/slider";
 import { Button as ShadcnButton } from "@/components/ui/button";
 import { presetString, type ToolPreset } from "@/lib/design/helpers";
 import { baseName, download } from "@/lib/files";

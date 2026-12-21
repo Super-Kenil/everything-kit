@@ -2,22 +2,18 @@
 
 import { useMemo, useState } from "react";
 import { Download, TextCursorInput, X } from "lucide-react";
-import {
-  Button,
-  Checkbox,
-  Field,
-  FileDropZone,
-  Input,
-  NumberInput,
-  PanelSection,
-  ProgressBar,
-  SegmentedControl,
-  ToolActions,
-  ToolLayout,
-  cn,
-  toast,
-  useToolStatus,
-} from "@/components/tool/design-kit";
+import { Button } from "@/components/tool/kit/buttons";
+import { Checkbox } from "@/components/tool/kit/checkbox";
+import { ToolActions, useToolStatus } from "@/components/tool/kit/chrome";
+import { FileDropZone } from "@/components/tool/kit/files";
+import { Field, Input } from "@/components/tool/kit/inputs";
+import { ToolLayout } from "@/components/tool/kit/layout";
+import { NumberInput } from "@/components/tool/kit/number-input";
+import { PanelSection } from "@/components/tool/kit/panel";
+import { ProgressBar } from "@/components/tool/kit/progress";
+import { SegmentedControl } from "@/components/tool/kit/segmented-control";
+import { toast } from "@/components/tool/kit/toast";
+import { cn } from "@/lib/utils";
 import { Button as ShadcnButton } from "@/components/ui/button";
 import { useIncomingFiles } from "@/lib/use-files";
 import { baseName, buildZip, downloadBlob, extName, formatBytes, sanitizeFilename, timestampSuffix } from "@/lib/files/helpers";

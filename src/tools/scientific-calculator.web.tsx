@@ -2,7 +2,11 @@
 
 import { useMemo, useRef, useState } from "react";
 import { Delete, History } from "lucide-react";
-import { CopyButton, SegmentedControl, ToolPage, cn, useToolStatus } from "@/components/tool/design-kit";
+import { CopyButton } from "@/components/tool/kit/buttons";
+import { useToolStatus } from "@/components/tool/kit/chrome";
+import { SegmentedControl } from "@/components/tool/kit/segmented-control";
+import { ToolPage } from "@/components/tool/kit/tool-page";
+import { cn } from "@/lib/utils";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 

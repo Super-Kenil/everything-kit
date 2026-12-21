@@ -2,20 +2,15 @@
 
 import { Fragment, useEffect, useRef, useState } from "react";
 import { ArrowLeftRight, Download } from "lucide-react";
-import {
-  Badge,
-  Button,
-  Checkbox,
-  Pane,
-  PlainTextArea,
-  SegmentedControl,
-  ToolActions,
-  cn,
-  readTextFile,
-  useAsync,
-  useDebounced,
-  useToolStatus,
-} from "@/components/tool/design-kit";
+import { Button } from "@/components/tool/kit/buttons";
+import { Checkbox } from "@/components/tool/kit/checkbox";
+import { ToolActions, useToolStatus } from "@/components/tool/kit/chrome";
+import { Badge } from "@/components/tool/kit/display";
+import { readTextFile } from "@/components/tool/kit/files";
+import { useAsync, useDebounced } from "@/components/tool/kit/hooks";
+import { SegmentedControl } from "@/components/tool/kit/segmented-control";
+import { Pane, PlainTextArea } from "@/components/tool/kit/transform";
+import { cn } from "@/lib/utils";
 import { computeDiff, type DiffCell, type DiffRow } from "@/lib/text/diff";
 import { downloadText, presetString, type ToolPreset } from "@/lib/text/helpers";
 import { useIncomingFiles } from "@/lib/use-files";

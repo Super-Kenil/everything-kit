@@ -2,19 +2,15 @@
 
 import { Fragment, useMemo, useState } from "react";
 import { Download, Image as ImageIcon, RotateCcw } from "lucide-react";
-import {
-  Button,
-  Checkbox,
-  CopyButton,
-  Field,
-  FileDropZone,
-  PanelSection,
-  Select,
-  Slider,
-  ToolActions,
-  ToolLayout,
-  useToolStatus,
-} from "@/components/tool/design-kit";
+import { Button, CopyButton } from "@/components/tool/kit/buttons";
+import { Checkbox } from "@/components/tool/kit/checkbox";
+import { ToolActions, useToolStatus } from "@/components/tool/kit/chrome";
+import { FileDropZone } from "@/components/tool/kit/files";
+import { Field } from "@/components/tool/kit/inputs";
+import { ToolLayout } from "@/components/tool/kit/layout";
+import { PanelSection } from "@/components/tool/kit/panel";
+import { Select } from "@/components/tool/kit/select";
+import { Slider } from "@/components/tool/kit/slider";
 import { ASCII_RAMPS, pixelsOf, toAscii, type AsciiRamp } from "@/lib/text/ascii";
 import { downloadBlob, downloadText } from "@/lib/text/helpers";
 import { useIncomingFiles } from "@/lib/use-files";
