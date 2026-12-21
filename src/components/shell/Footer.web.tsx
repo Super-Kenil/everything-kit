@@ -13,9 +13,9 @@ export function Footer() {
             <p className="mt-3 max-w-[34ch] text-sm leading-relaxed text-muted-foreground">
               Free tools that run in your browser. Nothing is uploaded, and there is nothing to sign in to.
             </p>
-            <nav aria-label="Popular tools" className="mt-5 flex flex-wrap gap-x-4 gap-y-1.5 text-xs text-muted-foreground">
+            <nav aria-label="Popular tools" className="mt-5 flex flex-wrap gap-x-4 gap-y-0.5 text-xs text-muted-foreground">
               {mostUsed.slice(0, 6).map((t) => (
-                <Link key={t.slug} href={`/tools/${t.slug}`} className="no-underline hover:text-foreground hover:underline">
+                <Link key={t.slug} href={`/tools/${t.slug}`} className="inline-flex min-h-6 items-center no-underline hover:text-foreground hover:underline">
                   {t.name}
                 </Link>
               ))}
@@ -29,7 +29,7 @@ export function Footer() {
                 className="flex items-baseline gap-1.5 text-[13px] text-muted-foreground no-underline transition-colors hover:text-foreground hover:underline"
               >
                 <span className="truncate">{c.label}</span>
-                <span className="font-mono text-xs text-muted-foreground/70 tabular-nums">{c.tools.length}</span>
+                <span className="font-mono text-xs text-muted-foreground tabular-nums">{c.tools.length}</span>
               </Link>
             ))}
           </nav>

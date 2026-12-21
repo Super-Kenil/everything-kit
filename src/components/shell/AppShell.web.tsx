@@ -1,12 +1,10 @@
 "use client";
 
 import { usePathname, useRouter } from "one";
-import { useCallback, useEffect, useMemo, useState } from "react";
+import { lazy, Suspense, useCallback, useEffect, useMemo, useState } from "react";
 import { Sidebar } from "@/components/shell/Sidebar";
-import { SearchPalette } from "@/components/shell/SearchPalette";
-import { DropDialog, SettingsDialog } from "@/components/shell/Dialogs";
 import { ShellContext, type Shell } from "@/components/shell/context";
-import { Toaster } from "@/components/tool/design-kit";
+import { Toaster } from "@/components/ui/toast";
 import {
   Drawer,
   DrawerBackdrop,
@@ -20,6 +18,16 @@ import { getFileTarget } from "@/lib/use-files";
 import { preferences, updatePreferences, usePreferences } from "@/lib/storage/preferences";
 import { recordRecentFiles } from "@/lib/storage/recent-files";
 import { applyTheme, useRecentFiles, useStored, type ThemePref } from "@/lib/store";
+
+const SearchPalette = lazy(() =>
+  import("@/components/shell/SearchPalette").then((m) => ({ default: m.SearchPalette })),
+);
+const SettingsDialog = lazy(() =>
+  import("@/components/shell/Dialogs").then((m) => ({ default: m.SettingsDialog })),
+);
+const DropDialog = lazy(() =>
+  import("@/components/shell/Dialogs").then((m) => ({ default: m.DropDialog })),
+);
 
 const isEditable = (el: EventTarget | null) => {
   const e = el as HTMLElement | null;
@@ -42,6 +50,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
   const router = useRouter();
   const path = usePathname() ?? "/";
   const [search, setSearch] = useState(false);
+  const [searchMounted, setSearchMounted] = useState(false);
   const [settings, setSettings] = useState(false);
   const [nav, setNav] = useState(false);
   const [drop, setDrop] = useState<{ files: File[]; kind: FileKind } | null>(null);
@@ -116,12 +125,14 @@ export function AppShell({ children }: { children: React.ReactNode }) {
       const mod = e.ctrlKey || e.metaKey;
       if (mod && e.key.toLowerCase() === "k") {
         e.preventDefault();
+        setSearchMounted(true);
         setSearch((s) => !s);
       } else if (mod && e.key.toLowerCase() === "o") {
         e.preventDefault();
         pickFiles();
       } else if (e.key === "/" && !isEditable(e.target)) {
         e.preventDefault();
+        setSearchMounted(true);
         setSearch(true);
       }
     };
@@ -145,7 +156,10 @@ export function AppShell({ children }: { children: React.ReactNode }) {
 
   const shell = useMemo<Shell>(
     () => ({
-      openSearch: () => setSearch(true),
+      openSearch: () => {
+        setSearchMounted(true);
+        setSearch(true);
+      },
       openSettings: () => setSettings(true),
       openFiles,
       pickFiles,
@@ -195,19 +209,29 @@ export function AppShell({ children }: { children: React.ReactNode }) {
           }
         }}
       />
-      <SearchPalette open={search} onOpenChange={setSearch} />
-      {settings && <SettingsDialog onClose={() => setSettings(false)} />}
+      {searchMounted && (
+        <Suspense fallback={null}>
+          <SearchPalette open={search} onOpenChange={setSearch} />
+        </Suspense>
+      )}
+      {settings && (
+        <Suspense fallback={null}>
+          <SettingsDialog onClose={() => setSettings(false)} />
+        </Suspense>
+      )}
       {drop && (
-        <DropDialog
-          files={drop.files}
-          kind={drop.kind}
-          onClose={() => setDrop(null)}
-          onPick={(slug) => {
-            setPendingFiles(drop.files);
-            setDrop(null);
-            router.push(`/tools/${slug}`);
-          }}
-        />
+        <Suspense fallback={null}>
+          <DropDialog
+            files={drop.files}
+            kind={drop.kind}
+            onClose={() => setDrop(null)}
+            onPick={(slug) => {
+              setPendingFiles(drop.files);
+              setDrop(null);
+              router.push(`/tools/${slug}`);
+            }}
+          />
+        </Suspense>
       )}
       <Toaster />
     </ShellContext.Provider>

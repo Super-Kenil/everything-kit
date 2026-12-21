@@ -121,14 +121,14 @@ export function HomeScreen() {
                       <span className="line-clamp-1 text-xs text-muted-foreground">{c.desc}</span>
                     </span>
                   </Link>
-                  <div className="hidden flex-wrap gap-x-4 gap-y-1 sm:flex">
+                  <div className="hidden flex-wrap gap-x-4 gap-y-0.5 sm:flex">
                     {featuredIn(c.slug)
                       .slice(0, 3)
                       .map((t) => (
                         <Link
                           key={t.slug}
                           href={{ pathname: "/tools/[slug]", params: { slug: t.slug } }}
-                          className="text-xs text-muted-foreground transition-colors hover:text-foreground hover:underline"
+                          className="inline-flex min-h-6 items-center text-xs text-muted-foreground transition-colors hover:text-foreground hover:underline"
                         >
                           {t.name}
                         </Link>
