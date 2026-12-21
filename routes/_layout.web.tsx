@@ -3,6 +3,7 @@ import "@fontsource-variable/geist-mono";
 import "../src/styles/globals.web.css";
 import { Slot } from "one";
 import { AppShell } from "@/components/shell/AppShell";
+import { GoogleAnalytics } from "@/components/analytics/GoogleAnalytics";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { site } from "@/lib/site";
 import { siteJsonLd } from "@/lib/seo";
@@ -31,6 +32,7 @@ export default function RootLayout() {
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />
       </head>
       <body className="antialiased">
+        <GoogleAnalytics />
         <AppShell>
           <Slot />
         </AppShell>
