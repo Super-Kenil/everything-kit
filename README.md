@@ -1,6 +1,6 @@
 # Everything Kit
 
-576 free, private browser tools across 13 categories (PDF, images, data, developer, text, design, files, utilities, business, social, security, media and IT tools). Everything runs client-side; nothing is uploaded.
+629 free, private browser tools across 13 categories (PDF, images, data, developer, text, design, files, utilities, business, social, security, media and IT tools). Everything runs client-side; nothing is uploaded.
 
 Live site: [https://everything.sknl.dev](https://everything.sknl.dev)
 

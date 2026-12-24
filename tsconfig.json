@@ -24,6 +24,7 @@
     "dist",
     "out",
     "**/*.web.*",
+    "**/*.test.ts",
     "tsconfig.web.json"
   ]
 }

@@ -21,7 +21,8 @@
     "${configDir}/**/*.desktop.tsx",
     "${configDir}/next-env.d.ts",
     "${configDir}/next.config.ts",
-    "${configDir}/src/app/**/*"
+    "${configDir}/src/app/**/*",
+    "${configDir}/**/*.test.ts"
   ],
   "compilerOptions": {
     "moduleSuffixes": [".web", ""],
