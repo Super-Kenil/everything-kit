@@ -52,7 +52,7 @@ export default function AudioTrimmer({ preset }: { preset?: ToolPreset }) {
         setBuffer(decoded);
         setSelection([0, decoded.duration]);
       },
-      () => active && setError("This browser can’t decode this audio file."),
+      () => active && setError("This browser can't decode this audio file."),
     );
     return () => {
       active = false;
@@ -152,7 +152,7 @@ export default function AudioTrimmer({ preset }: { preset?: ToolPreset }) {
           Save WAV
         </Button>
       </ToolActions>
-      {error && <ErrorNotice error={{ title: "Couldn’t open this audio.", reason: error, action: "Try MP3, WAV, M4A, Ogg or FLAC." }} />}
+      {error && <ErrorNotice error={{ title: "Couldn't open this audio.", reason: error, action: "Try MP3, WAV, M4A, Ogg or FLAC." }} />}
       {buffer && (
         <>
           <section className="card flex flex-col gap-3 p-4">
@@ -183,7 +183,7 @@ export default function AudioTrimmer({ preset }: { preset?: ToolPreset }) {
             {buffer.numberOfChannels > 1 && <Checkbox label="Mix down to mono" checked={mono} onChange={setMono} />}
           </section>
           <p className="text-xs text-secondary">
-            Output: 16-bit WAV, {(buffer.sampleRate / 1000).toFixed(1)} kHz, about {formatBytes(length * buffer.sampleRate * 2 * (mono ? 1 : buffer.numberOfChannels))}. WAV is lossless; compressed formats like MP3 can’t be encoded by browsers natively.
+            Output: 16-bit WAV, {(buffer.sampleRate / 1000).toFixed(1)} kHz, about {formatBytes(length * buffer.sampleRate * 2 * (mono ? 1 : buffer.numberOfChannels))}. WAV is lossless; compressed formats like MP3 can't be encoded by browsers natively.
           </p>
         </>
       )}

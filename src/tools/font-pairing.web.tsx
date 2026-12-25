@@ -86,7 +86,7 @@ export default function FontPairing() {
         setFonts((prev) => [{ label: `${baseName(file.name)} (your file)`, stack: `"${family}", sans-serif` }, ...prev]);
         toast(`Loaded ${file.name}`);
       } catch {
-        toast(`${file.name} isn’t a font this browser can read`, "error");
+        toast(`${file.name} isn't a font this browser can read`, "error");
       }
     }
   }, []);
@@ -214,10 +214,10 @@ export default function FontPairing() {
             margin: "1.4em 0 0.5em",
           }}
         >
-          Everything, locally
+          Everything on-device
         </p>
         <p>
-          When software runs on your own device, a whole category of worries goes away. Files don’t travel.
+          When software runs on your own device, a whole category of worries goes away. Files don't travel.
           Nothing waits on a server across the world. The quick brown fox jumps over the lazy dog, and
           0123456789 numbers line up neatly in tables.
         </p>

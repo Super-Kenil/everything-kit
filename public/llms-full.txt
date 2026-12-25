@@ -4,7 +4,7 @@
 
 ## Image Tools
 
-Edit, convert, optimize and transform images locally.
+Edit, convert, optimize and transform images, privacy-first.
 
 Category page: https://everything.sknl.dev/images
 
@@ -1118,7 +1118,7 @@ Category page: https://everything.sknl.dev/pdf
 
 - URL: https://everything.sknl.dev/tools/pdf-compress
 - Category: PDF
-- What it does: Reduce PDF file size locally
+- What it does: Privacy-first PDF compression to reduce file size
 - Cost: Free
 - Account: Not required
 - Processing: Local in the browser (no upload)
@@ -2181,6 +2181,83 @@ Category page: https://everything.sknl.dev/data
 - URL: https://everything.sknl.dev/tools/mock-csv
 - Category: Data
 - What it does: Synthetic CSV datasets from a schema
+- Cost: Free
+- Account: Not required
+- Processing: Local in the browser (no upload)
+- Offline: Works after first visit
+- Live: Yes
+
+### JSON to BigQuery Schema
+
+- URL: https://everything.sknl.dev/tools/json-to-bigquery
+- Category: Data
+- What it does: Infer BigQuery JSON table schemas from sample data
+- Cost: Free
+- Account: Not required
+- Processing: Local in the browser (no upload)
+- Offline: Works after first visit
+- Live: Yes
+
+### JSON-LD Compacted
+
+- URL: https://everything.sknl.dev/tools/jsonld-compacted
+- Category: Data
+- What it does: Compact a JSON-LD document against a context (offline-first)
+- Cost: Free
+- Account: Not required
+- Processing: Local in the browser (no upload)
+- Offline: Works after first visit
+- Live: Yes
+
+### JSON-LD Expanded
+
+- URL: https://everything.sknl.dev/tools/jsonld-expanded
+- Category: Data
+- What it does: Expand a JSON-LD document by resolving all terms to IRIs
+- Cost: Free
+- Account: Not required
+- Processing: Local in the browser (no upload)
+- Offline: Works after first visit
+- Live: Yes
+
+### JSON-LD Flattened
+
+- URL: https://everything.sknl.dev/tools/jsonld-flattened
+- Category: Data
+- What it does: Flatten a JSON-LD graph into a normalized node list
+- Cost: Free
+- Account: Not required
+- Processing: Local in the browser (no upload)
+- Offline: Works after first visit
+- Live: Yes
+
+### JSON-LD Framed
+
+- URL: https://everything.sknl.dev/tools/jsonld-framed
+- Category: Data
+- What it does: Reshape a JSON-LD graph using a JSON-LD frame
+- Cost: Free
+- Account: Not required
+- Processing: Local in the browser (no upload)
+- Offline: Works after first visit
+- Live: Yes
+
+### JSON-LD to N-Quads
+
+- URL: https://everything.sknl.dev/tools/jsonld-n-quads
+- Category: Data
+- What it does: Serialize a JSON-LD document to RDF N-Quads triples
+- Cost: Free
+- Account: Not required
+- Processing: Local in the browser (no upload)
+- Offline: Works after first visit
+- Live: Yes
+
+### JSON-LD Normalized
+
+- URL: https://everything.sknl.dev/tools/jsonld-normalized
+- Category: Data
+- What it does: Canonicalize a JSON-LD document using URDNA2015
 - Cost: Free
 - Account: Not required
 - Processing: Local in the browser (no upload)
@@ -3667,6 +3744,490 @@ Category page: https://everything.sknl.dev/developer
 - Offline: Works after first visit
 - Live: Yes
 
+### JSON to Zod
+
+- URL: https://everything.sknl.dev/tools/json-to-zod
+- Category: Developer
+- What it does: Generate Zod validation schemas and inferred types from JSON
+- Cost: Free
+- Account: Not required
+- Processing: Local in the browser (no upload)
+- Offline: Works after first visit
+- Live: Yes
+
+### JSON to Go Struct
+
+- URL: https://everything.sknl.dev/tools/json-to-go
+- Category: Developer
+- What it does: Generate Go structs with json tags from a JSON sample
+- Cost: Free
+- Account: Not required
+- Processing: Local in the browser (no upload)
+- Offline: Works after first visit
+- Live: Yes
+
+### JSON to Go Bson
+
+- URL: https://everything.sknl.dev/tools/json-to-go-bson
+- Category: Developer
+- What it does: Generate Go structs with MongoDB bson tags from JSON
+- Cost: Free
+- Account: Not required
+- Processing: Local in the browser (no upload)
+- Offline: Works after first visit
+- Live: Yes
+
+### JSON to Rust Serde
+
+- URL: https://everything.sknl.dev/tools/json-to-rust-serde
+- Category: Developer
+- What it does: Generate Rust structs with Serialize/Deserialize derives from JSON
+- Cost: Free
+- Account: Not required
+- Processing: Local in the browser (no upload)
+- Offline: Works after first visit
+- Live: Yes
+
+### JSON to Java
+
+- URL: https://everything.sknl.dev/tools/json-to-java
+- Category: Developer
+- What it does: Generate Java record definitions from a JSON sample
+- Cost: Free
+- Account: Not required
+- Processing: Local in the browser (no upload)
+- Offline: Works after first visit
+- Live: Yes
+
+### JSON to Kotlin
+
+- URL: https://everything.sknl.dev/tools/json-to-kotlin
+- Category: Developer
+- What it does: Generate Kotlin data classes from a JSON sample
+- Cost: Free
+- Account: Not required
+- Processing: Local in the browser (no upload)
+- Offline: Works after first visit
+- Live: Yes
+
+### JSON to Scala Case Class
+
+- URL: https://everything.sknl.dev/tools/json-to-scala-case-class
+- Category: Developer
+- What it does: Generate Scala case classes from a JSON sample
+- Cost: Free
+- Account: Not required
+- Processing: Local in the browser (no upload)
+- Offline: Works after first visit
+- Live: Yes
+
+### JSON to GraphQL
+
+- URL: https://everything.sknl.dev/tools/json-to-graphql
+- Category: Developer
+- What it does: Generate GraphQL SDL types from a JSON sample
+- Cost: Free
+- Account: Not required
+- Processing: Local in the browser (no upload)
+- Offline: Works after first visit
+- Live: Yes
+
+### JSON to MySQL DDL
+
+- URL: https://everything.sknl.dev/tools/json-to-mysql
+- Category: Developer
+- What it does: Generate MySQL CREATE TABLE DDL from a JSON sample
+- Cost: Free
+- Account: Not required
+- Processing: Local in the browser (no upload)
+- Offline: Works after first visit
+- Live: Yes
+
+### JSON to Mongoose Schema
+
+- URL: https://everything.sknl.dev/tools/json-to-mongoose
+- Category: Developer
+- What it does: Generate Mongoose MongoDB schemas from JSON
+- Cost: Free
+- Account: Not required
+- Processing: Local in the browser (no upload)
+- Offline: Works after first visit
+- Live: Yes
+
+### JSON to JSDoc
+
+- URL: https://everything.sknl.dev/tools/json-to-jsdoc
+- Category: Developer
+- What it does: Generate JSDoc @typedef annotations from a JSON sample
+- Cost: Free
+- Account: Not required
+- Processing: Local in the browser (no upload)
+- Offline: Works after first visit
+- Live: Yes
+
+### JSON to React PropTypes
+
+- URL: https://everything.sknl.dev/tools/json-to-proptypes
+- Category: Developer
+- What it does: Generate React PropTypes validators from JSON
+- Cost: Free
+- Account: Not required
+- Processing: Local in the browser (no upload)
+- Offline: Works after first visit
+- Live: Yes
+
+### JSON to io-ts
+
+- URL: https://everything.sknl.dev/tools/json-to-io-ts
+- Category: Developer
+- What it does: Generate io-ts runtime codecs and static types from JSON
+- Cost: Free
+- Account: Not required
+- Processing: Local in the browser (no upload)
+- Offline: Works after first visit
+- Live: Yes
+
+### JSON to Flow
+
+- URL: https://everything.sknl.dev/tools/json-to-flow
+- Category: Developer
+- What it does: Generate Flow type definitions from a JSON sample
+- Cost: Free
+- Account: Not required
+- Processing: Local in the browser (no upload)
+- Offline: Works after first visit
+- Live: Yes
+
+### JSON to MobX-State-Tree
+
+- URL: https://everything.sknl.dev/tools/json-to-mobx-state-tree
+- Category: Developer
+- What it does: Generate MobX-State-Tree models from a JSON sample
+- Cost: Free
+- Account: Not required
+- Processing: Local in the browser (no upload)
+- Offline: Works after first visit
+- Live: Yes
+
+### JSON to Sarcastic
+
+- URL: https://everything.sknl.dev/tools/json-to-sarcastic
+- Category: Developer
+- What it does: Generate Sarcastic validation shapes from a JSON sample
+- Cost: Free
+- Account: Not required
+- Processing: Local in the browser (no upload)
+- Offline: Works after first visit
+- Live: Yes
+
+### JSON Schema to TypeScript
+
+- URL: https://everything.sknl.dev/tools/json-schema-to-typescript
+- Category: Developer
+- What it does: Convert JSON Schema definitions into TypeScript interfaces
+- Cost: Free
+- Account: Not required
+- Processing: Local in the browser (no upload)
+- Offline: Works after first visit
+- Live: Yes
+
+### JSON Schema to Zod
+
+- URL: https://everything.sknl.dev/tools/json-schema-to-zod
+- Category: Developer
+- What it does: Convert JSON Schema with formats and constraints into Zod schemas
+- Cost: Free
+- Account: Not required
+- Processing: Local in the browser (no upload)
+- Offline: Works after first visit
+- Live: Yes
+
+### JSON Schema to OpenAPI
+
+- URL: https://everything.sknl.dev/tools/json-schema-to-openapi
+- Category: Developer
+- What it does: Convert JSON Schema Draft-07/2020-12 to OpenAPI 3.0 schemas
+- Cost: Free
+- Account: Not required
+- Processing: Local in the browser (no upload)
+- Offline: Works after first visit
+- Live: Yes
+
+### JSON Schema to Protobuf
+
+- URL: https://everything.sknl.dev/tools/json-schema-to-protobuf
+- Category: Developer
+- What it does: Convert JSON Schema objects into Protobuf v3 messages
+- Cost: Free
+- Account: Not required
+- Processing: Local in the browser (no upload)
+- Offline: Works after first visit
+- Live: Yes
+
+### HTML to JSX
+
+- URL: https://everything.sknl.dev/tools/html-to-jsx
+- Category: Developer
+- What it does: Convert HTML markup into React JSX with camelCase props and style objects
+- Cost: Free
+- Account: Not required
+- Processing: Local in the browser (no upload)
+- Offline: Works after first visit
+- Live: Yes
+
+### CSS to JS Objects
+
+- URL: https://everything.sknl.dev/tools/css-to-js-objects
+- Category: Developer
+- What it does: Convert CSS rules and declarations into JavaScript style objects
+- Cost: Free
+- Account: Not required
+- Processing: Local in the browser (no upload)
+- Offline: Works after first visit
+- Live: Yes
+
+### CSS to Template Literal
+
+- URL: https://everything.sknl.dev/tools/css-to-template-literal
+- Category: Developer
+- What it does: Wrap CSS safely as a styled-components/Emotion template literal
+- Cost: Free
+- Account: Not required
+- Processing: Local in the browser (no upload)
+- Offline: Works after first visit
+- Live: Yes
+
+### JavaScript to JSON
+
+- URL: https://everything.sknl.dev/tools/javascript-to-json
+- Category: Developer
+- What it does: Safely parse JS object literals to JSON without eval()
+- Cost: Free
+- Account: Not required
+- Processing: Local in the browser (no upload)
+- Offline: Works after first visit
+- Live: Yes
+
+### HTML to Pug
+
+- URL: https://everything.sknl.dev/tools/html-to-pug
+- Category: Developer
+- What it does: Convert HTML markup into clean indented Pug templates
+- Cost: Free
+- Account: Not required
+- Processing: Local in the browser (no upload)
+- Offline: Works after first visit
+- Live: Yes
+
+### CSS to TailwindCSS
+
+- URL: https://everything.sknl.dev/tools/css-to-tailwind
+- Category: Developer
+- What it does: Translate CSS rules, media queries and pseudo-classes to Tailwind utilities
+- Cost: Free
+- Account: Not required
+- Processing: Local in the browser (no upload)
+- Offline: Works after first visit
+- Live: Yes
+
+### GraphQL to TypeScript
+
+- URL: https://everything.sknl.dev/tools/graphql-to-typescript
+- Category: Developer
+- What it does: Generate TypeScript types, enums and args from GraphQL SDL
+- Cost: Free
+- Account: Not required
+- Processing: Local in the browser (no upload)
+- Offline: Works after first visit
+- Live: Yes
+
+### GraphQL to Flow
+
+- URL: https://everything.sknl.dev/tools/graphql-to-flow
+- Category: Developer
+- What it does: Generate Flow exact types and scalars from GraphQL SDL
+- Cost: Free
+- Account: Not required
+- Processing: Local in the browser (no upload)
+- Offline: Works after first visit
+- Live: Yes
+
+### GraphQL to Java
+
+- URL: https://everything.sknl.dev/tools/graphql-to-java
+- Category: Developer
+- What it does: Generate Java classes, enums and interfaces from GraphQL SDL
+- Cost: Free
+- Account: Not required
+- Processing: Local in the browser (no upload)
+- Offline: Works after first visit
+- Live: Yes
+
+### GraphQL to Introspection JSON
+
+- URL: https://everything.sknl.dev/tools/graphql-to-introspection-json
+- Category: Developer
+- What it does: Generate GraphQL introspection JSON directly from SDL
+- Cost: Free
+- Account: Not required
+- Processing: Local in the browser (no upload)
+- Offline: Works after first visit
+- Live: Yes
+
+### GraphQL to Schema AST
+
+- URL: https://everything.sknl.dev/tools/graphql-to-schema-ast
+- Category: Developer
+- What it does: Parse GraphQL SDL or operations into a JSON AST
+- Cost: Free
+- Account: Not required
+- Processing: Local in the browser (no upload)
+- Offline: Works after first visit
+- Live: Yes
+
+### GraphQL to Resolvers Signature
+
+- URL: https://everything.sknl.dev/tools/graphql-to-resolvers-signature
+- Category: Developer
+- What it does: Generate typed TypeScript GraphQL resolver maps
+- Cost: Free
+- Account: Not required
+- Processing: Local in the browser (no upload)
+- Offline: Works after first visit
+- Live: Yes
+
+### GraphQL to Fragment Matcher
+
+- URL: https://everything.sknl.dev/tools/graphql-to-fragment-matcher
+- Category: Developer
+- What it does: Generate Apollo possibleTypes JSON for unions and interfaces
+- Cost: Free
+- Account: Not required
+- Processing: Local in the browser (no upload)
+- Offline: Works after first visit
+- Live: Yes
+
+### GraphQL to React Components
+
+- URL: https://everything.sknl.dev/tools/graphql-to-components
+- Category: Developer
+- What it does: Generate typed Apollo React hook stubs from GraphQL operations or SDL
+- Cost: Free
+- Account: Not required
+- Processing: Local in the browser (no upload)
+- Offline: Works after first visit
+- Live: Yes
+
+### GraphQL to TypeScript MongoDB
+
+- URL: https://everything.sknl.dev/tools/graphql-to-typescript-mongodb
+- Category: Developer
+- What it does: Generate MongoDB DbObject TypeScript interfaces from GraphQL directives
+- Cost: Free
+- Account: Not required
+- Processing: Local in the browser (no upload)
+- Offline: Works after first visit
+- Live: Yes
+
+### TypeScript to JavaScript
+
+- URL: https://everything.sknl.dev/tools/typescript-to-javascript
+- Category: Developer
+- What it does: Strip TypeScript types and lower enums to clean JavaScript
+- Cost: Free
+- Account: Not required
+- Processing: Local in the browser (no upload)
+- Offline: Works after first visit
+- Live: Yes
+
+### TypeScript to Declaration
+
+- URL: https://everything.sknl.dev/tools/typescript-to-dts
+- Category: Developer
+- What it does: Extract .d.ts type declaration files from TypeScript source
+- Cost: Free
+- Account: Not required
+- Processing: Local in the browser (no upload)
+- Offline: Works after first visit
+- Live: Yes
+
+### TypeScript to Flow
+
+- URL: https://everything.sknl.dev/tools/typescript-to-flow
+- Category: Developer
+- What it does: Convert TypeScript types, Record, Partial and enums to Flow
+- Cost: Free
+- Account: Not required
+- Processing: Local in the browser (no upload)
+- Offline: Works after first visit
+- Live: Yes
+
+### TypeScript to JSON Schema
+
+- URL: https://everything.sknl.dev/tools/typescript-to-json-schema
+- Category: Developer
+- What it does: Generate JSON Schema 2020-12 from TypeScript interfaces and types
+- Cost: Free
+- Account: Not required
+- Processing: Local in the browser (no upload)
+- Offline: Works after first visit
+- Live: Yes
+
+### TypeScript to Zod
+
+- URL: https://everything.sknl.dev/tools/typescript-to-zod
+- Category: Developer
+- What it does: Generate Zod validation schemas from TypeScript interfaces and types
+- Cost: Free
+- Account: Not required
+- Processing: Local in the browser (no upload)
+- Offline: Works after first visit
+- Live: Yes
+
+### Flow to JavaScript
+
+- URL: https://everything.sknl.dev/tools/flow-to-javascript
+- Category: Developer
+- What it does: Strip Flow type annotations and pragmas to plain JavaScript
+- Cost: Free
+- Account: Not required
+- Processing: Local in the browser (no upload)
+- Offline: Works after first visit
+- Live: Yes
+
+### Flow to TypeScript
+
+- URL: https://everything.sknl.dev/tools/flow-to-typescript
+- Category: Developer
+- What it does: Convert Flow exact objects, maybe types and $utilities to TypeScript
+- Cost: Free
+- Account: Not required
+- Processing: Local in the browser (no upload)
+- Offline: Works after first visit
+- Live: Yes
+
+### Flow to Declaration
+
+- URL: https://everything.sknl.dev/tools/flow-to-dts
+- Category: Developer
+- What it does: Generate TypeScript .d.ts declarations from Flow source
+- Cost: Free
+- Account: Not required
+- Processing: Local in the browser (no upload)
+- Offline: Works after first visit
+- Live: Yes
+
+### JavaScript to TypeScript
+
+- URL: https://everything.sknl.dev/tools/javascript-to-typescript
+- Category: Developer
+- What it does: Infer TypeScript annotations from JavaScript values and JSDoc
+- Cost: Free
+- Account: Not required
+- Processing: Local in the browser (no upload)
+- Offline: Works after first visit
+- Live: Yes
+
 ## Text Tools
 
 Write, clean, count and transform text.
@@ -4916,6 +5477,28 @@ Category page: https://everything.sknl.dev/design
 - URL: https://everything.sknl.dev/tools/dpi-calculator
 - Category: Design
 - What it does: Pixels, inches and DPI for printing
+- Cost: Free
+- Account: Not required
+- Processing: Local in the browser (no upload)
+- Offline: Works after first visit
+- Live: Yes
+
+### SVG to JSX
+
+- URL: https://everything.sknl.dev/tools/svg-to-jsx
+- Category: Design
+- What it does: Convert SVG markup into clean React JSX/TSX components
+- Cost: Free
+- Account: Not required
+- Processing: Local in the browser (no upload)
+- Offline: Works after first visit
+- Live: Yes
+
+### SVG to React Native
+
+- URL: https://everything.sknl.dev/tools/svg-to-react-native
+- Category: Design
+- What it does: Convert SVG markup into react-native-svg components
 - Cost: Free
 - Account: Not required
 - Processing: Local in the browser (no upload)
@@ -7740,7 +8323,7 @@ Category page: https://everything.sknl.dev/it-tools
 
 - URL: https://everything.sknl.dev/tools/bcrypt
 - Category: IT Tools
-- What it does: Hash passwords with bcrypt and verify hashes locally
+- What it does: Privacy-first bcrypt password hashing and verification
 - Cost: Free
 - Account: Not required
 - Processing: Local in the browser (no upload)
@@ -7938,7 +8521,7 @@ Category page: https://everything.sknl.dev/it-tools
 
 - URL: https://everything.sknl.dev/tools/mac-address-lookup
 - Category: IT Tools
-- What it does: Find hardware vendor details from a MAC address locally
+- What it does: Privacy-first MAC address lookup to find hardware vendor details
 - Cost: Free
 - Account: Not required
 - Processing: Local in the browser (no upload)
@@ -8015,7 +8598,7 @@ Category page: https://everything.sknl.dev/it-tools
 
 - URL: https://everything.sknl.dev/tools/ascii-text-drawer
 - Category: IT Tools
-- What it does: Render text banners in 300+ FIGlet ASCII fonts locally
+- What it does: Privacy-first ASCII banner generator with 300+ FIGlet fonts
 - Cost: Free
 - Account: Not required
 - Processing: Local in the browser (no upload)

@@ -109,7 +109,7 @@ export default function VideoEditor({ preset }: { preset?: ToolPreset }) {
     progress !== null
       ? `Encoding in real time… ${Math.round(100 * progress)}% (${formatClock(outputLength * (1 - progress))} left)`
       : info
-        ? `${info.w}×${info.h} → ${videoW}×${videoH} · ${formatClock(clipLength)} clip${speed !== 1 ? ` → ${formatClock(outputLength)} at ${speed}×` : ""}${mime ? "" : " · this browser can’t record video"}`
+        ? `${info.w}×${info.h} → ${videoW}×${videoH} · ${formatClock(clipLength)} clip${speed !== 1 ? ` → ${formatClock(outputLength)} at ${speed}×` : ""}${mime ? "" : " · this browser can't record video"}`
         : file
           ? "Loading…"
           : "Drop a video",
@@ -315,7 +315,7 @@ export default function VideoEditor({ preset }: { preset?: ToolPreset }) {
             Stop early
           </Button>
         ) : (
-          <Button variant="primary" icon={Download} disabled={!info || !mime || clipLength <= 0} onClick={() => void exportVideo().catch(() => (setProgress(null), toast("This video couldn’t be re-encoded in this browser", "error")))}>
+          <Button variant="primary" icon={Download} disabled={!info || !mime || clipLength <= 0} onClick={() => void exportVideo().catch(() => (setProgress(null), toast("This video couldn't be re-encoded in this browser", "error")))}>
             Export
           </Button>
         )}
@@ -336,7 +336,7 @@ export default function VideoEditor({ preset }: { preset?: ToolPreset }) {
                   setRange([0, duration]);
                 });
               }}
-              onError={() => setError("This browser can’t decode this video’s codec.")}
+              onError={() => setError("This browser can't decode this video's codec.")}
             />
           )}
           {info && ratio && (
@@ -347,7 +347,7 @@ export default function VideoEditor({ preset }: { preset?: ToolPreset }) {
             />
           )}
         </div>
-        {error && <ErrorNotice error={{ title: "Couldn’t play this video.", reason: error }} />}
+        {error && <ErrorNotice error={{ title: "Couldn't play this video.", reason: error }} />}
         {progress !== null && (
           <Progress
             value={Math.round(100 * progress)}

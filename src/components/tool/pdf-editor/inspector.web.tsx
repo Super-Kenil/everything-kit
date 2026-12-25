@@ -552,7 +552,7 @@ function ReplacedTextNotice({
   return (
     <Notice tone={redactionIdx >= 0 ? "info" : "warning"}>
       <p>
-        <strong>Visual replacement.</strong> The original text (“{el.replaces}”) is covered by a box in the page’s background colour.{" "}
+        <strong>Visual replacement.</strong> The original text (“{el.replaces}”) is covered by a box in the page's background colour.{" "}
         {redactionIdx >= 0
           ? "It will also be erased from the file on export; this flattens the page into an image."
           : "It is still in the file and can be found by copying or searching."}

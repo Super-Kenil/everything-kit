@@ -85,7 +85,7 @@ export default function GraphqlConvertTool({
     result.error
       ? { text: result.error, tone: "error" }
       : input.trim()
-        ? `Converted GraphQL → ${meta.label} locally`
+        ? `Converted GraphQL → ${meta.label} on-device`
         : "Paste GraphQL SDL or operations",
   );
 

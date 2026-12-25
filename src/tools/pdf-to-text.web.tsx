@@ -148,7 +148,7 @@ export default function PdfToTextTool() {
 
       {pages && emptyPages === pages.length && (
         <Notice tone="warning" title="No text found">
-          This looks like a scanned PDF, its pages are images. Text recognition (OCR) isn’t available in this browser-only app.
+          This looks like a scanned PDF, its pages are images. Text recognition (OCR) isn't available in this browser-only app.
         </Notice>
       )}
       {pages && emptyPages > 0 && emptyPages < pages.length && (

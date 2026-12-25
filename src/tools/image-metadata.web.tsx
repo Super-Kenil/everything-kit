@@ -47,7 +47,7 @@ async function cleanImage(file: File): Promise<Cleaned> {
     const result = stripMetadata(new Uint8Array(await file.arrayBuffer()));
     return { file, blob: new Blob([result.bytes as BlobPart], { type: file.type || `image/${result.format}` }), removed: result.removed, lossless: true };
   } catch (e) {
-    if (!(e instanceof UnsupportedFormatError)) return { file, blob: null, removed: [], lossless: true, error: "The file structure couldn’t be read." };
+    if (!(e instanceof UnsupportedFormatError)) return { file, blob: null, removed: [], lossless: true, error: "The file structure couldn't be read." };
     try {
       const bitmap = await createImageBitmap(file);
       const canvas = document.createElement("canvas");
@@ -56,9 +56,9 @@ async function cleanImage(file: File): Promise<Cleaned> {
       canvas.getContext("2d")!.drawImage(bitmap, 0, 0);
       bitmap.close();
       const blob = await new Promise<Blob | null>((resolve) => canvas.toBlob(resolve, "image/png"));
-      return blob ? { file, blob, removed: ["All metadata (re-encoded as PNG)"], lossless: false } : { file, blob: null, removed: [], lossless: false, error: "Couldn’t re-encode this image." };
+      return blob ? { file, blob, removed: ["All metadata (re-encoded as PNG)"], lossless: false } : { file, blob: null, removed: [], lossless: false, error: "Couldn't re-encode this image." };
     } catch {
-      return { file, blob: null, removed: [], lossless: false, error: "This browser can’t decode this format." };
+      return { file, blob: null, removed: [], lossless: false, error: "This browser can't decode this format." };
     }
   }
 }
@@ -235,7 +235,7 @@ function Batch({ files, onClose }: { files: File[]; onClose: () => void }) {
           );
         })}
       </ul>
-      <p className="text-xs text-secondary">JPEG, PNG and WebP are cleaned losslessly, image data isn’t touched. Other formats are re-encoded as PNG.</p>
+      <p className="text-xs text-secondary">JPEG, PNG and WebP are cleaned losslessly, image data isn't touched. Other formats are re-encoded as PNG.</p>
     </ToolPage>
   );
 }

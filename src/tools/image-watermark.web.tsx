@@ -119,7 +119,7 @@ export default function ImageWatermarkTool({ initial }: { initial?: { files?: Fi
       }
       toast(`Watermarked ${outputs.length} image${outputs.length === 1 ? "" : "s"}`);
     } catch {
-      toast("An image couldn’t be processed", "error");
+      toast("An image couldn't be processed", "error");
     } finally {
       setProgress(null);
     }

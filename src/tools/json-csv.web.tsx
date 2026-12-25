@@ -83,7 +83,7 @@ export default function JsonCsvTool({
         : String(result.error)
       : done?.error ?? null;
 
-  useToolStatus(errText ? { text: errText, tone: "error" } : done?.info ? `${done.info} · converted locally` : "Paste JSON or CSV");
+  useToolStatus(errText ? { text: errText, tone: "error" } : done?.info ? `${done.info} · converted on-device` : "Paste JSON or CSV");
 
   const outExt = direction === "json-to-csv" ? (delimiter === "\t" ? "tsv" : "csv") : "json";
 

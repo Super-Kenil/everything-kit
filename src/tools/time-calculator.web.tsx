@@ -29,7 +29,7 @@ export default function TimeCalculator() {
     return { total, bad };
   }, [entries]);
 
-  useToolStatus(result.bad ? `${result.bad} entr${result.bad === 1 ? "y" : "ies"} couldn’t be read` : `Total ${formatHms(result.total)}`);
+  useToolStatus(result.bad ? `${result.bad} entr${result.bad === 1 ? "y" : "ies"} couldn't be read` : `Total ${formatHms(result.total)}`);
 
   const update = (index: number, patch: Partial<Entry>) =>
     setEntries((list) => list.map((entry, i) => (i === index ? { ...entry, ...patch } : entry)));

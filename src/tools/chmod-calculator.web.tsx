@@ -78,7 +78,7 @@ function applyExpression(m: ModeState, expr: string, isDir = false): ModeState {
     .map((s) => s.trim())
     .filter(Boolean)) {
     const match = part.match(/^([ugoa]*)([-+=])([rwxXst]*)$/);
-    if (!match) throw new Error(`“${part}” isn’t a chmod expression (e.g. u+x, go-w, a=r).`);
+    if (!match) throw new Error(`“${part}” isn't a chmod expression (e.g. u+x, go-w, a=r).`);
     const who = (match[1] || "a").replace(/a/g, "ugo");
     const op = match[2];
     const flags = match[3];
@@ -173,8 +173,8 @@ export default function ChmodCalculatorTool() {
     const allowed = [r && "read", w && "write", x && "execute"].filter(Boolean);
     return `${GROUPS[idx]} can ${allowed.length ? allowed.join(", ") : "do nothing"}`;
   });
-  if (mode.setuid) summaryItems.push("Runs with the owner’s privileges (setuid)");
-  if (mode.setgid) summaryItems.push("Runs with the group’s privileges / new files inherit the group (setgid)");
+  if (mode.setuid) summaryItems.push("Runs with the owner's privileges (setuid)");
+  if (mode.setgid) summaryItems.push("Runs with the group's privileges / new files inherit the group (setgid)");
   if (mode.sticky) summaryItems.push("Only owners can delete their files in this directory (sticky)");
 
   return (

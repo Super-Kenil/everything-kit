@@ -121,7 +121,7 @@ export default function AudioJoiner() {
           hint="Order them, choose a gap or crossfade, and save one WAV. Different sample rates are converted automatically."
           icon={ListMusic}
         />
-        {failed.length > 0 && <p className="text-sm font-bold text-danger">Couldn’t decode: {failed.join(", ")}</p>}
+        {failed.length > 0 && <p className="text-sm font-bold text-danger">Couldn't decode: {failed.join(", ")}</p>}
       </ToolPage>
     );
   }
@@ -154,7 +154,7 @@ export default function AudioJoiner() {
             Add files
           </Button>
           {picker.input}
-          {failed.length > 0 && <span className="text-xs font-bold text-danger">Couldn’t decode: {failed.join(", ")}</span>}
+          {failed.length > 0 && <span className="text-xs font-bold text-danger">Couldn't decode: {failed.join(", ")}</span>}
         </div>
       </section>
       <section className="card flex flex-wrap items-end gap-5 p-4">

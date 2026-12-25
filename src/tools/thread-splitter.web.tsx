@@ -83,9 +83,9 @@ function splitThread(text: string, limit: number, measure: (s: string) => number
   return posts.map((post, index) => post + (posts.length > 1 ? suffix(index + 1, posts.length, numbering) : ""));
 }
 
-const SAMPLE = `Here’s how I process files without uploading them anywhere. Everything happens in the browser: images are decoded with createImageBitmap, edited on a canvas and encoded again.
+const SAMPLE = `Here's how I process files without uploading them anywhere. Everything happens in the browser: images are decoded with createImageBitmap, edited on a canvas and encoded again.
 
-PDFs are parsed with pdf-lib and rendered with pdf.js. Heavy work runs in Web Workers so the page never freezes, and the app works offline once it’s loaded.
+PDFs are parsed with pdf-lib and rendered with pdf.js. Heavy work runs in Web Workers so the page never freezes, and the app works offline once it's loaded.
 
 The result: no accounts, no servers, no waiting for uploads, and nothing about your files leaves your device.`;
 

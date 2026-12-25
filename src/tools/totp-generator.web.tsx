@@ -199,7 +199,7 @@ export default function TotpGeneratorTool() {
 
       <Field
         label="Secret (Base32) or otpauth:// URI"
-        hint="From a service’s “can’t scan the QR code?” option. It stays in this tab and isn’t saved."
+        hint="From a service's “can't scan the QR code?” option. It stays in this tab and isn't saved."
       >
         {(id) => (
           <Input
@@ -318,7 +318,7 @@ export default function TotpGeneratorTool() {
       )}
 
       <Notice tone="warning">
-        A 2FA secret is as sensitive as a password: anyone who has it can generate your codes. Codes are computed locally with Web Crypto (RFC 6238); nothing is sent or stored.
+        A 2FA secret is as sensitive as a password: anyone who has it can generate your codes. Codes are computed on-device with Web Crypto (RFC 6238); nothing is sent or stored.
       </Notice>
     </ToolPage>
   );

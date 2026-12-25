@@ -121,7 +121,7 @@ export default function TimerTool({ preset }: { preset?: ToolPreset }) {
 
   useToolStatus(
     finished
-      ? { text: "Time’s up", tone: "info" }
+      ? { text: "Time's up", tone: "info" }
       : running
         ? { text: mode === "pomodoro" ? `Round ${round} · ${phase === "focus" ? "focus" : "break"}` : "Running", tone: "busy" }
         : "Space to start / pause",
@@ -176,7 +176,7 @@ export default function TimerTool({ preset }: { preset?: ToolPreset }) {
             </ProgressTrack>
           </Progress>
         )}
-        {finished && <p className="text-lg font-black uppercase">Time’s up</p>}
+        {finished && <p className="text-lg font-black uppercase">Time's up</p>}
       </section>
       {mode === "timer" && !running && (
         <section className="card flex flex-wrap items-end gap-3 p-4">

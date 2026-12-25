@@ -156,7 +156,7 @@ function FileHasher({ incoming }: { incoming?: File[] }) {
     })();
   }, [queue, current]);
 
-  useToolStatus(current ? { text: `Hashing ${current.name}…`, tone: "busy" } : hashed.length ? `${hashed.length} file${hashed.length === 1 ? "" : "s"} hashed locally` : "Drop files to hash");
+  useToolStatus(current ? { text: `Hashing ${current.name}…`, tone: "busy" } : hashed.length ? `${hashed.length} file${hashed.length === 1 ? "" : "s"} hashed on-device` : "Drop files to hash");
 
   const total = hashed.length + queue.length + (current ? 1 : 0);
   const progress: Progress | null = current ? { done: hashed.length, total, label: `${formatBytes(current.size)} · file ${hashed.length + 1} of ${total}` } : null;

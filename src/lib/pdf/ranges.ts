@@ -37,7 +37,7 @@ export function parseRanges(input: string, maxPages: number): number[][] {
     } else if (/^\d+$/.test(token)) {
       from = to = parseInt(token, 10);
     } else {
-      throw new PageRangeError(`“${token}” isn’t a page number or range.`);
+      throw new PageRangeError(`“${token}” isn't a page number or range.`);
     }
 
     if (from < 1 || to < 1) throw new PageRangeError("Page numbers start at 1.");

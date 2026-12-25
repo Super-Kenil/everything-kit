@@ -171,7 +171,7 @@ export default function PdfTextStatsTool({
       </ToolActions>
       {noText && (
         <p className="card p-4 font-bold">
-          No text layer found, this looks like a scanned PDF. Text recognition (OCR) isn’t available offline.
+          No text layer found, this looks like a scanned PDF. Text recognition (OCR) isn't available offline.
         </p>
       )}
       {pages && (

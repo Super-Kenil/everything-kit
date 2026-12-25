@@ -68,7 +68,7 @@ function TextBase64Pane({
       : result.binary
         ? `Decoded ${formatBytes(result.binary.length)} of binary data`
         : input
-          ? `${dir === "encode" ? "Encoded" : "Decoded"} locally`
+          ? `${dir === "encode" ? "Encoded" : "Decoded"} on-device`
           : "Type or paste text",
   );
 

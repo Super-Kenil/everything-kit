@@ -287,7 +287,7 @@ export default function JsonTransformTool({
         const quoted = trimmed.startsWith('"') && trimmed.endsWith('"') ? trimmed : `"${trimmed.replace(/(^|[^\\])"/g, '$1\\"')}"`;
         return { out: JSON.parse(quoted) as string, error: null };
       } catch {
-        return { out: "", error: "This isn’t a valid JSON string literal." };
+        return { out: "", error: "This isn't a valid JSON string literal." };
       }
     }
     let parsed: unknown;

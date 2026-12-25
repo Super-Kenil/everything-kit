@@ -70,7 +70,7 @@ export default function JsonToCodeTool({
     result.error
       ? { text: result.error, tone: "error" }
       : input.trim()
-        ? `Generated ${meta.label} locally`
+        ? `Generated ${meta.label} · on-device`
         : "Paste JSON to generate code",
   );
 

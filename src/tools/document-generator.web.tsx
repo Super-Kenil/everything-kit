@@ -125,7 +125,7 @@ function initialDoc(kind: Kind, hourly = false): Doc {
   };
 }
 
-const WIN_ANSI_EXTRA = new Set("€‚ƒ„…†‡ˆ‰Š‹ŒŽ‘’“”•–—˜™š›œžŸ");
+const WIN_ANSI_EXTRA = new Set("€‚ƒ„…†‡ˆ‰Š‹ŒŽ‘'“”•–—˜™š›œžŸ");
 
 function encodable(ch: string): boolean {
   return (ch.codePointAt(0) ?? 0) <= 0xff || WIN_ANSI_EXTRA.has(ch);
@@ -355,7 +355,7 @@ ${totalsHtml}${doc.notes ? `<div class="notes"><div class="lbl">Notes</div>${mul
   const exportPdf = async () => {
     const { bytes, replaced } = await makePdf(doc);
     downloadBlob(pdfBlob(bytes), `${doc.number || meta.title}.pdf`);
-    if (replaced) toast(`${replaced} character${replaced === 1 ? "" : "s"} can’t be drawn by the built-in PDF font, use Print → Save as PDF for non-Latin text`, "info", 5000);
+    if (replaced) toast(`${replaced} character${replaced === 1 ? "" : "s"} can't be drawn by the built-in PDF font, use Print → Save as PDF for non-Latin text`, "info", 5000);
   };
 
   const panel = (

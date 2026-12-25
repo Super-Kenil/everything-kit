@@ -302,7 +302,7 @@ export default function XmlFormatterTool({
             </Field>
           )}
           <p className="pb-1.5 text-xs text-secondary">
-            Checks well-formedness (matching tags, quoted attributes, one root). DTD/XSD schema validation isn’t performed.
+            Checks well-formedness (matching tags, quoted attributes, one root). DTD/XSD schema validation isn't performed.
           </p>
         </>
       }

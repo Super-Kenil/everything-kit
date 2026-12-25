@@ -220,7 +220,7 @@ export default function XmlJsonConverterTool({
     result.error
       ? { text: result.error, tone: "error" }
       : result.out
-        ? `Converted ${dir === "xml-to-json" ? "XML → JSON" : "JSON → XML"} locally`
+        ? `Converted ${dir === "xml-to-json" ? "XML → JSON" : "JSON → XML"} on-device`
         : "Paste input to convert",
   );
 

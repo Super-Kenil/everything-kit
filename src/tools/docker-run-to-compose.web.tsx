@@ -46,7 +46,7 @@ export default function DockerRunToComposeTool({
     result.errors.length
       ? { text: result.errors[0], tone: "error" }
       : result.yaml
-        ? `Converted to Docker Compose${composeVersion === "latest" ? "" : ` v${composeVersion}`} locally`
+        ? `Converted to Docker Compose${composeVersion === "latest" ? "" : ` v${composeVersion}`} · on-device`
         : "Paste a docker run command",
   );
 

@@ -66,7 +66,7 @@ export default function ListConverterTool({ initial }: { initial?: { files?: Fil
     listSuffix,
   ]);
 
-  useToolStatus(`${result.count} list item${result.count === 1 ? "" : "s"} converted locally`);
+  useToolStatus(`${result.count} list item${result.count === 1 ? "" : "s"} converted · on-device`);
 
   return (
     <TransformLayout

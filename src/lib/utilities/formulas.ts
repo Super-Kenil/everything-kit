@@ -150,7 +150,7 @@ export const FORMULAS: Record<string, Formula> = {
       const factor = Math.pow(1 + r / 100, years);
       return [
         { label: "Future cost of the same things", value: amount * factor, format: "money" },
-        { label: "What today’s amount will buy", value: amount / factor, format: "money", sub: "in today’s money" },
+        { label: "What today's amount will buy", value: amount / factor, format: "money", sub: "in today's money" },
         { label: "Total price increase", value: (factor - 1) * 100, format: "percent" },
       ];
     },
@@ -441,7 +441,7 @@ export const FORMULAS: Record<string, Formula> = {
       if (!values.length || values.length !== weights.length) return "Enter the same number of values and weights.";
       const totalWeight = weights.reduce((total, weight) => total + weight, 0);
       return totalWeight === 0
-        ? "Weights can’t add up to zero."
+        ? "Weights can't add up to zero."
         : [
             { label: "Weighted average", value: values.reduce((total, value, index) => total + value * weights[index], 0) / totalWeight, format: "number" },
             { label: "Total weight", value: totalWeight, format: "number" },
@@ -536,7 +536,7 @@ export const FORMULAS: Record<string, Formula> = {
       { key: "a", label: "Dividend", default: "-17" },
       { key: "b", label: "Divisor", default: "5" },
     ],
-    explain: "Remainder keeps the dividend’s sign; modulo is always between 0 and the divisor",
+    explain: "Remainder keeps the dividend's sign; modulo is always between 0 and the divisor",
     compute: (v) => {
       const [a, b] = [asNumber(v.a), asNumber(v.b)];
       return allFinite(a, b) && b !== 0
@@ -545,7 +545,7 @@ export const FORMULAS: Record<string, Formula> = {
             { label: "Remainder (a % b)", value: a % b, format: "number" },
             { label: "Integer quotient", value: Math.floor(a / b), format: "int" },
           ]
-        : "The divisor can’t be zero.";
+        : "The divisor can't be zero.";
     },
   },
   quadratic: {
@@ -558,7 +558,7 @@ export const FORMULAS: Record<string, Formula> = {
     explain: "x = (−b ± √(b² − 4ac)) ÷ 2a",
     compute: (v) => {
       const [a, b, c] = [asNumber(v.a), asNumber(v.b), asNumber(v.c)];
-      if (!allFinite(a, b, c) || a === 0) return "a can’t be zero.";
+      if (!allFinite(a, b, c) || a === 0) return "a can't be zero.";
       const discriminant = b * b - 4 * a * c;
       const round = (value: number) => Number(value.toPrecision(10));
       if (discriminant >= 0) {
@@ -591,7 +591,7 @@ export const FORMULAS: Record<string, Formula> = {
       else if (v.op === "−") raw = { n: first.n * second.d - second.n * first.d, d: first.d * second.d };
       else if (v.op === "×") raw = { n: first.n * second.n, d: first.d * second.d };
       else {
-        if (second.n === 0n) return "Can’t divide by zero.";
+        if (second.n === 0n) return "Can't divide by zero.";
         raw = { n: first.n * second.d, d: first.d * second.n };
       }
       const result = normalizeFraction(raw);
@@ -707,7 +707,7 @@ export const FORMULAS: Record<string, Formula> = {
       { key: "weight", label: "Weight", default: "70" },
       { key: "height", label: "Height", default: "175" },
     ],
-    explain: "BMI = weight (kg) ÷ height (m)². A screening measure only, it doesn’t account for muscle, age or build.",
+    explain: "BMI = weight (kg) ÷ height (m)². A screening measure only, it doesn't account for muscle, age or build.",
     compute: (v) => {
       const imperial = v.units === "imperial";
       const [weight, height] = [asNumber(v.weight), asNumber(v.height)];

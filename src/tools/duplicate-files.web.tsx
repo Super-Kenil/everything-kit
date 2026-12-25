@@ -70,7 +70,7 @@ export default function DuplicateFiles() {
           folders
           multiple
           title="Drop a folder"
-          hint="Finds files with identical contents using SHA-256, even when names differ. Browsers can’t delete files on disk; you get a list to act on."
+          hint="Finds files with identical contents using SHA-256, even when names differ. Browsers can't delete files on disk; you get a list to act on."
           icon={CopyCheck}
         />
       </ToolPage>

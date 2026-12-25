@@ -77,7 +77,7 @@ export default function PdfPassword({ preset }: { preset?: ToolPreset }) {
   const run = async () => {
     if (!file) return;
     if (mode !== "unlock" && newPw !== confirm) {
-      setMsg({ tone: "error", text: "Passwords don’t match." });
+      setMsg({ tone: "error", text: "Passwords don't match." });
       return;
     }
     if (mode !== "unlock" && !newPw && !restrict) {
@@ -138,7 +138,7 @@ export default function PdfPassword({ preset }: { preset?: ToolPreset }) {
             {
               unlock: "Enter its password once and save a copy that opens without one. Nothing is cracked or uploaded.",
               protect: "Encrypt it with AES-256 so it only opens with your password.",
-              change: "Replace its password or permissions; you’ll need the current password.",
+              change: "Replace its password or permissions; you'll need the current password.",
               restrict: "Block copying, editing or printing without requiring a password to open it.",
             }[mode]
           }
@@ -214,10 +214,10 @@ export default function PdfPassword({ preset }: { preset?: ToolPreset }) {
         >
           <span className="dropzone-icon !size-14 !bg-cat text-[#111]">{mode === "unlock" ? <LockOpen className="!size-7" aria-hidden="true" /> : <Lock className="!size-7" aria-hidden="true" />}</span>
           <h2 className="headline mt-5 text-[24px]">
-            {mode === "unlock" ? (needsPassword ? "Enter the password" : encrypted === false ? "This PDF isn’t locked" : "Unlock this PDF") : `${MODE_TITLES[mode]} this PDF`}
+            {mode === "unlock" ? (needsPassword ? "Enter the password" : encrypted === false ? "This PDF isn't locked" : "Unlock this PDF") : `${MODE_TITLES[mode]} this PDF`}
           </h2>
           <p className="mt-1 text-[13.5px] text-secondary">
-            {mode === "unlock" ? "We’ll decrypt it on this device and save a copy without the password." : "Everything happens in your browser; the password never leaves this device."}
+            {mode === "unlock" ? "We'll decrypt it on this device and save a copy without the password." : "Everything happens in your browser; the password never leaves this device."}
           </p>
           <div className="mt-5 flex flex-col gap-4">
             {(mode === "unlock" || mode === "change" || needsPassword) && passwordInput(mode === "unlock" ? "PDF password" : "Current password", pw, setPw)}
@@ -238,7 +238,7 @@ export default function PdfPassword({ preset }: { preset?: ToolPreset }) {
                     </PasswordInput>
                   )}
                 </Field>
-                {confirm && newPw !== confirm && <span className="text-xs font-semibold text-danger">Passwords don’t match.</span>}
+                {confirm && newPw !== confirm && <span className="text-xs font-semibold text-danger">Passwords don't match.</span>}
                 {restrict && passwordInput("Owner password (optional)", ownerPw, setOwnerPw)}
               </>
             )}

@@ -53,7 +53,7 @@ function parseField(raw: string, name: string, min: number, max: number, aliases
       const idx = aliases.indexOf(upper);
       if (idx >= 0) return idx + min;
     }
-    if (!/^\d+$/.test(token)) throw new CronError(`“${token}” isn’t valid in the ${name} field`);
+    if (!/^\d+$/.test(token)) throw new CronError(`“${token}” isn't valid in the ${name} field`);
     let val = Number(token);
     if (name === "day of week" && val === 7) val = 0;
     if (val < min || val > max) throw new CronError(`${name} must be between ${min} and ${max} (got ${token})`);

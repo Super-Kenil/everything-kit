@@ -88,7 +88,7 @@ export default function AudioSpectrogram() {
     setError(null);
     decodeAudio(file).then(
       (decoded) => active && setBuffer(decoded),
-      () => active && setError("This file couldn’t be decoded. The browser may not support its codec."),
+      () => active && setError("This file couldn't be decoded. The browser may not support its codec."),
     );
     return () => {
       active = false;

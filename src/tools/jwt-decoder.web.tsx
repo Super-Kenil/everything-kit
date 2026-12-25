@@ -149,7 +149,7 @@ function Verify({ jwt }: { jwt: ReturnType<typeof decodeJwt> }) {
   return (
     <div className="flex flex-col gap-2">
       <label className="text-xs text-secondary" htmlFor="jwt-secret">
-        Verify with shared secret ({alg}): computed locally with Web Crypto
+        Verify with shared secret ({alg}): computed on-device with Web Crypto
       </label>
       <div className="flex items-center gap-2">
         <Input id="jwt-secret" type="password" value={secret} onChange={(e) => setSecret(e.target.value)} placeholder="Secret" className="font-mono" autoComplete="off" />
@@ -184,7 +184,7 @@ export default function JwtDecoder({ preset }: { preset?: ToolPreset }) {
     }
   }, [token]);
 
-  useToolStatus(result ? (result.ok ? { text: "Decoded locally · signature not verified", tone: "info" as const } : { text: result.error, tone: "error" as const }) : "Paste a JWT");
+  useToolStatus(result ? (result.ok ? { text: "Decoded on-device · signature not verified", tone: "info" as const } : { text: result.error, tone: "error" as const }) : "Paste a JWT");
 
   const parts = token.trim().replace(/^Bearer\s+/i, "").split(".");
   const claims = result?.ok && result.jwt.payload && typeof result.jwt.payload === "object" ? (result.jwt.payload as Record<string, unknown>) : null;

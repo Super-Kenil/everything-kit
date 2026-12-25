@@ -81,7 +81,7 @@ export default function ImageCaptionTool({ preset }: { preset?: ToolPreset }) {
   const [error, setError] = useState<string | null>(null);
   const [opts, setOpts] = useState<CaptionOptions>({
     mode,
-    top: "When the tool runs locally",
+    top: "When the tool runs on-device",
     bottom: "and nothing gets uploaded",
     caption: "Write a caption",
     captionAt: "top",
@@ -108,7 +108,7 @@ export default function ImageCaptionTool({ preset }: { preset?: ToolPreset }) {
       setFile(next);
       setError(null);
     } catch {
-      setError("This file couldn’t be opened as an image.");
+      setError("This file couldn't be opened as an image.");
     }
   };
 
@@ -189,7 +189,7 @@ export default function ImageCaptionTool({ preset }: { preset?: ToolPreset }) {
       const blob = await canvasToBlob(canvasRef.current, format, 0.92);
       downloadBlob(blob, `${file.name.replace(/\.[^.]+$/, "")}-${opts.mode}.${format === "image/png" ? "png" : "jpg"}`);
     } catch {
-      setError("The image couldn’t be encoded.");
+      setError("The image couldn't be encoded.");
     }
   };
 

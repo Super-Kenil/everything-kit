@@ -16,7 +16,7 @@ export function NotFoundScreen() {
       <main className="grid min-h-[calc(100dvh-var(--header-height))] place-items-center px-4">
         <div className="w-full max-w-md text-center">
           <div className="font-mono text-7xl font-bold leading-none tracking-tight text-muted-foreground/50 sm:text-8xl">404</div>
-          <h1 className="mt-4 text-2xl font-bold tracking-tight text-foreground sm:text-3xl">This page doesn’t exist.</h1>
+          <h1 className="mt-4 text-2xl font-bold tracking-tight text-foreground sm:text-3xl">This page doesn't exist.</h1>
           <p className="mt-2 text-sm leading-relaxed text-muted-foreground">The tool you want probably does.</p>
           <Button render={<Link href="/" />} className="mt-6">
             Back to all tools

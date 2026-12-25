@@ -124,7 +124,7 @@ export default function VideoFrames({ preset }: { preset?: ToolPreset }) {
           Close
         </Button>
       </ToolActions>
-      {error && <ErrorNotice error={{ title: "Couldn’t play this video.", reason: error, action: "MP4 (H.264) and WebM work in most browsers. HEVC/ProRes may not." }} />}
+      {error && <ErrorNotice error={{ title: "Couldn't play this video.", reason: error, action: "MP4 (H.264) and WebM work in most browsers. HEVC/ProRes may not." }} />}
       <div className="grid gap-4 lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)]">
         <div className="card overflow-hidden p-0">
           {url && (
@@ -138,7 +138,7 @@ export default function VideoFrames({ preset }: { preset?: ToolPreset }) {
                 const video = event.currentTarget;
                 void ensureDuration(video).then((duration) => setInfo({ w: video.videoWidth, h: video.videoHeight, duration }));
               }}
-              onError={() => setError("This browser can’t decode this video’s codec.")}
+              onError={() => setError("This browser can't decode this video's codec.")}
             />
           )}
         </div>

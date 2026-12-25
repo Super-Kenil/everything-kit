@@ -118,7 +118,7 @@ export default function TimezoneConverter() {
           Add
         </Button>
       </div>
-      <p className="text-xs text-secondary">Daylight-saving rules come from this browser’s time zone database.</p>
+      <p className="text-xs text-secondary">Daylight-saving rules come from this browser's time zone database.</p>
     </ToolPage>
   );
 }

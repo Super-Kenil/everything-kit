@@ -282,9 +282,9 @@ function ImagesToPdfMobile() {
 function TextToPdfMobile({ slug }: { slug: string }) {
   const [content, setContent] = useState(
     slug === "html-to-pdf"
-      ? "<h1>Invoice Summary</h1><p>Generated locally on Android without uploading data.</p>"
+      ? "<h1>Invoice Summary</h1><p>Generated on-device on Android without uploading data.</p>"
       : slug === "markdown-to-pdf"
-        ? "# Project Notes\n\nEverything runs **100% locally** inside Everything Kit.\n\n- Zero server roundtrips\n- Native PDF export"
+        ? "# Project Notes\n\nEverything runs **100% on-device** inside Everything Kit.\n\n- Zero server roundtrips\n- Native PDF export"
         : "Everything Kit\n\nWrite or paste plain text here to export a multi-page printable PDF directly on your device.",
   );
   const [fontSize, setFontSize] = useState(12);

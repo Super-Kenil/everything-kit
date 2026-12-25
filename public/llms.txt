@@ -1,12 +1,12 @@
 # Everything Kit
 
-> Everything Kit is a free collection of 576 browser-based tools across 13 categories: Images, PDF, Data, Developer, Text, Design, Files, Utilities, Business, Social, Security, Media, IT Tools. Every tool runs locally in the browser, so files and text are never uploaded, there is no sign-up, and tools keep working offline after the first visit.
+> Everything Kit is a free collection of 629 browser-based tools across 13 categories: Images, PDF, Data, Developer, Text, Design, Files, Utilities, Business, Social, Security, Media, IT Tools. Every tool is privacy-first and runs in your browser—we don't know who you are or what you open, nothing is uploaded, there is no sign-up, and tools keep working offline after the first visit.
 
 ## Key facts
 
 - Price: Free. No account, no watermark, no daily limits.
 - Privacy: Files and text are processed on the user's device; nothing is uploaded.
-- Tools: 576 tools in 13 categories (576 implemented and live).
+- Tools: 629 tools in 13 categories (629 implemented and live).
 - Offline: Works offline after the first load.
 - Platforms: Any modern browser (Chrome, Safari, Edge, Firefox) on phone, tablet or desktop.
 - Android: Native Android app is in development; the web app is the current production release.
@@ -17,19 +17,19 @@
 - [All tool reference](https://everything.sknl.dev/llms-full.txt): Every tool with its category and description.
 - [Pricing](https://everything.sknl.dev/pricing.md): Machine-readable pricing facts.
 - [Sitemap](https://everything.sknl.dev/sitemap.xml): XML list of all category and tool URLs.
-- [Privacy](https://everything.sknl.dev/privacy): How local processing works and what leaves the browser.
+- [Privacy](https://everything.sknl.dev/privacy): How privacy-first processing works and what leaves the browser.
 - [Contact](https://everything.sknl.dev/contact): Feedback and bug reports for Super Kenil.
 - [GitHub](https://github.com/Super-Kenil/everything-kit): Source code and issue tracker.
 - [Report an issue](https://github.com/Super-Kenil/everything-kit/issues): Bug reports and tool requests.
 
 ## Categories
 
-- [Image Tools](https://everything.sknl.dev/images): Edit, convert, optimize and transform images locally. (99 tools)
+- [Image Tools](https://everything.sknl.dev/images): Edit, convert, optimize and transform images, privacy-first. (99 tools)
 - [PDF Tools](https://everything.sknl.dev/pdf): Work with PDFs privately. Merge, split, organize, sign and convert. (60 tools)
-- [Data Tools](https://everything.sknl.dev/data): Explore, clean, chart and convert CSV and JSON. (38 tools)
-- [Developer Tools](https://everything.sknl.dev/developer): Formatters, encoders, decoders, generators and references. (134 tools)
+- [Data Tools](https://everything.sknl.dev/data): Explore, clean, chart and convert CSV and JSON. (45 tools)
+- [Developer Tools](https://everything.sknl.dev/developer): Formatters, encoders, decoders, generators and references. (178 tools)
 - [Text Tools](https://everything.sknl.dev/text): Write, clean, count and transform text. (68 tools)
-- [Design Tools](https://everything.sknl.dev/design): Color, gradients, CSS, SVG and typography. (45 tools)
+- [Design Tools](https://everything.sknl.dev/design): Color, gradients, CSS, SVG and typography. (47 tools)
 - [File Tools](https://everything.sknl.dev/files): Inspect, archive, rename, compare and analyze files. (17 tools)
 - [Utilities](https://everything.sknl.dev/utilities): Unit converters and everyday calculators. (90 tools)
 - [Business Tools](https://everything.sknl.dev/business): Invoices, receipts, quotes and the numbers behind a business. (32 tools)
@@ -145,7 +145,7 @@
 ### PDF Tools (60 tools)
 
 - [PDF Studio](https://everything.sknl.dev/tools/pdf-studio): Organize, annotate, sign and watermark, all in one workspace
-- [Compress PDF](https://everything.sknl.dev/tools/pdf-compress): Reduce PDF file size locally
+- [Compress PDF](https://everything.sknl.dev/tools/pdf-compress): Privacy-first PDF compression to reduce file size
 - [Merge PDF](https://everything.sknl.dev/tools/pdf-merge): Combine multiple PDFs in any order
 - [PDF Editor](https://everything.sknl.dev/tools/pdf-editor): Add text, images and signatures, fill forms, organize pages and redact PDFs
 - [Split PDF](https://everything.sknl.dev/tools/pdf-split): Split by ranges, every page or every N pages
@@ -205,7 +205,7 @@
 - [Add Margins to PDF](https://everything.sknl.dev/tools/pdf-margins): Add white space around pages for binding or notes
 - [Merge Front & Back Scans](https://everything.sknl.dev/tools/pdf-interleave): Interleave two PDFs: front 1, back 1, front 2…
 
-### Data Tools (38 tools)
+### Data Tools (45 tools)
 
 - [CSV Studio](https://everything.sknl.dev/tools/csv-studio): Explore, profile, clean, chart and export tabular data
 - [JSON Studio](https://everything.sknl.dev/tools/json-studio): Format, validate, explore and convert JSON
@@ -245,8 +245,15 @@
 - [CSV to SQL INSERT](https://everything.sknl.dev/tools/csv-to-sql): INSERT statements (and CREATE TABLE) from CSV
 - [JSON to SQL INSERT](https://everything.sknl.dev/tools/json-to-sql): INSERT statements from an array of JSON objects
 - [Mock CSV Generator](https://everything.sknl.dev/tools/mock-csv): Synthetic CSV datasets from a schema
+- [JSON to BigQuery Schema](https://everything.sknl.dev/tools/json-to-bigquery): Infer BigQuery JSON table schemas from sample data
+- [JSON-LD Compacted](https://everything.sknl.dev/tools/jsonld-compacted): Compact a JSON-LD document against a context (offline-first)
+- [JSON-LD Expanded](https://everything.sknl.dev/tools/jsonld-expanded): Expand a JSON-LD document by resolving all terms to IRIs
+- [JSON-LD Flattened](https://everything.sknl.dev/tools/jsonld-flattened): Flatten a JSON-LD graph into a normalized node list
+- [JSON-LD Framed](https://everything.sknl.dev/tools/jsonld-framed): Reshape a JSON-LD graph using a JSON-LD frame
+- [JSON-LD to N-Quads](https://everything.sknl.dev/tools/jsonld-n-quads): Serialize a JSON-LD document to RDF N-Quads triples
+- [JSON-LD Normalized](https://everything.sknl.dev/tools/jsonld-normalized): Canonicalize a JSON-LD document using URDNA2015
 
-### Developer Tools (134 tools)
+### Developer Tools (178 tools)
 
 - [Regex Tester](https://everything.sknl.dev/tools/regex-tester): Live matching, capture groups and replace
 - [Diff Checker](https://everything.sknl.dev/tools/diff-checker): Compare text, JSON or code side by side
@@ -382,6 +389,50 @@
 - [SSH Key Generator](https://everything.sknl.dev/tools/ssh-key-generator): id_ed25519 / id_rsa key pairs ready for ~/.ssh and GitHub
 - [RSA Key Generator](https://everything.sknl.dev/tools/rsa-key-generator): 2048–4096-bit RSA keys in PEM (SPKI / PKCS#8)
 - [Open Graph Image (1200x630)](https://everything.sknl.dev/tools/og-image-maker): Link-preview images for websites and blogs
+- [JSON to Zod](https://everything.sknl.dev/tools/json-to-zod): Generate Zod validation schemas and inferred types from JSON
+- [JSON to Go Struct](https://everything.sknl.dev/tools/json-to-go): Generate Go structs with json tags from a JSON sample
+- [JSON to Go Bson](https://everything.sknl.dev/tools/json-to-go-bson): Generate Go structs with MongoDB bson tags from JSON
+- [JSON to Rust Serde](https://everything.sknl.dev/tools/json-to-rust-serde): Generate Rust structs with Serialize/Deserialize derives from JSON
+- [JSON to Java](https://everything.sknl.dev/tools/json-to-java): Generate Java record definitions from a JSON sample
+- [JSON to Kotlin](https://everything.sknl.dev/tools/json-to-kotlin): Generate Kotlin data classes from a JSON sample
+- [JSON to Scala Case Class](https://everything.sknl.dev/tools/json-to-scala-case-class): Generate Scala case classes from a JSON sample
+- [JSON to GraphQL](https://everything.sknl.dev/tools/json-to-graphql): Generate GraphQL SDL types from a JSON sample
+- [JSON to MySQL DDL](https://everything.sknl.dev/tools/json-to-mysql): Generate MySQL CREATE TABLE DDL from a JSON sample
+- [JSON to Mongoose Schema](https://everything.sknl.dev/tools/json-to-mongoose): Generate Mongoose MongoDB schemas from JSON
+- [JSON to JSDoc](https://everything.sknl.dev/tools/json-to-jsdoc): Generate JSDoc @typedef annotations from a JSON sample
+- [JSON to React PropTypes](https://everything.sknl.dev/tools/json-to-proptypes): Generate React PropTypes validators from JSON
+- [JSON to io-ts](https://everything.sknl.dev/tools/json-to-io-ts): Generate io-ts runtime codecs and static types from JSON
+- [JSON to Flow](https://everything.sknl.dev/tools/json-to-flow): Generate Flow type definitions from a JSON sample
+- [JSON to MobX-State-Tree](https://everything.sknl.dev/tools/json-to-mobx-state-tree): Generate MobX-State-Tree models from a JSON sample
+- [JSON to Sarcastic](https://everything.sknl.dev/tools/json-to-sarcastic): Generate Sarcastic validation shapes from a JSON sample
+- [JSON Schema to TypeScript](https://everything.sknl.dev/tools/json-schema-to-typescript): Convert JSON Schema definitions into TypeScript interfaces
+- [JSON Schema to Zod](https://everything.sknl.dev/tools/json-schema-to-zod): Convert JSON Schema with formats and constraints into Zod schemas
+- [JSON Schema to OpenAPI](https://everything.sknl.dev/tools/json-schema-to-openapi): Convert JSON Schema Draft-07/2020-12 to OpenAPI 3.0 schemas
+- [JSON Schema to Protobuf](https://everything.sknl.dev/tools/json-schema-to-protobuf): Convert JSON Schema objects into Protobuf v3 messages
+- [HTML to JSX](https://everything.sknl.dev/tools/html-to-jsx): Convert HTML markup into React JSX with camelCase props and style objects
+- [CSS to JS Objects](https://everything.sknl.dev/tools/css-to-js-objects): Convert CSS rules and declarations into JavaScript style objects
+- [CSS to Template Literal](https://everything.sknl.dev/tools/css-to-template-literal): Wrap CSS safely as a styled-components/Emotion template literal
+- [JavaScript to JSON](https://everything.sknl.dev/tools/javascript-to-json): Safely parse JS object literals to JSON without eval()
+- [HTML to Pug](https://everything.sknl.dev/tools/html-to-pug): Convert HTML markup into clean indented Pug templates
+- [CSS to TailwindCSS](https://everything.sknl.dev/tools/css-to-tailwind): Translate CSS rules, media queries and pseudo-classes to Tailwind utilities
+- [GraphQL to TypeScript](https://everything.sknl.dev/tools/graphql-to-typescript): Generate TypeScript types, enums and args from GraphQL SDL
+- [GraphQL to Flow](https://everything.sknl.dev/tools/graphql-to-flow): Generate Flow exact types and scalars from GraphQL SDL
+- [GraphQL to Java](https://everything.sknl.dev/tools/graphql-to-java): Generate Java classes, enums and interfaces from GraphQL SDL
+- [GraphQL to Introspection JSON](https://everything.sknl.dev/tools/graphql-to-introspection-json): Generate GraphQL introspection JSON directly from SDL
+- [GraphQL to Schema AST](https://everything.sknl.dev/tools/graphql-to-schema-ast): Parse GraphQL SDL or operations into a JSON AST
+- [GraphQL to Resolvers Signature](https://everything.sknl.dev/tools/graphql-to-resolvers-signature): Generate typed TypeScript GraphQL resolver maps
+- [GraphQL to Fragment Matcher](https://everything.sknl.dev/tools/graphql-to-fragment-matcher): Generate Apollo possibleTypes JSON for unions and interfaces
+- [GraphQL to React Components](https://everything.sknl.dev/tools/graphql-to-components): Generate typed Apollo React hook stubs from GraphQL operations or SDL
+- [GraphQL to TypeScript MongoDB](https://everything.sknl.dev/tools/graphql-to-typescript-mongodb): Generate MongoDB DbObject TypeScript interfaces from GraphQL directives
+- [TypeScript to JavaScript](https://everything.sknl.dev/tools/typescript-to-javascript): Strip TypeScript types and lower enums to clean JavaScript
+- [TypeScript to Declaration](https://everything.sknl.dev/tools/typescript-to-dts): Extract .d.ts type declaration files from TypeScript source
+- [TypeScript to Flow](https://everything.sknl.dev/tools/typescript-to-flow): Convert TypeScript types, Record, Partial and enums to Flow
+- [TypeScript to JSON Schema](https://everything.sknl.dev/tools/typescript-to-json-schema): Generate JSON Schema 2020-12 from TypeScript interfaces and types
+- [TypeScript to Zod](https://everything.sknl.dev/tools/typescript-to-zod): Generate Zod validation schemas from TypeScript interfaces and types
+- [Flow to JavaScript](https://everything.sknl.dev/tools/flow-to-javascript): Strip Flow type annotations and pragmas to plain JavaScript
+- [Flow to TypeScript](https://everything.sknl.dev/tools/flow-to-typescript): Convert Flow exact objects, maybe types and $utilities to TypeScript
+- [Flow to Declaration](https://everything.sknl.dev/tools/flow-to-dts): Generate TypeScript .d.ts declarations from Flow source
+- [JavaScript to TypeScript](https://everything.sknl.dev/tools/javascript-to-typescript): Infer TypeScript annotations from JavaScript values and JSDoc
 
 ### Text Tools (68 tools)
 
@@ -454,7 +505,7 @@
 - [Encrypt Text](https://everything.sknl.dev/tools/encrypt-text): Turn a message into password-protected Base64
 - [Decrypt Text](https://everything.sknl.dev/tools/decrypt-text): Read a message encrypted with Encrypt Text
 
-### Design Tools (45 tools)
+### Design Tools (47 tools)
 
 - [Color Picker](https://everything.sknl.dev/tools/color-tools): Pick and convert HEX, RGB, HSL, HSV and OKLCH
 - [Gradient Generator](https://everything.sknl.dev/tools/gradient-generator): Linear, radial and conic CSS gradients
@@ -501,6 +552,8 @@
 - [Lorem Ipsum](https://everything.sknl.dev/tools/lorem-ipsum): Placeholder paragraphs, sentences or words
 - [Aspect Ratio Calculator](https://everything.sknl.dev/tools/aspect-ratio): Calculate and scale dimensions by ratio
 - [DPI & Print Size](https://everything.sknl.dev/tools/dpi-calculator): Pixels, inches and DPI for printing
+- [SVG to JSX](https://everything.sknl.dev/tools/svg-to-jsx): Convert SVG markup into clean React JSX/TSX components
+- [SVG to React Native](https://everything.sknl.dev/tools/svg-to-react-native): Convert SVG markup into react-native-svg components
 
 ### File Tools (17 tools)
 
@@ -774,7 +827,7 @@
 - [HTML WYSIWYG Editor](https://everything.sknl.dev/tools/html-wysiwyg-editor): Rich-text visual editor with live formatted HTML output
 - [Docker Run to Compose](https://everything.sknl.dev/tools/docker-run-to-docker-compose-converter): Convert docker run commands into docker-compose.yml
 - [Emoji Picker](https://everything.sknl.dev/tools/emoji-picker): Search emojis by keyword, group, code point or Unicode
-- [Bcrypt Hash & Verify](https://everything.sknl.dev/tools/bcrypt): Hash passwords with bcrypt and verify hashes locally
+- [Bcrypt Hash & Verify](https://everything.sknl.dev/tools/bcrypt): Privacy-first bcrypt password hashing and verification
 - [ULID Generator](https://everything.sknl.dev/tools/ulid-generator): Generate and inspect lexicographically sortable ULIDs
 - [BIP39 Passphrase Generator](https://everything.sknl.dev/tools/bip39-generator): Generate and convert BIP39 mnemonic phrases and entropy
 - [Password Strength Analyzer](https://everything.sknl.dev/tools/password-strength-analyzer): Estimate password entropy, score and brute-force crack time
@@ -792,13 +845,13 @@
 - [Outlook SafeLink Decoder](https://everything.sknl.dev/tools/safelink-decoder): Extract the original destination URL from SafeLinks URLs
 - [Random Port Generator](https://everything.sknl.dev/tools/random-port-generator): Generate random TCP/UDP port numbers outside well-known ports
 - [Email Normalizer](https://everything.sknl.dev/tools/email-normalizer): Canonicalize email addresses by provider dot and plus rules
-- [MAC Address Lookup](https://everything.sknl.dev/tools/mac-address-lookup): Find hardware vendor details from a MAC address locally
+- [MAC Address Lookup](https://everything.sknl.dev/tools/mac-address-lookup): Privacy-first MAC address lookup to find hardware vendor details
 - [MAC Address Generator](https://everything.sknl.dev/tools/mac-address-generator): Generate random MAC addresses with custom OUI prefixes
 - [IPv6 ULA Generator](https://everything.sknl.dev/tools/ipv6-ula-generator): Generate RFC 4193 IPv6 Unique Local Addresses from a MAC
 - [ETA Calculator](https://everything.sknl.dev/tools/eta-calculator): Estimate total duration and exact completion time from rate
 - [Benchmark Builder](https://everything.sknl.dev/tools/benchmark-builder): Compare execution samples with mean, variance and Markdown tables
 - [String Obfuscator](https://everything.sknl.dev/tools/string-obfuscator): Mask sensitive strings while keeping leading or trailing characters
 - [Numeronym Generator](https://everything.sknl.dev/tools/numeronym-generator): Shorten words into numeronyms like i18n and k8s
-- [ASCII Art Text Generator](https://everything.sknl.dev/tools/ascii-text-drawer): Render text banners in 300+ FIGlet ASCII fonts locally
+- [ASCII Art Text Generator](https://everything.sknl.dev/tools/ascii-text-drawer): Privacy-first ASCII banner generator with 300+ FIGlet fonts
 - [Phone Parser & Formatter](https://everything.sknl.dev/tools/phone-parser-and-formatter): Parse, validate and format phone numbers worldwide
 - [IBAN Validator & Parser](https://everything.sknl.dev/tools/iban-validator-and-parser): Validate IBAN numbers, extract BBAN and check QR-IBAN

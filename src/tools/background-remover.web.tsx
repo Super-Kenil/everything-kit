@@ -214,7 +214,7 @@ export default function BackgroundRemover({ preset }: { preset?: ToolPreset }) {
       setError(null);
       setInfo(null);
     } catch {
-      setError("This file couldn’t be opened as an image.");
+      setError("This file couldn't be opened as an image.");
     }
   };
   useIncomingFiles((files) => void openFiles(files));

@@ -60,7 +60,7 @@ export default function SafelinkDecoderTool({
     parsed.error
       ? { text: parsed.error, tone: "error" }
       : parsed.url
-        ? "Decoded destination URL locally"
+        ? "Decoded destination URL · on-device"
         : "Paste an Outlook SafeLinks URL",
   );
 

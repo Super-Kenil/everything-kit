@@ -110,7 +110,7 @@ export default function QrGeneratorTool({ preset }: { preset?: ToolPreset }) {
     } catch (err) {
       return {
         matrix: null,
-        error: err instanceof QrTooLongError ? err.message : "Couldn’t create the QR code.",
+        error: err instanceof QrTooLongError ? err.message : "Couldn't create the QR code.",
       };
     }
   }, [payload, ecLevel]);

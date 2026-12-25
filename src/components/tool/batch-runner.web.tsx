@@ -191,7 +191,7 @@ export function BatchRunner({
           ]}
         />
         {!encodable.has("image/avif") && (
-          <p className="text-2xs text-muted">AVIF encoding isn’t supported by this browser.</p>
+          <p className="text-2xs text-muted">AVIF encoding isn't supported by this browser.</p>
         )}
         {showQuality && (
           <Slider label="Quality" min={1} max={100} value={quality} onChange={setQuality} format={(v) => `${v}%`} />
@@ -339,7 +339,7 @@ export function BatchRunner({
                 ) : item && !item.ok ? (
                   <span className="max-w-[50%] truncate text-xs text-warning" title={item.error}>
                     {/heic|decode/i.test(item.error ?? "") || /\.heic$/i.test(file.name)
-                      ? "This browser can’t decode this format"
+                      ? "This browser can't decode this format"
                       : item.error}
                   </span>
                 ) : (

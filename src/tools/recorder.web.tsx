@@ -128,12 +128,12 @@ export default function Recorder({ preset }: { preset?: ToolPreset }) {
       const name = (caught as { name?: string })?.name;
       setError(
         name === "NotAllowedError"
-          ? { title: "Permission was denied.", reason: "The browser (or your system settings) blocked access.", action: "Allow access in the address bar’s site settings and try again. On macOS, also check System Settings › Privacy & Security." }
+          ? { title: "Permission was denied.", reason: "The browser (or your system settings) blocked access.", action: "Allow access in the address bar's site settings and try again. On macOS, also check System Settings › Privacy & Security." }
           : name === "NotFoundError" || name === "OverconstrainedError"
             ? { title: "No device found.", reason: "No camera or microphone matching the request is available.", action: "Connect a device or choose another one." }
             : name === "NotReadableError"
               ? { title: "The device is busy.", reason: "Another app may be using the camera or microphone.", action: "Close other apps that use it and try again." }
-              : { title: "Recording isn’t available.", reason: (caught as Error)?.message || "This browser doesn’t support it here.", action: "Try a current version of Chrome, Edge, Firefox or Safari." },
+              : { title: "Recording isn't available.", reason: (caught as Error)?.message || "This browser doesn't support it here.", action: "Try a current version of Chrome, Edge, Firefox or Safari." },
       );
       return null;
     }
@@ -150,7 +150,7 @@ export default function Recorder({ preset }: { preset?: ToolPreset }) {
     const candidates = mode === "voice" ? AUDIO_TYPES : VIDEO_TYPES;
     const mime = typeof MediaRecorder === "undefined" ? null : (candidates.find((type) => MediaRecorder.isTypeSupported(type)) ?? null);
     if (!mime) {
-      setError({ title: "Recording isn’t supported.", reason: "This browser has no MediaRecorder for this format.", action: "Try Chrome, Edge, Firefox or Safari." });
+      setError({ title: "Recording isn't supported.", reason: "This browser has no MediaRecorder for this format.", action: "Try Chrome, Edge, Firefox or Safari." });
       return;
     }
     if (recording) URL.revokeObjectURL(recording.url);
@@ -274,7 +274,7 @@ export default function Recorder({ preset }: { preset?: ToolPreset }) {
         <ErrorNotice
           error={{
             title: "Not available in this browser.",
-            reason: mode === "screen" ? "Screen capture needs a desktop browser (mobile browsers can’t record the screen)." : "Camera and microphone access needs a secure (https or localhost) page in a current browser.",
+            reason: mode === "screen" ? "Screen capture needs a desktop browser (mobile browsers can't record the screen)." : "Camera and microphone access needs a secure (https or localhost) page in a current browser.",
             action: "Try Chrome, Edge, Firefox or Safari on a computer.",
           }}
         />
@@ -374,7 +374,7 @@ export default function Recorder({ preset }: { preset?: ToolPreset }) {
           </ul>
         </section>
       )}
-      <Notice>Recordings are held in this tab’s memory and never uploaded. They’re lost if you close the tab without downloading.</Notice>
+      <Notice>Recordings are held in this tab's memory and never uploaded. They're lost if you close the tab without downloading.</Notice>
     </ToolPage>
   );
 }

@@ -69,7 +69,7 @@ export default function UserAgentTool({ initial }: { initial?: { files?: File[];
         </label>
         <Textarea id="ua" value={ua} onChange={(e) => setUa(e.target.value)} rows={3} mono />
         <Button size="sm" variant="ghost" className="self-start" onClick={() => setUa(navigator.userAgent)}>
-          Use this browser’s User-Agent
+          Use this browser's User-Agent
         </Button>
       </section>
       <div className="grid gap-3 sm:grid-cols-2">

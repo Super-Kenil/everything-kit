@@ -38,7 +38,7 @@ export function CategoryScreen({ category }: { category: string }) {
                 <span className="h-3 w-px bg-border" aria-hidden="true" />
                 <span className="tabular-nums">{c.tools.length} tools</span>
                 <span className="h-3 w-px bg-border" aria-hidden="true" />
-                <span>Everything runs locally</span>
+                <span>Everything runs on-device</span>
               </div>
             </div>
             <span className="hidden shrink-0 pt-2 sm:block">

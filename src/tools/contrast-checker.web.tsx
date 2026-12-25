@@ -156,7 +156,7 @@ export default function ContrastChecker() {
 
       {!valid && (
         <p className="text-sm text-danger">
-          {fg ? "The background color" : "The text color"} isn’t a recognized color.
+          {fg ? "The background color" : "The text color"} isn't a recognized color.
         </p>
       )}
     </ToolPage>

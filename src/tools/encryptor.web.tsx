@@ -65,7 +65,7 @@ async function encryptBytes(data: Uint8Array, password: string, name = "", itera
 }
 
 async function decryptBytes(bytes: Uint8Array, password: string): Promise<{ name: string; data: Uint8Array<ArrayBuffer> }> {
-  if (!isEvryHeader(bytes)) throw new CryptoFormatError("This isn’t a file encrypted with this tool (format EVRY v1).", "format");
+  if (!isEvryHeader(bytes)) throw new CryptoFormatError("This isn't a file encrypted with this tool (format EVRY v1).", "format");
   const header = new Uint8Array(bytes.slice(0, 37).buffer);
   const iterations = new DataView(bytes.buffer, bytes.byteOffset).getUint32(5);
   if (iterations < 1000 || iterations > 10_000_000) throw new CryptoFormatError("The file header is damaged.", "format");
@@ -98,7 +98,7 @@ async function decryptB64ToText(b64: string, password: string): Promise<string> 
   try {
     bytes = Uint8Array.from(atob(b64.trim().replace(/\s+/g, "")), (c) => c.charCodeAt(0));
   } catch {
-    throw new CryptoFormatError("That isn’t valid Base64 ciphertext.", "format");
+    throw new CryptoFormatError("That isn't valid Base64 ciphertext.", "format");
   }
   const { data } = await decryptBytes(bytes, password);
   return new TextDecoder().decode(data);
@@ -182,7 +182,7 @@ export default function EncryptorTool({ preset }: { preset?: ToolPreset }) {
         }
       }
     } catch (e) {
-      setError((e as Error).message || "That didn’t work.");
+      setError((e as Error).message || "That didn't work.");
     } finally {
       setBusy(false);
     }
@@ -256,7 +256,7 @@ export default function EncryptorTool({ preset }: { preset?: ToolPreset }) {
         {dir === "encrypt" && (
           <div>
             <PasswordField label="Confirm password" value={confirm} onChange={setConfirm} confirm />
-            {mismatch && confirm && <p className="mt-1 text-xs font-semibold text-danger">Passwords don’t match.</p>}
+            {mismatch && confirm && <p className="mt-1 text-xs font-semibold text-danger">Passwords don't match.</p>}
           </div>
         )}
         {dir === "encrypt" && password && password.length < 10 && (
@@ -267,7 +267,7 @@ export default function EncryptorTool({ preset }: { preset?: ToolPreset }) {
       {error && (
         <ErrorNotice
           error={{
-            title: `Couldn’t ${dir}.`,
+            title: `Couldn't ${dir}.`,
             reason: error,
             action: dir === "decrypt" ? "Check the password. Files must have been encrypted with this tool." : "Try again.",
           }}
@@ -302,7 +302,7 @@ export default function EncryptorTool({ preset }: { preset?: ToolPreset }) {
 
       <Notice title="How it works">
         Your password is stretched with PBKDF2-SHA-256 (600,000 iterations, random 16-byte salt) into an AES-256-GCM key; a random 12-byte nonce is used per file, and the header
-        is authenticated so tampering is detected. The format is documented in the source (“EVRY” v1). There’s no recovery: if the password is lost, the data is too.
+        is authenticated so tampering is detected. The format is documented in the source (“EVRY” v1). There's no recovery: if the password is lost, the data is too.
       </Notice>
     </ToolPage>
   );

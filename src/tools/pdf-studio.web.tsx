@@ -154,7 +154,7 @@ function PageThumb({
       {url ? (
         <img src={url} alt="" className="size-full object-contain" draggable={false} />
       ) : page.blank ? null : failed ? (
-        <span className="text-2xs text-danger">Couldn’t render</span>
+        <span className="text-2xs text-danger">Couldn't render</span>
       ) : (
         <Loader2 className="size-4 animate-spin text-black/30" />
       )}

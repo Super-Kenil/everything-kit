@@ -18,7 +18,7 @@ import { sanitizeMarkdownHtml } from "@/lib/text/sanitize";
 
 const SAMPLE = `# Markdown Editor
 
-Write on the left, see the **sanitized preview** on the right. Everything stays in this browser, drafts autosave locally.
+Write on the left, see the **sanitized preview** on the right. It's privacy-first—everything stays in this browser, and drafts autosave automatically.
 
 ## Features
 
@@ -28,8 +28,8 @@ Write on the left, see the **sanitized preview** on the right. Everything stays 
 
 | Tool | Runs |
 | ---- | ---- |
-| Preview | Locally |
-| Export | Locally |
+| Preview | on-device |
+| Export | on-device |
 
 - [x] Write
 - [ ] Ship
@@ -83,7 +83,7 @@ export default function MarkdownEditor({ preset }: { preset?: ToolPreset }) {
   });
 
   const stats = useMemo(() => analyzeText(debouncedPreview), [debouncedPreview]);
-  useToolStatus(`${stats.words.toLocaleString()} words · ${stats.lines.toLocaleString()} lines · draft autosaved locally`);
+  useToolStatus(`${stats.words.toLocaleString()} words · ${stats.lines.toLocaleString()} lines · draft autosaved on-device`);
 
   const activeLayout: Layout = isDesktop || layout !== "split" ? layout : "edit";
 

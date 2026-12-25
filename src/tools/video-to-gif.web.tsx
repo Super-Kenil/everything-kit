@@ -76,7 +76,7 @@ export default function VideoToGif() {
       const bytes = encodeGif({ frames, width, height, delayMs: Math.round(1000 / fps), loop, colors: Number(colors) });
       setOutput(new Blob([bytes as BlobPart], { type: "image/gif" }));
     } catch {
-      setError("The GIF couldn’t be created. Try a shorter clip or a smaller width.");
+      setError("The GIF couldn't be created. Try a shorter clip or a smaller width.");
     } finally {
       setProgress(null);
       video.removeAttribute("src");
@@ -121,7 +121,7 @@ export default function VideoToGif() {
                   setLength(Math.max(0.5, Math.min(4, duration)));
                 });
               }}
-              onError={() => setError("This browser can’t decode this video.")}
+              onError={() => setError("This browser can't decode this video.")}
             />
           )}
         </div>

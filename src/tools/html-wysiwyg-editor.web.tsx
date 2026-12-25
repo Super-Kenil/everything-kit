@@ -113,7 +113,7 @@ export default function HtmlWysiwygEditorTool() {
 
   const formattedHtml = useMemo(() => formatHtmlOutput(rawHtml), [rawHtml]);
 
-  useToolStatus(`${formattedHtml.length.toLocaleString()} HTML characters (sanitized locally)`);
+  useToolStatus(`${formattedHtml.length.toLocaleString()} HTML characters (sanitization on-device)`);
 
   return (
     <ToolPage wide>

@@ -63,7 +63,7 @@ export default function HtmlToPugTool({
     result.error
       ? { text: result.error, tone: "error" }
       : input.trim()
-        ? "Converted HTML → Pug locally"
+        ? "Converted HTML → Pug on-device"
         : "Paste HTML to convert",
   );
 

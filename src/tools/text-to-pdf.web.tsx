@@ -77,7 +77,7 @@ export default function TextToPdfTool({ preset }: { preset?: ToolPreset }) {
       downloadBlob(pdfBlob(res.bytes), `${(title || "document").replace(/[^\w-]+/g, "-").toLowerCase()}.pdf`);
       toast(
         res.replaced
-          ? `${res.pages} pages · ${res.replaced} character(s) the built-in fonts can’t draw became “?”, use Print for other scripts`
+          ? `${res.pages} pages · ${res.replaced} character(s) the built-in fonts can't draw became “?”, use Print for other scripts`
           : `${res.pages} page${res.pages === 1 ? "" : "s"} saved`,
         res.replaced ? "info" : "success",
         5000,

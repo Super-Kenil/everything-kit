@@ -104,7 +104,7 @@ export default function ImagesToPdfTool({ initial }: { initial?: { files?: File[
         setError(
           describeError(err, {
             ...COMMON_ERRORS.pdfExport,
-            reason: "An image may be in a format this browser can’t decode, or memory ran out.",
+            reason: "An image may be in a format this browser can't decode, or memory ran out.",
           }),
         );
       }

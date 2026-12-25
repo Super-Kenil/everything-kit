@@ -978,14 +978,14 @@ function parseEncryptDict(dict: PDFDict, id0: Uint8Array): SecurityParams {
   const filter = nameStr(get("Filter"));
   if (filter !== "Standard") {
     throw new PdfCryptoError(
-      `This PDF uses ${filter ? `the “${filter}”` : "an unknown"} security handler (certificate or DRM based), which can’t be opened with a password.`,
+      `This PDF uses ${filter ? `the “${filter}”` : "an unknown"} security handler (certificate or DRM based), which can't be opened with a password.`,
       "unsupported"
     );
   }
 
   const V = numVal(get("V")) ?? 0;
   const R = numVal(get("R")) ?? 2;
-  if (R < 2 || R > 6 || V > 5) throw new PdfCryptoError(`Encryption revision ${R} isn’t supported.`, "unsupported");
+  if (R < 2 || R > 6 || V > 5) throw new PdfCryptoError(`Encryption revision ${R} isn't supported.`, "unsupported");
 
   let lengthBits = numVal(get("Length")) ?? 40;
   let stmMethod: SecurityParams["stmMethod"] = "RC4";
@@ -1305,7 +1305,7 @@ async function parseRawPdfWithOffsets(bytes: Uint8Array) {
   try {
     return { ctx: await parser.parseDocument(), objStms, offsets };
   } catch {
-    throw new PdfCryptoError("This file isn’t a readable PDF. It may be damaged.", "invalid");
+    throw new PdfCryptoError("This file isn't a readable PDF. It may be damaged.", "invalid");
   }
 }
 
@@ -1411,12 +1411,12 @@ async function transformAllObjects(
 export async function pdfUnlock(bytes: Uint8Array, password: string, onProgress?: (done: number, total: number) => void) {
   const { ctx, objStms, offsets } = await parseRawPdfWithOffsets(bytes);
   const enc = getEncryptRefAndDict(ctx);
-  if (!enc) throw new PdfCryptoError("This PDF isn’t password-protected.", "invalid");
+  if (!enc) throw new PdfCryptoError("This PDF isn't password-protected.", "invalid");
 
   const params = parseEncryptDict(enc.dict, getId0(ctx));
   const freeAuth = await authenticatePdf(params, "");
   const auth = freeAuth ?? (password ? await authenticatePdf(params, password) : null);
-  if (!auth) throw new PdfCryptoError(password ? "That password isn’t correct for this PDF." : "This PDF needs a password to open.", "password");
+  if (!auth) throw new PdfCryptoError(password ? "That password isn't correct for this PDF." : "This PDF needs a password to open.", "password");
 
   const cipher = new PdfCipher(params, auth.key);
   await transformAllObjects(ctx, enc.ref, params, (ref) => (b, k) => cipher.decrypt(b, ref.objectNumber, ref.generationNumber, k), onProgress);
@@ -1442,7 +1442,7 @@ export async function pdfUnlock(bytes: Uint8Array, password: string, onProgress?
 
   if (enc.ref) ctx.delete(enc.ref);
   ctx.trailerInfo.Encrypt = undefined;
-  if (!ctx.trailerInfo.Root) throw new PdfCryptoError("This PDF is damaged: its page tree couldn’t be found.", "invalid");
+  if (!ctx.trailerInfo.Root) throw new PdfCryptoError("This PDF is damaged: its page tree couldn't be found.", "invalid");
 
   return {
     bytes: await PDFStreamWriter.forContext(ctx, Infinity, true, 50).serializeToBuffer(),
@@ -1461,7 +1461,7 @@ export async function pdfProtect(
   try {
     doc = await PDFDocument.load(input, { ignoreEncryption: true, updateMetadata: false });
   } catch {
-    throw new PdfCryptoError("This file isn’t a readable PDF. It may be damaged.", "invalid");
+    throw new PdfCryptoError("This file isn't a readable PDF. It may be damaged.", "invalid");
   }
   if (doc.isEncrypted) throw new PdfCryptoError("This PDF is already encrypted. Unlock it first.", "unsupported");
   if (!opts.userPassword && !opts.ownerPassword && Object.values(opts.permissions).every(Boolean)) {

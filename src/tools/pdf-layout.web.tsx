@@ -187,8 +187,8 @@ export default function PdfLayoutTool({
       ? errObj?.code === "encrypted"
         ? pdfErrorInfo(errObj)
         : {
-            title: "This layout couldn’t be created.",
-            reason: errObj?.message || "The PDF couldn’t be processed.",
+            title: "This layout couldn't be created.",
+            reason: errObj?.message || "The PDF couldn't be processed.",
             action: "Check the page range and margins, or try another PDF.",
           }
       : null);
@@ -214,7 +214,7 @@ export default function PdfLayoutTool({
             const pdfs = incoming.filter((f) => /pdf$/i.test(f.type) || /\.pdf$/i.test(f.name));
             if (!pdfs.length) {
               setLocalError({
-                title: "That isn’t a PDF.",
+                title: "That isn't a PDF.",
                 reason: "Only PDF files can be laid out here.",
                 action: "Choose a .pdf file.",
               });
@@ -234,7 +234,7 @@ export default function PdfLayoutTool({
           hint={
             mode === "alternate"
               ? files.length
-                ? `Fronts: ${files[0].name}. The second PDF is usually scanned last-page-first, so it’s reversed by default.`
+                ? `Fronts: ${files[0].name}. The second PDF is usually scanned last-page-first, so it's reversed by default.`
                 : "For one-sided scanners: scan all fronts, then all backs. Pages are merged as front 1, back 1, front 2…"
               : "Pages are processed in this browser; nothing is uploaded."
           }
@@ -428,7 +428,7 @@ export default function PdfLayoutTool({
           )}
           {(mode === "nup" || mode === "booklet") && (
             <p className="text-xs text-secondary">
-              Pages are placed as artwork on new sheets, so links and form fields aren’t carried over.
+              Pages are placed as artwork on new sheets, so links and form fields aren't carried over.
             </p>
           )}
         </section>

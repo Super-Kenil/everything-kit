@@ -45,7 +45,7 @@ export function buildLlmsFiles() {
 
   const index = `# ${site.name}
 
-> ${site.name} is a free collection of ${totalTools} browser-based tools across ${categories.length} categories: ${categories.map((c) => c.label).join(", ")}. Every tool runs locally in the browser, so files and text are never uploaded, there is no sign-up, and tools keep working offline after the first visit.
+> ${site.name} is a free collection of ${totalTools} browser-based tools across ${categories.length} categories: ${categories.map((c) => c.label).join(", ")}. Every tool is privacy-first and runs in your browser—we don't know who you are or what you open, nothing is uploaded, there is no sign-up, and tools keep working offline after the first visit.
 
 ## Key facts
 
@@ -62,7 +62,7 @@ export function buildLlmsFiles() {
 - [All tool reference](${site.url}/llms-full.txt): Every tool with its category and description.
 - [Pricing](${site.url}/pricing.md): Machine-readable pricing facts.
 - [Sitemap](${site.url}/sitemap.xml): XML list of all category and tool URLs.
-- [Privacy](${site.url}/privacy): How local processing works and what leaves the browser.
+- [Privacy](${site.url}/privacy): How privacy-first processing works and what leaves the browser.
 - [Contact](${site.url}/contact): Feedback and bug reports for ${site.author}.
 - [GitHub](${site.github}): Source code and issue tracker.
 - [Report an issue](${site.issuesUrl}): Bug reports and tool requests.

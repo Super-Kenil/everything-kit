@@ -191,7 +191,7 @@ export default function PasswordStrengthAnalyzerTool() {
       </ResultGrid>
 
       <p className="text-xs text-secondary">
-        Computed locally using character pool entropy. Does not account for dictionary words, leaked password lists, or predictable patterns.
+        Computed on-device using character pool entropy. Does not account for dictionary words, leaked password lists, or predictable patterns.
       </p>
     </ToolPage>
   );

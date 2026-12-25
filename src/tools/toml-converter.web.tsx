@@ -118,7 +118,7 @@ export default function TomlConverterTool({
     result.error
       ? { text: result.error, tone: "error" }
       : input.trim()
-        ? `Converted ${from.toUpperCase()} → ${to.toUpperCase()} locally`
+        ? `Converted ${from.toUpperCase()} → ${to.toUpperCase()} on-device`
         : `Paste ${from.toUpperCase()} to convert`,
   );
 

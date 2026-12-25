@@ -53,7 +53,7 @@ export default function MacAddressLookupTool() {
         : !parsed
           ? { text: "Enter a valid MAC address or 6-hex OUI prefix", tone: "error" }
           : vendorText
-            ? `Vendor found locally for OUI ${parsed.oui}`
+            ? `Vendor found on-device for OUI ${parsed.oui}`
             : `No OUI vendor found for ${parsed.oui}`,
   );
 

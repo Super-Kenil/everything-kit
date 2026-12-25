@@ -161,7 +161,7 @@ export default function FancyTextTool({ preset }: { preset?: ToolPreset }) {
         </ul>
       )}
       <Notice>
-        These are real Unicode characters, so they work in bios, posts and names. Screen readers may spell them out letter by letter, and some apps or fonts don’t show every style,
+        These are real Unicode characters, so they work in bios, posts and names. Screen readers may spell them out letter by letter, and some apps or fonts don't show every style,
         keep important text plain.
       </Notice>
     </ToolPage>

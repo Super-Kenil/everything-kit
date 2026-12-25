@@ -238,7 +238,7 @@ export function SettingsView() {
             <CardDescription className="text-xs">
               {storage
                 ? `Using ${formatBytes(storage.usage)}${storage.quota ? ` of ${formatBytes(storage.quota)}` : ""} browser storage.`
-                : "Stored locally in browser IndexedDB and localStorage."}
+                : "Stored on-device"}
             </CardDescription>
             <p className="pt-1 text-xs leading-relaxed text-muted-foreground">
               <Shield className="mr-1 inline size-3.5 align-[-2px]" strokeWidth={1.75} aria-hidden="true" />

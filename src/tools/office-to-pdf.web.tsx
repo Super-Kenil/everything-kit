@@ -162,7 +162,7 @@ export default function WordToPdfTool() {
       return;
     }
     if (head[0] !== 80 || head[1] !== 75) {
-      toast(`That doesn’t look like a ${DOCX_SPEC.ext} file.`, "error");
+      toast(`That doesn't look like a ${DOCX_SPEC.ext} file.`, "error");
       return;
     }
     setBusy(true);
@@ -174,7 +174,7 @@ export default function WordToPdfTool() {
       setRendered({ name: file.name, html, count: res.count });
     } catch (err) {
       toast(
-        `Couldn’t read this ${DOCX_SPEC.label}${err instanceof Error && err.message ? `: ${err.message}` : ""}.`,
+        `Couldn't read this ${DOCX_SPEC.label}${err instanceof Error && err.message ? `: ${err.message}` : ""}.`,
         "error",
         6000,
       );

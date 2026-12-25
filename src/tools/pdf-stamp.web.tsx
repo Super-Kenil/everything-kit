@@ -74,7 +74,7 @@ export default function PdfStampTool({
       downloadBlob(pdfBlob(res.bytes), `${baseName(pdf.file.name)}-${mode === "bates" ? "bates" : "stamped"}.pdf`);
       toast(
         res.replaced
-          ? `Saved: ${res.replaced} character(s) the built-in PDF font can’t draw were replaced with “?”`
+          ? `Saved: ${res.replaced} character(s) the built-in PDF font can't draw were replaced with “?”`
           : "Saved",
         res.replaced ? "info" : "success",
       );

@@ -169,7 +169,7 @@ export default function PdfCompressTool({ initial }: { initial?: { files?: File[
               [
                 "structure",
                 "Optimize structure",
-                "Lossless. Removes unused objects and compresses the file’s internal structure. Text stays selectable. Savings are usually modest.",
+                "Lossless. Removes unused objects and compresses the file's internal structure. Text stays selectable. Savings are usually modest.",
               ],
               [
                 "raster",
@@ -218,7 +218,7 @@ export default function PdfCompressTool({ initial }: { initial?: { files?: File[
       )}
 
       <Notice tone="warning">
-        Client-side compression can’t match desktop software in every case. Output quality and size vary by document, always check the result.
+        Client-side compression can't match desktop software in every case. Output quality and size vary by document, always check the result.
       </Notice>
       {pdf.error && <ErrorNotice error={pdf.error} onDismiss={() => pdf.setError(null)} />}
       {progress && (
@@ -248,7 +248,7 @@ export default function PdfCompressTool({ initial }: { initial?: { files?: File[
           </div>
           {savings <= 0 && (
             <p className="text-xs text-warning">
-              The result isn’t smaller.{" "}
+              The result isn't smaller.{" "}
               {mode === "structure" ? "Try “Reduce to images”." : "Lower the resolution or quality, or keep the original."}
             </p>
           )}
