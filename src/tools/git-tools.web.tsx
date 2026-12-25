@@ -575,7 +575,7 @@ function GithubUrlTool({ initial }: { initial?: { text?: string } }) {
       const clean = urlStr.trim().replace(/\.git$/, "");
       const ssh = clean.match(/^git@github\.com:([^/]+)\/(.+)$/);
       const u = new URL(ssh ? `https://github.com/${ssh[1]}/${ssh[2]}` : /^https?:/.test(clean) ? clean : `https://${clean}`);
-      if (!/(^|\.)github(usercontent)?\.com$/.test(u.hostname)) throw new Error("This isn’t a github.com URL.");
+      if (!/(^|\.)github(usercontent)?\.com$/.test(u.hostname)) throw new Error("This isn't a github.com URL.");
       const segs = u.pathname.split("/").filter(Boolean);
       const owner = segs[0] ?? "";
       const repo = segs[1] ?? "";
@@ -621,7 +621,7 @@ function GithubUrlTool({ initial }: { initial?: { text?: string } }) {
       return { g: { ...info, links }, error: null as string | null };
     } catch (err) {
       const msg = (err as Error).message;
-      return { g: null, error: msg.startsWith("This") ? msg : "That doesn’t look like a URL." };
+      return { g: null, error: msg.startsWith("This") ? msg : "That doesn't look like a URL." };
     }
   }, [urlStr]);
 

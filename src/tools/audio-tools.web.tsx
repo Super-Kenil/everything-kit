@@ -74,7 +74,7 @@ export default function AudioTools({ preset }: { preset?: ToolPreset }) {
         setBuffer(decoded);
         setRate(decoded.sampleRate);
       },
-      () => active && setError("This browser can’t decode this file’s audio."),
+      () => active && setError("This browser can't decode this file's audio."),
     );
     return () => {
       active = false;
@@ -115,7 +115,7 @@ export default function AudioTools({ preset }: { preset?: ToolPreset }) {
         const output = applyAudioOp(pcmOf(buffer), JSON.parse(key) as AudioOp);
         if (active) setResult(output);
       } catch {
-        if (active) setError("This audio couldn’t be processed.");
+        if (active) setError("This audio couldn't be processed.");
       } finally {
         if (active) setBusy(false);
       }
@@ -174,7 +174,7 @@ export default function AudioTools({ preset }: { preset?: ToolPreset }) {
           onFiles={(files) => setFile(files[0])}
           accept="audio/*,video/*,.mp3,.wav,.flac,.ogg,.m4a,.aac,.opus,.mp4,.webm,.mov"
           title="Drop an audio file"
-          hint="MP3, WAV, M4A, FLAC, Ogg, or a video’s soundtrack. Decoded and processed in this browser; saved as WAV."
+          hint="MP3, WAV, M4A, FLAC, Ogg, or a video's soundtrack. Decoded and processed in this browser; saved as WAV."
           icon={AudioLines}
         />
       </ToolPage>
@@ -193,7 +193,7 @@ export default function AudioTools({ preset }: { preset?: ToolPreset }) {
           Save WAV
         </Button>
       </ToolActions>
-      {error && <ErrorNotice error={{ title: "Couldn’t process this audio.", reason: error, action: "Try MP3, WAV, M4A, Ogg or FLAC." }} />}
+      {error && <ErrorNotice error={{ title: "Couldn't process this audio.", reason: error, action: "Try MP3, WAV, M4A, Ogg or FLAC." }} />}
       <section className="card flex flex-col gap-4 p-4">
         <Field label="Effect">
           {(id) => (

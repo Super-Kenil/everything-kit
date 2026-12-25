@@ -43,7 +43,7 @@ async function signJwt(header: Record<string, unknown>, payload: Record<string, 
       : await crypto.subtle.importKey("pkcs8", pemBytes(keyText, "PRIVATE KEY") as BufferSource, importParams, false, ["sign"]);
   } catch (e) {
     if ((e as Error).message.startsWith("Paste")) throw e;
-    throw new Error(`This key doesn’t match ${alg}. Use a PKCS#8 “PRIVATE KEY” of the right type.`);
+    throw new Error(`This key doesn't match ${alg}. Use a PKCS#8 “PRIVATE KEY” of the right type.`);
   }
   const signature = new Uint8Array(await crypto.subtle.sign(signParams, key, encoder.encode(signingInput)));
   return `${signingInput}.${base64Url(signature)}`;
@@ -172,7 +172,7 @@ export default function JwtGenerator() {
               <span className="text-[var(--syn-key)]">{head}</span>.<span className="text-[var(--syn-str)]">{body}</span>.<span className="text-[var(--syn-fn)]">{signature}</span>
             </p>
           )}
-          <Notice tone="warning">Tokens signed here are real. Don’t use production secrets in a browser you don’t trust, although nothing leaves this page.</Notice>
+          <Notice tone="warning">Tokens signed here are real. Don't use production secrets in a browser you don't trust, although nothing leaves this page.</Notice>
         </section>
       </div>
     </ToolPage>

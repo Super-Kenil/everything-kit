@@ -159,7 +159,7 @@ export default function HttpClientTool({ preset }: { preset?: Record<string, unk
       setReqError(
         (err as Error)?.name === "AbortError"
           ? "The request was cancelled or took longer than 30 seconds."
-          : "The browser blocked or couldn’t complete this request. Most often this is CORS: the server doesn’t allow requests from other websites. It can also be a network error, a mixed-content block (http from https), or an invalid certificate. Use “Code” to run the same request from a terminal.",
+          : "The browser blocked or couldn't complete this request. Most often this is CORS: the server doesn't allow requests from other websites. It can also be a network error, a mixed-content block (http from https), or an invalid certificate. Use “Code” to run the same request from a terminal.",
       );
     } finally {
       clearTimeout(timer);
@@ -228,7 +228,7 @@ export default function HttpClientTool({ preset }: { preset?: Record<string, unk
           )}
         </div>
         <p className="text-xs">
-          <b>Sent directly by your browser</b>, no proxy, no server of ours. Cookies aren’t included. Servers must allow cross-origin requests (CORS) for the browser to show the response.
+          <b>Sent directly by your browser</b>, no proxy, no server of ours. Cookies aren't included. Servers must allow cross-origin requests (CORS) for the browser to show the response.
         </p>
         <Tabs
           label="Request sections"
@@ -323,7 +323,7 @@ export default function HttpClientTool({ preset }: { preset?: Record<string, unk
       </section>
       {reqError && (
         <div className="card border-[var(--danger)] p-4 text-sm" role="alert">
-          <p className="font-black uppercase">Couldn’t get a response</p>
+          <p className="font-black uppercase">Couldn't get a response</p>
           <p className="mt-1">{reqError}</p>
         </div>
       )}

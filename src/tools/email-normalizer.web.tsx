@@ -45,7 +45,7 @@ export default function EmailNormalizerTool({
   useToolStatus(
     result.invalidCount > 0
       ? { text: `${result.validCount} normalized · ${result.invalidCount} invalid`, tone: "error" }
-      : `${result.validCount} email${result.validCount === 1 ? "" : "s"} normalized locally`,
+      : `${result.validCount} email${result.validCount === 1 ? "" : "s"} normalized · on-device`,
   );
 
   return (

@@ -135,7 +135,7 @@ export default function PdfImagesTool({ initial }: { initial?: { files?: File[] 
       )}
       {result && result.skipped > 0 && (
         <Notice tone="info">
-          {result.skipped} image{result.skipped === 1 ? " uses" : "s use"} an encoding this tool can’t export yet (such
+          {result.skipped} image{result.skipped === 1 ? " uses" : "s use"} an encoding this tool can't export yet (such
           as CMYK, 1-bit or JBIG2). Use PDF to Images to render pages instead.
         </Notice>
       )}

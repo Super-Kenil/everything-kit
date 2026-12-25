@@ -51,7 +51,7 @@ export default function ImageEffectsTool({
       setFile(f);
       setErrMsg(null);
     } catch {
-      setErrMsg("This file couldn’t be opened as an image. It may be corrupted or a format this browser can’t decode.");
+      setErrMsg("This file couldn't be opened as an image. It may be corrupted or a format this browser can't decode.");
     }
   };
 

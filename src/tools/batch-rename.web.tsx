@@ -107,7 +107,7 @@ export default function BatchRename() {
           folders
           multiple
           title="Drop files to rename"
-          hint="Preview new names with patterns and numbering, then download them as a ZIP. Browsers can’t rename files on your disk directly."
+          hint="Preview new names with patterns and numbering, then download them as a ZIP. Browsers can't rename files on your disk directly."
           icon={TextCursorInput}
         />
       </div>

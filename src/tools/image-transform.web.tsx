@@ -94,7 +94,7 @@ export default function ImageTransformTool({
         if (alive) setBitmap(bmp);
         else bmp.close();
       },
-      () => toast(`${files[0].name} couldn’t be decoded`, "error"),
+      () => toast(`${files[0].name} couldn't be decoded`, "error"),
     );
     return () => {
       alive = false;
@@ -156,7 +156,7 @@ export default function ImageTransformTool({
       const totalBytes = outputs.reduce((acc, item) => acc + item.data.size, 0);
       toast(
         `${outputs.length} image${outputs.length === 1 ? "" : "s"} saved (${formatBytes(totalBytes)})${
-          failed ? ` · ${failed} couldn’t be read` : ""
+          failed ? ` · ${failed} couldn't be read` : ""
         }`,
         failed ? "info" : "success",
       );

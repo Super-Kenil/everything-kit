@@ -133,7 +133,7 @@ export default function TimestampConverterTool() {
         </ul>
       ) : (
         <p className="rounded-lg border border-danger/25 bg-danger-muted p-3 text-sm text-danger">
-          Couldn’t read that as a date. Try a Unix timestamp (seconds or milliseconds) or an ISO date like 2026-04-01T09:30:00Z.
+          Couldn't read that as a date. Try a Unix timestamp (seconds or milliseconds) or an ISO date like 2026-04-01T09:30:00Z.
         </p>
       )}
 

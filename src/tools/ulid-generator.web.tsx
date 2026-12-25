@@ -114,7 +114,7 @@ export default function UlidGeneratorTool() {
 
   const parsed = inspectInput.trim() ? inspectUlid(inspectInput) : null;
 
-  useToolStatus(`${ulids.length} ULID${ulids.length === 1 ? "" : "s"} generated locally with Web Crypto`);
+  useToolStatus(`${ulids.length} ULID${ulids.length === 1 ? "" : "s"} generated on-device with Web Crypto`);
 
   return (
     <ToolPage>

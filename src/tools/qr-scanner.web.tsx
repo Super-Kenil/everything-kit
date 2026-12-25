@@ -69,7 +69,7 @@ export default function QrScanner() {
           if (value) push(value, file.name);
           else setError(`No QR code found in ${file.name}. Try a sharper or larger image.`);
         } catch {
-          setError(`${file.name} couldn’t be read as an image.`);
+          setError(`${file.name} couldn't be read as an image.`);
         }
       }
     },

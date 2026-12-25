@@ -46,7 +46,7 @@ function unzipFile(file: File): Promise<Record<string, Uint8Array>> {
 
 async function saveToFolder(files: { name: string; bytes: Uint8Array }[]) {
   const picker = (window as unknown as DirectoryPicker).showDirectoryPicker;
-  if (!picker) throw new Error("This browser can’t save to a folder.");
+  if (!picker) throw new Error("This browser can't save to a folder.");
   const root = await picker({ mode: "readwrite" });
   for (const file of files) {
     const parts = sanitizeArchivePath(file.name).split("/");
@@ -160,7 +160,7 @@ function ExtractView({ file, onClose }: { file: File; onClose: () => void }) {
           {encrypted}
           {" encrypted file"}
           {encrypted === 1 ? "" : "s"}
-          {" can’t be extracted in the browser."}
+          {" can't be extracted in the browser."}
         </p>
       )}
       {unsupported > 0 && (
@@ -168,7 +168,7 @@ function ExtractView({ file, onClose }: { file: File; onClose: () => void }) {
           {unsupported}
           {" file"}
           {unsupported === 1 ? " uses" : "s use"}
-          {" a compression method browsers can’t decode."}
+          {" a compression method browsers can't decode."}
         </p>
       )}
       {progress && <ProgressCard title="Extracting" progress={progress} />}
@@ -277,7 +277,7 @@ function CreateView({ initialFiles }: { initialFiles: PathedFile[] }) {
       downloadBlob(blob, `${sanitizeFilename(name || "archive")}.zip`);
       toast(`Created ${formatBytes(blob.size)} archive`);
     } catch (cause) {
-      setError(describeError(cause, { title: "The archive could not be created.", reason: "A file may have become unreadable, or the archive was too large for this tab’s memory.", action: "Try fewer or smaller files." }));
+      setError(describeError(cause, { title: "The archive could not be created.", reason: "A file may have become unreadable, or the archive was too large for this tab's memory.", action: "Try fewer or smaller files." }));
     } finally {
       setBusy(false);
       setProgress(null);
@@ -422,7 +422,7 @@ export default function ZipTool({
             <p className="text-md font-medium">Drop a ZIP archive</p>
             <p className="text-xs text-muted">Contents are listed instantly; only the files you choose are decompressed.</p>
             <Button onClick={open}>Choose a ZIP</Button>
-            <Badge>Processed locally</Badge>
+            <Badge>Processed on-device</Badge>
           </div>
         ))}
       {tab === "create" && <CreateView initialFiles={initial} />}

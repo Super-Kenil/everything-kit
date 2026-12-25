@@ -16,7 +16,7 @@ import { HeadInfo } from "@/components/screens/HeadInfo";
 
 const privacyPoints = [
   [CloudOff, "No uploads", "Files are read by this tab with browser APIs."],
-  [UserX, "No account", "Nothing to sign in to, no tracking of your files."],
+  [UserX, "No account", "No sign-in. We don't know who you are."],
   [ShieldCheck, "No cloud AI", "No external processing services, ever."],
   [WifiOff, "Works offline", "Once loaded, the tools keep working without a connection."],
 ] as const;
@@ -37,7 +37,7 @@ export function HomeScreen() {
                   {totalTools} free online tools, right in your browser.
                 </h1>
                 <p className="mt-5 max-w-[48ch] text-base leading-relaxed text-muted-foreground sm:text-lg">
-                  PDFs, images, data, code and text. All <span className="font-mono font-medium text-foreground">{totalTools}</span> tools run locally.
+                  PDFs, images, data, code and text. All <span className="font-mono font-medium text-foreground">{totalTools}</span> tools run on-device.
                 </p>
                 <div className="mt-7 flex flex-wrap items-center gap-3">
                   <Button variant="default" size="lg" render={<a href="#browse" />}>
@@ -91,7 +91,7 @@ export function HomeScreen() {
                 Browse the kit
               </h2>
               <p className="mt-2 max-w-[52ch] text-sm text-muted-foreground">
-                {totalTools} tools in {categories.length} categories. Every one runs locally.
+                {totalTools} tools in {categories.length} categories. Every one runs on-device.
               </p>
             </div>
             <span className="font-mono text-xs text-muted-foreground tabular-nums">01 to {String(categories.length).padStart(2, "0")}</span>

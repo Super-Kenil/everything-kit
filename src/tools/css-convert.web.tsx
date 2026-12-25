@@ -66,7 +66,7 @@ export default function CssConvertTool({
     result.error
       ? { text: result.error, tone: "error" }
       : input.trim()
-        ? `Converted CSS → ${mode === "js-objects" ? "JS Object" : "Template Literal"} locally`
+        ? `Converted CSS → ${mode === "js-objects" ? "JS Object" : "Template Literal"} · on-device`
         : "Paste CSS to convert",
   );
 

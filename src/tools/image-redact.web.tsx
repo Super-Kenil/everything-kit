@@ -69,7 +69,7 @@ export default function ImageRedact({
       URL.revokeObjectURL(url);
     };
     image.onerror = () => {
-      setError("This browser couldn’t decode this image.");
+      setError("This browser couldn't decode this image.");
       URL.revokeObjectURL(url);
     };
     image.src = url;
@@ -151,7 +151,7 @@ export default function ImageRedact({
     return (
       <div className="p-4 md:p-8">
         <FileDropZone onFiles={open} accept="image/*" title="Drop an image" hint="Blur, pixelate or black out faces, names, addresses and card numbers. Hidden areas are permanently removed from the exported image." />
-        {error && <ErrorNotice className="mt-4" error={{ title: "Couldn’t open this image", reason: error }} />}
+        {error && <ErrorNotice className="mt-4" error={{ title: "Couldn't open this image", reason: error }} />}
       </div>
     );
 

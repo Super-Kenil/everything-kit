@@ -4,7 +4,7 @@ import type { Tool } from "@/lib/registry";
 import { ActionButton, ErrorBanner, ResultBox, ToolCard, uiStyles } from "./MobileToolParts";
 
 export function InAppStudio({ tool }: { tool: Tool }) {
-  const [note, setNote] = useState("Ready locally inside app.");
+  const [note, setNote] = useState("Privacy-first mode ready inside app.");
   const [error] = useState<string | null>(null);
 
   return (

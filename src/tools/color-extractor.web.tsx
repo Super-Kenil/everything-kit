@@ -56,7 +56,7 @@ export default function ColorExtractor({ preset }: { preset?: ToolPreset }) {
       (res) => {
         if (active) setPalette(res);
       },
-      () => toast("This image couldn’t be read", "error")
+      () => toast("This image couldn't be read", "error")
     );
     return () => {
       active = false;

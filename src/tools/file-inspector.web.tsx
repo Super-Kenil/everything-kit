@@ -75,7 +75,7 @@ async function imageMeta(file: File): Promise<{ meta: [string, string][]; gps: b
     meta.push(["Dimensions", `${bitmap.width} × ${bitmap.height} px`], ["Megapixels", ((bitmap.width * bitmap.height) / 1e6).toFixed(2)]);
     bitmap.close();
   } catch {
-    meta.push(["Dimensions", "This browser can’t decode this image format"]);
+    meta.push(["Dimensions", "This browser can't decode this image format"]);
   }
   try {
     const exif = readExif(await file.arrayBuffer());
@@ -242,7 +242,7 @@ function Details({ detected, onClose }: { detected: Detection; onClose: () => vo
 
     loadMeta().then(
       (next) => active && setMeta(next),
-      () => active && setMetaError(detected.kind === "pdf" ? "This PDF’s structure could not be read. It may be damaged." : "Metadata for this file could not be read.")
+      () => active && setMetaError(detected.kind === "pdf" ? "This PDF's structure could not be read. It may be damaged." : "Metadata for this file could not be read.")
     );
 
     if (["text", "json", "csv", "markdown", "sql", "svg"].includes(detected.kind)) {
@@ -295,9 +295,9 @@ function Details({ detected, onClose }: { detected: Detection; onClose: () => vo
         </Button>
       </div>
       {mismatch && (
-        <Notice tone="warning" title="Extension doesn’t match contents">
+        <Notice tone="warning" title="Extension doesn't match contents">
           The name ends in .{ext}
-          {", but the file’s signature says it is "}
+          {", but the file's signature says it is "}
           {detected.format}. It may have been renamed.
         </Notice>
       )}
@@ -405,7 +405,7 @@ export default function FileInspector({ initial }: { initial?: { files?: File[] 
         {detected ? (
           <Details detected={detected} onClose={() => setDetected(null)} />
         ) : (
-          <FileDropZone onFiles={(files) => void inspect(files[0])} title="Drop any file to inspect" hint="Signature, MIME, hashes, EXIF, PDF and archive metadata, read locally" icon={FileSearch} />
+          <FileDropZone onFiles={(files) => void inspect(files[0])} title="Drop any file to inspect" hint="Signature, MIME, hashes, EXIF, PDF and archive metadata — privacy-first inspection" icon={FileSearch} />
         )}
       </ToolPage>
     </div>

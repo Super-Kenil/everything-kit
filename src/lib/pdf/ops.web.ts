@@ -19,7 +19,7 @@ export function pdfErrorInfo(error: unknown): ErrorInfo {
   if (code === "password" || code === "encrypted" || /password|encrypt/i.test(msg)) {
     return {
       title: "This PDF is password-protected.",
-      reason: "Encrypted PDFs can’t be modified without removing the protection first.",
+      reason: "Encrypted PDFs can't be modified without removing the protection first.",
       action: "Remove the password with Unlock PDF (it runs in this browser too), then try again.",
     };
   }

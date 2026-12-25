@@ -21,7 +21,7 @@ export function FavoritesScreen() {
           <section style={mobileStyles.card}>
             <h2 style={mobileStyles.sectionTitle}>Pin your favorites</h2>
             <p style={mobileStyles.mutedText}>
-              Tap the star on any tool to keep it here. Favorites are saved locally on this device.
+              Tap the star on any tool to keep it here. Favorites are privacy-first and saved only on this device.
             </p>
             <Link href="/" asChild>
               <div style={mobileStyles.btnPrimary}>

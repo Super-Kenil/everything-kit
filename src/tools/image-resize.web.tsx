@@ -211,7 +211,7 @@ export default function ImageResizeTool({ initial }: { initial?: { files?: File[
             </Button>
           </div>
         )}
-        {enlarging && <Notice tone="warning">Enlarging an image can’t add detail; it may look soft.</Notice>}
+        {enlarging && <Notice tone="warning">Enlarging an image can't add detail; it may look soft.</Notice>}
       </PanelSection>
       {unit === "px" && (
         <PanelSection title="Presets" collapsible>

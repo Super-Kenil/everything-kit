@@ -96,7 +96,7 @@ export default function PdfToImagesTool({
         title: "The pages could not be rendered.",
         reason: isMemoryError(err)
           ? "The browser ran out of memory at this resolution."
-          : "A page may use features this browser can’t render.",
+          : "A page may use features this browser can't render.",
         action: isMemoryError(err) ? "Choose a lower DPI or fewer pages." : "Try a different page range.",
       });
     } finally {

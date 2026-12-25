@@ -122,7 +122,7 @@ export default function PdfInspector({ initial, preset }: { initial?: { files?: 
         setMeta(value);
         setEdit({ title: value.title, author: value.author, subject: value.subject, keywords: value.keywords, creator: value.creator, producer: value.producer });
       },
-      (e) => setError((e as Error).message || "This PDF couldn’t be read.")
+      (e) => setError((e as Error).message || "This PDF couldn't be read.")
     );
   }, [file]);
 
@@ -245,7 +245,7 @@ export default function PdfInspector({ initial, preset }: { initial?: { files?: 
           <Button variant="primary" icon={ShieldCheck} onClick={() => void save(true)} loading={busy}>
             Remove all & download
           </Button>
-          <p className="text-xs text-secondary">Clears the document info dictionary and XMP metadata. Page content is unchanged. Text inside pages (like a name in a footer) is not metadata and isn’t removed.</p>
+          <p className="text-xs text-secondary">Clears the document info dictionary and XMP metadata. Page content is unchanged. Text inside pages (like a name in a footer) is not metadata and isn't removed.</p>
         </section>
       )}
     </ToolPage>

@@ -5,7 +5,7 @@ export const homeUrl = `${site.url}/`;
 export const contactUrl = `${site.url}/contact`;
 export const privacyUrl = `${site.url}/privacy`;
 export const ogImageUrl = `${site.url}/og-image.png`;
-export const ogImageAlt = `${site.name}: Free online tools that run locally in your browser`;
+export const ogImageAlt = `${site.name}: Free online tools that run on your device`;
 export const twitterCreator = (() => {
   const handle = site.authorX.split("/").filter(Boolean).pop();
   return handle ? `@${handle}` : undefined;

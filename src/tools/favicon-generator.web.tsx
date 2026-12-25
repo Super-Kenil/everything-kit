@@ -239,7 +239,7 @@ export default function FaviconGenerator({ preset }: { preset?: ToolPreset }) {
       setSource("image");
       setError(null);
     } catch {
-      setError("This file couldn’t be opened as an image.");
+      setError("This file couldn't be opened as an image.");
     }
   }, []);
 
@@ -336,7 +336,7 @@ export default function FaviconGenerator({ preset }: { preset?: ToolPreset }) {
       downloadBlob(zipBlob, mode === "app" ? `${fileBase}-app-icons.zip` : "favicons.zip");
       toast(`${files.length} files saved as ZIP`);
     } catch {
-      setError("The icons couldn’t be encoded in this browser.");
+      setError("The icons couldn't be encoded in this browser.");
     } finally {
       setBusy(false);
     }

@@ -31,7 +31,7 @@ export async function loadPdf(bytes: ArrayBuffer | Uint8Array): Promise<PDFDocum
     return doc;
   } catch (err) {
     if (err instanceof PdfError) throw err;
-    throw new PdfError("This file isn’t a readable PDF. It may be damaged.", "invalid");
+    throw new PdfError("This file isn't a readable PDF. It may be damaged.", "invalid");
   }
 }
 

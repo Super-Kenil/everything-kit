@@ -129,7 +129,7 @@ function ParseClean({ clean }: { clean: boolean }) {
     try {
       return { parsed: parseUrl(input), cleaned: cleanUrl(input, { removeAllParams: removeAll, removeHash }), error: null };
     } catch {
-      return { parsed: null, cleaned: null, error: "This doesn’t look like a valid URL." };
+      return { parsed: null, cleaned: null, error: "This doesn't look like a valid URL." };
     }
   }, [input, removeAll, removeHash]);
 

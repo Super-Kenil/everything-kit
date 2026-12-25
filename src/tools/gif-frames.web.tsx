@@ -54,7 +54,7 @@ export default function GifFrames() {
         setFrames(output);
       }
     })()
-      .catch(() => active && setError("This doesn’t look like a valid GIF."))
+      .catch(() => active && setError("This doesn't look like a valid GIF."))
       .finally(() => active && setBusy(false));
     return () => {
       active = false;
@@ -83,7 +83,7 @@ export default function GifFrames() {
           Download {frames.length} frames
         </Button>
       </ToolActions>
-      {error && <ErrorNotice error={{ title: "Couldn’t read this GIF.", reason: error, action: "Try another file." }} />}
+      {error && <ErrorNotice error={{ title: "Couldn't read this GIF.", reason: error, action: "Try another file." }} />}
       {frames.length > 0 && (
         <>
           <div className="grid gap-3 sm:grid-cols-4">

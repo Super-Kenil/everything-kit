@@ -103,7 +103,7 @@ export default function CodeConvertTool({
     result.error
       ? { text: result.error, tone: "error" }
       : input.trim()
-        ? `Converted ${meta.label} locally`
+        ? `Converted ${meta.label} · on-device`
         : `Paste ${meta.inputLabel} code to convert`,
   );
 

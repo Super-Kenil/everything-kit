@@ -175,7 +175,7 @@ export default function PdfStructureTool({
                       Save
                     </Button>
                   ) : (
-                    <span className="text-xs">Can’t extract (encoding not supported)</span>
+                    <span className="text-xs">Can't extract (encoding not supported)</span>
                   )}
                 </li>
               ))}

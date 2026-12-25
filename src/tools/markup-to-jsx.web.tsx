@@ -88,7 +88,7 @@ export default function MarkupToJsxTool({
     result.error
       ? { text: result.error, tone: "error" }
       : input.trim()
-        ? `Converted ${inputLabel} → ${outputLabel} locally`
+        ? `Converted ${inputLabel} → ${outputLabel} · on-device`
         : `Paste ${inputLabel} to convert`,
   );
 

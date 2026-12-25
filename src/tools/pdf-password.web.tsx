@@ -65,13 +65,13 @@ function describeCryptoError(err: unknown): ErrorInfo {
   }
   if (code === "unsupported") {
     return {
-      title: "This protection can’t be handled here.",
+      title: "This protection can't be handled here.",
       reason,
       action: "Open it in the app that created it.",
     };
   }
   return {
-    title: "This PDF couldn’t be processed.",
+    title: "This PDF couldn't be processed.",
     reason,
     action: "Make sure the file is a complete, undamaged PDF.",
   };
@@ -253,7 +253,7 @@ export default function PdfPasswordTool({
               unlock:
                 "Enter its password once and save a copy that opens without one. Permission-only locks are removed without a password.",
               protect: "Encrypt it with AES-256 so it only opens with your password.",
-              change: "Replace its password or permissions, you’ll need the current password.",
+              change: "Replace its password or permissions, you'll need the current password.",
               restrict: "Block copying, editing or printing without requiring a password to open it.",
             }[mode]
           }
@@ -386,7 +386,7 @@ export default function PdfPasswordTool({
       )}
       {isUnlock && info?.encrypted && !needsCurrentPwd && !hasUnsupported && (
         <Notice>
-          This PDF opens without a password but restricts what readers may do. Removing the restrictions keeps the content identical. Only do this for files you’re allowed to modify.
+          This PDF opens without a password but restricts what readers may do. Removing the restrictions keeps the content identical. Only do this for files you're allowed to modify.
         </Notice>
       )}
       {!isUnlock && info && !hasUnsupported && (
@@ -409,7 +409,7 @@ export default function PdfPasswordTool({
                 onChange={setConfirmPwd}
                 autoComplete="new-password"
               />
-              {mismatch && confirmPwd && <p className="mt-1 text-xs font-semibold text-danger">Passwords don’t match.</p>}
+              {mismatch && confirmPwd && <p className="mt-1 text-xs font-semibold text-danger">Passwords don't match.</p>}
             </div>
           </div>
           {newPwd && newPwd.length < 8 && (

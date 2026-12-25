@@ -63,7 +63,7 @@ function repeatedPhrases(text: string, opts: { minWords: number; maxWords: numbe
 }
 
 const SAMPLE = `Our product helps teams work faster. Our product is simple to use, and our product is private by design.
-Teams love that it is fast. It is fast because everything runs locally. Everything runs locally, so the the files never leave the device.`;
+Teams love that it is fast. It is fast because everything runs on-device. Everything runs on-device, so that your files never leave the device.`;
 
 export default function TextRepeatsTool({ preset }: { preset?: ToolPreset }) {
   const [mode, setMode] = useState<"words" | "phrases">(() => presetString(preset, "mode", ["words", "phrases"] as const) ?? "words");

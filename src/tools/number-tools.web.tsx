@@ -24,7 +24,7 @@ function parseInBase(text: string, base: number): bigint {
   let value = 0n;
   for (const char of clean) {
     const digit = DIGITS.indexOf(char);
-    if (digit < 0 || digit >= base) throw Error(`“${char}” isn’t a valid base-${base} digit.`);
+    if (digit < 0 || digit >= base) throw Error(`“${char}” isn't a valid base-${base} digit.`);
     value = value * BigInt(base) + BigInt(digit);
   }
   return negative ? -value : value;
@@ -159,7 +159,7 @@ export default function NumberTools({ preset }: { preset?: ToolPreset }) {
       const map: Record<string, number> = { I: 1, V: 5, X: 10, L: 50, C: 100, D: 500, M: 1000 };
       let total = 0;
       for (let index = 0; index < upper.length; index++) total += map[upper[index]] < (map[upper[index + 1]] ?? 0) ? -map[upper[index]] : map[upper[index]];
-      if (total < 1 || total > 3999 || toRoman(total) !== upper) throw Error(`“${upper}” isn’t a standard Roman numeral${total >= 1 && total <= 3999 ? ` (did you mean ${toRoman(total)}?)` : ""}.`);
+      if (total < 1 || total > 3999 || toRoman(total) !== upper) throw Error(`“${upper}” isn't a standard Roman numeral${total >= 1 && total <= 3999 ? ` (did you mean ${toRoman(total)}?)` : ""}.`);
       return { text: String(total), label: "Number" };
     } catch (error) {
       return { error: (error as Error).message };
@@ -253,7 +253,7 @@ export default function NumberTools({ preset }: { preset?: ToolPreset }) {
                       const size = 1n << BigInt(bits);
                       return `int${bits}: ${outInBase(((parsed.value! % size) + size) % size, 2).padStart(bits, "0")}`;
                     })
-                    .join("  ·  ") || "Too large for 32-bit two’s complement"}
+                    .join("  ·  ") || "Too large for 32-bit two's complement"}
                 </p>
               )}
             </section>

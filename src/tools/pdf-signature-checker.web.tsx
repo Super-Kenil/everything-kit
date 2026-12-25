@@ -301,7 +301,7 @@ export default function PdfSignatureCheckerTool({ initial }: { initial?: { files
           accept=".pdf,application/pdf"
           icon={FileCheck}
           title="Drop a signed PDF here"
-          hint="Inspects PKCS#7 digital signatures, document integrity, and X.509 certificate chains locally"
+          hint="Inspects PKCS#7 digital signatures, document integrity, and X.509 certificate chains on-device"
           onFiles={(files) => files[0] && void inspectFile(files[0])}
         />
       ) : (
@@ -369,7 +369,7 @@ export default function PdfSignatureCheckerTool({ initial }: { initial?: { files
                   <ShieldAlert className="size-4 shrink-0 text-warning" />
                 )}
                 <span>
-                  Cryptographic integrity &amp; signer verification runs locally in your browser; trust-store root CA verification against OS/enterprise roots is not queried externally.
+                  Privacy-first cryptographic integrity &amp; signer verification runs in your browser; trust-store root CA verification against OS/enterprise roots is not queried externally.
                 </span>
               </div>
 

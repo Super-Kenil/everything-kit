@@ -212,7 +212,7 @@ export default function PhotoEditorTool({
                 id: proj.id,
                 createdAt: proj.createdAt,
               })
-            : setError({ ...DECODE_ERROR, title: "This project’s image is missing from local storage." });
+            : setError({ ...DECODE_ERROR, title: "This project's image is missing from local storage." });
         },
         (err: unknown) =>
           setError(

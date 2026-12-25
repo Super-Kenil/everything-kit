@@ -43,9 +43,9 @@ export function LocalBadge() {
         }
       >
         <LockKeyhole className="size-3.5 text-foreground" aria-hidden="true" />
-        Runs locally
+        Runs on-device
       </TooltipTrigger>
-      <TooltipContent>Everything runs in this browser. Nothing is uploaded.</TooltipContent>
+      <TooltipContent>Everything runs on your device. Nothing is uploaded.</TooltipContent>
     </Tooltip>
   );
 }

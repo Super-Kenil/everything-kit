@@ -75,7 +75,7 @@ export default function DiscountCalculator() {
             <ResultCard
               label="Effective discount"
               value={result ? `${(100 * result.effective).toFixed(1)}%` : "-"}
-              sub={discounts.length > 1 ? "Stacked discounts multiply, they don’t add" : undefined}
+              sub={discounts.length > 1 ? "Stacked discounts multiply, they don't add" : undefined}
             />
           </ResultGrid>
         </>

@@ -122,7 +122,7 @@ export default function PdfSplitTool({
         const kept = Array.from({ length: pageCount }, (_, i) => i).filter((i) => !selected.has(i));
         return selected.size && kept.length
           ? { groups: [kept], error: null }
-          : { groups: [], error: selected.size ? "You can’t remove every page." : null };
+          : { groups: [], error: selected.size ? "You can't remove every page." : null };
       }
       if (mode === "every") {
         return {

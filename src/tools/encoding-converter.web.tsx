@@ -20,7 +20,7 @@ function decodeUtf8(bytes: Uint8Array): string {
   try {
     return decoder.decode(bytes);
   } catch {
-    throw new CodecError("The bytes aren’t valid UTF-8 text.");
+    throw new CodecError("The bytes aren't valid UTF-8 text.");
   }
 }
 
@@ -225,7 +225,7 @@ export default function EncodingConverterTool({
     } catch (err) {
       return {
         out: "",
-        error: err instanceof CodecError ? err.message : "This input can’t be decoded.",
+        error: err instanceof CodecError ? err.message : "This input can't be decoded.",
       };
     }
   }, [codec, input, dir, separator, uppercase, inspect]);

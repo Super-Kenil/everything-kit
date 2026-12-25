@@ -120,7 +120,7 @@ export function HomeScreen() {
             <section style={mobileStyles.card}>
               <h2 style={mobileStyles.sectionTitle}>Runs offline & private</h2>
               <p style={mobileStyles.mutedText}>
-                {liveCount} live tools work locally on your device with zero uploads and no external redirects.
+                {liveCount} live tools work on-device on your device with zero uploads and no account.
               </p>
               <Link href="/privacy" asChild>
                 <div style={mobileStyles.btnSecondary}>

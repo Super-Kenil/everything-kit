@@ -91,11 +91,11 @@ function convertLine(line: string, kind: string): string {
 export default function CaseConverterTool({ preset }: { preset?: ToolPreset }) {
   const focusCase = presetString(preset, "case");
   const ordered = focusCase ? [...CASES.filter((c) => c.id === focusCase), ...CASES.filter((c) => c.id !== focusCase)] : CASES;
-  const [input, setInput] = useState("Everything runs locally in your browser");
+  const [input, setInput] = useState("Everything runs on-device in your browser");
 
   useTextHandoff((t) => setInput(t));
   const debounced = useDebounced(input, 40);
-  useToolStatus("Converted locally as you type");
+  useToolStatus("Converted as you type · on-device");
 
   return (
     <ToolPage>

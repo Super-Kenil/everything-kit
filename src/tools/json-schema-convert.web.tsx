@@ -77,7 +77,7 @@ export default function JsonSchemaConvertTool({
     result.error
       ? { text: result.error, tone: "error" }
       : input.trim()
-        ? `Converted JSON Schema → ${meta.label} locally`
+        ? `Converted JSON Schema → ${meta.label} · on-device`
         : "Paste a JSON Schema to convert",
   );
 

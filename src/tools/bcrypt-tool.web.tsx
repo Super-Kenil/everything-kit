@@ -81,7 +81,7 @@ export default function BcryptTool() {
     hashing
       ? { text: `Hashing with cost factor ${rounds}…`, tone: "busy" }
       : hashOut
-        ? `Hashed locally with bcryptjs · cost ${rounds}`
+        ? `Hashed on-device with bcryptjs · cost ${rounds}`
         : "Enter a string to hash",
   );
 

@@ -47,7 +47,7 @@ export default function AudioInspector({ preset }: { preset?: ToolPreset }) {
       const stats = levels(channelsOf(buffer));
       setInfo({ buffer, format: format.format, tags: parseId3(new Uint8Array(head)), ...stats });
     })().catch(
-      () => active && setError("This browser can’t decode this audio file. MP3, WAV, AAC/M4A, Ogg and FLAC usually work."),
+      () => active && setError("This browser can't decode this audio file. MP3, WAV, AAC/M4A, Ogg and FLAC usually work."),
     );
     return () => {
       active = false;
@@ -110,7 +110,7 @@ export default function AudioInspector({ preset }: { preset?: ToolPreset }) {
           Waveform PNG
         </Button>
       </ToolActions>
-      {error && <ErrorNotice error={{ title: "Couldn’t open this audio.", reason: error, action: "Try a different file or format." }} />}
+      {error && <ErrorNotice error={{ title: "Couldn't open this audio.", reason: error, action: "Try a different file or format." }} />}
       <div className="card flex flex-col gap-3 p-4">
         <div className="flex items-center gap-3">
           {artUrl && <img src={artUrl} alt="Album art" className="size-14 border border-border object-cover" />}

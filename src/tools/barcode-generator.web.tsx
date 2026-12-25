@@ -34,7 +34,7 @@ export default function BarcodeGenerator({ preset }: { preset?: ToolPreset }) {
     try {
       return { svg: barcodeSvg(encodeBarcode(format, value), { module: barWidth, height, showText, fg, bg }), error: null };
     } catch (error) {
-      return { svg: "", error: error instanceof BarcodeError ? error.message : "Couldn’t encode this value." };
+      return { svg: "", error: error instanceof BarcodeError ? error.message : "Couldn't encode this value." };
     }
   }, [format, value, barWidth, height, showText, fg, bg]);
 

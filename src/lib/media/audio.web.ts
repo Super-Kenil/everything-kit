@@ -262,7 +262,7 @@ export function loadVideo(url: string): Promise<HTMLVideoElement> {
     video.playsInline = true;
     video.src = url;
     video.onloadedmetadata = () => void ensureDuration(video).then(() => resolve(video));
-    video.onerror = () => reject(new Error("This browser can’t decode this video."));
+    video.onerror = () => reject(new Error("This browser can't decode this video."));
   });
 }
 

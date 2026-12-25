@@ -69,7 +69,7 @@ export default function PdfRedact() {
       setPage(0);
       setBoxes(new Map());
     } catch (e) {
-      setError((e as Error).message || "This PDF couldn’t be opened.");
+      setError((e as Error).message || "This PDF couldn't be opened.");
     }
   };
 
@@ -121,7 +121,7 @@ export default function PdfRedact() {
         ctx.fillStyle = "#000000";
         for (const box of list) ctx.fillRect(Math.floor(box.x * canvas.width), Math.floor(box.y * canvas.height), Math.ceil(box.w * canvas.width), Math.ceil(box.h * canvas.height));
         const blob = await new Promise<Blob | null>((resolve) => canvas.toBlob(resolve, "image/jpeg", 0.9));
-        if (!blob) throw new Error("Couldn’t render this page.");
+        if (!blob) throw new Error("Couldn't render this page.");
         const image = await out.embedJpg(await blob.arrayBuffer());
         out.addPage([viewport.width, viewport.height]).drawImage(image, { x: 0, y: 0, width: viewport.width, height: viewport.height });
         canvas.width = canvas.height = 0;
@@ -205,7 +205,7 @@ export default function PdfRedact() {
         <span className="text-xs font-semibold">Resolution of redacted pages</span>
         <SegmentedControl label="Resolution" size="xs" value={dpi} onChange={setDpi} options={[{ value: "150", label: "150 DPI" }, { value: "200", label: "200" }, { value: "300", label: "300" }]} />
         <Checkbox label="Flatten every page (removes all text, links and hidden data)" checked={flattenAll} onChange={setFlattenAll} />
-        <p className="text-2xs text-secondary">Redacted pages become images: their text can’t be selected or searched afterwards. Metadata is removed.</p>
+        <p className="text-2xs text-secondary">Redacted pages become images: their text can't be selected or searched afterwards. Metadata is removed.</p>
       </PanelSection>
     </>
   );

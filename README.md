@@ -63,7 +63,7 @@ Browse all 629 tools by category:
 <details>
 <summary><strong>Image Tools</strong> (86)</summary>
 
-Edit, convert, optimize and transform images locally.
+Edit, convert, optimize and transform images on-device.
 
 - [Photo Editor](https://everything.sknl.dev/tools/photo-editor) — Crop, adjust, filter, annotate and layer photos
 - [Screenshot Studio](https://everything.sknl.dev/tools/screenshot-studio) — Frame screenshots with backgrounds, shadows and annotations
@@ -163,7 +163,7 @@ Work with PDFs privately. Merge, split, organize, sign and convert.
 - [Images to PDF](https://everything.sknl.dev/tools/images-to-pdf) — Combine images into a single PDF
 - [Extract PDF Images](https://everything.sknl.dev/tools/pdf-images) — Save the images embedded inside a PDF
 - [PDF Studio](https://everything.sknl.dev/tools/pdf-studio) — Organize, annotate, sign and watermark, all in one workspace
-- [Compress PDF](https://everything.sknl.dev/tools/pdf-compress) — Reduce PDF file size locally
+- [Compress PDF](https://everything.sknl.dev/tools/pdf-compress) — Reduce PDF file size on-device
 - [Merge PDF](https://everything.sknl.dev/tools/pdf-merge) — Combine multiple PDFs in any order
 - [PDF Editor](https://everything.sknl.dev/tools/pdf-editor) — Add text, images and signatures, fill forms, organize pages and redact PDFs
 - [Split PDF](https://everything.sknl.dev/tools/pdf-split) — Split by ranges, every page or every N pages
@@ -762,7 +762,7 @@ Bcrypt, ULID, BIP39, TOML/XML converters, MAC/IPv6 network, phone, IBAN and deve
 - [HTML WYSIWYG Editor](https://everything.sknl.dev/tools/html-wysiwyg-editor) — Rich-text visual editor with live formatted HTML output
 - [Docker Run to Compose](https://everything.sknl.dev/tools/docker-run-to-docker-compose-converter) — Convert docker run commands into docker-compose.yml
 - [Emoji Picker](https://everything.sknl.dev/tools/emoji-picker) — Search emojis by keyword, group, code point or Unicode
-- [Bcrypt Hash & Verify](https://everything.sknl.dev/tools/bcrypt) — Hash passwords with bcrypt and verify hashes locally
+- [Bcrypt Hash & Verify](https://everything.sknl.dev/tools/bcrypt) — Privacy-first bcrypt password hashing and verification
 - [ULID Generator](https://everything.sknl.dev/tools/ulid-generator) — Generate and inspect lexicographically sortable ULIDs
 - [BIP39 Passphrase Generator](https://everything.sknl.dev/tools/bip39-generator) — Generate and convert BIP39 mnemonic phrases and entropy
 - [Password Strength Analyzer](https://everything.sknl.dev/tools/password-strength-analyzer) — Estimate password entropy, score and brute-force crack time
@@ -780,14 +780,14 @@ Bcrypt, ULID, BIP39, TOML/XML converters, MAC/IPv6 network, phone, IBAN and deve
 - [Outlook SafeLink Decoder](https://everything.sknl.dev/tools/safelink-decoder) — Extract the original destination URL from SafeLinks URLs
 - [Random Port Generator](https://everything.sknl.dev/tools/random-port-generator) — Generate random TCP/UDP port numbers outside well-known ports
 - [Email Normalizer](https://everything.sknl.dev/tools/email-normalizer) — Canonicalize email addresses by provider dot and plus rules
-- [MAC Address Lookup](https://everything.sknl.dev/tools/mac-address-lookup) — Find hardware vendor details from a MAC address locally
+- [MAC Address Lookup](https://everything.sknl.dev/tools/mac-address-lookup) — Find hardware vendor details from a MAC address on-device
 - [MAC Address Generator](https://everything.sknl.dev/tools/mac-address-generator) — Generate random MAC addresses with custom OUI prefixes
 - [IPv6 ULA Generator](https://everything.sknl.dev/tools/ipv6-ula-generator) — Generate RFC 4193 IPv6 Unique Local Addresses from a MAC
 - [ETA Calculator](https://everything.sknl.dev/tools/eta-calculator) — Estimate total duration and exact completion time from rate
 - [Benchmark Builder](https://everything.sknl.dev/tools/benchmark-builder) — Compare execution samples with mean, variance and Markdown tables
 - [String Obfuscator](https://everything.sknl.dev/tools/string-obfuscator) — Mask sensitive strings while keeping leading or trailing characters
 - [Numeronym Generator](https://everything.sknl.dev/tools/numeronym-generator) — Shorten words into numeronyms like i18n and k8s
-- [ASCII Art Text Generator](https://everything.sknl.dev/tools/ascii-text-drawer) — Render text banners in 300+ FIGlet ASCII fonts locally
+- [ASCII Art Text Generator](https://everything.sknl.dev/tools/ascii-text-drawer) — Render text banners in 300+ FIGlet ASCII fonts on-device
 - [Phone Parser & Formatter](https://everything.sknl.dev/tools/phone-parser-and-formatter) — Parse, validate and format phone numbers worldwide
 - [IBAN Validator & Parser](https://everything.sknl.dev/tools/iban-validator-and-parser) — Validate IBAN numbers, extract BBAN and check QR-IBAN
 

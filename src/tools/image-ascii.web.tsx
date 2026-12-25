@@ -39,7 +39,7 @@ export default function ImageAsciiTool() {
       setFile(f);
       setErr(null);
     } catch {
-      setErr("This file couldn’t be opened as an image.");
+      setErr("This file couldn't be opened as an image.");
     }
   };
 
