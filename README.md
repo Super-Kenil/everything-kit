@@ -10,9 +10,7 @@ Some tools are network clients by design (for example HTTP Client sends the requ
 
 ## Trailer
 
-[Watch the trailer (`everything-kit-reel.mp4`)](./assets/everything-kit-reel.mp4)
-
-<video src="./assets/everything-kit-reel.mp4" controls width="480"></video>
+https://github.com/user-attachments/assets/465de938-15d1-4fac-97de-97eda491b9f7
 
 ## Highlights
 
