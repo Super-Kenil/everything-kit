@@ -8,6 +8,12 @@ Live site: [https://everything.sknl.dev](https://everything.sknl.dev)
 
 Some tools are network clients by design (for example HTTP Client sends the request you compose directly from your browser to the URL you choose). See the in-app [Privacy](https://everything.sknl.dev/privacy) page for details.
 
+## Trailer
+
+[Watch the trailer (`everything-kit-reel.mp4`)](./assets/everything-kit-reel.mp4)
+
+<video src="./assets/everything-kit-reel.mp4" controls width="480"></video>
+
 ## Highlights
 
 - **Private by default:** Every tool runs client-side in your browser; files and text are never uploaded to a server.
