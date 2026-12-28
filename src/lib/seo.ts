@@ -133,19 +133,47 @@ export const toolMetaDescription = (tool: Tool) => {
   return trimMeta(base);
 };
 
+const descPhrase = (text: string) => text.trim().replace(/[.!?]+$/, "");
+
 export const faqsFor = (tool: Tool): [string, string][] => [
   [
+    `What does ${tool.name} do?`,
+    `${tool.name} is a browser-based ${categoryNouns[tool.cat]} tool: ${descPhrase(tool.desc)}. It runs locally on your device with no sign-up or upload.`,
+  ],
+  [
     `Is ${tool.name} free?`,
-    `Yes. ${tool.name} is free with no account, no watermark and no daily limits. The only limit is your device's memory.`,
+    `Yes. ${tool.name} is free to use with no account, watermark or daily limits.`,
   ],
   [
-    "Is my data sent to a server?",
-    `No. ${tool.name} runs entirely in your browser on your own device, so your files and text are never uploaded. After the first visit it even works offline.`,
+    `Are my files uploaded when I use ${tool.name}?`,
+    `No. ${tool.name} runs entirely in your browser, so your files and text stay on your device and are never uploaded.`,
   ],
   [
-    "Does it work on phones?",
-    "Yes. It works in any modern browser, Chrome, Safari, Edge or Firefox, on iPhone, Android, Mac, Windows and Linux, with nothing to install.",
+    `Does ${tool.name} work on phones and offline?`,
+    `Yes. ${tool.name} works in Chrome, Safari, Edge and Firefox on iPhone, Android, Mac, Windows and Linux, and keeps working offline after the first visit.`,
   ],
+];
+
+const toolFirstStep: Record<CategorySlug, string> = {
+  images: "Choose or drop an image (or several files) in the tool above.",
+  pdf: "Choose or drop a PDF file in the tool above.",
+  data: "Paste your data or choose a CSV/JSON file in the tool above.",
+  developer: "Paste, type or generate your input in the tool above.",
+  text: "Paste or type your text in the tool above.",
+  design: "Adjust the controls in the tool above to design and preview the result.",
+  files: "Choose or drop your file or files in the tool above.",
+  utilities: "Enter your numbers or values in the tool above.",
+  business: "Enter your figures or details in the tool above.",
+  social: "Enter your text, image or link in the tool above.",
+  security: "Enter or generate your secret or input in the tool above.",
+  media: "Choose or drop your audio/video file, or use a generator option, in the tool above.",
+  "it-tools": "Enter or paste your input in the tool above.",
+};
+
+export const toolSteps = (tool: Tool): string[] => [
+  toolFirstStep[tool.cat],
+  "Adjust the options and see the result update instantly in this tab.",
+  "Copy the result or download it to your device.",
 ];
 
 export const siteJsonLd = () => ({

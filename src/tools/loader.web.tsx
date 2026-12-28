@@ -25,9 +25,6 @@ export type ToolInitial = { files?: File[]; text?: string; projectId?: string };
 export type ToolComponentProps = { initial?: ToolInitial; preset?: ToolPreset; tool?: Tool };
 type ToolComp = ComponentType<ToolComponentProps>;
 
-const subEmpty = () => () => {};
-const useIsClient = () => useSyncExternalStore(subEmpty, () => true, () => false);
-
 // Cast lazy loaders so components with optional or subset props satisfy ToolComp.
 const d = (load: () => Promise<{ default: ComponentType<never> }>) =>
   lazy(load as unknown as () => Promise<{ default: ToolComp }>);
@@ -867,7 +864,6 @@ const TOOL_SPECS: Record<string, { mod: ModuleKey; preset?: ToolPreset }> = {
 };
 
 export function ToolLoader({ slug }: { slug: string }) {
-  const mounted = useIsClient();
   const { push } = useRecentTools();
   const pendingVer = useSyncExternalStore(subscribePending, getPendingVersion, getPendingVersion);
   const initialFiles = useMemo(() => {
@@ -895,13 +891,9 @@ export function ToolLoader({ slug }: { slug: string }) {
 
   return (
     <DesignToolShell tool={tool} key={instanceKey}>
-      {mounted ? (
-        <Suspense fallback={<Loading tool={tool} />}>
-          <Component key={instanceKey} initial={initial} preset={spec.preset} tool={tool} />
-        </Suspense>
-      ) : (
-        <Loading tool={tool} />
-      )}
+      <Suspense fallback={<Loading tool={tool} />}>
+        <Component key={instanceKey} initial={initial} preset={spec.preset} tool={tool} />
+      </Suspense>
     </DesignToolShell>
   );
 }

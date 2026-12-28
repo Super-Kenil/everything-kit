@@ -1,5 +1,6 @@
 User-agent: *
 Allow: /
+Disallow: /*.tsx$
 
 Sitemap: https://everything.sknl.dev/sitemap.xml
 

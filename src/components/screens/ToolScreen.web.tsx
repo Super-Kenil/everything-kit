@@ -1,7 +1,7 @@
 import { Link } from "one";
 import { CheckCircle2 } from "lucide-react";
 import { getCategory, getTool, relatedTools } from "@/lib/registry";
-import { categoryNoun, faqsFor, sentence, toolJsonLd, toolMetaDescription, toolPageTitle, toolPath } from "@/lib/seo";
+import { categoryNoun, faqsFor, sentence, toolJsonLd, toolMetaDescription, toolPageTitle, toolPath, toolSteps } from "@/lib/seo";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { ToolBar } from "@/components/tool/ToolBar";
 import { ToolLoader } from "@/tools/loader";
@@ -59,7 +59,7 @@ export function ToolScreen({ slug }: { slug: string }) {
               ))}
             </dl>
             <ol className="mt-6 flex flex-col gap-3">
-              {[`Open ${tool.name} and add your file, text or settings.`, "See the result update instantly, right in this tab.", "Copy it, or download it to your device."].map((s, i) => (
+              {toolSteps(tool).map((s, i) => (
                 <li key={i} className="flex items-center gap-3">
                   <span className="grid size-7 shrink-0 place-items-center rounded-md border border-border bg-muted font-mono text-xs font-medium text-foreground">
                     {String(i + 1).padStart(2, "0")}
