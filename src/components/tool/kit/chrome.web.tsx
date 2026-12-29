@@ -19,6 +19,11 @@ interface ToolChromeContextValue {
 }
 
 export const ToolChromeContext = createContext<ToolChromeContextValue | null>(null);
+export const ToolFlowContext = createContext(false);
+
+export function useToolFlow() {
+  return useContext(ToolFlowContext);
+}
 
 export function useToolStatus(status: ToolStatusValue) {
   const ctx = useContext(ToolChromeContext);
@@ -38,7 +43,15 @@ export function ToolActions({ children }: { children: ReactNode }) {
   return createPortal(children, ctx.actionsEl);
 }
 
-export function DesignToolShell({ tool, children }: { tool?: Tool; children: ReactNode }) {
+export function DesignToolShell({
+  tool,
+  flow = false,
+  children,
+}: {
+  tool?: Tool;
+  flow?: boolean;
+  children: ReactNode;
+}) {
   const [actionsEl, setActionsEl] = useState<HTMLDivElement | null>(null);
   const [status, setStatus] = useState<{ text: string; tone?: "info" | "error" | "busy" | "ok" | "success" } | null>(null);
 
@@ -60,28 +73,42 @@ export function DesignToolShell({ tool, children }: { tool?: Tool; children: Rea
 
   return (
     <ToolChromeContext.Provider value={ctx}>
-      <div className="flex min-h-[calc(100dvh-var(--header-height))] flex-col bg-background lg:h-[calc(100dvh-var(--header-height))]">
+      <ToolFlowContext.Provider value={flow}>
         <div
-          ref={setActionsEl}
-          className="flex shrink-0 flex-wrap items-center justify-end gap-2 border-b border-border bg-card px-4 py-2 empty:hidden"
-        />
-        <div className="flex min-h-0 flex-1 flex-col overflow-hidden">{children}</div>
-        <footer className="flex shrink-0 flex-wrap items-center justify-between gap-2 border-t border-border bg-card px-4 py-1.5 text-xs text-muted-foreground">
-          <span
+          className={cn(
+            "flex min-h-[calc(100dvh-var(--header-height))] flex-col bg-background",
+            !flow && "lg:h-[calc(100dvh-var(--header-height))]"
+          )}
+        >
+          <div
+            ref={setActionsEl}
+            className="flex shrink-0 flex-wrap items-center justify-end gap-2 border-b border-border bg-card px-4 py-2 empty:hidden"
+          />
+          <div
             className={cn(
-              "truncate",
-              status?.tone === "error"
-                ? "text-destructive"
-                : status?.tone === "busy"
-                  ? "text-muted-foreground"
-                  : "text-foreground"
+              "flex min-h-0 flex-1 flex-col",
+              flow ? "overflow-visible" : "overflow-hidden"
             )}
           >
-            {status?.text ?? "Ready"}
-          </span>
-          <ShadcnBadge variant="outline" className="shrink-0">Your files stay on this device</ShadcnBadge>
-        </footer>
-      </div>
+            {children}
+          </div>
+          <footer className="flex shrink-0 flex-wrap items-center justify-between gap-2 border-t border-border bg-card px-4 py-1.5 text-xs text-muted-foreground">
+            <span
+              className={cn(
+                "truncate",
+                status?.tone === "error"
+                  ? "text-destructive"
+                  : status?.tone === "busy"
+                    ? "text-muted-foreground"
+                    : "text-foreground"
+              )}
+            >
+              {status?.text ?? "Ready"}
+            </span>
+            <ShadcnBadge variant="outline" className="shrink-0">Your files stay on this device</ShadcnBadge>
+          </footer>
+        </div>
+      </ToolFlowContext.Provider>
     </ToolChromeContext.Provider>
   );
 }

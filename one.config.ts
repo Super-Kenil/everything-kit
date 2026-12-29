@@ -4,6 +4,9 @@ import { site } from "./src/lib/site";
 export default {
   routesDirectory: "routes",
   alias: {
+    web: {
+      "@napi-rs/canvas": "./src/lib/pdf/canvas-shim.ts",
+    },
     native: {
       crypto: "./src/lib/native/crypto-shim.ts",
     },

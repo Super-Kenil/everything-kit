@@ -4,6 +4,10 @@ Everything Kit is licensed under the GNU General Public License v3.0 (see `LICEN
 
 Copies of the third-party license texts are in `public/licenses/` and are included with the exported site at `/licenses/`. The project `LICENSE` and this file are copied to the exported site as `/LICENSE.txt` and `/THIRD_PARTY_NOTICES.md` by `scripts/post-export.mjs`.
 
+## Source attribution
+
+- **ATS Resume Checker** (`src/lib/career/`, `src/tools/ats-resume-checker.web.tsx`) is adapted from [vanshul22/resume-ats-finder](https://github.com/vanshul22/resume-ats-finder), created by **Vanshul Kesharwani** ([@vanshul22](https://github.com/vanshul22)). The upstream project provided the reference implementation for the ATS scoring, keyword matching, resume parsing, and document-extraction approach. Everything Kit's version reworks it to run fully in the browser with no AI or server calls. The upstream repository did not include a license file or package license field at the time of adaptation; this notice credits the original author's work.
+
 ## Bundled assets
 
 - **Figlet fonts** (`public/fonts/figlet/`) come from [figlet.js](https://github.com/patorjk/figlet.js) and are distributed under the MIT License. A copy of that license is in `public/licenses/figlet.txt`. Individual `.flf` files may also contain their own author notices.

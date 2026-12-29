@@ -252,7 +252,7 @@ describe("TypeScript / Flow / JavaScript converters (all 9 tools)", () => {
   });
 });
 
-describe("Registry integrity for all 53 transform.tools additions (total 629)", () => {
+describe("Registry integrity for all 53 transform.tools additions (total 630)", () => {
   const possibleSlugs = [
     "html-to-pug",
     "css-to-tailwind",
@@ -289,7 +289,7 @@ describe("Registry integrity for all 53 transform.tools additions (total 629)", 
     const loader = fs.readFileSync("src/tools/loader.web.tsx", "utf8");
     const icons = fs.readFileSync("src/data/tool-icons.web.ts", "utf8");
 
-    expect(tools.length).toBe(629);
+    expect(tools.length).toBe(630);
     for (const slug of possibleSlugs) {
       const entry = tools.find((t) => t.s === slug);
       expect(entry).toBeDefined();

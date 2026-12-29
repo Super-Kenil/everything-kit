@@ -32,6 +32,7 @@ const d = (load: () => Promise<{ default: ComponentType<never> }>) =>
 const MODULES = {
   "aspect-ratio": d(() => import("./aspect-ratio")),
   "ascii-text-drawer": d(() => import("./ascii-text-drawer")),
+  "ats-resume-checker": d(() => import("./ats-resume-checker")),
   "audio-inspector": d(() => import("./audio-inspector")),
   "audio-joiner": d(() => import("./audio-joiner")),
   "audio-spectrogram": d(() => import("./audio-spectrogram")),
@@ -231,7 +232,7 @@ const MODULES = {
 
 type ModuleKey = keyof typeof MODULES;
 
-const TOOL_SPECS: Record<string, { mod: ModuleKey; preset?: ToolPreset }> = {
+const TOOL_SPECS: Record<string, { mod: ModuleKey; preset?: ToolPreset; flow?: boolean }> = {
   "photo-editor": { mod: "photo-editor" },
   "screenshot-studio": { mod: "screenshot-studio" },
   "image-compress": { mod: "image-compress" },
@@ -718,6 +719,7 @@ const TOOL_SPECS: Record<string, { mod: ModuleKey; preset?: ToolPreset }> = {
   "purchase-order": { mod: "document-generator", preset: {"kind":"purchase"} },
   "proforma-invoice": { mod: "document-generator", preset: {"kind":"proforma"} },
   "credit-note": { mod: "document-generator", preset: {"kind":"credit"} },
+  "ats-resume-checker": { mod: "ats-resume-checker", flow: true },
   "social-image-maker": { mod: "social-image" },
   "social-character-counter": { mod: "social-text", preset: {"mode":"counter"} },
   "caption-formatter": { mod: "social-text", preset: {"mode":"caption"} },
@@ -890,7 +892,7 @@ export function ToolLoader({ slug }: { slug: string }) {
   const instanceKey = [slug, pendingVer].join("-");
 
   return (
-    <DesignToolShell tool={tool} key={instanceKey}>
+    <DesignToolShell tool={tool} flow={spec.flow} key={instanceKey}>
       <Suspense fallback={<Loading tool={tool} />}>
         <Component key={instanceKey} initial={initial} preset={spec.preset} tool={tool} />
       </Suspense>

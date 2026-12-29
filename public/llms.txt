@@ -1,12 +1,12 @@
 # Everything Kit
 
-> Everything Kit is a free collection of 629 browser-based tools across 13 categories: Images, PDF, Data, Developer, Text, Design, Files, Utilities, Business, Social, Security, Media, IT Tools. Every tool is privacy-first and runs in your browser—we don't know who you are or what you open, nothing is uploaded, there is no sign-up, and tools keep working offline after the first visit.
+> Everything Kit is a free collection of 630 browser-based tools across 13 categories: Images, PDF, Data, Developer, Text, Design, Files, Utilities, Business, Social, Security, Media, IT Tools. Every tool is privacy-first and runs in your browser—we don't know who you are or what you open, nothing is uploaded, there is no sign-up, and tools keep working offline after the first visit.
 
 ## Key facts
 
 - Price: Free. No account, no watermark, no daily limits.
 - Privacy: Files and text are processed on the user's device; nothing is uploaded.
-- Tools: 629 tools in 13 categories (629 implemented and live).
+- Tools: 630 tools in 13 categories (630 implemented and live).
 - Offline: Works offline after the first load.
 - Platforms: Any modern browser (Chrome, Safari, Edge, Firefox) on phone, tablet or desktop.
 - Android: Native Android app is in development; the web app is the current production release.
@@ -32,7 +32,7 @@
 - [Design Tools](https://everything.sknl.dev/design): Color, gradients, CSS, SVG and typography. (47 tools)
 - [File Tools](https://everything.sknl.dev/files): Inspect, archive, rename, compare and analyze files. (17 tools)
 - [Utilities](https://everything.sknl.dev/utilities): Unit converters and everyday calculators. (90 tools)
-- [Business Tools](https://everything.sknl.dev/business): Invoices, receipts, quotes and the numbers behind a business. (32 tools)
+- [Business Tools](https://everything.sknl.dev/business): Invoices, receipts, quotes and the numbers behind a business. (33 tools)
 - [Social Media Tools](https://everything.sknl.dev/social): Post images, captions, hashtags and character limits for every platform. (33 tools)
 - [Privacy & Security](https://everything.sknl.dev/security): Passwords, secrets, metadata removal and redaction. (36 tools)
 - [Media Tools](https://everything.sknl.dev/media): Inspect and trim audio, extract video frames, make GIFs. (41 tools)
@@ -149,9 +149,9 @@
 - [Merge PDF](https://everything.sknl.dev/tools/pdf-merge): Combine multiple PDFs in any order
 - [PDF Editor](https://everything.sknl.dev/tools/pdf-editor): Add text, images and signatures, fill forms, organize pages and redact PDFs
 - [Split PDF](https://everything.sknl.dev/tools/pdf-split): Split by ranges, every page or every N pages
-- [Unlock PDF](https://everything.sknl.dev/tools/pdf-unlock): Remove a PDF’s password or printing/copying restrictions
+- [Unlock PDF](https://everything.sknl.dev/tools/pdf-unlock): Remove a PDF's password or printing/copying restrictions
 - [PDF to Images](https://everything.sknl.dev/tools/pdf-to-images): Render pages to PNG or JPEG at any DPI
-- [Redact PDF (secure)](https://everything.sknl.dev/tools/pdf-redact): Black out text so it’s truly removed, search or draw, then flatten
+- [Redact PDF (secure)](https://everything.sknl.dev/tools/pdf-redact): Black out text so it's truly removed, search or draw, then flatten
 - [Images to PDF](https://everything.sknl.dev/tools/images-to-pdf): Combine images into a single PDF
 - [PDF Viewer](https://everything.sknl.dev/tools/pdf-viewer): Fast, private PDF reading with zoom and search
 - [Extract Pages](https://everything.sknl.dev/tools/pdf-extract): Pick pages and save them as a new PDF
@@ -174,7 +174,7 @@
 - [Remove Pages by Range](https://everything.sknl.dev/tools/pdf-delete-blank): Drop page ranges like 2-4, 9
 - [Compare PDFs](https://everything.sknl.dev/tools/pdf-compare): Side-by-side, overlay, blink and difference views with per-page change scores
 - [PDF Header & Footer](https://everything.sknl.dev/tools/pdf-header-footer): Add file name, dates and page numbers to the top and bottom
-- [Add Date to PDF](https://everything.sknl.dev/tools/pdf-add-date): Stamp today’s (or any) date on every page
+- [Add Date to PDF](https://everything.sknl.dev/tools/pdf-add-date): Stamp today's (or any) date on every page
 - [Bates Numbering](https://everything.sknl.dev/tools/pdf-bates): Sequential legal numbering like ACME-000001
 - [Flatten PDF Form](https://everything.sknl.dev/tools/pdf-flatten): Turn filled-in form fields into fixed page content
 - [PDF Structure Inspector](https://everything.sknl.dev/tools/pdf-structure): Version, pages, fonts, attachments, color spaces and annotations
@@ -668,7 +668,7 @@
 - [ROI Calculator](https://everything.sknl.dev/tools/roi-calculator): Return on investment, with annualized return
 - [Freelance Rate Calculator](https://everything.sknl.dev/tools/freelance-rate-calculator): Hourly and day rate from your income goal, costs and tax
 
-### Business Tools (32 tools)
+### Business Tools (33 tools)
 
 - [Invoice Generator](https://everything.sknl.dev/tools/invoice-generator): Professional invoices with line items, tax and discounts, saved as PDF
 - [Receipt Generator](https://everything.sknl.dev/tools/receipt-generator): Payment receipts as printable PDFs
@@ -702,6 +702,7 @@
 - [Contact QR Code (vCard)](https://everything.sknl.dev/tools/vcard-qr): A scannable business card
 - [Barcode Generator](https://everything.sknl.dev/tools/barcode-generator): Code 128, EAN-13, UPC-A, EAN-8 and Code 39
 - [Amount in Words (Cheque Writer)](https://everything.sknl.dev/tools/amount-in-words): Money amounts written out for cheques and invoices
+- [ATS Resume Checker](https://everything.sknl.dev/tools/ats-resume-checker): Score your resume against a job description with on-device ATS checks, keyword gaps and ranked fixes
 
 ### Social Media Tools (33 tools)
 
@@ -713,7 +714,7 @@
 - [Social Image Resizer](https://everything.sknl.dev/tools/social-image-resizer): Fit a photo to any platform size with safe areas
 - [Instagram Post (1080x1080)](https://everything.sknl.dev/tools/instagram-post-image): Square posts
 - [Instagram Story (1080x1920)](https://everything.sknl.dev/tools/instagram-story-image): Stories and Reels covers with safe areas
-- [X / Twitter Post Image (1600x900)](https://everything.sknl.dev/tools/x-post-image): In-feed images that don’t get cropped
+- [X / Twitter Post Image (1600x900)](https://everything.sknl.dev/tools/x-post-image): In-feed images that don't get cropped
 - [X / Twitter Header (1500x500)](https://everything.sknl.dev/tools/x-header-image): Profile header with avatar overlap guide
 - [LinkedIn Post (1200x627)](https://everything.sknl.dev/tools/linkedin-post-image): Feed images and article covers
 - [LinkedIn Banner (1584x396)](https://everything.sknl.dev/tools/linkedin-banner-image): Profile background banner
@@ -743,20 +744,20 @@
 
 - [Password Generator](https://everything.sknl.dev/tools/password-generator): Strong random passwords with entropy estimate
 - [Text Redactor](https://everything.sknl.dev/tools/text-redactor): Black out emails, phone numbers, cards and names
-- [Unlock PDF](https://everything.sknl.dev/tools/pdf-unlock): Remove a PDF’s password or printing/copying restrictions
+- [Unlock PDF](https://everything.sknl.dev/tools/pdf-unlock): Remove a PDF's password or printing/copying restrictions
 - [UUID Generator](https://everything.sknl.dev/tools/uuid-generator): Generate UUID v4 and time-ordered v7 IDs
 - [Base64 Encoder](https://everything.sknl.dev/tools/base64): Encode text or files as Base64 and data URLs
 - [Remove Metadata](https://everything.sknl.dev/tools/remove-metadata): Strip EXIF and GPS data without re-encoding
 - [JWT Decoder](https://everything.sknl.dev/tools/jwt-decoder): Decode header and claims, verify HMAC signatures
 - [URL Cleaner](https://everything.sknl.dev/tools/url-cleaner): Strip utm_, fbclid, gclid and other tracking from links
-- [Redact PDF (secure)](https://everything.sknl.dev/tools/pdf-redact): Black out text so it’s truly removed, search or draw, then flatten
+- [Redact PDF (secure)](https://everything.sknl.dev/tools/pdf-redact): Black out text so it's truly removed, search or draw, then flatten
 - [Hash Generator](https://everything.sknl.dev/tools/hash-generator): SHA-1, SHA-256, SHA-384, SHA-512 and HMAC
 - [Passphrase Generator](https://everything.sknl.dev/tools/passphrase-generator): Memorable multi-word passphrases
 - [Random String Generator](https://everything.sknl.dev/tools/random-string): Random strings from any character set
 - [Secret Key Generator](https://everything.sknl.dev/tools/secret-generator): 256-bit keys as hex, Base64 or Base64URL
 - [EXIF Viewer](https://everything.sknl.dev/tools/exif-viewer): See exactly what your photos reveal
 - [EXIF Remover](https://everything.sknl.dev/tools/exif-remover): Remove location and camera data from photos
-- [Token Inspector](https://everything.sknl.dev/tools/jwt-inspect): Check a JWT’s claims and expiry before using it
+- [Token Inspector](https://everything.sknl.dev/tools/jwt-inspect): Check a JWT's claims and expiry before using it
 - [Random Hex Generator](https://everything.sknl.dev/tools/random-hex): Secure random hexadecimal strings
 - [Random Base64 / Key Generator](https://everything.sknl.dev/tools/random-base64): Secure random bytes as hex, Base64 and Base64URL
 - [PIN Generator](https://everything.sknl.dev/tools/pin-generator): Random numeric PINs
@@ -790,7 +791,7 @@
 - [Video to GIF](https://everything.sknl.dev/tools/video-to-gif): Turn a short clip into an animated GIF
 - [GIF Frame Extractor](https://everything.sknl.dev/tools/gif-frames): Split an animated GIF into individual frames
 - [Audio Spectrogram](https://everything.sknl.dev/tools/audio-spectrogram): See frequencies over time; find the dominant pitch
-- [Extract Audio from Video](https://everything.sknl.dev/tools/extract-audio): Save a video’s soundtrack as WAV (trim and fade optional)
+- [Extract Audio from Video](https://everything.sknl.dev/tools/extract-audio): Save a video's soundtrack as WAV (trim and fade optional)
 - [Change Audio Volume](https://everything.sknl.dev/tools/audio-volume): Make audio louder or quieter, with fades
 - [Audio Fade In / Out](https://everything.sknl.dev/tools/audio-fade): Add smooth fades to a clip
 - [Crop Video](https://everything.sknl.dev/tools/video-crop): Crop to 1:1, 9:16, 4:5 or 16:9

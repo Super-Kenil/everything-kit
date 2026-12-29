@@ -1,4 +1,4 @@
-// Generated from src/data/tools.json (629 tools)
+// Generated from src/data/tools.json (630 tools)
 export const implementedSlugs = new Set<string>([
   "photo-editor",
   "screenshot-studio",
@@ -629,4 +629,5 @@ export const implementedSlugs = new Set<string>([
   "flow-to-typescript",
   "flow-to-dts",
   "javascript-to-typescript",
+  "ats-resume-checker",
 ]);

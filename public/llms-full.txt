@@ -1162,7 +1162,7 @@ Category page: https://everything.sknl.dev/pdf
 
 - URL: https://everything.sknl.dev/tools/pdf-unlock
 - Category: PDF
-- What it does: Remove a PDF’s password or printing/copying restrictions
+- What it does: Remove a PDF's password or printing/copying restrictions
 - Cost: Free
 - Account: Not required
 - Processing: Local in the browser (no upload)
@@ -1184,7 +1184,7 @@ Category page: https://everything.sknl.dev/pdf
 
 - URL: https://everything.sknl.dev/tools/pdf-redact
 - Category: PDF
-- What it does: Black out text so it’s truly removed, search or draw, then flatten
+- What it does: Black out text so it's truly removed, search or draw, then flatten
 - Cost: Free
 - Account: Not required
 - Processing: Local in the browser (no upload)
@@ -1437,7 +1437,7 @@ Category page: https://everything.sknl.dev/pdf
 
 - URL: https://everything.sknl.dev/tools/pdf-add-date
 - Category: PDF
-- What it does: Stamp today’s (or any) date on every page
+- What it does: Stamp today's (or any) date on every page
 - Cost: Free
 - Account: Not required
 - Processing: Local in the browser (no upload)
@@ -7052,6 +7052,17 @@ Category page: https://everything.sknl.dev/business
 - Offline: Works after first visit
 - Live: Yes
 
+### ATS Resume Checker
+
+- URL: https://everything.sknl.dev/tools/ats-resume-checker
+- Category: Business
+- What it does: Score your resume against a job description with on-device ATS checks, keyword gaps and ranked fixes
+- Cost: Free
+- Account: Not required
+- Processing: Local in the browser (no upload)
+- Offline: Works after first visit
+- Live: Yes
+
 ## Social Media Tools
 
 Post images, captions, hashtags and character limits for every platform.
@@ -7150,7 +7161,7 @@ Category page: https://everything.sknl.dev/social
 
 - URL: https://everything.sknl.dev/tools/x-post-image
 - Category: Social
-- What it does: In-feed images that don’t get cropped
+- What it does: In-feed images that don't get cropped
 - Cost: Free
 - Account: Not required
 - Processing: Local in the browser (no upload)
@@ -7453,7 +7464,7 @@ Category page: https://everything.sknl.dev/security
 
 - URL: https://everything.sknl.dev/tools/pdf-unlock
 - Category: Security
-- What it does: Remove a PDF’s password or printing/copying restrictions
+- What it does: Remove a PDF's password or printing/copying restrictions
 - Cost: Free
 - Account: Not required
 - Processing: Local in the browser (no upload)
@@ -7519,7 +7530,7 @@ Category page: https://everything.sknl.dev/security
 
 - URL: https://everything.sknl.dev/tools/pdf-redact
 - Category: Security
-- What it does: Black out text so it’s truly removed, search or draw, then flatten
+- What it does: Black out text so it's truly removed, search or draw, then flatten
 - Cost: Free
 - Account: Not required
 - Processing: Local in the browser (no upload)
@@ -7596,7 +7607,7 @@ Category page: https://everything.sknl.dev/security
 
 - URL: https://everything.sknl.dev/tools/jwt-inspect
 - Category: Security
-- What it does: Check a JWT’s claims and expiry before using it
+- What it does: Check a JWT's claims and expiry before using it
 - Cost: Free
 - Account: Not required
 - Processing: Local in the browser (no upload)
@@ -7943,7 +7954,7 @@ Category page: https://everything.sknl.dev/media
 
 - URL: https://everything.sknl.dev/tools/extract-audio
 - Category: Media
-- What it does: Save a video’s soundtrack as WAV (trim and fade optional)
+- What it does: Save a video's soundtrack as WAV (trim and fade optional)
 - Cost: Free
 - Account: Not required
 - Processing: Local in the browser (no upload)
