@@ -1,11 +1,12 @@
 "use client";
 
 import { Link, type Href } from "one";
-import { LockKeyhole, Menu, Moon, PanelLeftOpen, Search, Settings, Sun } from "lucide-react";
+import { Download, LockKeyhole, Menu, Moon, PanelLeftOpen, Search, Settings, Sun } from "lucide-react";
 import { useShell } from "@/components/shell/context";
 import { Button } from "@/components/ui/button";
 import { Logo } from "@/components/ui/icons";
 import { Tooltip, TooltipContent, TooltipTrigger } from "@/components/ui/tooltip";
+import { installPwa, usePwaState } from "@/lib/pwa";
 import { totalTools } from "@/lib/registry";
 import { useTheme } from "@/lib/store";
 
@@ -85,6 +86,30 @@ export function NavButtons() {
   );
 }
 
+export function InstallButton() {
+  const { canInstall, installed } = usePwaState();
+  if (installed || !canInstall) return null;
+  return (
+    <Tooltip>
+      <TooltipTrigger
+        render={
+          <Button
+            variant="outline"
+            size="sm"
+            onClick={() => void installPwa()}
+            className="h-8 gap-1.5 px-2 sm:px-2.5 text-xs"
+            aria-label="Install app"
+          />
+        }
+      >
+        <Download className="size-3.5 shrink-0" aria-hidden="true" />
+        <span className="hidden sm:inline">Install</span>
+      </TooltipTrigger>
+      <TooltipContent>Install Everything Kit as a desktop or mobile app</TooltipContent>
+    </Tooltip>
+  );
+}
+
 export function TopBar({ crumbs }: { crumbs?: { label: string; href?: Href }[] }) {
   const shell = useShell();
   return (
@@ -152,6 +177,7 @@ export function TopBar({ crumbs }: { crumbs?: { label: string; href?: Href }[] }
           <Search className="size-[18px]" aria-hidden="true" />
         </Button>
         <LocalBadge />
+        <InstallButton />
         <ThemeButton />
         <Button
           variant="ghost"

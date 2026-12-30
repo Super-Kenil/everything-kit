@@ -44,6 +44,17 @@
   Content-Type: application/manifest+json
   Cache-Control: public, max-age=86400
 
+/sw.js
+  Content-Type: application/javascript; charset=utf-8
+  Cache-Control: no-cache
+
+/offline.html
+  Cache-Control: public, max-age=3600
+  X-Robots-Tag: noindex
+
+/screenshots/*
+  Cache-Control: public, max-age=604800
+
 /settings*
   X-Robots-Tag: noindex
 
