@@ -12,6 +12,7 @@ declare module 'one' {
         | `/(tabs)/settings`
         | `/(tabs)`
         | `/`
+        | `/all-tools`
         | `/contact`
         | `/favorites`
         | `/privacy`

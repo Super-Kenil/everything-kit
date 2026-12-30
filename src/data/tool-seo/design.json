@@ -1,0 +1,920 @@
+{
+  "svg-to-png": {
+    "t": "SVG to PNG Converter Online",
+    "d": "Convert SVG files or pasted markup into crisp PNG images at any pixel size with optional transparent backgrounds. Runs in your browser with no upload.",
+    "k": [
+      "svg to png",
+      "svg to png converter",
+      "convert svg to png",
+      "rasterize svg",
+      "svg export png"
+    ],
+    "i": "Turn vector SVG files or raw markup into sharp PNG images sized exactly for app icons, social cards, or print drafts. Everything renders on a local canvas in your browser, so your vector source never leaves your device.",
+    "s": [
+      "Paste SVG markup or drop an SVG file onto the canvas.",
+      "Set your target width, height, scale factor, and background color.",
+      "Preview the raster result and download the PNG file."
+    ],
+    "f": [
+      [
+        "How do I avoid blurry PNG exports from an SVG?",
+        "Scale the output dimensions up to 2x or 4x your display size so high density screens render sharp edges."
+      ],
+      [
+        "Does transparency stay intact when converting?",
+        "Yes, leave the background option transparent and any open areas in the SVG stay clear in the exported PNG."
+      ]
+    ]
+  },
+  "background-generator": {
+    "t": "Background Generator for Web",
+    "d": "Create custom wallpaper backgrounds using meshes, gradients, grain noise, and geometric patterns at any size. Download PNGs right in your browser.",
+    "k": [
+      "background generator",
+      "wallpaper generator",
+      "gradient background maker",
+      "noise background png",
+      "custom hero background"
+    ],
+    "i": "Build polished backgrounds for hero sections, slides, thumbnails, and desktop wallpapers without opening a heavy graphics app. Combine meshes, gradients, subtle grain, and patterns at exact dimensions, then save a crisp file straight from your browser.",
+    "s": [
+      "Pick a background style such as mesh, gradient, noise, or pattern.",
+      "Customize colors, scale, and canvas dimensions with a live preview.",
+      "Export your finished background as a PNG ready to use."
+    ],
+    "f": [
+      [
+        "What size works best for a website hero background?",
+        "Start around 1920 by 1080 pixels for wide desktop headers, then crop or compress to WebP if page weight matters."
+      ],
+      [
+        "How do I keep white text readable over a bright background?",
+        "Lower saturation slightly, darken one corner, or place a faint dark overlay behind your heading so contrast stays strong."
+      ]
+    ]
+  },
+  "mesh-gradient-generator": {
+    "t": "Mesh Gradient Generator",
+    "d": "Design soft blended multi color mesh gradients with draggable points and custom palettes. Export clean high resolution PNGs in your browser with no signup.",
+    "k": [
+      "mesh gradient generator",
+      "multi color gradient",
+      "soft gradient maker",
+      "aurora gradient background",
+      "gradient mesh png"
+    ],
+    "i": "Blend several colors into smooth organic washes that feel warmer and richer than a basic linear fade. Drag color stops around the canvas until the balance fits your layout, then export a ready background without waiting on server renders.",
+    "s": [
+      "Choose a base palette or add custom hex color points.",
+      "Move the points and adjust blur or spread until the blend looks balanced.",
+      "Download the mesh gradient image at your chosen resolution."
+    ],
+    "f": [
+      [
+        "Why do mesh gradients look banded on some monitors?",
+        "Smooth wide color transitions can show faint steps in 8 bit color, so adding a tiny bit of grain helps hide banding."
+      ],
+      [
+        "How many colors work best in one mesh?",
+        "Three to five colors that sit near each other on the color wheel usually blend cleanly without turning muddy in the center."
+      ]
+    ]
+  },
+  "pattern-generator": {
+    "t": "Repeating Pattern Generator",
+    "d": "Make repeating dots, grids, stripes, waves, checks, and geometric patterns with live color and spacing controls. Download PNG tiles in your browser.",
+    "k": [
+      "pattern generator",
+      "geometric pattern maker",
+      "dot pattern generator",
+      "stripe background maker",
+      "grid pattern png"
+    ],
+    "i": "Generate crisp dots, grids, stripes, waves, checks, and geometric textures tuned to your exact brand colors and spacing. Every tile updates live as you tweak stroke weight and scale, letting you save clean backgrounds in seconds.",
+    "s": [
+      "Select a pattern shape like dots, grids, stripes, waves, or checks.",
+      "Adjust foreground color, background color, spacing, and angle.",
+      "Preview the repeating surface and export it as a PNG."
+    ],
+    "f": [
+      [
+        "How do I keep a pattern subtle behind body copy?",
+        "Use a very small lightness gap between foreground and background colors, or lower the pattern opacity under ten percent."
+      ],
+      [
+        "Can I tile these patterns across large slides or banners?",
+        "Yes, repeating geometric shapes line up cleanly at regular spacing so you can stretch the motif across wide layouts."
+      ]
+    ]
+  },
+  "noise-texture-generator": {
+    "t": "Noise Texture Generator PNG",
+    "d": "Generate grainy monochrome or tinted noise textures as PNG files for UI overlays, posters, and gradients. Runs locally in your browser with zero uploads.",
+    "k": [
+      "noise texture generator",
+      "grain texture png",
+      "film grain overlay",
+      "static noise maker",
+      "subtle noise png"
+    ],
+    "i": "Add tactile film grain to flat colors, gradients, and cards with a custom PNG noise texture you control directly. Dial in grain intensity, tile size, and opacity, then download the overlay without installing plugins or hunting stock packs.",
+    "s": [
+      "Set your tile dimensions, grain amount, and monochrome or color mode.",
+      "Tune opacity and contrast while checking the live textured preview.",
+      "Download the generated noise texture as a PNG overlay."
+    ],
+    "f": [
+      [
+        "What blend mode works well when layering grain over a gradient?",
+        "Try overlay or soft light at low opacity so the texture stays noticeable without washing out your base colors."
+      ],
+      [
+        "Why add noise to a smooth digital gradient?",
+        "Fine grain breaks up visible color banding on lower bit displays and gives flat surfaces a softer printed feel."
+      ]
+    ]
+  },
+  "css-pattern-generator": {
+    "t": "CSS Pattern Generator Online",
+    "d": "Build repeating dots, stripes, grids, and checks as pure CSS backgrounds with zero image files. Copy clean code with a live preview in your browser.",
+    "k": [
+      "css pattern generator",
+      "pure css background",
+      "css stripe pattern",
+      "css dot grid",
+      "css background pattern"
+    ],
+    "i": "Create sharp repeating backgrounds using pure CSS gradients so your pages skip extra image downloads and stay crisp at any zoom level. Adjust spacing, colors, and size with a live preview, then paste the snippet straight into your stylesheet.",
+    "s": [
+      "Pick a pure CSS pattern such as dots, stripes, grid, or checkerboard.",
+      "Change colors, tile size, and line thickness while watching the preview.",
+      "Copy the generated CSS background snippet into your project."
+    ],
+    "f": [
+      [
+        "Why use CSS patterns instead of PNG backgrounds?",
+        "They add zero extra network requests, scale sharply on retina screens, and let you change colors right in your stylesheet."
+      ],
+      [
+        "Will pure CSS patterns work in older browsers?",
+        "Yes, repeating linear and radial gradients have broad support across every modern desktop and mobile browser."
+      ]
+    ]
+  },
+  "color-tools": {
+    "t": "Color Picker and Converter",
+    "d": "Pick any shade and convert instantly between HEX, RGB, HSL, HSV, and OKLCH formats. Copy exact values with a live preview right in your browser.",
+    "k": [
+      "color picker",
+      "hex to rgb converter",
+      "oklch color picker",
+      "hsl color converter",
+      "hsv color tool"
+    ],
+    "i": "Sample a color visually or paste an existing code to convert between HEX, RGB, HSL, HSV, and OKLCH in one place. Check how slight lightness or chroma shifts affect the swatch before copying the exact value into your CSS or design file.",
+    "s": [
+      "Drag the picker handle or enter a value in HEX, RGB, HSL, HSV, or OKLCH.",
+      "Review the live swatch alongside every converted color notation.",
+      "Click the format you need to copy it for your code or design tool."
+    ],
+    "f": [
+      [
+        "Why is OKLCH useful compared to HSL?",
+        "OKLCH keeps perceived brightness steadier when you rotate hues, so yellows do not suddenly jump brighter than blues."
+      ],
+      [
+        "Can I paste shorthand three digit HEX codes?",
+        "Yes, standard HEX codes expand cleanly so you get matching RGB, HSL, HSV, and OKLCH values right away."
+      ]
+    ]
+  },
+  "contrast-checker": {
+    "t": "WCAG Color Contrast Checker",
+    "d": "Check foreground and background contrast ratios against WCAG 2 AA and AAA rules for body text, large headings, and UI controls right in your browser.",
+    "k": [
+      "contrast checker",
+      "wcag contrast ratio",
+      "color accessibility checker",
+      "aa aaa contrast",
+      "text contrast tool"
+    ],
+    "i": "Verify that text, buttons, and icons stay readable before shipping your palette. Enter any pair of foreground and background colors to see the exact WCAG 2 contrast ratio plus instant pass or fail badges for normal text, large text, and UI elements.",
+    "s": [
+      "Enter or pick your foreground text color and background color.",
+      "Read the live contrast ratio and WCAG 2 AA and AAA status badges.",
+      "Tweak lightness until your target readability threshold passes."
+    ],
+    "f": [
+      [
+        "What ratio do I need for regular body text?",
+        "WCAG AA asks for at least 4.5 to 1 for normal text, while large text at 18pt regular or 14pt bold needs 3 to 1."
+      ],
+      [
+        "How much contrast should icons and input borders have?",
+        "Non text UI parts such as active borders, icons, and focus indicators should reach at least 3 to 1 against nearby backgrounds."
+      ]
+    ]
+  },
+  "clamp-generator": {
+    "t": "CSS clamp() Fluid Generator",
+    "d": "Calculate fluid CSS clamp() formulas for font sizes and spacing between two viewport widths. Copy clean responsive CSS with live preview in your browser.",
+    "k": [
+      "css clamp generator",
+      "fluid typography clamp",
+      "clamp calculator",
+      "responsive clamp css",
+      "fluid spacing css"
+    ],
+    "i": "Generate accurate CSS clamp() expressions that scale typography or spacing smoothly between your mobile and desktop breakpoints without stacking media queries. Set minimum and maximum sizes in pixels or rem and paste the ready line directly into your CSS.",
+    "s": [
+      "Enter your minimum and maximum target sizes plus both viewport widths.",
+      "Choose whether to output preferred units in rem or pixels.",
+      "Copy the calculated clamp() expression straight into your stylesheet."
+    ],
+    "f": [
+      [
+        "Why include rem inside the preferred slope value?",
+        "Combining a rem offset with viewport units preserves user browser zoom settings so people can still enlarge text comfortably."
+      ],
+      [
+        "What happens below the minimum viewport width?",
+        "The value locks at your minimum floor and never shrinks smaller, protecting legibility on narrow phones."
+      ]
+    ]
+  },
+  "px-to-rem": {
+    "t": "px to rem and em Converter",
+    "d": "Convert pixels to rem and em or back using any custom root font size. Fast two way spacing and type math right in your browser with no signup.",
+    "k": [
+      "px to rem",
+      "rem to px",
+      "px to em converter",
+      "css unit converter",
+      "pixel to rem calculator"
+    ],
+    "i": "Translate design mockup pixels into accessible rem or em units using your actual root font size instead of mental division. Flip between directions in seconds to verify spacing tokens, line heights, and component padding across responsive layouts.",
+    "s": [
+      "Set your base root font size, usually 16 pixels by default.",
+      "Type a value in px, rem, or em to calculate the matching units.",
+      "Copy the converted CSS value directly into your stylesheet."
+    ],
+    "f": [
+      [
+        "What is the real difference between rem and em?",
+        "rem always scales from the root html element size, whereas em scales from the font size of the nearest parent element."
+      ],
+      [
+        "Why do frontend teams prefer rem for font sizes?",
+        "When visitors raise their default browser text size, rem values scale cleanly with that preference while fixed pixel values ignore it."
+      ]
+    ]
+  },
+  "viewport-calculator": {
+    "t": "Viewport Unit Calculator",
+    "d": "Convert vw, vh, vmin, and vmax into exact pixel sizes for any screen width and height. Check mobile and desktop layouts fast in your browser.",
+    "k": [
+      "viewport unit calculator",
+      "vw to px",
+      "vh to px",
+      "vmin vmax converter",
+      "viewport calculator"
+    ],
+    "i": "See the exact pixel dimensions behind vw, vh, vmin, and vmax values on any laptop, tablet, or phone screen size. Plug in your viewport width and height to verify hero heights, modal caps, and fluid font rules before testing devices.",
+    "s": [
+      "Enter the target viewport width and height in pixels.",
+      "Type a value in vw, vh, vmin, vmax, or pixels.",
+      "Read the instant pixel and viewport equivalents for that screen size."
+    ],
+    "f": [
+      [
+        "When should I pick vmin instead of vw?",
+        "vmin uses whichever screen edge is smaller, which keeps square elements or large display text inside the frame on both wide and tall screens."
+      ],
+      [
+        "Does 100vh always fit mobile browser chrome cleanly?",
+        "Not always, because mobile toolbars slide in and out. Newer dynamic units like dvh help when an element must match the visible screen."
+      ]
+    ]
+  },
+  "grid-calculator": {
+    "t": "8px Grid Spacing Calculator",
+    "d": "Snap arbitrary pixel measurements to an 8 point or custom baseline grid for cleaner UI spacing. Check rounding up or down quickly in your browser.",
+    "k": [
+      "8px grid calculator",
+      "8 point grid",
+      "ui spacing grid",
+      "snap to grid calculator",
+      "layout grid tool"
+    ],
+    "i": "Keep padding, margins, icons, and card heights aligned to a steady rhythm by snapping any raw measurement to an 8 point grid or custom base unit. Switch between 4px, 8px, or your own increment when tightening dense tables or dashboards.",
+    "s": [
+      "Choose the default 8px base grid or type a custom step size.",
+      "Enter the raw pixel measurement from your mockup or CSS.",
+      "Pick the nearest snapped value rounded up or down for consistent spacing."
+    ],
+    "f": [
+      [
+        "Why is an 8 point grid so popular in interface design?",
+        "Eight divides cleanly by two and four across common screen scales, cutting down half pixel blur on sharp displays."
+      ],
+      [
+        "Can I mix 4px steps inside an 8px system?",
+        "Yes, small icons, compact badges, and tight form controls often use a 4px half step while larger gaps stick to multiples of eight."
+      ]
+    ]
+  },
+  "golden-ratio": {
+    "t": "Golden Ratio Calculator",
+    "d": "Split any dimension by phi 1.618 and generate a golden ratio typography scale for web layouts. Fast local math right in your browser with no signup.",
+    "k": [
+      "golden ratio calculator",
+      "phi ratio calculator",
+      "golden type scale",
+      "1.618 calculator",
+      "golden layout split"
+    ],
+    "i": "Divide any canvas width, column, or box height by the golden ratio phi to find balanced proportions quickly. You can also build a proportional heading scale from your base body size so titles and copy carry clear visual hierarchy.",
+    "s": [
+      "Enter a starting width, height, or base font size.",
+      "Review the larger and smaller golden ratio splits calculated from phi.",
+      "Copy the proportional sizes or type scale values into your layout."
+    ],
+    "f": [
+      [
+        "How is a golden ratio split calculated?",
+        "Divide the total size by 1.618 to get the larger segment, then subtract that number from the total to find the smaller segment."
+      ],
+      [
+        "Is 1.618 always ideal for web type scales?",
+        "It gives dramatic contrast suited for marketing headers or editorial pages. Dense app screens often prefer tighter ratios like 1.2 or 1.25."
+      ]
+    ]
+  },
+  "gradient-generator": {
+    "t": "CSS Gradient Generator",
+    "d": "Create linear, radial, and conic CSS gradients with live angle and color stop editing. Copy clean browser ready CSS with zero signup or uploads.",
+    "k": [
+      "css gradient generator",
+      "linear gradient maker",
+      "radial gradient generator",
+      "conic gradient css",
+      "gradient code tool"
+    ],
+    "i": "Build linear, radial, and conic CSS gradients visually without guessing angle degrees or color stop percentages by hand. Drag stops, reverse palettes, and inspect the live preview until the transition looks right, then copy the finished CSS rule.",
+    "s": [
+      "Switch between linear, radial, or conic gradient types.",
+      "Add color stops, change positions, and dial in the angle or center point.",
+      "Copy the generated CSS background declaration into your stylesheet."
+    ],
+    "f": [
+      [
+        "What is a conic gradient best suited for?",
+        "Conic gradients sweep colors around a center point, making them handy for pure CSS pie charts, progress rings, and subtle color wheels."
+      ],
+      [
+        "Why does my gradient look gray in the middle?",
+        "Opposite hues pass through desaturated tones in sRGB. Add a midpoint color stop between them to keep the blend bright."
+      ]
+    ]
+  },
+  "svg-tools": {
+    "t": "SVG Viewer and Preview Tool",
+    "d": "Paste or drop SVG files to preview and inspect markup safely inside your browser. Check dimensions and rendering fast with zero server uploads.",
+    "k": [
+      "svg viewer",
+      "preview svg online",
+      "open svg file",
+      "safe svg viewer",
+      "inspect svg markup"
+    ],
+    "i": "Open unfamiliar icons or exported illustrations in a safe previewer before dropping them into your codebase. Inspect clean markup alongside live rendering so broken paths, clipped edges, or missing viewBox coordinates show up immediately.",
+    "s": [
+      "Paste raw SVG code or load a local SVG file.",
+      "Inspect the rendered preview and check sizing against your background.",
+      "Spot markup quirks or copy the clean SVG code once verified."
+    ],
+    "f": [
+      [
+        "Why preview an SVG before placing it in production?",
+        "Untrusted SVG files can contain scripts or broken viewBox boxes that clip shapes or leak unexpected styling into your page."
+      ],
+      [
+        "Why does my SVG show blank when I paste it?",
+        "Check that the root tag includes a valid viewBox or width and height, and confirm fills are not transparent against the preview canvas."
+      ]
+    ]
+  },
+  "palette-generator": {
+    "t": "Color Palette Generator",
+    "d": "Build color harmonies, shades, tints, and full UI scales from one base hex code. Export balanced palettes right in your browser with no signup.",
+    "k": [
+      "color palette generator",
+      "color harmony tool",
+      "shades and tints generator",
+      "color scale maker",
+      "ui palette builder"
+    ],
+    "i": "Start from a single brand color and expand it into complementary, analogous, or triadic harmonies plus full tint and shade ramps. Preview light to dark steps side by side so buttons, borders, and surface colors share a coherent feel.",
+    "s": [
+      "Enter a starting color or pick one visually on the wheel.",
+      "Switch harmony modes or generate a complete ramp of shades and tints.",
+      "Copy individual hex codes or the whole scale for your CSS tokens."
+    ],
+    "f": [
+      [
+        "How many shade steps do UI teams usually define?",
+        "Most design systems use ten to eleven steps from very light background tints down to dark text shades, giving plenty of room for hover states."
+      ],
+      [
+        "Which color harmony stays easiest to balance?",
+        "Analogous palettes sit close on the hue wheel and blend calmly, while one complementary accent works well for primary action buttons."
+      ]
+    ]
+  },
+  "css-shadow": {
+    "t": "CSS Box Shadow Generator",
+    "d": "Design smooth layered CSS box shadows with live controls for offset, blur, spread, and opacity. Copy clean CSS directly from your browser.",
+    "k": [
+      "css shadow generator",
+      "box shadow generator",
+      "layered box shadow",
+      "css drop shadow maker",
+      "elevation shadow css"
+    ],
+    "i": "Build realistic soft elevation by stacking multiple subtle box shadow layers instead of relying on one harsh dark blur. Tweak offsets, blur radius, spread, and color opacity in real time until cards and modals sit naturally off the page.",
+    "s": [
+      "Adjust horizontal and vertical offsets, blur, spread, and shadow opacity.",
+      "Add or tweak extra layers to soften the transition around the card.",
+      "Copy the finished CSS box shadow declaration into your component styles."
+    ],
+    "f": [
+      [
+        "Why do layered shadows look better than a single shadow?",
+        "Real light mixes a tight contact shadow with a wider ambient haze. Stacking two or more faint layers mimics that depth naturally."
+      ],
+      [
+        "Can I toggle shadows to point inward?",
+        "Yes, inset shadows sit inside the element box and work well for recessed search fields, wells, and pressed button states."
+      ]
+    ]
+  },
+  "border-radius": {
+    "t": "CSS Border Radius Generator",
+    "d": "Shape rounded corners or custom pill and asymmetric cards with per corner CSS border radius controls and live preview. Runs in your browser.",
+    "k": [
+      "border radius generator",
+      "css border radius",
+      "rounded corners css",
+      "per corner radius tool",
+      "css corner generator"
+    ],
+    "i": "Dial in symmetrical rounded corners or adjust each corner separately for speech bubbles, ticket cutouts, and organic cards. Watch the box update live as you slide pixel or percentage values, then grab the exact shorthand CSS line.",
+    "s": [
+      "Drag individual sliders for top left, top right, bottom right, and bottom left.",
+      "Switch units between pixels and percentages for pills or circles.",
+      "Copy the shorthand CSS border radius rule straight into your code."
+    ],
+    "f": [
+      [
+        "What order does four value border radius shorthand follow?",
+        "Values move clockwise starting at the top left corner: top left, top right, bottom right, and finally bottom left."
+      ],
+      [
+        "How do nested rounded boxes look evenly aligned?",
+        "Set the outer radius equal to the inner radius plus the padding gap between them so both curves follow the same center point."
+      ]
+    ]
+  },
+  "type-scale": {
+    "t": "Modular Type Scale Generator",
+    "d": "Generate harmonious heading and body font sizes using classic typographic ratios and export clean CSS variables. Runs fast in your browser.",
+    "k": [
+      "type scale generator",
+      "modular scale css",
+      "font size scale",
+      "typography scale tool",
+      "heading size ratio"
+    ],
+    "i": "Replace guessed heading sizes with a consistent modular scale built from one base body font and a proven ratio like major third or perfect fourth. Preview real sample text across every step, then copy the size tokens directly into CSS.",
+    "s": [
+      "Set your base body font size, usually 16px.",
+      "Pick a musical or classic ratio such as 1.125, 1.25, or 1.414.",
+      "Preview the heading hierarchy and copy the CSS size rules."
+    ],
+    "f": [
+      [
+        "Which ratio suits a compact dashboard or web app?",
+        "Tighter ratios like 1.125 or 1.2 keep headings distinct without eating up vertical space inside crowded sidebars and cards."
+      ],
+      [
+        "When should I pick a larger ratio like 1.333 or 1.5?",
+        "Editorial blogs, landing pages, and posters benefit from wider jumps that draw the eye straight to the main headline."
+      ]
+    ]
+  },
+  "font-pairing": {
+    "t": "Font Pairing Preview Tool",
+    "d": "Test heading and body font combinations side by side with editable copy, size, and spacing right in your browser. Zero installs or signup needed.",
+    "k": [
+      "font pairing tool",
+      "heading body fonts",
+      "font combination preview",
+      "typography pairing",
+      "google font pairing"
+    ],
+    "i": "Compare how display headings and readable body fonts feel together before wiring styles into a real site. Swap weights, tracking, and sample copy to make sure the mood matches your brand across both short headlines and long paragraphs.",
+    "s": [
+      "Pick one font for headings and a second complementary font for body text.",
+      "Edit the sample headline and paragraph text, weight, and line height.",
+      "Check overall contrast and spacing until the pair reads comfortably."
+    ],
+    "f": [
+      [
+        "How do I keep a font pair from clashing?",
+        "Pair families with clear contrast, such as a serif headline over a clean sans serif body, rather than two similar fonts that almost match."
+      ],
+      [
+        "How many typefaces should one website load?",
+        "Stick to two families for most sites so layouts stay cohesive and visitors download fewer font files on first load."
+      ]
+    ]
+  },
+  "font-inspector": {
+    "t": "Local Font Preview Tool",
+    "d": "Inspect local TTF, OTF, WOFF, and WOFF2 font files with custom specimen text and size controls right in your browser. No files are uploaded.",
+    "k": [
+      "font preview tool",
+      "local font viewer",
+      "woff2 inspector",
+      "ttf font preview",
+      "type specimen tool"
+    ],
+    "i": "Open TTF, OTF, WOFF, or WOFF2 files directly from your computer to check glyph clarity, spacing, and weights before buying a license or bundling fonts. Nothing leaves your machine, making it safe for licensed foundry packages and drafts.",
+    "s": [
+      "Drop a local TTF, OTF, WOFF, or WOFF2 font file onto the page.",
+      "Type your own sample words and adjust size, weight, and tracking.",
+      "Review full specimen lines and character sets right in the browser."
+    ],
+    "f": [
+      [
+        "Do my font files get sent to a remote server?",
+        "No, your browser reads the file locally in memory so commercial or private draft fonts remain strictly on your device."
+      ],
+      [
+        "Which web font format should I deploy in production?",
+        "Use WOFF2 whenever available because it delivers much smaller file sizes than TTF or OTF while keeping full glyph quality."
+      ]
+    ]
+  },
+  "svg-optimizer": {
+    "t": "SVG Optimizer and Minifier",
+    "d": "Minify SVG code by removing comments, editor metadata, extra whitespace, and redundant decimals. Runs locally in your browser with no uploads.",
+    "k": [
+      "svg optimizer",
+      "minify svg",
+      "clean svg code",
+      "compress svg online",
+      "strip svg metadata"
+    ],
+    "i": "Shrink bloated exports from design apps by stripping editor comments, unused metadata, and needless decimal precision while keeping shapes visually intact. Compare byte savings instantly so lighter icons and illustrations load faster across your site.",
+    "s": [
+      "Paste raw SVG markup or drop in an SVG file.",
+      "Check the before and after byte count alongside the live preview.",
+      "Copy or download the smaller optimized SVG markup."
+    ],
+    "f": [
+      [
+        "Why are exported SVG files often larger than expected?",
+        "Vector editors embed layer names, hidden guides, XML comments, and long decimal coordinates that browsers do not need to draw shapes."
+      ],
+      [
+        "Can optimization break my icon shapes?",
+        "Always check the live preview after minifying, especially if your file relies on specific IDs, masks, gradients, or animations."
+      ]
+    ]
+  },
+  "svg-inspector": {
+    "t": "SVG Inspector and Safety Check",
+    "d": "Inspect SVG viewBox, dimensions, element counts, and potential script risks in seconds. Runs completely in your browser with zero file uploads.",
+    "k": [
+      "svg inspector",
+      "svg viewbox checker",
+      "svg safety report",
+      "analyze svg file",
+      "svg metadata viewer"
+    ],
+    "i": "Audit any SVG before adding it to your app or allowing user assets. See its viewBox, natural dimensions, tag counts, and any risky inline scripts or external references in one quick report right inside your browser.",
+    "s": [
+      "Paste SVG markup or drop a local SVG file into the inspector.",
+      "Review viewBox, width, height, element breakdown, and safety flags.",
+      "Fix missing boxes or strip risky tags before shipping the file."
+    ],
+    "f": [
+      [
+        "What makes an SVG unsafe to render inline?",
+        "Inline script tags, event handlers like onload, and unexpected external links can execute code if injected straight into HTML."
+      ],
+      [
+        "Why does an SVG scale poorly without a viewBox?",
+        "Without a viewBox coordinate system, browsers cannot map the internal drawing smoothly when you resize it with CSS."
+      ]
+    ]
+  },
+  "spacing-calculator": {
+    "t": "CSS Spacing Scale Calculator",
+    "d": "Convert px to rem and generate reusable spacing scale tokens as CSS custom properties. Quick local tool running in your browser with no signup.",
+    "k": [
+      "spacing calculator",
+      "css spacing scale",
+      "px to rem scale",
+      "spacing tokens css",
+      "design system spacing"
+    ],
+    "i": "Turn a base unit into a neat sequence of px and rem spacing tokens ready to drop into your stylesheet as CSS variables. Consistent gaps simplify layout decisions and keep padding predictable across buttons, cards, and full page sections.",
+    "s": [
+      "Choose your root font size and starting spacing increment.",
+      "Review the generated px and rem step table side by side.",
+      "Copy the CSS custom property tokens straight into your root block."
+    ],
+    "f": [
+      [
+        "Why store spacing values as CSS variables?",
+        "Named tokens keep teams using identical gaps and let you tighten or loosen overall density from one central block."
+      ],
+      [
+        "Should I use px or rem for layout spacing?",
+        "rem adapts cleanly when users zoom or adjust base font sizes, while small 1px borders usually remain fixed in pixels."
+      ]
+    ]
+  },
+  "text-shadow-generator": {
+    "t": "CSS Text Shadow Generator",
+    "d": "Build subtle, layered, 3D stacked, and neo brutal text shadows with live font preview. Copy clean CSS text shadow code right in your browser.",
+    "k": [
+      "text shadow generator",
+      "css text shadow",
+      "3d text shadow css",
+      "neo brutal text shadow",
+      "layered text shadow"
+    ],
+    "i": "Craft crisp headlines ranging from soft readable lifts over busy photos to bold stacked 3D letters and hard neo brutal drop shadows. Adjust offset, blur, and color layers visually until the text pops without blurring letterforms.",
+    "s": [
+      "Enter sample headline text and pick a layered, 3D, or hard preset.",
+      "Fine tune X offset, Y offset, blur radius, and shadow color.",
+      "Copy the generated CSS text shadow rule into your stylesheet."
+    ],
+    "f": [
+      [
+        "How do you make a solid 3D stacked text shadow in CSS?",
+        "Chain several zero blur shadows shifting by one pixel each time along X and Y, ending with a faint soft shadow underneath."
+      ],
+      [
+        "Does text shadow accept a spread value like box shadow?",
+        "No, CSS text shadow only accepts X offset, Y offset, blur radius, and color, with no spread radius argument."
+      ]
+    ]
+  },
+  "glassmorphism-generator": {
+    "t": "Glassmorphism CSS Generator",
+    "d": "Design frosted glass cards with backdrop blur, subtle transparency, and crisp highlight borders. Copy ready CSS right from your browser.",
+    "k": [
+      "glassmorphism generator",
+      "frosted glass css",
+      "backdrop blur generator",
+      "glass card css",
+      "css blur overlay"
+    ],
+    "i": "Style frosted glass panels by balancing background opacity, backdrop blur strength, and a thin light border edge. Test the card over colorful shapes so you can verify text legibility and blur depth before copying the CSS.",
+    "s": [
+      "Set your tint color, surface transparency, and backdrop blur amount.",
+      "Adjust border opacity and rounded corners over the sample backdrop.",
+      "Copy the finished glassmorphism CSS block into your card styles."
+    ],
+    "f": [
+      [
+        "Why does my frosted glass effect look flat in CSS?",
+        "Backdrop blur only shows up when there are visible colors, photos, or shapes behind the translucent element to diffuse."
+      ],
+      [
+        "Can heavy backdrop blur slow down mobile scrolling?",
+        "Large blurred areas take extra GPU work on older phones, so keep blur values moderate and limit overlapping frosted cards."
+      ]
+    ]
+  },
+  "neumorphism-generator": {
+    "t": "Neumorphism Soft UI Generator",
+    "d": "Create soft UI neumorphic surfaces in flat, concave, convex, and pressed shapes with matching dual shadows. Copy CSS right in your browser.",
+    "k": [
+      "neumorphism generator",
+      "soft ui css",
+      "neumorphic shadow",
+      "pressed ui css",
+      "dual shadow generator"
+    ],
+    "i": "Generate tactile soft UI cards and buttons that appear extruded from or pressed into the surrounding background using paired light and dark shadows. Switch between flat, concave, convex, and inset styles to explore depth without flat borders.",
+    "s": [
+      "Pick a midtone surface color that leaves room for lighter and darker shadows.",
+      "Select flat, concave, convex, or pressed shape and tune distance and blur.",
+      "Copy the matching CSS background and box shadow declarations."
+    ],
+    "f": [
+      [
+        "Why do pure white or pure black backgrounds break neumorphism?",
+        "The effect relies on a bright highlight opposite a darker shadow. Pure white hides the highlight, while pure black swallows the shadow."
+      ],
+      [
+        "How do I keep soft UI controls accessible?",
+        "Add clear text contrast, visible focus rings, and distinct active states so buttons never disappear into the background for low vision users."
+      ]
+    ]
+  },
+  "neo-brutalism-generator": {
+    "t": "Neo Brutalism CSS Generator",
+    "d": "Build bold neo brutalist cards and buttons with thick borders, hard offset shadows, and crisp hover presses. Copy CSS fast in your browser.",
+    "k": [
+      "neo brutalism generator",
+      "brutalist ui css",
+      "hard shadow css",
+      "thick border card",
+      "tactile button css"
+    ],
+    "i": "Style punchy neo brutalist boxes with thick dark borders, crisp zero blur shadows, and snappy hover transitions that press the element flat. Pick loud accent colors and sharp offsets while watching interactive states live before pasting the code.",
+    "s": [
+      "Choose your fill color, border color, border width, and corner radius.",
+      "Set the solid shadow offset distance and test hover or active presses.",
+      "Copy the clean neo brutalist CSS snippet for your component."
+    ],
+    "f": [
+      [
+        "What gives neo brutalist components their tactile press feel?",
+        "On hover or click, shift the element toward its shadow by the same offset distance while shrinking or removing the shadow completely."
+      ],
+      [
+        "Do neo brutalist layouts require square corners?",
+        "Sharp corners are classic, though small rounded corners around 4px to 8px keep the heavy border look while feeling slightly friendlier."
+      ]
+    ]
+  },
+  "css-button-generator": {
+    "t": "CSS Button Generator Online",
+    "d": "Design solid, outline, soft, and neo brutal buttons complete with hover states and live preview. Copy lightweight pure CSS right in your browser.",
+    "k": [
+      "css button generator",
+      "button style css",
+      "hover button generator",
+      "outline button css",
+      "neo brutal button"
+    ],
+    "i": "Configure clean UI buttons across solid, outline, soft, and neo brutal styles without rewriting padding, border, and hover CSS from scratch. Interact directly with the preview button to check color shifts and lift before copying the snippet.",
+    "s": [
+      "Select a solid, outline, soft, or neo brutal button preset.",
+      "Customize label text, padding, colors, border radius, and hover feedback.",
+      "Copy the ready CSS styles straight into your project."
+    ],
+    "f": [
+      [
+        "What padding ratio looks balanced on most buttons?",
+        "Setting horizontal padding roughly twice the vertical padding gives short text labels comfortable breathing room."
+      ],
+      [
+        "What should I add alongside hover styles?",
+        "Always pair hover styling with a clear focus visible outline so keyboard users can easily see which button is active."
+      ]
+    ]
+  },
+  "css-blob-generator": {
+    "t": "CSS Blob Shape Generator",
+    "d": "Generate organic CSS blob shapes using pure eight value border radius syntax with no SVG needed. Preview and copy code right in your browser.",
+    "k": [
+      "css blob generator",
+      "organic shape css",
+      "border radius blob",
+      "fancy border radius",
+      "pure css blob"
+    ],
+    "i": "Create playful organic blobs for avatar frames, feature callouts, and decorative backdrops using pure CSS border radius syntax. Tweak corner curves until the silhouette feels natural, then drop the single CSS line into any box element.",
+    "s": [
+      "Adjust the curve sliders or shuffle random organic silhouettes.",
+      "Pick a solid fill or gradient color to check balance on your canvas.",
+      "Copy the eight value CSS border radius rule for your element."
+    ],
+    "f": [
+      [
+        "How does pure CSS create uneven blob shapes?",
+        "Placing a slash between four horizontal radii and four vertical radii lets each corner curve asymmetrically around the box."
+      ],
+      [
+        "Can I animate a CSS blob smoothly?",
+        "Yes, transition or keyframe between two valid eight value border radius shapes to morph the silhouette with minimal overhead."
+      ]
+    ]
+  },
+  "css-noise-generator": {
+    "t": "CSS Noise Inline SVG Generator",
+    "d": "Create lightweight grain textures as tiny inline SVG data URIs ready for CSS backgrounds. Zero external images needed and runs in your browser.",
+    "k": [
+      "css noise generator",
+      "inline svg noise",
+      "grain background css",
+      "svg turbulence css",
+      "data uri grain"
+    ],
+    "i": "Add subtle surface grain using a tiny inline SVG turbulence filter embedded directly inside your CSS background rule. Control grain frequency, opacity, and tint without shipping bulky raster PNG files or adding extra server requests.",
+    "s": [
+      "Tune grain frequency, octaves, and overlay opacity.",
+      "Preview the noise layer over light, dark, or gradient backgrounds.",
+      "Copy the inline SVG data URI CSS rule into your stylesheet."
+    ],
+    "f": [
+      [
+        "Why use an inline SVG noise filter over a PNG?",
+        "A few hundred bytes of SVG embedded inside CSS avoids an extra download and stays sharp at every screen density."
+      ],
+      [
+        "What keeps the SVG grain from overpowering text?",
+        "Lower opacity down to roughly 3 to 8 percent and pair it with higher frequency so the speckles feel fine and even."
+      ]
+    ]
+  },
+  "responsive-font-calculator": {
+    "t": "Responsive Font Calculator",
+    "d": "Calculate responsive CSS font sizes that scale smoothly with viewport width using clamp(). Copy clean fluid typography rules in your browser.",
+    "k": [
+      "responsive font calculator",
+      "fluid font size",
+      "viewport font scaling",
+      "css font clamp",
+      "scalable text css"
+    ],
+    "i": "Stop writing awkward breakpoint jumps for every headline by calculating one fluid font rule that grows smoothly from phone width to wide desktop monitors. Lock in minimum and maximum sizes so text never turns cramped or oversized.",
+    "s": [
+      "Enter your minimum mobile font size and maximum desktop size.",
+      "Set the narrow and wide viewport widths where scaling begins and stops.",
+      "Copy the responsive clamp() font size declaration into your CSS."
+    ],
+    "f": [
+      [
+        "Should body copy scale as aggressively as headings?",
+        "Keep body text close to 16px to 18px with a modest range, and reserve wider fluid jumps for display titles and hero banners."
+      ],
+      [
+        "How do I avoid accessibility issues with viewport text?",
+        "Combine rem with vw inside the middle term of clamp() so browser text zoom continues increasing font size reliably."
+      ]
+    ]
+  },
+  "svg-to-jsx": {
+    "t": "SVG to JSX Converter Online",
+    "d": "Convert raw SVG markup into clean React JSX or TSX components with camelCase props automatically. Runs in your browser with no file uploads.",
+    "k": [
+      "svg to jsx",
+      "svg to react component",
+      "svg to tsx converter",
+      "convert svg to jsx",
+      "react icon converter"
+    ],
+    "i": "Paste raw SVG code and turn it into a ready React JSX or TSX component in one step without renaming attributes by hand. Kebab attributes switch to camelCase, inline styles convert cleanly, and your code stays completely local.",
+    "s": [
+      "Paste SVG markup or drop an SVG file into the input editor.",
+      "Choose JSX or TypeScript TSX output along with any component options.",
+      "Copy the converted React component directly into your codebase."
+    ],
+    "f": [
+      [
+        "Which SVG attributes need renaming for React JSX?",
+        "Attributes like class, stroke width, fill rule, and clip path become className, strokeWidth, fillRule, and clipPath in JSX."
+      ],
+      [
+        "Should I pass props into my converted icon component?",
+        "Yes, spreading props onto the root SVG element lets callers adjust size, className, or aria labels anywhere the icon appears."
+      ]
+    ]
+  },
+  "svg-to-react-native": {
+    "t": "SVG to React Native Converter",
+    "d": "Convert SVG markup into React Native SVG components with proper imports and camelCase props. Runs locally in your browser with zero uploads.",
+    "k": [
+      "svg to react native",
+      "react native svg converter",
+      "convert svg for mobile",
+      "svg to rn component",
+      "react native icon code"
+    ],
+    "i": "Transform web SVG icons and illustrations into clean components built for the React Native SVG library. Standard lowercase HTML tags convert to capitalized imports like Svg, Path, and Circle so you can drop icons straight into mobile screens.",
+    "s": [
+      "Paste your SVG markup or upload a local SVG icon file.",
+      "Review the mapped component tags, imports, and camelCase props.",
+      "Copy the React Native component code into your mobile app."
+    ],
+    "f": [
+      [
+        "Why do lowercase SVG tags fail in React Native?",
+        "React Native cannot render web DOM tags, so each element must use capitalized components exported by the React Native SVG package."
+      ],
+      [
+        "What if my SVG contains unsupported CSS style blocks?",
+        "Flatten CSS classes into direct fill and stroke attributes before converting so every shape carries clear props on iOS and Android."
+      ]
+    ]
+  }
+}

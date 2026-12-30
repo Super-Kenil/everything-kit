@@ -59,7 +59,9 @@ export default function VideoEditor({ preset }: { preset?: ToolPreset }) {
   const [flipH, setFlipH] = useState(false);
   const [flipV, setFlipV] = useState(false);
   const [speed, setSpeed] = useState(focus === "speed" ? 2 : 1);
-  const [format, setFormat] = useState("webm");
+  const [format, setFormat] = useState<string>(
+    presetString(preset, "format", ["webm", "mp4"] as const) ?? "webm",
+  );
   const [progress, setProgress] = useState<number | null>(null);
   const [saved, setSaved] = useState<{ size: number; type: string } | null>(null);
   const [error, setError] = useState<string | null>(null);
@@ -203,7 +205,13 @@ export default function VideoEditor({ preset }: { preset?: ToolPreset }) {
   if (!file) {
     return (
       <div className="flex h-full min-h-[420px] items-center justify-center p-6">
-        <FileDropZone onFiles={(files) => setFile(files[0])} accept="video/*,.mp4,.webm,.mov,.mkv" title="Drop a video" hint="Trim, crop, resize and re-encode in this browser. Encoding runs in real time." icon={Clapperboard} />
+        <FileDropZone
+          onFiles={(files) => setFile(files[0])}
+          accept={presetString(preset, "accept") ?? "video/*,.mp4,.webm,.mov,.mkv"}
+          title={presetString(preset, "dropTitle") ?? "Drop a video"}
+          hint={presetString(preset, "dropHint") ?? "Trim, crop, resize and re-encode in this browser. Encoding runs in real time."}
+          icon={Clapperboard}
+        />
       </div>
     );
   }

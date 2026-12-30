@@ -22,7 +22,7 @@ const privacyPoints = [
 ] as const;
 
 export function HomeScreen() {
-  const description = `${totalTools} free online tools for PDFs, images, data, code, text and more. No sign-up, no upload: everything runs in your browser.`;
+  const description = `${totalTools} free online tools for PDFs, images, data, code, text and more. No signup, no upload: everything runs in your browser.`;
   return (
     <>
       <HeadInfo description={description} url={homeUrl} />
@@ -37,11 +37,11 @@ export function HomeScreen() {
                   {totalTools} free online tools, right in your browser.
                 </h1>
                 <p className="mt-5 max-w-[48ch] text-base leading-relaxed text-muted-foreground sm:text-lg">
-                  PDFs, images, data, code and text. All <span className="font-mono font-medium text-foreground">{totalTools}</span> tools run on-device.
+                  PDFs, images, data, code and text. All <span className="font-mono font-medium text-foreground">{totalTools}</span> tools run on your device.
                 </p>
                 <div className="mt-7 flex flex-wrap items-center gap-3">
-                  <Button variant="default" size="lg" render={<a href="#browse" />}>
-                    Browse {totalTools} tools
+                  <Button variant="default" size="lg" render={<Link href="/all-tools" />}>
+                    Browse all {totalTools} tools
                   </Button>
                   <Button variant="outline" size="lg" render={<Link href="/privacy" />}>
                     How it works
@@ -91,7 +91,10 @@ export function HomeScreen() {
                 Browse the kit
               </h2>
               <p className="mt-2 max-w-[52ch] text-sm text-muted-foreground">
-                {totalTools} tools in {categories.length} categories. Every one runs on-device.
+                {totalTools} tools in {categories.length} categories. Every one runs on your device.{" "}
+                <Link href="/all-tools" className="font-medium text-foreground underline underline-offset-4 hover:opacity-80">
+                  Full directory
+                </Link>
               </p>
             </div>
             <span className="font-mono text-xs text-muted-foreground tabular-nums">01 to {String(categories.length).padStart(2, "0")}</span>
@@ -155,7 +158,7 @@ export function HomeScreen() {
               Most used
             </h2>
             <p className="mt-2.5 max-w-[32ch] text-sm leading-relaxed text-muted-foreground">
-              The tools people reach for every day. Hand-picked, nothing is tracked.
+              The tools people reach for every day. Handpicked, nothing is tracked.
             </p>
           </div>
           <ol className="grid gap-x-8 sm:grid-cols-2">

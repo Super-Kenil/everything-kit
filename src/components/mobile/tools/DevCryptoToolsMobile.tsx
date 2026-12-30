@@ -729,7 +729,7 @@ function CryptoSecurityMobile({ slug }: { slug: string }) {
     );
   }
 
-  if (slug === "jwt-decoder" || slug === "jwt-inspect" || slug === "jwt-generator") {
+  if (slug === "jwt-decoder" || slug === "jwt-generator") {
     if (slug === "jwt-generator") {
       const signJwt = () => {
         const b64u = (s: string) => toBase64(new TextEncoder().encode(s), true);
@@ -922,7 +922,6 @@ export const DEV_CRYPTO_SLUGS = new Set([
   "ulid-generator",
   "hash-generator",
   "jwt-decoder",
-  "jwt-inspect",
   "jwt-generator",
   "totp-generator",
   "bip39-generator",

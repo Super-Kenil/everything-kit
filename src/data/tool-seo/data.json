@@ -1,0 +1,920 @@
+{
+  "csv-studio": {
+    "t": "CSV Studio Online Free Data Explorer",
+    "d": "Explore, profile, clean, chart and export CSV files in your browser with no upload or signup needed. Works on large tables fast.",
+    "k": [
+      "csv studio online",
+      "csv explorer browser",
+      "clean and chart csv",
+      "csv profiler free",
+      "tabular data tool"
+    ],
+    "i": "Open any CSV file to inspect column types, spot messy cells, clean values, and plot charts in one workspace. Processing stays inside your browser, so sensitive spreadsheets never touch a remote server and exports download cleanly.",
+    "s": [
+      "Drop a CSV file or paste rows into the editor.",
+      "Switch tabs to profile columns, clean cells, filter rows, or build charts.",
+      "Export your updated table as CSV, TSV, or JSON."
+    ],
+    "f": [
+      [
+        "Does CSV Studio send my spreadsheet to a server?",
+        "No. Every parse, filter, chart, and export runs locally in your browser using a background worker, so your rows stay on your device."
+      ],
+      [
+        "Can I undo cleanup edits before exporting?",
+        "Yes. You can inspect changes inside the grid, tweak cleanup rules, and export only once the columns and row counts look right."
+      ]
+    ]
+  },
+  "json-studio": {
+    "t": "JSON Studio Online Formatter & Viewer",
+    "d": "Format, validate, inspect and convert JSON in one browser workspace. Runs locally with no upload, no signup and fast tree browsing.",
+    "k": [
+      "json studio online",
+      "json formatter and viewer",
+      "json workbench browser",
+      "inspect json tree",
+      "convert json locally"
+    ],
+    "i": "Work with messy API payloads without jumping across five tabs for formatting, validation, tree browsing, and conversion. JSON Studio handles everything locally in your browser so private keys and production records stay off third party servers.",
+    "s": [
+      "Paste JSON text or load a local JSON file.",
+      "Format, validate, expand the tree, or switch to a converter tab.",
+      "Copy the result or download the output file."
+    ],
+    "f": [
+      [
+        "What tasks are included inside JSON Studio?",
+        "It combines pretty printing, minification, line by line syntax validation, collapsible tree exploration, diffing, schema inference, and CSV conversion in one place."
+      ],
+      [
+        "Is it safe to paste production API responses here?",
+        "Yes. Parsing and formatting happen strictly in your browser memory with zero network uploads, making it suitable for logs and customer records."
+      ]
+    ]
+  },
+  "json-formatter": {
+    "t": "JSON Formatter Beautify & Minify Free",
+    "d": "Format or minify JSON with your chosen indentation in the browser. Fix readability, strip whitespace and copy clean output with no upload.",
+    "k": [
+      "json formatter online",
+      "beautify json free",
+      "minify json tool",
+      "pretty print json",
+      "json indent converter"
+    ],
+    "i": "Turn cramped single line API responses into readable indented JSON, or strip whitespace down to compact bytes for network payloads. Choose two spaces, four spaces, or tabs, and get clean output right in your browser.",
+    "s": [
+      "Paste raw JSON text or open a local file.",
+      "Pick your indentation size or choose minify mode.",
+      "Copy the formatted string or download it as a JSON file."
+    ],
+    "f": [
+      [
+        "Does minifying JSON change any data values?",
+        "No. Minification only removes spaces, tabs, and line breaks outside quoted strings, leaving keys, numbers, booleans, and string contents identical."
+      ],
+      [
+        "What happens if I paste invalid JSON syntax?",
+        "The formatter flags the exact parse error instead of silently guessing, so you can fix missing commas, trailing commas, or unclosed quotes first."
+      ]
+    ]
+  },
+  "csv-analyzer": {
+    "t": "CSV Analyzer Column Stats & Outliers",
+    "d": "Profile CSV files for column types, min, max, averages, distributions and outliers directly in your browser with no file upload.",
+    "k": [
+      "csv analyzer online",
+      "csv data profiler",
+      "csv column statistics",
+      "find outliers in csv",
+      "inspect csv distribution"
+    ],
+    "i": "Get a fast health check on any spreadsheet before loading it into a database or model. CSV Analyzer detects column data types, summarizes numeric ranges and distributions, and flags outlier values without leaving your browser.",
+    "s": [
+      "Upload a CSV file or paste tabular rows.",
+      "Review inferred column types, unique counts, and numeric summaries.",
+      "Inspect distribution histograms and flagged outlier entries per column."
+    ],
+    "f": [
+      [
+        "Which metrics are shown for numeric columns?",
+        "You get minimum, maximum, mean, median, standard deviation, value counts, and distribution summaries so skewed ranges stand out right away."
+      ],
+      [
+        "How does it treat mixed text and numbers in one column?",
+        "It inspects every cell in the column and marks the dominant type while revealing non matching values that may need cleanup."
+      ]
+    ]
+  },
+  "csv-cleaner": {
+    "t": "CSV Cleaner Trim, Dedupe & Rename",
+    "d": "Clean messy CSV data in your browser. Trim spaces, drop duplicates, rename headers, split columns and export tidy spreadsheets privately.",
+    "k": [
+      "csv cleaner online",
+      "clean spreadsheet data",
+      "trim whitespace csv",
+      "rename csv columns",
+      "fix messy csv free"
+    ],
+    "i": "Exports from CRMs and forms rarely arrive ready for import. Use CSV Cleaner to trim stray spaces, strip duplicate rows, rename headers, split awkward fields, and change column types before downloading a tidy file.",
+    "s": [
+      "Load your raw CSV file or paste rows into the table.",
+      "Apply trim, deduplicate, rename, split, or column type cleanup actions.",
+      "Download the cleaned CSV file ready for Excel or database import."
+    ],
+    "f": [
+      [
+        "Does CSV Cleaner overwrite my original file on disk?",
+        "No. Edits happen on an in memory copy inside your browser, and you save a new file only when you click export."
+      ],
+      [
+        "Can I combine several cleanup steps in one session?",
+        "Yes. You can trim whitespace, remove exact duplicates, rename headers, and reshape columns in sequence before exporting the final table."
+      ]
+    ]
+  },
+  "csv-chart": {
+    "t": "CSV Chart Maker Bar, Line & Scatter",
+    "d": "Turn CSV columns into bar, line, histogram, scatter and pie charts right in your browser. No upload, no signup and fast axis switching.",
+    "k": [
+      "csv chart maker",
+      "plot csv online",
+      "csv to bar chart",
+      "csv scatter plot tool",
+      "visualize csv browser"
+    ],
+    "i": "Plot raw spreadsheet columns in seconds without writing Python scripts or wrestling with bloated BI dashboards. Pick bar, line, histogram, scatter, or pie views and swap axes directly in your browser with private local data.",
+    "s": [
+      "Upload a CSV file or paste data with header names.",
+      "Choose bar, line, histogram, scatter, or pie chart mode.",
+      "Select the X and Y columns to update the plot instantly."
+    ],
+    "f": [
+      [
+        "Which chart types work best for numeric versus category data?",
+        "Use bar or pie charts for grouped categories, line charts for ordered dates, histograms for single number spread, and scatter plots to compare two numbers."
+      ],
+      [
+        "Are my CSV numbers sent to any charting API?",
+        "No. Rendering happens completely inside your browser tab, so private finance or analytics tables stay strictly on your machine."
+      ]
+    ]
+  },
+  "csv-duplicates": {
+    "t": "CSV Duplicate Row Finder & Remover",
+    "d": "Count, inspect and remove exact duplicate rows from CSV files in your browser. Keep unique records and download a clean file privately.",
+    "k": [
+      "remove duplicate rows csv",
+      "csv duplicate finder",
+      "dedupe csv online",
+      "count duplicate rows",
+      "unique rows csv tool"
+    ],
+    "i": "Duplicate records quietly break mailing lists, billing totals, and SQL imports. Drop in your CSV to see exactly how many repeated rows exist, review them cleanly, and export a deduplicated copy without uploading data.",
+    "s": [
+      "Paste CSV text or open your spreadsheet file.",
+      "Check the duplicate row count and preview repeated entries.",
+      "Remove exact duplicates and download the clean CSV."
+    ],
+    "f": [
+      [
+        "How does it decide if two rows are duplicates?",
+        "It compares cell values across every column in the row to catch exact matches, keeping the first occurrence and counting repeated copies."
+      ],
+      [
+        "What if two rows only differ by trailing spaces?",
+        "Exact matching treats extra spaces as different characters, so trim whitespace first in CSV Cleaner if you want near identical strings collapsed."
+      ]
+    ]
+  },
+  "csv-missing": {
+    "t": "CSV Missing Value Analyzer Free Tool",
+    "d": "Spot empty cells and missing value counts per CSV column at a glance. Check completeness locally in your browser with zero file uploads.",
+    "k": [
+      "csv missing value checker",
+      "find empty cells csv",
+      "csv null analyzer",
+      "check blank csv rows",
+      "data completeness csv"
+    ],
+    "i": "Blank fields sneak into exports and cause silent import failures or skewed averages. This analyzer counts missing entries for every column so you can judge data completeness in seconds before cleaning or loading the file.",
+    "s": [
+      "Load a CSV file or paste your table rows.",
+      "Review empty cell counts and fill rates column by column.",
+      "Filter affected rows or jump to cleanup before exporting."
+    ],
+    "f": [
+      [
+        "Why check missing values before importing a CSV?",
+        "Required database columns, join keys, and numeric aggregations often reject or distort results when blank cells slip through unnoticed."
+      ],
+      [
+        "Does it count quoted empty strings as missing?",
+        "Yes. Both completely blank fields between commas and empty quoted values register as missing cells for that column."
+      ]
+    ]
+  },
+  "csv-split-column": {
+    "t": "CSV Column Splitter by Delimiter Free",
+    "d": "Split one CSV column into multiple columns using any delimiter like comma, space or slash. Runs locally in your browser with no upload.",
+    "k": [
+      "split csv column online",
+      "csv column splitter",
+      "split full name csv",
+      "divide column by delimiter",
+      "text to columns csv"
+    ],
+    "i": "Break packed fields like full names, addresses, or tag lists into separate spreadsheet columns using any custom separator. Everything processes inside your browser tab so you can fix exports without opening heavy desktop software.",
+    "s": [
+      "Open your CSV file or paste rows with headers.",
+      "Select the source column and enter the delimiter character.",
+      "Preview the new split columns and download your updated CSV."
+    ],
+    "f": [
+      [
+        "Can I split on spaces, hyphens, or custom strings?",
+        "Yes. Type any delimiter such as a space, semicolon, pipe, or slash, and the tool splits matching cells into separate columns."
+      ],
+      [
+        "What happens if one row has fewer parts than another?",
+        "Shorter rows leave the extra generated columns blank so every row stays aligned with your table header structure."
+      ]
+    ]
+  },
+  "csv-merge-columns": {
+    "t": "CSV Column Merger Join Columns Free",
+    "d": "Merge two or more CSV columns into one column with a custom separator in your browser. Combine names or addresses with no file upload.",
+    "k": [
+      "merge csv columns online",
+      "combine columns csv",
+      "concatenate csv fields",
+      "join first and last name",
+      "csv column merger"
+    ],
+    "i": "Combine separate columns like first and last name, city and state, or product code and variant into a single clean field. Choose your own separator string and export the updated spreadsheet directly from your browser.",
+    "s": [
+      "Upload a CSV file or paste your tabular data.",
+      "Select the columns to join and set a separator string.",
+      "Inspect the merged result and export your updated CSV."
+    ],
+    "f": [
+      [
+        "Can I join columns with a comma and a space?",
+        "Yes. Any custom separator works, including a single space, comma with space, slash, underscore, or empty string for direct concatenation."
+      ],
+      [
+        "Is the combined column ready for CRM or mail merge imports?",
+        "Yes. Values containing commas or quotes are properly quoted during CSV export so downstream tools read every row cleanly."
+      ]
+    ]
+  },
+  "csv-sort-filter": {
+    "t": "CSV Sort & Filter Data Online Free",
+    "d": "Sort CSV rows by any column and filter matching records right in your browser. Inspect big tables fast and export filtered rows privately.",
+    "k": [
+      "sort csv online",
+      "filter csv rows browser",
+      "csv table filter free",
+      "search csv file locally",
+      "export filtered csv"
+    ],
+    "i": "Cut through noisy exports by sorting numeric or text columns and narrowing rows down to the exact records you need. Filtering runs locally inside your browser so even private sales or log tables stay off external servers.",
+    "s": [
+      "Drop a CSV file or paste rows into the grid.",
+      "Click a column header to sort ascending or descending and enter filter terms.",
+      "Download the matching subset as a fresh CSV file."
+    ],
+    "f": [
+      [
+        "Does exporting save all rows or only the filtered view?",
+        "You can review the exact filtered subset on screen and export the matching records cleanly without manually deleting rows in a spreadsheet app."
+      ],
+      [
+        "Are numbers sorted numerically or alphabetically?",
+        "Columns detected as numeric sort by value so 10 appears after 2 instead of sorting as plain text strings."
+      ]
+    ]
+  },
+  "csv-to-json": {
+    "t": "CSV to JSON Converter Online Free",
+    "d": "Convert CSV rows into a clean JSON array of objects right in your browser. Handles quoted commas, custom delimiters and local file downloads.",
+    "k": [
+      "csv to json converter",
+      "convert csv to json",
+      "csv rows to json array",
+      "parse csv into json",
+      "free csv to json tool"
+    ],
+    "i": "Turn spreadsheet rows into structured JSON objects keyed by your header line for APIs, seeds, or config files. Quoted fields containing commas and line breaks parse accurately inside your browser with zero file uploads.",
+    "s": [
+      "Paste CSV text or upload a CSV file.",
+      "Confirm header detection and any delimiter or formatting choices.",
+      "Copy the JSON array or download it as a file."
+    ],
+    "f": [
+      [
+        "How does it handle commas inside quoted CSV cells?",
+        "The parser respects standard CSV quoting rules, so values wrapped in double quotes keep their inner commas intact inside a single JSON string property."
+      ],
+      [
+        "What structure does the output JSON use?",
+        "Each CSV row becomes a JSON object whose keys match the first header row, collected together into one top level JSON array."
+      ]
+    ]
+  },
+  "json-to-csv": {
+    "t": "JSON to CSV Converter Flatten Arrays",
+    "d": "Flatten JSON arrays of objects into downloadable CSV spreadsheets in your browser. Handles nested keys cleanly with no upload or signup.",
+    "k": [
+      "json to csv converter",
+      "flatten json to csv",
+      "convert json array csv",
+      "json to spreadsheet free",
+      "nested json to csv"
+    ],
+    "i": "Export API payloads and database dumps into spreadsheet rows your whole team can open in Excel or Google Sheets. Nested objects flatten cleanly into columns right inside your browser so private payloads never leave your computer.",
+    "s": [
+      "Paste a JSON array of objects or open a JSON file.",
+      "Preview the flattened column headers and table rows.",
+      "Copy the CSV output or download it as a spreadsheet file."
+    ],
+    "f": [
+      [
+        "What if objects in my JSON array have different keys?",
+        "The converter gathers the union of keys across records as headers and leaves missing properties blank in rows that do not include them."
+      ],
+      [
+        "How are nested objects handled during conversion?",
+        "Nested object fields flatten into dot path column names so you can read structured properties in flat rows without losing data."
+      ]
+    ]
+  },
+  "json-validator": {
+    "t": "JSON Validator Check Syntax & Line",
+    "d": "Validate JSON syntax and pinpoint errors with exact line and column numbers. Runs locally in your browser with no upload or signup needed.",
+    "k": [
+      "json validator online",
+      "check json syntax",
+      "json lint line number",
+      "find json parse error",
+      "validate json free"
+    ],
+    "i": "Catch broken payloads before they crash a build or API request. JSON Validator parses your input against strict JSON grammar and points straight to the exact line and column of every syntax mistake inside your browser.",
+    "s": [
+      "Paste your JSON text or load a local file.",
+      "Check the status banner for valid syntax or exact error coordinates.",
+      "Fix the flagged line and recheck until it passes cleanly."
+    ],
+    "f": [
+      [
+        "What common mistakes fail strict JSON validation?",
+        "Trailing commas after the last item, single quoted strings, unquoted object keys, comments, and missing closing braces are the most frequent failures."
+      ],
+      [
+        "Does it validate against a JSON Schema or syntax only?",
+        "This tool checks strict JSON syntax and reports exact line and column errors. Use JSON Schema Generator when you need structure rules inferred from samples."
+      ]
+    ]
+  },
+  "json-viewer": {
+    "t": "JSON Viewer Collapsible Tree Online",
+    "d": "Browse large JSON documents in a collapsible tree view inside your browser. Expand nested nodes, inspect types and search without uploading.",
+    "k": [
+      "json viewer online",
+      "json tree viewer",
+      "collapsible json reader",
+      "inspect large json",
+      "browse nested json"
+    ],
+    "i": "Reading deeply nested API payloads as flat text wastes time and hides structure. JSON Viewer turns raw documents into an interactive collapsible tree so you can fold noisy branches and inspect types directly in your browser.",
+    "s": [
+      "Paste a JSON payload or open a file from disk.",
+      "Click branch arrows to expand or collapse nested objects and arrays.",
+      "Inspect keys, values, and array counts without scrolling raw text."
+    ],
+    "f": [
+      [
+        "Why use a tree view instead of a plain formatter?",
+        "A collapsible tree lets you hide huge arrays and focus only on the exact nested path you care about inside large documents."
+      ],
+      [
+        "Can I paste sensitive config files into JSON Viewer?",
+        "Yes. Rendering happens completely inside your browser memory, so secrets or internal API responses are never transmitted anywhere."
+      ]
+    ]
+  },
+  "json-schema": {
+    "t": "JSON Schema Generator From Sample Data",
+    "d": "Infer a JSON Schema from sample JSON payloads right in your browser. Detects types, nested objects, arrays and required fields with no upload.",
+    "k": [
+      "json schema generator",
+      "infer json schema",
+      "json to schema online",
+      "create schema from json",
+      "json schema builder free"
+    ],
+    "i": "Skip writing boilerplate schema definitions by hand when documenting an API endpoint or validating incoming webhooks. Paste a realistic sample JSON payload and generate a clean starting schema directly inside your browser.",
+    "s": [
+      "Paste a representative JSON object or array sample.",
+      "Review inferred property types, nested objects, and array item shapes.",
+      "Copy the generated JSON Schema or download it to your repo."
+    ],
+    "f": [
+      [
+        "Should I review the generated schema before production?",
+        "Yes. Inference sees only the sample you paste, so double check optional fields, nullable types, and stricter formats like emails or dates."
+      ],
+      [
+        "Does it handle nested arrays of objects?",
+        "Yes. It walks nested objects and array items recursively to build typed definitions matching the hierarchy of your sample data."
+      ]
+    ]
+  },
+  "json-diff": {
+    "t": "JSON Diff Compare Ignoring Key Order",
+    "d": "Compare two JSON documents semantically while ignoring object key order and whitespace. Spot added, removed and changed values in your browser.",
+    "k": [
+      "json diff online",
+      "compare two json files",
+      "semantic json diff",
+      "json compare ignore order",
+      "diff json payloads"
+    ],
+    "i": "Line by line text diffs flood you with false alarms whenever two serializers reorder object keys or change indentation. JSON Diff compares actual structure and values so only real additions, deletions, and edits stand out.",
+    "s": [
+      "Paste the original JSON on the left and the updated JSON on the right.",
+      "Run the comparison ignoring key order and whitespace formatting.",
+      "Scan every added, removed, and modified path directly."
+    ],
+    "f": [
+      [
+        "Does key order inside JSON objects trigger a difference?",
+        "No. Object keys are matched by name regardless of order, while array element positions are compared in order."
+      ],
+      [
+        "Can I compare minified JSON against pretty printed JSON?",
+        "Yes. Because both inputs are parsed into data structures first, spacing and line breaks never cause noisy false positives."
+      ]
+    ]
+  },
+  "tsv-to-csv": {
+    "t": "TSV to CSV Converter Tab to Comma",
+    "d": "Convert tab separated TSV files to properly quoted comma separated CSV in your browser. Fixes embedded commas cleanly with no upload needed.",
+    "k": [
+      "tsv to csv converter",
+      "tab separated to csv",
+      "convert tsv file online",
+      "tsv to comma separated",
+      "excel paste to csv"
+    ],
+    "i": "Data copied from spreadsheets, database terminals, or bioinformatics tools often arrives separated by tabs. Convert TSV text into properly quoted CSV files so commas inside cell values never split columns on import.",
+    "s": [
+      "Paste tab separated text or upload a TSV file.",
+      "Check the parsed row preview and quoting behavior.",
+      "Copy the comma separated output or download your CSV file."
+    ],
+    "f": [
+      [
+        "What happens if a TSV cell already contains a comma?",
+        "That cell is wrapped in double quotes in the output CSV so Excel and parsers keep the full value inside one column."
+      ],
+      [
+        "Can I paste straight from Excel or Google Sheets?",
+        "Yes. Copying spreadsheet cells places tab separated text on your clipboard, which converts directly into clean CSV here."
+      ]
+    ]
+  },
+  "csv-to-tsv": {
+    "t": "CSV to TSV Converter Comma to Tab",
+    "d": "Convert comma separated CSV files into tab separated TSV output in your browser. Preserves quoted cells cleanly with no upload or signup.",
+    "k": [
+      "csv to tsv converter",
+      "comma separated to tab",
+      "convert csv to tsv",
+      "csv to tab delimited",
+      "export tsv online"
+    ],
+    "i": "Some analytics notebooks, CLI scripts, and spreadsheet pastes prefer tab delimiters over commas because text fields rarely hold literal tabs. Convert standard CSV rows into clean TSV output directly inside your browser.",
+    "s": [
+      "Upload a CSV file or paste comma separated rows.",
+      "Verify that columns align cleanly with tab delimiters.",
+      "Copy the TSV text or download the converted file."
+    ],
+    "f": [
+      [
+        "Why switch from CSV to TSV for certain pipelines?",
+        "Prices, addresses, and sentences contain commas constantly, so tab separation avoids heavy quoting when inspecting rows in a terminal or editor."
+      ],
+      [
+        "Are quoted commas in the input CSV preserved accurately?",
+        "Yes. Quoted fields are unescaped properly before joining columns with tabs, keeping each value in its intended column."
+      ]
+    ]
+  },
+  "csv-delimiter-converter": {
+    "t": "CSV Delimiter Converter Comma, Pipe, Tab",
+    "d": "Switch CSV delimiters between comma, semicolon, tab and pipe in your browser. Properly re quotes fields with zero uploads and clean exports.",
+    "k": [
+      "csv delimiter converter",
+      "change csv separator",
+      "semicolon to comma csv",
+      "csv to pipe delimited",
+      "convert csv delimiter"
+    ],
+    "i": "European Excel exports often use semicolons while enterprise feeds send pipes or tabs. Switch between comma, semicolon, tab, and pipe delimiters with proper quoting rules right inside your browser so every import works first try.",
+    "s": [
+      "Paste delimited text or load your source file.",
+      "Pick the current input delimiter and your target output separator.",
+      "Preview the aligned output and download or copy the result."
+    ],
+    "f": [
+      [
+        "Which delimiters can I convert between?",
+        "You can switch freely between comma, semicolon, tab, and pipe delimiters while keeping quoted values intact across rows."
+      ],
+      [
+        "Why does European Excel export semicolons instead of commas?",
+        "Locales that use a comma as the decimal separator switch CSV exports to semicolons to prevent numbers from splitting into extra columns."
+      ]
+    ]
+  },
+  "csv-validator": {
+    "t": "CSV Validator Find Ragged Rows & Errors",
+    "d": "Check CSV files for ragged rows, duplicate headers and quoting errors in your browser. Catch broken imports privately with no file upload.",
+    "k": [
+      "csv validator online",
+      "check csv syntax errors",
+      "find ragged csv rows",
+      "duplicate csv headers",
+      "csv lint tool free"
+    ],
+    "i": "A single unclosed quote or extra comma can silently shift thousands of values into the wrong columns. CSV Validator checks headers, row widths, and quoting syntax locally in your browser before you run a database load.",
+    "s": [
+      "Upload a CSV file or paste raw delimited text.",
+      "Scan the report for ragged rows, duplicate header names, and parse warnings.",
+      "Inspect flagged line numbers and fix issues before importing."
+    ],
+    "f": [
+      [
+        "What is a ragged row in a CSV file?",
+        "A ragged row has more or fewer columns than the header line, usually caused by an unquoted comma or a broken line break inside a text cell."
+      ],
+      [
+        "Why are duplicate column headers flagged?",
+        "Many importers and JSON converters overwrite or drop earlier values when two columns share the exact same header name."
+      ]
+    ]
+  },
+  "csv-formatter": {
+    "t": "CSV Formatter Fix Quoting & Line Endings",
+    "d": "Normalize CSV quoting, trim stray cell whitespace and fix line endings right in your browser. Clean messy exports locally with no upload.",
+    "k": [
+      "csv formatter online",
+      "normalize csv quoting",
+      "fix csv line endings",
+      "pretty clean csv file",
+      "standardize csv format"
+    ],
+    "i": "Files passed between Windows scripts, Mac spreadsheets, and Linux pipelines accumulate inconsistent quotes, stray spaces, and mixed line endings. Standardize your CSV into clean uniform output inside your browser in seconds.",
+    "s": [
+      "Paste CSV text or open a local file.",
+      "Choose your quoting, cell trimming, and line ending rules.",
+      "Copy the normalized text or download the clean CSV file."
+    ],
+    "f": [
+      [
+        "Why do mixed line endings break CSV imports?",
+        "Legacy tools can fail or append stray carriage return characters to the last column when files mix CRLF and LF line endings."
+      ],
+      [
+        "Does trimming whitespace alter values inside quoted cells?",
+        "You can enable cell trimming to clear leading and trailing spaces around values so downstream string matching stays consistent."
+      ]
+    ]
+  },
+  "statistics-calculator": {
+    "t": "Statistics Calculator Mean, Median & IQR",
+    "d": "Compute mean, median, mode, standard deviation, quartiles, percentiles, skewness and 1.5 IQR outliers in your browser with no signup.",
+    "k": [
+      "statistics calculator online",
+      "mean median mode tool",
+      "descriptive statistics free",
+      "iqr outlier calculator",
+      "skewness and cv calculator"
+    ],
+    "i": "Paste a list of numbers to get descriptive statistics without building spreadsheet formulas. Calculates mean, median, mode, sample and population standard deviation, quartiles, percentiles, skewness, coefficient of variation, and outliers locally.",
+    "s": [
+      "Paste numbers separated by commas, spaces, or new lines.",
+      "Review central tendency, spread, quartiles, P10 to P99, and outlier cards.",
+      "Copy individual metric values directly from the result cards."
+    ],
+    "f": [
+      [
+        "How does this tool detect outliers?",
+        "It uses the standard Tukey fence rule, flagging any value lower than Q1 minus 1.5 times IQR or higher than Q3 plus 1.5 times IQR."
+      ],
+      [
+        "Why is geometric mean sometimes hidden?",
+        "Geometric mean requires strictly positive numbers, so it appears only when every value in your dataset is greater than zero."
+      ]
+    ]
+  },
+  "standard-deviation": {
+    "t": "Standard Deviation Calculator Sample & Pop",
+    "d": "Calculate sample and population standard deviation plus variance in your browser. Paste any number list and copy exact values immediately.",
+    "k": [
+      "standard deviation calculator",
+      "sample vs population sd",
+      "variance calculator online",
+      "calculate std dev free",
+      "dispersion calculator"
+    ],
+    "i": "Measure how tightly your numbers cluster around the mean without guessing whether a formula expects N or N minus one. Paste your dataset to view both sample and population standard deviation side by side.",
+    "s": [
+      "Enter or paste numbers separated by commas, spaces, or line breaks.",
+      "Read sample standard deviation alongside population standard deviation and variance.",
+      "Copy the figure you need for reports, homework, or analysis."
+    ],
+    "f": [
+      [
+        "When should I pick sample instead of population standard deviation?",
+        "Use sample standard deviation when your numbers represent a subset of a larger group, and population when you have every measurement in the full group."
+      ],
+      [
+        "What is the difference between variance and standard deviation?",
+        "Variance averages the squared distance from the mean, while standard deviation takes the square root so the unit matches your original numbers."
+      ]
+    ]
+  },
+  "percentile-calculator": {
+    "t": "Percentile Calculator Quartiles, IQR & P99",
+    "d": "Find quartiles, interquartile range and P10, P50, P90, P95 and P99 percentiles from any number list in your browser with no signup.",
+    "k": [
+      "percentile calculator online",
+      "quartiles and iqr calculator",
+      "p95 p99 latency calculator",
+      "find percentiles from list",
+      "interquartile range tool"
+    ],
+    "i": "Averages hide long tail spikes in latency logs, salaries, and test scores. Paste raw measurements to compute Q1, median, Q3, interquartile range, and P10 through P99 percentiles instantly inside your browser.",
+    "s": [
+      "Paste your measurements separated by commas, spaces, or new lines.",
+      "Check Q1, Q3, IQR, and the P10, P90, P95, and P99 readouts.",
+      "Spot extreme tail values using the flagged outlier summary."
+    ],
+    "f": [
+      [
+        "What does a P95 response time actually mean?",
+        "It means 95 percent of your recorded measurements finished at or below that number, while only the slowest 5 percent exceeded it."
+      ],
+      [
+        "What is IQR used for in data analysis?",
+        "The interquartile range measures Q3 minus Q1, showing the spread of the middle half of your data without getting pulled by extreme spikes."
+      ]
+    ]
+  },
+  "json-to-bigquery": {
+    "t": "JSON to BigQuery Schema Generator Free",
+    "d": "Infer BigQuery JSON table schemas from sample records in your browser. Generates field names, types and modes with no upload or signup.",
+    "k": [
+      "json to bigquery schema",
+      "bigquery schema generator",
+      "infer bq table schema",
+      "json to bigquery json",
+      "bigquery nested record"
+    ],
+    "i": "Skip hand editing nested BigQuery schema JSON files when setting up ingestion pipelines or Terraform resources. Paste representative JSON records to infer column types, nested records, and array modes directly inside your browser.",
+    "s": [
+      "Paste sample JSON objects or newline delimited style arrays.",
+      "Inspect inferred BigQuery types like STRING, INT64, FLOAT64, BOOL, and RECORD.",
+      "Copy or download the schema JSON for bq load or infrastructure code."
+    ],
+    "f": [
+      [
+        "How does it represent nested JSON objects and arrays?",
+        "Nested objects map to RECORD fields with nested subfields, and arrays become REPEATED mode columns matching BigQuery load requirements."
+      ],
+      [
+        "Should I verify numeric types before creating a table?",
+        "Yes. If your sample contains only whole numbers for a field that later receives decimals, switch that column from integer to float before loading."
+      ]
+    ]
+  },
+  "jsonld-compacted": {
+    "t": "JSON LD Compaction Tool Offline First",
+    "d": "Compact JSON LD documents against any context in your browser. Offline by default with optional remote context loading and no signup.",
+    "k": [
+      "json ld compact online",
+      "json ld compaction tool",
+      "apply json ld context",
+      "compact linked data",
+      "schema org compaction"
+    ],
+    "i": "Shorten verbose full IRI keys back into readable property names using your chosen JSON LD context. The converter runs offline by default for privacy and speed, with an optional toggle when you explicitly want remote context fetches.",
+    "s": [
+      "Paste your JSON LD document into the primary input box.",
+      "Provide the target @context object in the secondary editor.",
+      "Copy or download the compacted JSON LD output."
+    ],
+    "f": [
+      [
+        "Why is remote @context loading turned off by default?",
+        "Keeping resolution offline prevents surprise network calls, avoids CORS errors, and protects private drafts while you test contexts locally."
+      ],
+      [
+        "When should I compact a JSON LD graph?",
+        "Compaction is ideal right before returning linked data from an API or embedding readable Schema.org markup inside HTML pages."
+      ]
+    ]
+  },
+  "jsonld-expanded": {
+    "t": "JSON LD Expansion Tool Resolve Full IRIs",
+    "d": "Expand JSON LD documents by resolving every term to full IRIs in your browser. Offline by default with optional remote context support.",
+    "k": [
+      "json ld expand online",
+      "json ld expansion tool",
+      "resolve json ld iris",
+      "debug json ld context",
+      "expanded linked data"
+    ],
+    "i": "Remove context ambiguity by expanding every shorthand term and nested property into explicit full IRIs and value arrays. Developers use expansion to verify that a JSON LD context maps fields to the exact vocabulary terms intended.",
+    "s": [
+      "Paste your JSON LD document containing terms and an @context.",
+      "Enable remote context loading only if your context points to a public URL.",
+      "Inspect the expanded array where every property resolves to a full IRI."
+    ],
+    "f": [
+      [
+        "Why do some properties disappear after expansion?",
+        "Any term missing from the active @context is dropped during JSON LD expansion, making this the fastest way to catch typos in vocabulary mappings."
+      ],
+      [
+        "What does the expanded output format look like?",
+        "It strips @context blocks and outputs a standardized array where properties use full IRI keys and literal values appear inside explicit objects."
+      ]
+    ]
+  },
+  "jsonld-flattened": {
+    "t": "JSON LD Flatten Tool Normalize Node List",
+    "d": "Flatten nested JSON LD graphs into a clean list of nodes in your browser. Offline by default with optional remote context resolution.",
+    "k": [
+      "json ld flatten online",
+      "json ld flattening tool",
+      "flatten linked data graph",
+      "json ld node list",
+      "normalize json ld graph"
+    ],
+    "i": "Deeply nested linked data graphs get messy when multiple nodes reference the same entity. Flattening collects every node into a single top level @graph array with stable identifier references so software can index entities easily.",
+    "s": [
+      "Paste a nested JSON LD document into the editor.",
+      "Optionally toggle remote @context loading for external vocabularies.",
+      "Copy the flattened @graph list with normalized entity references."
+    ],
+    "f": [
+      [
+        "What happens to blank nodes during flattening?",
+        "Unnamed nested nodes receive generated local blank node identifiers so relationships remain intact inside the flat node list."
+      ],
+      [
+        "When is flattening better than compacting?",
+        "Flattening helps when storing or merging graph records in a database where every entity should appear once instead of being deeply duplicated."
+      ]
+    ]
+  },
+  "jsonld-framed": {
+    "t": "JSON LD Framing Tool Reshape Graph Output",
+    "d": "Reshape JSON LD graphs into custom nested tree layouts using a frame object. Runs in your browser offline first with no upload needed.",
+    "k": [
+      "json ld frame online",
+      "json ld framing tool",
+      "reshape json ld graph",
+      "json ld tree layout",
+      "query json ld frame"
+    ],
+    "i": "Graph data rarely matches the exact nested shape your frontend component expects. Supply a JSON LD frame object to filter types, embed referenced nodes, and output a predictable tree structure right inside your browser.",
+    "s": [
+      "Paste your source JSON LD graph in the main editor.",
+      "Define the target layout inside the secondary Frame editor.",
+      "Copy the reshaped JSON LD tree returned by the framer."
+    ],
+    "f": [
+      [
+        "What does a JSON LD frame control?",
+        "A frame selects root entity types, specifies which related nodes to embed inline, and applies a context so the output fits a consistent template."
+      ],
+      [
+        "Can framing run without fetching external URLs?",
+        "Yes. Offline mode is enabled by default, and you can toggle remote @context fetching only when referencing hosted vocabulary definitions."
+      ]
+    ]
+  },
+  "jsonld-n-quads": {
+    "t": "JSON LD to N Quads RDF Serializer Free",
+    "d": "Serialize JSON LD documents into RDF N Quads triples directly in your browser. Offline by default with optional remote context loading.",
+    "k": [
+      "json ld to n quads",
+      "json ld to rdf triples",
+      "serialize rdf browser",
+      "convert json ld nquads",
+      "rdf converter online"
+    ],
+    "i": "Convert linked data JSON into line based RDF N Quads for triple stores, SPARQL loaders, and semantic web debugging. Every statement outputs on its own explicit line inside your browser with optional remote context support.",
+    "s": [
+      "Paste your JSON LD document into the input editor.",
+      "Turn on remote @context only if external vocabularies must be fetched.",
+      "Copy or download the serialized N Quads RDF statements."
+    ],
+    "f": [
+      [
+        "What is the difference between triples and N Quads?",
+        "N Quads extends N Triples by adding an optional fourth graph label term, allowing named graphs inside a single flat text file."
+      ],
+      [
+        "Why is an expected property missing from my N Quads?",
+        "Unmapped keys without a matching @context IRI definition are ignored by JSON LD processing and do not emit RDF statements."
+      ]
+    ]
+  },
+  "jsonld-normalized": {
+    "t": "JSON LD Normalized Canonical URDNA2015",
+    "d": "Canonicalize JSON LD graphs into deterministic URDNA2015 N Quads in your browser. Ideal for cryptographic hashing, signing and diffing.",
+    "k": [
+      "json ld normalize online",
+      "json ld canonicalization",
+      "urdna2015 converter",
+      "canonical rdf n quads",
+      "hash json ld graph"
+    ],
+    "i": "Two equivalent JSON LD documents can serialize differently due to key order or blank node labels. Canonicalization applies URDNA2015 to emit deterministic N Quads so you can compare, hash, or digitally sign graphs reliably.",
+    "s": [
+      "Paste the JSON LD document you want to canonicalize.",
+      "Keep offline mode active or enable remote @context loading if required.",
+      "Copy the deterministic URDNA2015 N Quads string for hashing or comparison."
+    ],
+    "f": [
+      [
+        "Why do you need canonicalization before signing JSON LD?",
+        "A cryptographic signature breaks if whitespace, key order, or blank node identifiers shift. URDNA2015 guarantees one byte exact output for equivalent graphs."
+      ],
+      [
+        "Does URDNA2015 output JSON or RDF text?",
+        "It outputs canonicalized N Quads text sorted deterministically, which is ready for SHA 256 hashing or verifiable credential signing workflows."
+      ]
+    ]
+  },
+  "tsv-to-json": {
+    "t": "TSV to JSON Converter Free Online",
+    "d": "Convert tab separated TSV spreadsheet data into clean JSON arrays with automatic type detection and nested key support. No signup or upload.",
+    "k": [
+      "tsv to json",
+      "convert tsv to json",
+      "tab separated to json",
+      "tsv parser online",
+      "excel tsv to json"
+    ],
+    "i": "Paste tab separated exports from Excel, Google Sheets, or database dumps and convert them straight into valid JSON objects. Toggle type inference and nested dot notation keys to match your API schema.",
+    "s": [
+      "Paste TSV rows or upload a local TSV file into the input pane.",
+      "Leave tab selected as the delimiter and tune type inference options.",
+      "Copy the formatted JSON array or download it as a file."
+    ],
+    "f": [
+      [
+        "Does TSV to JSON handle numbers and booleans?",
+        "Yes. With type inference enabled, numeric strings and true or false values convert into native JSON types."
+      ],
+      [
+        "Can I paste directly from a spreadsheet?",
+        "Yes. Copying cells from Excel or Google Sheets puts tab separated text on your clipboard that pastes cleanly here."
+      ]
+    ]
+  },
+  "json-to-tsv": {
+    "t": "JSON to TSV Converter for Spreadsheets",
+    "d": "Flatten JSON arrays into clean tab separated TSV rows ready to paste into Excel or Google Sheets. Runs privately in your browser.",
+    "k": [
+      "json to tsv",
+      "convert json to tsv",
+      "json array to tsv",
+      "export json as tsv",
+      "json to tab separated"
+    ],
+    "i": "Transform API response arrays into tab separated TSV tables that open cleanly in spreadsheets without comma escaping headaches. Nested objects flatten automatically into column headers directly on your device.",
+    "s": [
+      "Paste a JSON array of objects or open a local JSON file.",
+      "Confirm tab is set as the output delimiter in the panel.",
+      "Copy the TSV output to paste into Sheets or download the file."
+    ],
+    "f": [
+      [
+        "Why choose TSV instead of CSV for JSON data?",
+        "Descriptions and addresses often contain commas, so tab separation avoids messy quote escaping in spreadsheet imports."
+      ],
+      [
+        "What happens to nested JSON objects?",
+        "Nested fields flatten into clear column names so each record remains one clean row."
+      ]
+    ]
+  }
+}

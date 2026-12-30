@@ -1,0 +1,2108 @@
+{
+  "unix-timestamp": {
+    "t": "Unix Timestamp Converter and Epoch Time",
+    "d": "See the live Unix epoch clock and convert seconds or milliseconds into readable UTC and local dates. Fast, private, and free in your browser.",
+    "k": [
+      "unix timestamp converter",
+      "epoch time converter",
+      "unix time to date",
+      "timestamp to utc",
+      "current unix time"
+    ],
+    "i": "Inspect the current Unix epoch clock and translate integer timestamps into human readable UTC or local dates in one step. Reverse any calendar date and clock time back into seconds or milliseconds for logs, APIs, and database queries.",
+    "s": [
+      "Read the live epoch counter or paste a timestamp in seconds or milliseconds.",
+      "Pick a calendar date, time, and zone to convert back into an epoch value.",
+      "Copy the formatted UTC, local, or numeric timestamp directly into your code."
+    ],
+    "f": [
+      [
+        "How do I tell seconds from milliseconds?",
+        "Ten digit Unix values around 1.7 billion represent seconds, while thirteen digit values include milliseconds. Dividing a millisecond timestamp by 1000 yields the matching second value."
+      ],
+      [
+        "Does Unix time include leap seconds?",
+        "No. POSIX Unix time treats every day as exactly 86400 seconds and ignores leap seconds, so timestamps stay simple to subtract across long spans."
+      ]
+    ]
+  },
+  "number-base-converter": {
+    "t": "Number Base Converter for Base 2 to 36",
+    "d": "Convert integers between binary, octal, decimal, hex, and any base from 2 to 36 without losing precision on very large numbers.",
+    "k": [
+      "number base converter",
+      "binary to hex",
+      "hex to decimal",
+      "base 2 to 36 converter",
+      "octal converter"
+    ],
+    "i": "Switch integers between binary, octal, decimal, hexadecimal, and any custom radix from 2 through 36 with exact arbitrary precision. Large cryptographic values and 64 bit IDs convert accurately without JavaScript floating point rounding errors.",
+    "s": [
+      "Type or paste an integer using digits valid for your starting base.",
+      "Select the source radix and target radix anywhere between 2 and 36.",
+      "Copy the converted binary, octal, decimal, hex, or custom base result."
+    ],
+    "f": [
+      [
+        "Which digits are allowed in base 36?",
+        "Bases above 10 use uppercase or lowercase letters A through Z for digit values 10 through 35, so base 36 accepts 0 through 9 plus every English letter."
+      ],
+      [
+        "Why do other converters corrupt large numbers?",
+        "Standard 64 bit floating point math loses exact precision above 9007199254740991. Arbitrary precision integer arithmetic keeps every digit accurate regardless of length."
+      ]
+    ]
+  },
+  "aspect-ratio": {
+    "t": "Aspect Ratio Calculator and Resizer",
+    "d": "Find the simplified aspect ratio of any width and height, check common screen presets, and scale dimensions without stretching your image.",
+    "k": [
+      "aspect ratio calculator",
+      "image aspect ratio",
+      "resize by ratio",
+      "16 by 9 calculator",
+      "ratio scaler"
+    ],
+    "i": "Compute the exact simplified ratio for any width and height or lock a target proportion to resize dimensions cleanly. Presets cover common displays, cameras, and social feeds so artwork and video frames never distort.",
+    "s": [
+      "Enter a width and height to calculate the simplified ratio automatically.",
+      "Pick a preset like 16:9 or 4:5 or lock the current proportion.",
+      "Type a new width or height to solve the matching scaled dimension."
+    ],
+    "f": [
+      [
+        "How is an aspect ratio simplified?",
+        "Both dimensions are divided by their greatest common divisor. For example, 1920 and 1080 share a divisor of 120, which simplifies cleanly to 16:9."
+      ],
+      [
+        "What happens when a scaled dimension is fractional?",
+        "Decimal pixel sizes cannot be rendered directly on screens, so rounding to the nearest whole pixel keeps visual distortion below half a pixel."
+      ]
+    ]
+  },
+  "dpi-calculator": {
+    "t": "DPI and Print Size Calculator Online",
+    "d": "Convert pixel dimensions, physical inches or centimeters, and print DPI to check sharpness before sending photos or posters to press.",
+    "k": [
+      "dpi calculator",
+      "print size calculator",
+      "pixels to inches",
+      "ppi to print size",
+      "image print resolution"
+    ],
+    "i": "Work out how large a digital image can print cleanly at a chosen DPI, or find the pixel dimensions needed for a specific paper size. Check sharpness across inches, millimeters, and centimeters before ordering prints.",
+    "s": [
+      "Enter any two values among pixel dimensions, print size, and target DPI.",
+      "Choose inches, centimeters, or millimeters to match your printer template.",
+      "Read the calculated print dimensions, pixel requirement, or effective DPI."
+    ],
+    "f": [
+      [
+        "How do pixels convert to print inches?",
+        "Divide pixel width by DPI to get inches wide, and pixel height by DPI to get inches tall. At 300 DPI, a 3000 pixel edge prints at 10 inches."
+      ],
+      [
+        "Is 300 DPI always required for printing?",
+        "No. Hand held photos and books need about 300 DPI, while large posters viewed from a meter away look crisp at 100 to 150 DPI."
+      ]
+    ]
+  },
+  "unit-converter": {
+    "t": "Unit Converter for Length, Mass and More",
+    "d": "Convert values across length, weight, temperature, area, volume, speed, and data size units right in your browser with instant accuracy.",
+    "k": [
+      "unit converter",
+      "metric to imperial",
+      "online measurement converter",
+      "convert units",
+      "unit conversion tool"
+    ],
+    "i": "Switch measurements between metric, imperial, and digital categories from one clean screen without hunting for separate lookup tables. Results update as you type with exact conversion factors for everyday work, cooking, travel, and engineering.",
+    "s": [
+      "Choose a measurement category such as length, mass, temperature, or data.",
+      "Select your source unit and enter the numeric value to convert.",
+      "Review all equivalent target units and copy the figure you need."
+    ],
+    "f": [
+      [
+        "Do metric and imperial share exact definitions?",
+        "Yes. Modern international units anchor imperial measures directly to metric standards, defining one inch as exactly 25.4 millimeters and one pound as 0.45359237 kilograms."
+      ],
+      [
+        "Why are tiny values shown with extra decimals?",
+        "Converting between very small and very large units like millimeters and miles produces tiny fractions, so extra significant digits prevent rounding them to zero."
+      ]
+    ]
+  },
+  "compound-interest": {
+    "t": "Compound Interest Calculator by Year",
+    "d": "Project savings or investment growth with regular deposits, annual rate, and compounding frequency, complete with a yearly breakdown.",
+    "k": [
+      "compound interest calculator",
+      "investment growth calculator",
+      "interest compounding",
+      "savings projection",
+      "yearly interest table"
+    ],
+    "i": "Model how an initial deposit grows when interest earns interest alongside optional monthly or annual contributions. Compare daily, monthly, quarterly, and annual compounding periods and inspect how principal and interest split each year.",
+    "s": [
+      "Enter your starting balance, periodic contribution, annual rate, and years.",
+      "Choose how often interest compounds, such as monthly or yearly.",
+      "Inspect the ending balance, total interest earned, and yearly growth schedule."
+    ],
+    "f": [
+      [
+        "What formula drives compound interest?",
+        "For a lump sum without deposits, final amount equals principal times one plus rate divided by compounds per year, raised to compounds per year times years."
+      ],
+      [
+        "How much difference does monthly vs yearly compounding make?",
+        "More frequent compounding earns slightly more because interest joins the principal sooner. At 6 percent annual interest, monthly compounding yields about 6.168 percent effective annual growth."
+      ]
+    ]
+  },
+  "qr-generator": {
+    "t": "QR Code Generator for PNG and SVG",
+    "d": "Create scannable QR codes for links, plain text, Wi Fi logins, contacts, email, or phone numbers and download crisp PNG or vector SVG files.",
+    "k": [
+      "qr code generator",
+      "free qr maker",
+      "svg qr code",
+      "png qr generator",
+      "custom qr code"
+    ],
+    "i": "Turn URLs, plain text, emails, phone numbers, Wi Fi details, or contact cards into crisp QR codes entirely inside your browser. Adjust error correction and size, then export sharp PNG images or scalable SVG vectors.",
+    "s": [
+      "Pick a content type such as URL, text, email, Wi Fi, or contact card.",
+      "Fill in your payload and adjust error correction, colors, or quiet zone.",
+      "Download the finished QR code as a PNG raster or print ready SVG."
+    ],
+    "f": [
+      [
+        "Which error correction level should I pick?",
+        "Level M recovers up to 15 percent damage and suits most screens. Pick level Q or H for printed stickers or designs that place a small logo in the center."
+      ],
+      [
+        "Why does a long URL make the pattern denser?",
+        "More characters require a higher QR version with extra modules. Keeping URLs short produces larger dots that phone cameras focus on faster from a distance."
+      ]
+    ]
+  },
+  "length-converter": {
+    "t": "Length Converter for Metric and Imperial",
+    "d": "Convert millimeters, centimeters, meters, kilometers, inches, feet, yards, miles, and nautical miles with exact international factors.",
+    "k": [
+      "length converter",
+      "meters to feet",
+      "inches to cm",
+      "miles to km",
+      "distance converter"
+    ],
+    "i": "Translate distances across millimeters, centimeters, meters, kilometers, inches, feet, yards, miles, and nautical miles with no rounding surprises. All factors follow exact international standards so engineering measurements and travel distances match down to the last digit.",
+    "s": [
+      "Choose your starting unit such as meters, inches, feet, or miles.",
+      "Enter a distance value to compute every matching length unit instantly.",
+      "Copy the converted measurement for drawings, shipping forms, or travel plans."
+    ],
+    "f": [
+      [
+        "How is a nautical mile different from a land mile?",
+        "A statute land mile equals exactly 1609.344 meters, whereas an international nautical mile equals exactly 1852 meters, roughly one minute of latitude along Earth."
+      ],
+      [
+        "How many centimeters are in one foot?",
+        "One international foot equals 12 inches, and each inch is exactly 2.54 centimeters, making one foot exactly 30.48 centimeters."
+      ]
+    ]
+  },
+  "weight-converter": {
+    "t": "Weight Converter for Kg, Lb and Oz",
+    "d": "Convert grams, kilograms, metric tonnes, ounces, pounds, stones, and US or UK tons accurately right inside your browser.",
+    "k": [
+      "weight converter",
+      "kg to lbs",
+      "grams to ounces",
+      "pounds to kg",
+      "mass converter"
+    ],
+    "i": "Convert mass values between milligrams, grams, kilograms, metric tonnes, ounces, pounds, stones, and tons in one glance. Helpful for shipping labels, kitchen recipes, gym plates, and freight quotes where US and UK tons differ.",
+    "s": [
+      "Select the mass unit you are starting from, such as kilograms or pounds.",
+      "Type the weight value to calculate all metric and imperial equivalents.",
+      "Copy the exact figure needed for packages, nutrition logs, or specs."
+    ],
+    "f": [
+      [
+        "How does a US ton differ from a metric tonne?",
+        "A US short ton equals 2000 pounds or 907.185 kilograms. A metric tonne is 1000 kilograms, while a UK long ton equals 2240 pounds or 1016.047 kilograms."
+      ],
+      [
+        "How many grams are in an ounce?",
+        "One standard avoirdupois ounce equals 28.349523125 grams. Precious metals use troy ounces instead, which are heavier at about 31.1035 grams."
+      ]
+    ]
+  },
+  "temperature-converter": {
+    "t": "Temperature Converter for C, F and K",
+    "d": "Convert Celsius, Fahrenheit, and Kelvin temperatures accurately, including values below zero, absolute zero checks, and decimal precision.",
+    "k": [
+      "temperature converter",
+      "celsius to fahrenheit",
+      "fahrenheit to celsius",
+      "kelvin converter",
+      "c to f"
+    ],
+    "i": "Switch readings between Celsius, Fahrenheit, and Kelvin with exact linear formulas for weather reports, cooking ovens, and lab work. Values below zero are handled accurately all the way down to absolute zero.",
+    "s": [
+      "Select Celsius, Fahrenheit, or Kelvin as your input temperature scale.",
+      "Type the reading, including decimals or temperatures below zero.",
+      "Read both converted scales immediately and copy the result."
+    ],
+    "f": [
+      [
+        "What is the exact formula from Celsius to Fahrenheit?",
+        "Multiply the Celsius value by 9 divided by 5, then add 32. To convert back from Fahrenheit, subtract 32 first and multiply by 5 divided by 9."
+      ],
+      [
+        "Where do Celsius and Fahrenheit show the same number?",
+        "Both scales meet at negative 40 degrees. Kelvin uses the same step size as Celsius, so 0 Celsius equals 273.15 Kelvin and absolute zero is 0 Kelvin."
+      ]
+    ]
+  },
+  "speed-converter": {
+    "t": "Speed Converter for Kmh, Mph and Knots",
+    "d": "Convert kilometers per hour, miles per hour, meters per second, feet per second, and knots for driving, aviation, and physics.",
+    "k": [
+      "speed converter",
+      "mph to kmh",
+      "knots to mph",
+      "meters per second",
+      "velocity converter"
+    ],
+    "i": "Compare velocities across kilometers per hour, miles per hour, meters per second, feet per second, and nautical knots instantly. Built for road trips, sailing forecasts, drone specs, and quick physics homework checks.",
+    "s": [
+      "Pick your starting speed unit such as mph, km/h, m/s, or knots.",
+      "Type the velocity value to update every other unit together.",
+      "Copy the exact converted speed for logs, dashboards, or reports."
+    ],
+    "f": [
+      [
+        "How do you convert meters per second to km/h?",
+        "Multiply meters per second by 3.6, because there are 3600 seconds in an hour and 1000 meters in a kilometer."
+      ],
+      [
+        "How fast is one knot in mph and km/h?",
+        "One knot is one nautical mile per hour, which equals exactly 1.852 km/h or about 1.15078 miles per hour."
+      ]
+    ]
+  },
+  "area-converter": {
+    "t": "Area Converter for Acres, Sq Ft and Ha",
+    "d": "Convert square meters, square feet, acres, hectares, square kilometers, and square miles for real estate, farming, and floor plans.",
+    "k": [
+      "area converter",
+      "acres to square feet",
+      "hectares to acres",
+      "sq meters to sq ft",
+      "land area converter"
+    ],
+    "i": "Translate surface areas between square meters, square feet, square yards, acres, hectares, square kilometers, and square miles. Useful for comparing property listings, estimating paint or flooring, and sizing agricultural plots across regional units.",
+    "s": [
+      "Select the area unit matching your blueprint, deed, or listing.",
+      "Enter the surface measurement to compute all equivalent units live.",
+      "Copy the converted area for quotes, zoning forms, or spreadsheets."
+    ],
+    "f": [
+      [
+        "How many square feet are in one acre?",
+        "One international acre equals exactly 43560 square feet, which is roughly 4046.86 square meters or about 60 percent of a soccer pitch."
+      ],
+      [
+        "How do hectares relate to square meters?",
+        "One hectare equals exactly 10000 square meters, meaning a square plot 100 meters on each side. One hectare equals about 2.47105 acres."
+      ]
+    ]
+  },
+  "volume-converter": {
+    "t": "Volume Converter for Liters, Cups and Gal",
+    "d": "Convert liters, milliliters, cubic meters, teaspoons, tablespoons, fluid ounces, cups, pints, quarts, and US or UK gallons accurately.",
+    "k": [
+      "volume converter",
+      "liters to gallons",
+      "ml to cups",
+      "tablespoons to ml",
+      "liquid converter"
+    ],
+    "i": "Switch liquid and cubic volumes across milliliters, liters, cubic meters, kitchen spoons, cups, fluid ounces, pints, quarts, and US or imperial gallons. Avoid recipe mistakes and fuel tank miscalculations caused by differing US and UK sizes.",
+    "s": [
+      "Choose your starting volume unit such as liters, cups, or gallons.",
+      "Enter the quantity to calculate every metric and imperial equivalent.",
+      "Verify US versus UK gallon or pint values before copying the result."
+    ],
+    "f": [
+      [
+        "Why is a UK gallon larger than a US gallon?",
+        "A US liquid gallon holds exactly 3.785411784 liters, while an imperial UK gallon holds exactly 4.54609 liters, about 20 percent more volume."
+      ],
+      [
+        "How many milliliters are in a US cup?",
+        "A standard US customary cup equals about 236.588 milliliters, whereas a metric cup used in Australia and New Zealand equals 250 milliliters."
+      ]
+    ]
+  },
+  "bytes-converter": {
+    "t": "Bytes Converter for KB, KiB, MB and GiB",
+    "d": "Convert bits and bytes across decimal SI units (KB, MB, GB, TB) and binary IEC units (KiB, MiB, GiB, TiB) with exact powers.",
+    "k": [
+      "bytes converter",
+      "mb to gb",
+      "gib to gb",
+      "bits to bytes",
+      "data size converter"
+    ],
+    "i": "Translate file sizes and drive capacities between bits, bytes, decimal SI multiples like MB and GB, and binary IEC multiples like MiB and GiB. See immediately why a labeled 1 TB drive shows fewer gigabytes in your operating system.",
+    "s": [
+      "Pick a unit from bits and bytes through terabytes or tebibytes.",
+      "Enter the data size to view both decimal 1000 and binary 1024 outputs.",
+      "Copy the converted size for storage quotas, bandwidth math, or specs."
+    ],
+    "f": [
+      [
+        "What is the difference between GB and GiB?",
+        "One gigabyte (GB) uses base 1000 and equals 1000000000 bytes. One gibibyte (GiB) uses base 1024 and equals 1073741824 bytes, roughly 7.4 percent larger."
+      ],
+      [
+        "How do megabits per second convert to megabytes?",
+        "Divide megabits per second by 8, since one byte contains 8 bits. A 100 Mbps connection transfers up to 12.5 megabytes per second before protocol overhead."
+      ]
+    ]
+  },
+  "percentage-calculator": {
+    "t": "Percentage Calculator for Every Common Math",
+    "d": "Solve X percent of Y, find what percent X is of Y, and calculate percentage increase, decrease, or difference in one screen.",
+    "k": [
+      "percentage calculator",
+      "percent of number",
+      "what percent is",
+      "percent difference",
+      "percentage math"
+    ],
+    "i": "Answer everyday percentage questions without remembering which number divides which. Run percent of a value, share of a total, percentage increase or decrease, and symmetric percentage difference side by side.",
+    "s": [
+      "Select the question format you need, such as X percent of Y.",
+      "Enter your known numbers into the highlighted input boxes.",
+      "Read the calculated percent or value immediately with decimal precision."
+    ],
+    "f": [
+      [
+        "How is percentage difference different from percentage change?",
+        "Percentage change divides the gap by the starting value because order matters. Percentage difference divides by the average of both values when neither figure is a baseline."
+      ],
+      [
+        "How do you reverse a percentage added to a price?",
+        "Divide the final amount by one plus the decimal rate. For a 20 percent markup resulting in 120, dividing 120 by 1.2 gives the original 100."
+      ]
+    ]
+  },
+  "percentage-change": {
+    "t": "Percentage Change Calculator Online",
+    "d": "Measure exact percentage increase or decrease between an old value and a new value, showing both the percent shift and raw difference.",
+    "k": [
+      "percentage change calculator",
+      "percent increase",
+      "percent decrease",
+      "change between two numbers",
+      "growth percentage"
+    ],
+    "i": "Calculate how much a price, metric, or balance grew or dropped between a baseline and a new reading. Displays the signed percentage shift alongside the absolute gap so reports stay clear in either direction.",
+    "s": [
+      "Enter the original starting value in the first field.",
+      "Type the new ending value in the second field.",
+      "Check the percentage increase or decrease and the raw numeric gap."
+    ],
+    "f": [
+      [
+        "What formula calculates percentage change?",
+        "Subtract the old value from the new value, divide by the absolute value of the old value, and multiply by 100. Positive means growth and negative means decline."
+      ],
+      [
+        "Why is percentage change undefined from zero?",
+        "Dividing by an original value of zero produces division by zero, so no meaningful percent shift exists when starting from 0."
+      ]
+    ]
+  },
+  "ratio-calculator": {
+    "t": "Ratio Calculator to Simplify and Solve",
+    "d": "Reduce ratios to lowest terms, convert them to percentages or decimals, and solve missing values in a:b = c:x proportions fast.",
+    "k": [
+      "ratio calculator",
+      "simplify ratio",
+      "ratio solver",
+      "proportion math",
+      "scale ratio"
+    ],
+    "i": "Reduce pairs of numbers to their simplest integer ratio or solve an unknown term inside equivalent ratios. Handy for recipe scaling, paint mixes, concrete batches, screen frames, and classroom math checks.",
+    "s": [
+      "Enter two numbers to simplify their ratio to lowest whole terms.",
+      "Or fill three terms of a:b = c:x to solve the missing value.",
+      "Read the simplified ratio, decimal multiplier, and scaled shares."
+    ],
+    "f": [
+      [
+        "How do you reduce a ratio with decimals?",
+        "Multiply both sides by the same power of 10 until they are whole numbers, then divide each side by their greatest common divisor."
+      ],
+      [
+        "How is the missing term found in a:b = c:x?",
+        "Cross multiply to isolate x: multiply b times c, then divide by a. If a is zero, the ratio cannot be solved proportionally."
+      ]
+    ]
+  },
+  "cagr-calculator": {
+    "t": "CAGR Calculator for Annual Growth Rate",
+    "d": "Compute the compound annual growth rate between a starting value, ending value, and number of years to compare returns fairly.",
+    "k": [
+      "cagr calculator",
+      "compound annual growth rate",
+      "annualized return",
+      "investment cagr",
+      "growth rate formula"
+    ],
+    "i": "Smooth out bumpy year to year gains and losses into a single steady annualized growth rate. Compare stocks, revenue trends, or savings accounts held across different durations on the same yearly basis.",
+    "s": [
+      "Enter the beginning value and the ending value of your investment or metric.",
+      "Type the total elapsed time in years, including fractional years if needed.",
+      "Review the annualized CAGR percentage and cumulative growth multiplier."
+    ],
+    "f": [
+      [
+        "What is the CAGR formula?",
+        "Divide ending value by beginning value, raise that ratio to the power of one divided by years, then subtract 1 and multiply by 100."
+      ],
+      [
+        "Does CAGR capture volatility along the way?",
+        "No. CAGR only inspects the start, end, and duration, so two investments with identical CAGR can experience very different swings in between."
+      ]
+    ]
+  },
+  "loan-calculator": {
+    "t": "Loan Calculator With Amortization Schedule",
+    "d": "Calculate monthly loan payments, total interest paid, and a complete amortization table for personal, auto, or business loans.",
+    "k": [
+      "loan calculator",
+      "monthly payment calculator",
+      "amortization schedule",
+      "loan interest calculator",
+      "auto loan math"
+    ],
+    "i": "Estimate monthly installments, total borrowing cost, and payoff timing before signing a personal, car, or business loan. The amortization breakdown shows how each payment splits between shrinking the principal and covering interest.",
+    "s": [
+      "Enter the loan amount, annual interest rate, and repayment term.",
+      "Review your monthly payment, total interest, and total amount repaid.",
+      "Inspect the amortization schedule to track balance reduction over time."
+    ],
+    "f": [
+      [
+        "Why does early payment mostly cover interest?",
+        "Monthly interest is charged on the remaining principal balance, which is highest at the start. As balance drops, a bigger share of the fixed payment reduces principal."
+      ],
+      [
+        "How are 0 percent interest loans calculated?",
+        "When the annual rate is zero, the standard exponential formula divides by zero, so monthly payment simply equals loan principal divided by the number of months."
+      ]
+    ]
+  },
+  "emi-calculator": {
+    "t": "EMI Calculator for Loans and Mortgages",
+    "d": "Compute the equated monthly installment, total interest payable, and principal breakdown for home, car, or personal loans.",
+    "k": [
+      "emi calculator",
+      "loan emi",
+      "monthly installment calculator",
+      "home loan emi",
+      "car loan emi"
+    ],
+    "i": "Check your exact equated monthly installment for any fixed rate home, vehicle, education, or personal loan. Compare different tenures and interest rates quickly to balance lower monthly outgo against total interest paid.",
+    "s": [
+      "Input your borrowed principal, annual interest rate, and loan tenure.",
+      "Read the fixed monthly EMI alongside total interest and total repayment.",
+      "Adjust the tenure or rate to see how total interest shifts immediately."
+    ],
+    "f": [
+      [
+        "What formula calculates EMI?",
+        "Let P be principal, r the monthly rate (annual rate divided by 1200), and n the months. EMI equals P times r times (1+r)^n divided by ((1+r)^n minus 1)."
+      ],
+      [
+        "Does a longer tenure save money?",
+        "A longer tenure lowers the monthly EMI, but because interest compounds across extra months, total interest paid rises noticeably."
+      ]
+    ]
+  },
+  "discount-calculator": {
+    "t": "Discount Calculator for Stacked Sales",
+    "d": "Find the final sale price, dollars saved, and effective total percent off for single or stacked percentage discounts plus optional tax.",
+    "k": [
+      "discount calculator",
+      "sale price calculator",
+      "stacked discount",
+      "percent off calculator",
+      "savings calculator"
+    ],
+    "i": "Compute what an item actually costs after a single markdown or multiple stacked promo codes. Many shoppers mistakenly add two discounts together, whereas sequential discounts apply to the already reduced price.",
+    "s": [
+      "Enter the original sticker price before any promotions apply.",
+      "Add one percentage discount or stack a second promo code on top.",
+      "Read your final checkout price, total savings, and effective percent off."
+    ],
+    "f": [
+      [
+        "Why is 20 percent plus 10 percent off not 30 percent?",
+        "The second 10 percent comes off the remaining 80 percent, not the original price. That leaves 72 percent, which equals a 28 percent combined discount."
+      ],
+      [
+        "Does the order of stacked discounts change the final price?",
+        "No. Multiplication commutes, so 20 percent off followed by 10 percent off gives the exact same final price as 10 percent off followed by 20 percent off."
+      ]
+    ]
+  },
+  "tip-calculator": {
+    "t": "Tip Calculator and Bill Splitter",
+    "d": "Calculate gratuity percentages, final check totals, and equal per person shares for restaurant dining, delivery, or group outings.",
+    "k": [
+      "tip calculator",
+      "gratuity calculator",
+      "split tip",
+      "restaurant bill calculator",
+      "tip percent"
+    ],
+    "i": "Work out a fair tip and total bill at a glance without doing mental math at the table. Choose common gratuity rates or a custom percentage and divide the final check cleanly across any number of guests.",
+    "s": [
+      "Enter the check subtotal before tax or the full bill amount.",
+      "Pick a tip percentage preset or type your own custom gratuity rate.",
+      "Set the number of diners to see tip and total owed per person."
+    ],
+    "f": [
+      [
+        "Should you tip on the subtotal or after tax?",
+        "Standard dining etiquette calculates gratuity on the pre tax subtotal, though tipping on the total check is also common for smaller tabs."
+      ],
+      [
+        "How are odd cent splits handled?",
+        "When a total does not divide evenly, each person pays the rounded amount and one diner typically covers the remaining penny or two so the full check matches."
+      ]
+    ]
+  },
+  "time-calculator": {
+    "t": "Time Calculator to Add and Subtract Hours",
+    "d": "Add or subtract hours, minutes, and seconds for timesheets, video edits, flight legs, and workout logs with automatic carry over.",
+    "k": [
+      "time calculator",
+      "add hours and minutes",
+      "subtract time",
+      "timesheet calculator",
+      "hms calculator"
+    ],
+    "i": "Sum or subtract durations in hours, minutes, and seconds without tripping over base 60 carry rules. Helpful for adding work shift logs, checking podcast edit lengths, or calculating elapsed race splits.",
+    "s": [
+      "Enter the starting duration in hours, minutes, and seconds.",
+      "Choose add or subtract and enter the second time duration.",
+      "Read the normalized result along with total hours and total minutes."
+    ],
+    "f": [
+      [
+        "How does base 60 carry work when adding time?",
+        "Every 60 seconds carries 1 into minutes, and every 60 minutes carries 1 into hours. For example, 1 hour 50 minutes plus 45 minutes becomes 2 hours 35 minutes."
+      ],
+      [
+        "How are decimal hours calculated from hours and minutes?",
+        "Divide minutes by 60 and seconds by 3600, then add them to hours. For payroll, 7 hours 30 minutes converts cleanly to 7.5 decimal hours."
+      ]
+    ]
+  },
+  "date-difference": {
+    "t": "Date Difference Calculator Between Days",
+    "d": "Count exact days, weeks, months, years, and business days between any two calendar dates, accounting for leap years automatically.",
+    "k": [
+      "date difference calculator",
+      "days between dates",
+      "weeks between dates",
+      "count business days",
+      "day counter"
+    ],
+    "i": "Find the exact span between two calendar dates broken down into total days, weeks, calendar years and months, and Monday to Friday workdays. Leap year February 29 dates are handled automatically across any range.",
+    "s": [
+      "Pick a start date and an end date using the calendar inputs.",
+      "Decide whether to include the end date in your day count.",
+      "Check total days, weeks, years and months, and weekday count."
+    ],
+    "f": [
+      [
+        "Does a date difference include both start and end dates?",
+        "By default the count measures elapsed nights between dates, so January 1 to January 2 is 1 day. Including the end date turns that span into 2 days."
+      ],
+      [
+        "How are leap years handled across long spans?",
+        "Years divisible by 4 add February 29, except century years not divisible by 400. Thus 2000 was a leap year, while 1900 and 2100 are not."
+      ]
+    ]
+  },
+  "timezone-converter": {
+    "t": "Time Zone Converter for Global Meetings",
+    "d": "Compare any date and time across worldwide IANA time zones with automatic daylight saving rules so remote calls land on time.",
+    "k": [
+      "time zone converter",
+      "world time converter",
+      "est to ist",
+      "utc converter",
+      "meeting time planner"
+    ],
+    "i": "Translate a meeting timestamp across global cities and IANA time zones without guessing current daylight saving shifts. Compare multiple regions at once so remote teams pick a fair hour across continents.",
+    "s": [
+      "Select the source time zone and pick the date and local time.",
+      "Add one or more target cities or zones to compare side by side.",
+      "Check the exact converted hour, day rollover, and UTC offset."
+    ],
+    "f": [
+      [
+        "Why does the offset between two cities change seasonally?",
+        "Regions shift clocks for daylight saving time on different dates, and some zones like India, Japan, or Arizona never observe it, so gaps change by an hour."
+      ],
+      [
+        "Are half hour and quarter hour zones supported?",
+        "Yes. IANA zone data handles non integer offsets such as India at UTC plus 5:30 and Nepal at UTC plus 5:45 accurately."
+      ]
+    ]
+  },
+  "resolution-calculator": {
+    "t": "Resolution Calculator for Pixels and PPI",
+    "d": "Compute total megapixels, aspect ratio, diagonal pixel count, and screen pixel density (PPI) from pixel width, height, and size.",
+    "k": [
+      "resolution calculator",
+      "megapixel calculator",
+      "ppi calculator",
+      "pixel density",
+      "screen resolution math"
+    ],
+    "i": "Check total megapixels, simplified ratio, and physical pixel density for monitors, phones, cameras, and LED walls. Enter diagonal inches alongside pixel dimensions to see how crisp text and images appear on screen.",
+    "s": [
+      "Enter the horizontal and vertical resolution in pixels.",
+      "Optionally add the diagonal screen size in inches to compute PPI.",
+      "Read total megapixels, aspect ratio, dot pitch, and pixel density."
+    ],
+    "f": [
+      [
+        "How are megapixels calculated?",
+        "Multiply pixel width by pixel height and divide by 1000000. A 4000 by 3000 camera frame equals exactly 12 megapixels."
+      ],
+      [
+        "What formula determines screen PPI?",
+        "Compute diagonal pixels using the square root of width squared plus height squared, then divide by the physical diagonal measurement in inches."
+      ]
+    ]
+  },
+  "scientific-calculator": {
+    "t": "Scientific Calculator With History Log",
+    "d": "Evaluate trigonometry, logarithms, powers, roots, factorials, and parenthesized expressions in degrees or radians with saved history.",
+    "k": [
+      "scientific calculator",
+      "online math calculator",
+      "trig calculator",
+      "log calculator",
+      "calculator with history"
+    ],
+    "i": "Run multi step math expressions featuring trig functions, inverse trig, natural and base 10 logs, powers, roots, constants, and factorials. Toggle between degrees and radians and review prior calculations in the running history.",
+    "s": [
+      "Choose degrees or radians before evaluating trigonometric functions.",
+      "Type or tap expressions using parentheses, constants, and operators.",
+      "Review previous answers in the history panel or reuse a result."
+    ],
+    "f": [
+      [
+        "Why does sin(30) give 0.5 in degrees but not radians?",
+        "In degree mode 30 represents one twelfth of a full circle, whose sine is 0.5. In radian mode 30 means about 1718.9 degrees, giving a negative value."
+      ],
+      [
+        "What order of operations does the evaluator follow?",
+        "It applies standard precedence: parentheses first, then exponents and roots, then multiplication and division left to right, and finally addition and subtraction."
+      ]
+    ]
+  },
+  "simple-interest": {
+    "t": "Simple Interest Calculator for Loans",
+    "d": "Calculate flat interest, total repayment, and monthly equivalents when interest only applies to the original principal balance.",
+    "k": [
+      "simple interest calculator",
+      "flat interest rate",
+      "principal interest formula",
+      "simple loan interest",
+      "interest calculator"
+    ],
+    "i": "Find exact flat interest earned or owed when prior interest never compounds onto the balance. Common for short term notes, bonds, treasury bills, and quick classroom checks where interest grows strictly linearly over time.",
+    "s": [
+      "Enter the original principal amount and the annual interest rate.",
+      "Type the loan or deposit duration in years, months, or days.",
+      "Read the flat interest amount and the final total balance."
+    ],
+    "f": [
+      [
+        "What is the simple interest formula?",
+        "Interest equals principal times annual decimal rate times time in years. A 1000 deposit at 5 percent for 3 years earns exactly 150."
+      ],
+      [
+        "How does simple interest compare to compound interest?",
+        "Simple interest grows in a straight line because the base stays fixed. Compound interest curves upward because each period adds prior interest to the base."
+      ]
+    ]
+  },
+  "sip-calculator": {
+    "t": "SIP Calculator for Monthly Investments",
+    "d": "Estimate future wealth, total amount invested, and estimated gains for a systematic monthly investment plan over any time horizon.",
+    "k": [
+      "sip calculator",
+      "monthly investment calculator",
+      "mutual fund sip",
+      "sip return calculator",
+      "wealth projection"
+    ],
+    "i": "Project how disciplined monthly contributions grow over years using an expected annual return rate. Compare total cash contributed against compounded market gains to plan retirement, education, or home down payment targets.",
+    "s": [
+      "Enter your monthly investment amount and expected annual return percent.",
+      "Select how many years you plan to keep contributing each month.",
+      "Review invested principal, estimated returns, and projected final value."
+    ],
+    "f": [
+      [
+        "How is the future value of a monthly SIP computed?",
+        "Using monthly rate i and total months n, the annuity due formula multiplies payment by ((1+i)^n minus 1) divided by i, then multiplies by (1+i)."
+      ],
+      [
+        "Does a real SIP deliver fixed monthly gains?",
+        "No. Equity and bond funds fluctuate daily. The calculator uses a constant rate strictly to illustrate long term compounding averages."
+      ]
+    ]
+  },
+  "inflation-calculator": {
+    "t": "Inflation Calculator for Purchasing Power",
+    "d": "See how annual inflation increases future prices or reduces the real buying power of today's cash over a chosen number of years.",
+    "k": [
+      "inflation calculator",
+      "purchasing power calculator",
+      "future cost calculator",
+      "value of money",
+      "cpi growth"
+    ],
+    "i": "Measure how steady annual price rises erode cash savings or raise the cost of everyday living expenses over decades. Check both what a basket of goods costs later and what a future sum equals in current money.",
+    "s": [
+      "Enter a current dollar amount and an assumed average inflation rate.",
+      "Select the number of years you want to project forward.",
+      "Compare the inflated future cost against today's equivalent purchasing power."
+    ],
+    "f": [
+      [
+        "How is future inflated cost calculated?",
+        "Multiply today's cost by one plus the annual inflation rate raised to the number of years. At 3 percent inflation, prices roughly double in 24 years."
+      ],
+      [
+        "How do you measure lost purchasing power?",
+        "Divide today's sum by (1 plus inflation rate) raised to the years elapsed. After 20 years at 3 percent inflation, 100 buys what about 55.37 buys today."
+      ]
+    ]
+  },
+  "savings-goal": {
+    "t": "Savings Goal Calculator and Timeline",
+    "d": "Find how long it takes to reach a target savings amount based on your starting balance, monthly deposit, and annual interest rate.",
+    "k": [
+      "savings goal calculator",
+      "time to save",
+      "target savings planner",
+      "monthly savings math",
+      "goal payoff"
+    ],
+    "i": "Work backward from a specific financial target to see how many months and years it will take to get there. Combine existing savings, recurring deposits, and expected interest to test how extra contributions shorten the wait.",
+    "s": [
+      "Enter your target goal amount and any money already saved.",
+      "Add your planned monthly deposit and annual interest rate.",
+      "Read the estimated months and years needed to hit the goal."
+    ],
+    "f": [
+      [
+        "What if both interest rate and monthly deposit are zero?",
+        "Without growth or new contributions, a goal above your current balance can never be reached, so the tool flags that no finite timeline exists."
+      ],
+      [
+        "How much faster does starting balance help?",
+        "Money already saved earns interest from month one, cutting more time off your goal when the target is far out or interest rates are high."
+      ]
+    ]
+  },
+  "rule-of-72": {
+    "t": "Rule of 72 Doubling Time Calculator",
+    "d": "Estimate how many years an investment takes to double using the Rule of 72 shortcut, compared side by side against exact compounding.",
+    "k": [
+      "rule of 72 calculator",
+      "investment doubling time",
+      "years to double",
+      "compound rule 72",
+      "return rate shortcut"
+    ],
+    "i": "Check the classic mental math shortcut for estimating doubling time at any annual return rate, then compare it directly to the true logarithmic formula. Also shows how inflation cuts purchasing power in half over time.",
+    "s": [
+      "Enter the expected annual return or inflation rate as a percentage.",
+      "Read the approximate years to double from dividing 72 by the rate.",
+      "Compare that shortcut against the exact continuous or annual doubling time."
+    ],
+    "f": [
+      [
+        "When is the Rule of 72 most accurate?",
+        "It lands closest around 6 to 10 percent annual returns. At 8 percent, 72 divided by 8 gives 9 years, matching the true 9.006 years almost identically."
+      ],
+      [
+        "What is the exact doubling formula?",
+        "Divide the natural log of 2 (about 0.6931) by the natural log of one plus the decimal rate. For continuous compounding, divide 69.3 by the percentage rate."
+      ]
+    ]
+  },
+  "unit-price": {
+    "t": "Unit Price Comparison Tool for Shoppers",
+    "d": "Compare two or more pack sizes by cost per gram, kilogram, ounce, milliliter, liter, or piece to spot the real store bargain.",
+    "k": [
+      "unit price calculator",
+      "price per gram",
+      "price per ounce",
+      "compare pack sizes",
+      "grocery value checker"
+    ],
+    "i": "Stop guessing whether the bulk box or smaller pack is actually cheaper on the shelf. Enter prices, weights, volumes, or counts across mixed units and see the normalized cost per common unit side by side.",
+    "s": [
+      "Enter the price, package quantity, and unit for the first item.",
+      "Add one or more competing sizes, even in different compatible units.",
+      "Check the highlighted best value and exact percentage saved per unit."
+    ],
+    "f": [
+      [
+        "Can it compare grams directly against ounces?",
+        "Yes. Compatible mass or volume units convert onto a single baseline before dividing price by size, so a 500 gram bag compares cleanly to a 16 ounce box."
+      ],
+      [
+        "Why can larger packs cost more per unit?",
+        "Promotional pricing and retailer markups sometimes make medium sizes cheaper per ounce than family sizes, which is why normalizing unit price catches hidden markups."
+      ]
+    ]
+  },
+  "vat-calculator": {
+    "t": "VAT, GST and Sales Tax Calculator",
+    "d": "Add sales tax, VAT, or GST to a net price or strip tax back out of a gross total to reveal the exact base price and tax portion.",
+    "k": [
+      "vat calculator",
+      "gst calculator",
+      "sales tax calculator",
+      "remove vat from price",
+      "tax inclusive math"
+    ],
+    "i": "Switch cleanly between tax exclusive and tax inclusive pricing for invoices, receipts, and store quotes. Supports any custom VAT, GST, or local sales tax rate so you never make the mistake of subtracting a flat percentage from a gross total.",
+    "s": [
+      "Enter your price and type the local VAT, GST, or sales tax rate.",
+      "Choose whether to add tax to a net price or extract it from a gross total.",
+      "Copy the net amount, tax portion, and final gross total for invoices."
+    ],
+    "f": [
+      [
+        "How do you remove 20 percent VAT from a gross price?",
+        "Divide the gross price by 1.20, not multiply by 0.80. Multiplying 120 by 0.80 gives 96 wrongly, whereas 120 divided by 1.20 restores the true 100 net price."
+      ],
+      [
+        "How is the tax portion calculated when extracting?",
+        "Once you divide the gross price by one plus the decimal rate to find the net amount, subtract that net value from the gross total to get the exact tax."
+      ]
+    ]
+  },
+  "average-calculator": {
+    "t": "Average Calculator for Mean, Sum and Count",
+    "d": "Paste any list of numbers separated by spaces, commas, or lines to compute the arithmetic mean, total sum, count, min, and max.",
+    "k": [
+      "average calculator",
+      "mean calculator",
+      "sum and count",
+      "list average",
+      "arithmetic mean"
+    ],
+    "i": "Find the arithmetic mean, running sum, item count, and spread of any pasted number list in seconds. Accepts commas, spaces, tabs, or line breaks directly from spreadsheets, gradebooks, or log output.",
+    "s": [
+      "Paste or type numbers separated by commas, spaces, or new lines.",
+      "Verify the parsed item count to confirm no stray entries slipped in.",
+      "Read the arithmetic mean, sum, minimum, maximum, and range."
+    ],
+    "f": [
+      [
+        "How is the arithmetic mean calculated?",
+        "Add every valid number in the list together and divide that sum by the total count of entries."
+      ],
+      [
+        "When can an average be misleading?",
+        "Extreme outliers pull the mean sharply up or down. For skewed data like salaries or home prices, checking the median alongside the mean tells a clearer story."
+      ]
+    ]
+  },
+  "weighted-average": {
+    "t": "Weighted Average Calculator for Grades",
+    "d": "Compute weighted means where each score or value carries its own weight, ideal for course grades, GPAs, and portfolio returns.",
+    "k": [
+      "weighted average calculator",
+      "grade calculator",
+      "weighted mean",
+      "gpa weight math",
+      "portfolio average"
+    ],
+    "i": "Calculate averages when some items count more than others, such as exam weights, credit hours, or portfolio allocations. Weights do not have to total exactly 100 because the formula normalizes by the sum of all weights automatically.",
+    "s": [
+      "Enter each numeric value paired with its matching weight or percentage.",
+      "Add or remove rows until every score or holding is listed.",
+      "Read the normalized weighted mean and the total combined weight."
+    ],
+    "f": [
+      [
+        "What is the weighted average formula?",
+        "Multiply each value by its weight, add those products together, and divide by the sum of all weights."
+      ],
+      [
+        "What if my weights add up to 80 instead of 100?",
+        "The calculation divides by 80 automatically, showing your current weighted average across completed items rather than counting missing work as zero."
+      ]
+    ]
+  },
+  "prime-checker": {
+    "t": "Prime Number Checker and Factorization",
+    "d": "Test if an integer is prime or composite, list its full prime factorization, and jump straight to the nearest previous and next primes.",
+    "k": [
+      "prime number checker",
+      "is it prime",
+      "prime factorization",
+      "next prime number",
+      "factor finder"
+    ],
+    "i": "Check whether any positive integer is prime or composite, reveal all prime factors with exponents, and inspect neighboring prime numbers. Runs fast trial division right inside your browser with no waiting or signups.",
+    "s": [
+      "Enter a positive whole number you want to test for primality.",
+      "Check the verdict showing prime or composite status immediately.",
+      "Review the full prime factorization and nearest surrounding primes."
+    ],
+    "f": [
+      [
+        "Is the number 1 considered prime?",
+        "No. A prime number must have exactly two distinct positive divisors, 1 and itself. Because 1 has only one divisor, it is neither prime nor composite."
+      ],
+      [
+        "Why do primality checks stop at the square root?",
+        "If a number has a factor larger than its square root, the paired cofactor must be smaller than the square root, so testing up to the root catches every composite."
+      ]
+    ]
+  },
+  "gcd-lcm": {
+    "t": "GCD and LCM Calculator for Multiple Numbers",
+    "d": "Compute the greatest common divisor and least common multiple of two or more integers, useful for fractions, ratios, and scheduling.",
+    "k": [
+      "gcd calculator",
+      "lcm calculator",
+      "greatest common divisor",
+      "least common multiple",
+      "gcf tool"
+    ],
+    "i": "Find the greatest common divisor (GCF) and least common multiple of two or more whole numbers simultaneously. Uses the Euclidean algorithm so even large integers resolve cleanly for simplifying fractions or aligning repeating schedules.",
+    "s": [
+      "Enter two or more integers separated by commas or spaces.",
+      "Check that every value is parsed as a positive whole number.",
+      "Read both the greatest common divisor and least common multiple."
+    ],
+    "f": [
+      [
+        "How are GCD and LCM related for two numbers?",
+        "For any two positive integers a and b, multiplying a by b equals GCD(a, b) multiplied by LCM(a, b), so LCM equals (a times b) divided by GCD."
+      ],
+      [
+        "Does that product rule hold for three numbers?",
+        "No. For three or more numbers you fold pairwise, computing LCM(a, LCM(b, c)), because dividing the triple product by the triple GCD overcounts shared factors."
+      ]
+    ]
+  },
+  "factorial-calculator": {
+    "t": "Factorial Calculator for Exact Big n!",
+    "d": "Calculate exact factorials (n!) for large integers without scientific notation overflow, plus digit count and trailing zero totals.",
+    "k": [
+      "factorial calculator",
+      "big factorial",
+      "n factorial exact",
+      "calculate n!",
+      "trailing zeros"
+    ],
+    "i": "Compute exact arbitrary precision values of n! well beyond the 170! limit where ordinary calculators overflow to infinity. Inspect the full digit string alongside total digit length and exact trailing zeros for combinatorics work.",
+    "s": [
+      "Type a non negative integer n into the input box.",
+      "Wait a moment if computing a very large factorial with thousands of digits.",
+      "Read the exact value of n!, total digit count, and trailing zero count."
+    ],
+    "f": [
+      [
+        "Why does 0! equal 1?",
+        "By mathematical convention, there is exactly one way to arrange zero items, and defining 0! as 1 keeps formulas like combinations and gamma relations consistent."
+      ],
+      [
+        "How are trailing zeros in n! counted without computing it?",
+        "Count factors of 5 inside n! using floor(n/5) plus floor(n/25) plus floor(n/125) and so on, because factors of 2 are always more plentiful than 5."
+      ]
+    ]
+  },
+  "exponent-calculator": {
+    "t": "Exponent and Root Calculator Online",
+    "d": "Evaluate powers (x^y), fractional exponents, square roots, cube roots, and custom nth roots accurately with negative exponent support.",
+    "k": [
+      "exponent calculator",
+      "nth root calculator",
+      "power calculator",
+      "cube root",
+      "fractional exponents"
+    ],
+    "i": "Raise any base to positive, negative, zero, or fractional exponents and extract arbitrary nth roots in one workspace. Handles scientific growth, compound factors, geometry formulas, and engineering roots without manual button chaining.",
+    "s": [
+      "Switch between computing a power x to the y or an nth root.",
+      "Enter the base value and the exponent or root degree.",
+      "Read the exact result including decimal roots and reciprocals."
+    ],
+    "f": [
+      [
+        "What does a negative exponent mean?",
+        "Raising a non zero base to a negative power gives the reciprocal of the positive power. For instance, 2 to the negative 3 equals 1 divided by 8, or 0.125."
+      ],
+      [
+        "Can you take an even root of a negative number in real math?",
+        "No real number multiplied by itself an even number of times yields a negative product. Odd roots like the cube root of negative 27 equal negative 3."
+      ]
+    ]
+  },
+  "logarithm-calculator": {
+    "t": "Logarithm Calculator for Any Base and ln",
+    "d": "Compute base 10 log, natural log (ln), binary log2, and logarithms in any custom base with change of base steps.",
+    "k": [
+      "logarithm calculator",
+      "log base calculator",
+      "natural log ln",
+      "log2 calculator",
+      "change of base"
+    ],
+    "i": "Solve logarithms in base 10, base e (ln), base 2, or any valid custom positive base. Useful for measuring decibels, pH levels, information entropy, algorithm complexity, and exponential decay equations.",
+    "s": [
+      "Enter the positive input number x you want to take the log of.",
+      "Choose a common base like 10, e, or 2, or type a custom base.",
+      "Read the computed logarithm alongside the equivalent exponent check."
+    ],
+    "f": [
+      [
+        "How does the change of base formula work?",
+        "To compute log base b of x, divide ln(x) by ln(b), or log10(x) by log10(b). Both ratios give the exact same result."
+      ],
+      [
+        "Why are zero and negative inputs invalid for real logs?",
+        "Raising a positive base to any real exponent always yields a positive number, so real logarithms exist only for arguments strictly greater than zero."
+      ]
+    ]
+  },
+  "modulo-calculator": {
+    "t": "Modulo Calculator vs Remainder and Quotient",
+    "d": "Calculate modulo, remainder, and integer quotient for positive and negative integers, clarifying how programming languages differ.",
+    "k": [
+      "modulo calculator",
+      "remainder calculator",
+      "mod vs remainder",
+      "integer quotient",
+      "negative modulo"
+    ],
+    "i": "Find both the integer quotient and the leftover value after dividing a dividend by a divisor. Especially helpful when negative numbers appear, because truncated remainder and mathematical Euclidean modulo return different signs.",
+    "s": [
+      "Enter the dividend (number being divided) and the non zero divisor.",
+      "Compare the truncated remainder against mathematical modulo output.",
+      "Read the integer quotient for verifying code across different languages."
+    ],
+    "f": [
+      [
+        "How does modulo differ from remainder on negative numbers?",
+        "Python uses floored modulo matching the divisor sign, so negative 7 mod 3 equals 2. JavaScript and C use truncated remainder matching the dividend sign, returning negative 1."
+      ],
+      [
+        "What happens when the divisor is zero?",
+        "Division and modulo by zero are mathematically undefined because no number multiplied by zero can reconstruct a non zero dividend."
+      ]
+    ]
+  },
+  "quadratic-solver": {
+    "t": "Quadratic Equation Solver for All Roots",
+    "d": "Solve ax² + bx + c = 0 to find exact discriminant values, real roots, repeated roots, or complex conjugate root pairs plus vertex.",
+    "k": [
+      "quadratic solver",
+      "quadratic formula calculator",
+      "solve ax2 bx c",
+      "discriminant calculator",
+      "complex roots"
+    ],
+    "i": "Enter coefficients a, b, and c to solve any quadratic equation step by step. Shows the discriminant, real roots or complex conjugate pairs, and the vertex coordinates of the matching parabola.",
+    "s": [
+      "Type coefficients a, b, and c from your equation ax² + bx + c = 0.",
+      "Inspect the discriminant to see whether roots are real or complex.",
+      "Read both solved roots and the parabola vertex location."
+    ],
+    "f": [
+      [
+        "What does the discriminant b² minus 4ac tell you?",
+        "When positive, there are two distinct real roots. When zero, one repeated real root touches the axis. When negative, the equation produces two complex conjugate roots."
+      ],
+      [
+        "What happens if coefficient a equals zero?",
+        "Setting a to zero collapses the parabola into a straight line bx + c = 0, so it becomes a linear equation with root negative c divided by b."
+      ]
+    ]
+  },
+  "fraction-calculator": {
+    "t": "Fraction Calculator to Add and Simplify",
+    "d": "Add, subtract, multiply, and divide proper, improper, or mixed fractions with automatic reduction and decimal equivalents.",
+    "k": [
+      "fraction calculator",
+      "add fractions",
+      "simplify fractions",
+      "divide fractions",
+      "mixed number math"
+    ],
+    "i": "Compute sums, differences, products, and quotients of fractions while reducing every answer down to lowest terms. View results as simplified fractions, mixed numbers, and decimals side by side without manual common denominator work.",
+    "s": [
+      "Enter the numerator and denominator for both fractions.",
+      "Choose add, subtract, multiply, or divide as the operation.",
+      "Read the reduced fraction, mixed number form, and decimal value."
+    ],
+    "f": [
+      [
+        "How do you divide one fraction by another?",
+        "Multiply the first fraction by the reciprocal of the second, flipping its numerator and denominator, then divide both top and bottom by their greatest common divisor."
+      ],
+      [
+        "Why are fractions reduced by the GCD?",
+        "Dividing numerator and denominator by their greatest common divisor yields the simplest equivalent ratio, such as turning 6/8 into 3/4."
+      ]
+    ]
+  },
+  "split-bill": {
+    "t": "Split Bill Calculator for Groups and Tips",
+    "d": "Divide restaurant tabs, trip expenses, or shared utility bills evenly among friends with optional tip percentages and rounding checks.",
+    "k": [
+      "split bill calculator",
+      "divide check equally",
+      "group bill splitter",
+      "tip and split",
+      "per person cost"
+    ],
+    "i": "Split dinner checks, bar tabs, ride shares, or vacation groceries cleanly across a group in seconds. Add an optional gratuity rate before dividing so everyone sees their exact share and the grand total.",
+    "s": [
+      "Enter the total bill amount before gratuity.",
+      "Optionally add a tip percentage and enter the number of people.",
+      "Read the exact per person total, tip share, and combined check."
+    ],
+    "f": [
+      [
+        "Should tax be included before splitting?",
+        "Yes. Tax must be paid to the venue, so add sales tax to the bill total before dividing equally among the group."
+      ],
+      [
+        "What if the split creates fractional cents?",
+        "Rounding everyone up by a penny keeps the table from coming up short. For example, 100 split three ways rounds to 33.34 for one person and 33.33 for two."
+      ]
+    ]
+  },
+  "proportion-calculator": {
+    "t": "Proportion Calculator for Missing Values",
+    "d": "Solve equivalent ratios in the form a:b = c:x, check if two ratios match, and simplify proportions for scaling recipes or maps.",
+    "k": [
+      "proportion calculator",
+      "solve for x ratio",
+      "cross multiply solver",
+      "equivalent ratios",
+      "scaling calculator"
+    ],
+    "i": "Find the unknown value in any proportional relationship using clean cross multiplication. Ideal for scaling blueprints, adjusting baking batches, converting map distances, or checking whether two ratios are equivalent.",
+    "s": [
+      "Enter the three known terms of the proportion a:b = c:x.",
+      "Leave the unknown field blank so it resolves automatically.",
+      "Copy the solved value and check the simplified ratio."
+    ],
+    "f": [
+      [
+        "How does cross multiplication solve a proportion?",
+        "Multiply the two diagonal known values and divide by the remaining known term. In a/b = c/x, x equals (b times c) divided by a."
+      ],
+      [
+        "How can you verify two ratios are proportional?",
+        "Both cross products (a times x and b times c) must be equal. If 2/3 equals 6/9, both products equal 18."
+      ]
+    ]
+  },
+  "mortgage-calculator": {
+    "t": "Mortgage Calculator With Full Amortization",
+    "d": "Estimate monthly home payments, principal versus interest splits, total loan cost, and yearly payoff progress for any mortgage.",
+    "k": [
+      "mortgage calculator",
+      "home loan payment",
+      "monthly mortgage math",
+      "mortgage amortization",
+      "house payment estimator"
+    ],
+    "i": "Compare 15 year and 30 year mortgages, test down payment sizes, and inspect total lifetime interest before buying a home. Break every monthly principal and interest payment down across the entire loan schedule.",
+    "s": [
+      "Enter home price, down payment, annual interest rate, and loan term.",
+      "Review monthly principal and interest payment plus total interest paid.",
+      "Scan the yearly amortization table to track equity buildup."
+    ],
+    "f": [
+      [
+        "Does a larger down payment lower monthly cost?",
+        "Yes. Borrowing less reduces both the monthly principal and interest payment and cuts cumulative interest significantly across 15 or 30 years."
+      ],
+      [
+        "What costs sit outside principal and interest?",
+        "Property taxes, homeowners insurance, HOA dues, and private mortgage insurance add to your real monthly housing bill beyond the loan payment itself."
+      ]
+    ]
+  },
+  "world-clock": {
+    "t": "World Clock Across Global Cities and Zones",
+    "d": "Track live local times across major cities and time zones on one screen, showing exact dates, day shifts, and UTC offsets.",
+    "k": [
+      "world clock",
+      "current time worldwide",
+      "global city clocks",
+      "utc offset clock",
+      "international time"
+    ],
+    "i": "Monitor current clocks for distributed teammates, clients, or family around the globe at a glance. Every card respects live daylight saving transitions via standard IANA zone rules and marks when a city sits on yesterday or tomorrow.",
+    "s": [
+      "Scan the live clocks for major worldwide cities right away.",
+      "Add or remove specific cities and IANA zones to match your team.",
+      "Compare local day labels and UTC offsets before scheduling calls."
+    ],
+    "f": [
+      [
+        "Why do two cities show different dates?",
+        "Crossing the International Date Line or midnight shifts one region onto the next calendar day. At 22:00 UTC, Tokyo at UTC plus 9 is already 07:00 the next morning."
+      ],
+      [
+        "Does the clock update for daylight saving automatically?",
+        "Yes. Browser IANA time zone rules handle regional spring forward and fall back dates automatically without manual offset edits."
+      ]
+    ]
+  },
+  "wifi-qr": {
+    "t": "Wi Fi QR Code Generator for Easy Joining",
+    "d": "Generate a scannable Wi Fi QR code so guests join your WPA, WPA2, or open network instantly without typing long passwords.",
+    "k": [
+      "wifi qr code",
+      "wifi qr generator",
+      "share wifi qr",
+      "scan to join wifi",
+      "guest wifi code"
+    ],
+    "i": "Create a printable or screen ready Wi Fi login code that Android and iPhone cameras recognize natively. Your network name and password are encoded completely locally in your browser so credentials never touch any server.",
+    "s": [
+      "Enter your exact Wi Fi network name (SSID) and password.",
+      "Pick WPA/WPA2, WEP, or None and toggle hidden network if needed.",
+      "Download the PNG or SVG code to print or show to guests."
+    ],
+    "f": [
+      [
+        "How are special characters escaped inside Wi Fi QR payloads?",
+        "Characters like semicolons, colons, commas, quotes, and backslashes must be preceded by a backslash so mobile scanners parse the password accurately."
+      ],
+      [
+        "Are my Wi Fi credentials sent anywhere?",
+        "No. QR generation happens completely inside your browser memory, keeping your router password strictly on your own device."
+      ]
+    ]
+  },
+  "vcard-qr": {
+    "t": "vCard QR Code Generator for Business Cards",
+    "d": "Build a scannable contact QR code with name, phone, email, company, and address so anyone saves your details in one tap.",
+    "k": [
+      "vcard qr code",
+      "contact qr generator",
+      "digital business card qr",
+      "vcf qr code",
+      "save contact qr"
+    ],
+    "i": "Encode your phone number, email, job title, company, website, and mailing address into a standard vCard QR code. Ideal for printed business cards, event badges, and slide decks so contacts save cleanly with zero typos.",
+    "s": [
+      "Fill in your name, phone, email, organization, and website fields.",
+      "Preview the live QR code and adjust download size or error level.",
+      "Export a crisp SVG for print cards or PNG for email signatures."
+    ],
+    "f": [
+      [
+        "Which vCard format ensures widest phone compatibility?",
+        "Version 3.0 works reliably across both iOS and Android built in camera apps, avoiding field parsing quirks seen in older or newer drafts."
+      ],
+      [
+        "Why does adding lots of notes make the QR harder to scan?",
+        "Long addresses and bio notes push the payload into denser QR versions with tiny dots. Stick to essential contact lines for fast camera focus."
+      ]
+    ]
+  },
+  "qr-scanner": {
+    "t": "QR Code Scanner for Camera and Images",
+    "d": "Decode QR codes from uploaded images, clipboard screenshots, or your live webcam directly inside your browser with no data uploaded.",
+    "k": [
+      "qr code scanner",
+      "scan qr from image",
+      "read qr screenshot",
+      "online qr reader",
+      "webcam qr scanner"
+    ],
+    "i": "Inspect unknown QR codes safely before opening them by decoding screenshots, saved photos, or a live camera feed locally. Reveal raw links, Wi Fi strings, or text payloads privately without sending images to a remote server.",
+    "s": [
+      "Upload a photo, drop a screenshot, or allow live camera scanning.",
+      "Wait for the detector to read and extract the encoded payload.",
+      "Review the decoded text safely before copying or opening a link."
+    ],
+    "f": [
+      [
+        "Is scanning a blurry screenshot supported?",
+        "Moderate blur and rotation are handled via perspective correction, though harsh glare or heavily cropped quiet zones around the border can block detection."
+      ],
+      [
+        "Are scanned images uploaded anywhere?",
+        "No. Image pixels are decoded inside browser memory, keeping private tickets, login codes, and documents on your own machine."
+      ]
+    ]
+  },
+  "barcode-generator": {
+    "t": "Barcode Generator for Code 128 and Retail",
+    "d": "Generate crisp Code 128, EAN 13, UPC A, EAN 8, and Code 39 barcodes with automatic check digits and PNG or SVG downloads.",
+    "k": [
+      "barcode generator",
+      "code 128 generator",
+      "free barcode maker",
+      "svg barcode",
+      "retail barcode tool"
+    ],
+    "i": "Create clean linear barcodes for shipping labels, warehouse bins, inventory tags, and retail packaging right in your browser. Supports Code 128, Code 39, EAN 13, EAN 8, and UPC A with instant vector export.",
+    "s": [
+      "Select the barcode symbology matching your scanner or store spec.",
+      "Type the digits or text payload and verify any required check digit.",
+      "Download the sharp SVG vector or PNG raster for label printing."
+    ],
+    "f": [
+      [
+        "Which barcode format handles letters and symbols?",
+        "Code 128 encodes the full ASCII character set densely, making it best for shipping and asset labels. EAN and UPC accept digits only."
+      ],
+      [
+        "Why should I download SVG for printed labels?",
+        "Vector SVG bars stay razor sharp at any printer DPI, avoiding anti aliased fuzzy edges that trip up laser scanners."
+      ]
+    ]
+  },
+  "ean-barcode": {
+    "t": "EAN 13 Barcode Generator With Check Digit",
+    "d": "Create standard 13 digit international retail EAN 13 barcodes with automatic modulus 10 check digit calculation and crisp SVG output.",
+    "k": [
+      "ean 13 generator",
+      "ean barcode maker",
+      "retail barcode generator",
+      "ean check digit",
+      "gtin 13 barcode"
+    ],
+    "i": "Generate compliant 13 digit retail product barcodes used across supermarkets, books, and online marketplaces outside North America. Enter 12 digits to compute the trailing check digit automatically or verify a full 13 digit code.",
+    "s": [
+      "Type 12 product digits or paste a full 13 digit EAN number.",
+      "Verify the automatically computed check digit shown on the label.",
+      "Download the print ready SVG vector or PNG barcode image."
+    ],
+    "f": [
+      [
+        "How is the EAN 13 check digit calculated?",
+        "Sum digits in odd positions times 1 and even positions times 3 from the left. Find the smallest number added to that sum to reach a multiple of 10."
+      ],
+      [
+        "What do the first three digits of an EAN 13 code indicate?",
+        "Those prefix digits identify the GS1 regional member organization where the company prefix was registered, not necessarily the factory country."
+      ]
+    ]
+  },
+  "upc-barcode": {
+    "t": "UPC A Barcode Generator for Retail Products",
+    "d": "Generate 12 digit US and Canada UPC A retail barcodes with automatic check digit validation and scalable vector SVG downloads.",
+    "k": [
+      "upc a generator",
+      "upc barcode maker",
+      "12 digit barcode",
+      "upc check digit",
+      "us retail barcode"
+    ],
+    "i": "Build scannable 12 digit UPC A symbols standard for retail checkout across the United States and Canada. Enter 11 digits and the tool supplies the exact check digit, ready for packaging artwork in sharp PNG or SVG format.",
+    "s": [
+      "Enter 11 digits or a full 12 digit UPC A product code.",
+      "Confirm the validated check digit displayed beneath the bars.",
+      "Export the vector SVG for packaging press files or PNG for mockups."
+    ],
+    "f": [
+      [
+        "How is a UPC A barcode related to EAN 13?",
+        "Adding a single leading zero turns any 12 digit UPC A code into an equivalent 13 digit EAN 13 / GTIN 13 identifier accepted by scanners worldwide."
+      ],
+      [
+        "How is the UPC A check digit computed?",
+        "Multiply odd position digits by 3, add even position digits times 1, then find the amount needed to reach the next multiple of 10."
+      ]
+    ]
+  },
+  "week-number": {
+    "t": "Week Number Lookup for ISO 8601 Dates",
+    "d": "Check the current ISO week number, day of year, and exact Monday to Sunday date range for any calendar date across past or future years.",
+    "k": [
+      "week number",
+      "iso week calculator",
+      "current week number",
+      "day of year",
+      "week date range"
+    ],
+    "i": "Look up the exact ISO 8601 week number, ordinal day of the year, and Monday through Sunday span for any date. Useful for sprint planning, European payroll calendars, shipping schedules, and quarterly reporting.",
+    "s": [
+      "Inspect today's ISO week number and ordinal day immediately.",
+      "Select any past or future date to view its exact week span.",
+      "Check whether the chosen year contains 52 or 53 ISO weeks."
+    ],
+    "f": [
+      [
+        "How does ISO 8601 define Week 1?",
+        "Week 1 is always the week containing the year's first Thursday, which equals the first week with at least four days inside January."
+      ],
+      [
+        "Why do early January dates sometimes fall in week 52 or 53?",
+        "When January 1 lands on a Friday, Saturday, or Sunday, those days belong to the final ISO week of the previous calendar year."
+      ]
+    ]
+  },
+  "iso-8601-formatter": {
+    "t": "ISO 8601 Date Formatter and Converter",
+    "d": "Convert any date and time into strict ISO 8601, RFC 2822, UTC string, local format, and Unix timestamps for APIs and logs.",
+    "k": [
+      "iso 8601 formatter",
+      "date to iso string",
+      "rfc 2822 converter",
+      "timestamp formatter",
+      "utc date format"
+    ],
+    "i": "Format a single moment simultaneously into ISO 8601, RFC 2822 email headers, SQL timestamps, UTC strings, and numeric epoch values. Prevents ambiguous month and day swaps across US and European systems.",
+    "s": [
+      "Pick a date, clock time, and source time zone or load right now.",
+      "Compare strict UTC ISO 8601 alongside offset and RFC 2822 outputs.",
+      "Copy the exact string format required by your API or database."
+    ],
+    "f": [
+      [
+        "What does the letter Z mean at the end of an ISO string?",
+        "Z stands for Zulu time, meaning UTC with zero hour offset. For example, 20260501T120000Z in compact ISO form marks exact noon in coordinated universal time."
+      ],
+      [
+        "Why prefer ISO 8601 over slash dates?",
+        "Slashes like 03/04/2026 confuse US month first and European day first readers. Year, month, day ordering sorts chronologically even as plain text."
+      ]
+    ]
+  },
+  "relative-time": {
+    "t": "Relative Time Calculator for Dates",
+    "d": "Convert any past or future date into readable phrasing like 3 days ago or in 2 weeks alongside exact elapsed hours and seconds.",
+    "k": [
+      "relative time calculator",
+      "time ago calculator",
+      "days until date",
+      "human readable date",
+      "time from now"
+    ],
+    "i": "Translate a timestamp into natural phrasing such as 5 hours ago or in 3 months relative to right now or a chosen reference date. Handy for checking expiry windows, log age, release countdowns, and UI copy.",
+    "s": [
+      "Enter a target past or future date and clock time.",
+      "Optionally change the reference anchor away from right now.",
+      "Read the human phrasing alongside exact days, hours, and minutes."
+    ],
+    "f": [
+      [
+        "How are months approximated in relative phrasing?",
+        "Short spans count exact seconds, minutes, hours, and days. Longer spans use standard calendar month and year boundaries so wording matches human expectations."
+      ],
+      [
+        "Does daylight saving affect elapsed hours?",
+        "Yes. When comparing absolute UTC instants across a clock shift, actual elapsed hours reflect 23 hour or 25 hour days rather than flat 24 hour blocks."
+      ]
+    ]
+  },
+  "countdown-timer": {
+    "t": "Countdown to Any Date and Time Live",
+    "d": "Watch a live ticking countdown to an upcoming launch, holiday, or exam, or track elapsed time since a past milestone date.",
+    "k": [
+      "countdown to date",
+      "event countdown",
+      "days until timer",
+      "time since date",
+      "live date countdown"
+    ],
+    "i": "Track days, hours, minutes, and seconds remaining until a deadline, trip, or product launch in real time. Once the moment passes, the display switches cleanly into time elapsed since that milestone.",
+    "s": [
+      "Select the target calendar date and exact hour for your event.",
+      "Give the countdown an optional label to keep the screen clear.",
+      "Watch live days, hours, minutes, and seconds tick down continuously."
+    ],
+    "f": [
+      [
+        "Does the countdown keep accurate time across browser tabs?",
+        "Yes. Instead of blindly subtracting one per tick, it recomputes the gap against the system clock so browser throttling never causes drift."
+      ],
+      [
+        "What happens after the target date passes?",
+        "Rather than freezing at zero, the counter flips to measure exact time elapsed since that timestamp."
+      ]
+    ]
+  },
+  "duration-calculator": {
+    "t": "Duration Calculator and ISO 8601 Converter",
+    "d": "Add mixed durations like 1h 30m + 2:20:00 and convert total length cleanly into seconds, decimal hours, or ISO 8601 PT strings.",
+    "k": [
+      "duration calculator",
+      "add time durations",
+      "iso 8601 duration",
+      "pt format converter",
+      "time string math"
+    ],
+    "i": "Parse mixed shorthand durations such as 2d 4h 15m or colon timestamps like 01:45:30 and sum them accurately. Export the combined length as decimal hours, total seconds, or valid ISO 8601 PT strings for APIs and calendars.",
+    "s": [
+      "Enter durations using shorthand like 1h 30m or HH:MM:SS notation.",
+      "Add or subtract multiple entries to compute the net span.",
+      "Copy the result as total seconds, decimal hours, or ISO 8601 format."
+    ],
+    "f": [
+      [
+        "How do you read an ISO 8601 duration like PT1H30M?",
+        "P marks the start of a period, T separates calendar parts from clock parts, 1H means one hour, and 30M means thirty minutes."
+      ],
+      [
+        "Why are months excluded from exact second conversion?",
+        "Calendar months vary from 28 to 31 days, so converting strictly between days, hours, minutes, and seconds keeps every duration exact."
+      ]
+    ]
+  },
+  "working-days": {
+    "t": "Working Days Calculator Excluding Holidays",
+    "d": "Count Monday to Friday business days between two dates while skipping weekends and any custom public holiday dates you supply.",
+    "k": [
+      "working days calculator",
+      "business days counter",
+      "exclude holidays",
+      "weekdays between dates",
+      "workday count"
+    ],
+    "i": "Calculate exact weekday counts between two calendar dates for project schedules, SLA deadlines, and payroll cycles. Skip Saturdays, Sundays, and custom holiday lists so delivery estimates reflect actual office days.",
+    "s": [
+      "Select the start date and end date for your schedule range.",
+      "Add any public holidays or company closures to exclude from the count.",
+      "Read total business days, weekend days, and skipped holiday totals."
+    ],
+    "f": [
+      [
+        "What if a holiday falls on a Saturday or Sunday?",
+        "Weekends are already excluded, so a holiday landing on a weekend is not subtracted twice from the working day total."
+      ],
+      [
+        "Does a start and end date span include both days?",
+        "Business day counts typically inspect each calendar day in the selected range, counting Monday through Friday once when not listed as a holiday."
+      ]
+    ]
+  },
+  "add-days": {
+    "t": "Add or Subtract Days From Any Date",
+    "d": "Jump forward or backward by any number of days, weeks, months, or years from a chosen date to find deadlines and expiry dates.",
+    "k": [
+      "add days to date",
+      "subtract days calculator",
+      "date calculator",
+      "days from today",
+      "deadline date finder"
+    ],
+    "i": "Find the exact calendar date that lands 30, 90, or 180 days before or after any starting point. Handles month lengths and leap years automatically so invoice due dates, visa windows, and warranty expiries stay accurate.",
+    "s": [
+      "Pick a starting calendar date or default to today.",
+      "Choose add or subtract and enter the number of days, weeks, or months.",
+      "Read the resulting date along with its weekday and ISO week number."
+    ],
+    "f": [
+      [
+        "How does adding one month handle January 31?",
+        "Since February has only 28 or 29 days, date arithmetic clamps or rolls cleanly onto the final valid day of February rather than generating an invalid date."
+      ],
+      [
+        "Does calendar day math shift by daylight saving?",
+        "Date addition operates on calendar days rather than flat 24 hour blocks, so clocks changing by an hour never skip or repeat a day."
+      ]
+    ]
+  },
+  "random-number": {
+    "t": "Random Number Generator With Crypto RNG",
+    "d": "Generate cryptographically secure random integers in any range, with options for unique draws, sorting, and bulk comma output.",
+    "k": [
+      "random number generator",
+      "rng online",
+      "unique random numbers",
+      "crypto random integer",
+      "number picker"
+    ],
+    "i": "Draw unbiased integers between any minimum and maximum bounds using your browser's cryptographic random source. Turn on uniqueness for raffle tickets or lottery simulations and sort the output cleanly for quick scanning.",
+    "s": [
+      "Set your minimum and maximum bounds plus how many numbers to draw.",
+      "Toggle unique values only or ascending sort if needed.",
+      "Generate a fresh set and copy the numbers separated cleanly."
+    ],
+    "f": [
+      [
+        "Why use crypto randomness instead of Math.random?",
+        "Web Crypto API draws entropy directly from the operating system, eliminating predictable seed patterns found in basic pseudo random functions."
+      ],
+      [
+        "How is modulo bias avoided on custom ranges?",
+        "Rejection sampling discards values above the largest evenly divisible multiple of the range span, guaranteeing every integer gets identical odds."
+      ]
+    ]
+  },
+  "random-color": {
+    "t": "Random Color Generator for HEX, RGB and HSL",
+    "d": "Generate fresh random color swatches instantly and copy exact HEX, RGB, or HSL CSS values for UI mockups and palettes.",
+    "k": [
+      "random color generator",
+      "random hex color",
+      "color swatch tool",
+      "rgb hsl generator",
+      "palette spark"
+    ],
+    "i": "Spark design ideas by generating single colors or quick swatch grids complete with copy ready HEX, RGB, and HSL codes. Great for placeholder avatars, chart series, CSS prototyping, and finding unexpected accents.",
+    "s": [
+      "Generate a fresh color swatch or batch of random shades.",
+      "Inspect the exact HEX, RGB, and HSL values beside each tile.",
+      "Click to copy the CSS color format straight into your stylesheet."
+    ],
+    "f": [
+      [
+        "How many unique colors exist in 24 bit HEX?",
+        "Each red, green, and blue channel holds 256 levels (00 through FF), yielding exactly 16777216 distinct colors."
+      ],
+      [
+        "Why inspect HSL alongside HEX?",
+        "HSL separates hue angle, saturation, and lightness cleanly, making it easier to pick readable text contrast or tweak brightness evenly."
+      ]
+    ]
+  },
+  "random-name": {
+    "t": "Random Name and Username Generator",
+    "d": "Create realistic fake names and clean usernames for software testing, UI prototypes, seed databases, and privacy safe demos.",
+    "k": [
+      "random name generator",
+      "fake name generator",
+      "test username maker",
+      "mock user data",
+      "dummy names"
+    ],
+    "i": "Populate staging databases, form mockups, and screenshots with realistic placeholder names and handles instead of typing John Doe repeatedly. Generate batches locally in seconds with zero real personal data exposed.",
+    "s": [
+      "Choose whether to generate full names, first names, or usernames.",
+      "Pick how many unique entries you need in one batch.",
+      "Copy the generated list directly into your fixtures or mocks."
+    ],
+    "f": [
+      [
+        "Are these names tied to real people?",
+        "They are randomly paired from common first and last name lists purely for dummy layouts and testing fixtures without copying real profiles."
+      ],
+      [
+        "Why avoid real customer names in screenshots?",
+        "Using synthetic placeholder data prevents leaking personally identifiable information in bug reports, product demos, and documentation."
+      ]
+    ]
+  },
+  "random-picker": {
+    "t": "Random Picker and Fair List Shuffler",
+    "d": "Pick random winners from any pasted list or shuffle entries fairly using cryptographic Fisher Yates randomization in your browser.",
+    "k": [
+      "random picker",
+      "random name picker",
+      "list shuffler",
+      "giveaway winner tool",
+      "fair random draw"
+    ],
+    "i": "Select giveaway winners, assign classroom teams, or randomize presentation order from any newline separated list. Uses the Fisher Yates shuffle backed by browser crypto randomness so every entry holds an equal chance.",
+    "s": [
+      "Paste one item, name, or ticket entry per line into the list box.",
+      "Choose whether to draw one or more winners or shuffle the full list.",
+      "Run the draw and copy the chosen winners or randomized order."
+    ],
+    "f": [
+      [
+        "Why use Fisher Yates instead of sorting randomly?",
+        "Sorting with a random comparator creates biased distributions across array positions. Fisher Yates swaps sequentially from the end, giving every permutation equal odds."
+      ],
+      [
+        "Does picking multiple winners repeat the same entry?",
+        "Removing each selected entry before the next draw guarantees distinct winners without duplicates."
+      ]
+    ]
+  },
+  "dice-roller": {
+    "t": "Dice Roller for d4 to d100 and Coin Flip",
+    "d": "Roll polyhedral tabletop dice from d4, d6, d8, d10, d12, d20 up to d100 with modifiers, or flip a fair digital coin instantly.",
+    "k": [
+      "dice roller",
+      "d20 roller",
+      "coin flip online",
+      "tabletop dice simulator",
+      "roll dice"
+    ],
+    "i": "Simulate tabletop RPG rolls, board game dice, or quick coin tosses directly in your browser using unbiased cryptographic entropy. Roll multiple dice at once, view every individual die face, and read the summed total automatically.",
+    "s": [
+      "Choose a die type from d4 through d100 or switch to coin flip.",
+      "Pick how many dice to roll simultaneously in one throw.",
+      "Inspect each individual die outcome along with the combined total."
+    ],
+    "f": [
+      [
+        "What is the average roll of a d20?",
+        "Adding the minimum and maximum faces and dividing by two gives 10.5. Multiple dice narrow extremes around the middle, while a single die stays flat."
+      ],
+      [
+        "Are digital coin flips truly 50 50?",
+        "Each flip reads unbiased random bits from your browser's Web Crypto generator, producing independent heads or tails outcomes with equal probability."
+      ]
+    ]
+  },
+  "roman-numerals": {
+    "t": "Roman Numeral Converter for 1 to 3999",
+    "d": "Translate standard integers into classical Roman numerals and decode Roman strings back to numbers with strict validation rules.",
+    "k": [
+      "roman numeral converter",
+      "number to roman",
+      "roman to integer",
+      "roman numeral rules",
+      "year in roman"
+    ],
+    "i": "Convert calendar years, clock faces, book chapters, and outline markers between standard base 10 numbers and classical Roman numerals. Validates subtractive syntax cleanly so malformed strings like IIII or IC are flagged immediately.",
+    "s": [
+      "Enter a whole number from 1 to 3999 or type a Roman numeral.",
+      "Review the converted output updated live as you type.",
+      "Verify subtractive notation for dates, monuments, or outlines."
+    ],
+    "f": [
+      [
+        "Why do standard Roman numerals stop at 3999?",
+        "Classical notation forbids repeating M four times in a row, making MMMCMXCIX (3999) the largest value representable without historical overbar multipliers."
+      ],
+      [
+        "Which subtractive pairs are valid?",
+        "Only six pairs are allowed: IV (4), IX (9), XL (40), XC (90), CD (400), and CM (900). Forms like IL for 49 are non standard."
+      ]
+    ]
+  },
+  "number-to-words": {
+    "t": "Number to Words Converter in English",
+    "d": "Spell out any integer or decimal number into clean English words using short scale names from hundred through quadrillion and beyond.",
+    "k": [
+      "number to words",
+      "spell out numbers",
+      "digits to english words",
+      "integer to text",
+      "number speller"
+    ],
+    "i": "Turn raw digits into cleanly phrased English words for contracts, formal documents, accessibility copy, or voice scripts. Handles very large short scale integers, negative values, and decimal digits without rounding or errors.",
+    "s": [
+      "Type or paste an integer or decimal number into the input field.",
+      "Verify negative signs or decimal points appear as intended.",
+      "Copy the spelled out English wording straight into your document."
+    ],
+    "f": [
+      [
+        "Which naming scale does English use for billion?",
+        "Modern US and UK English both use the short scale, where one billion equals 1000 million (10^9) and one trillion equals 1000 billion (10^12)."
+      ],
+      [
+        "How are decimal digits read in words?",
+        "Digits after the decimal point are pronounced individually after the word point, turning 3.14 into three point one four."
+      ]
+    ]
+  },
+  "amount-in-words": {
+    "t": "Amount in Words Cheque Writer Tool",
+    "d": "Convert currency values into formal worded amounts with dollars, rupees, pounds, or euros and fractional cents ready for cheques.",
+    "k": [
+      "amount in words",
+      "cheque writer tool",
+      "money in words",
+      "dollars to words",
+      "invoice amount text"
+    ],
+    "i": "Prevent altered figures on paper cheques, payment vouchers, and formal invoices by spelling currency totals out accurately. Supports major units and sub units such as dollars and cents, pounds and pence, or rupees and paise.",
+    "s": [
+      "Select the currency unit such as USD, EUR, GBP, or INR.",
+      "Enter the exact payment figure including cents or paise.",
+      "Copy the formal wording ending with Only onto your cheque or invoice."
+    ],
+    "f": [
+      [
+        "Why write Only at the end of a cheque amount?",
+        "Closing the line with the word Only blocks anyone from squeezing extra digits or words afterward to inflate the payment figure."
+      ],
+      [
+        "How are zero cents handled on whole amounts?",
+        "Exact whole figures omit fractional cents or list zero cents clearly depending on bank convention, keeping the cheque wording unambiguous."
+      ]
+    ]
+  },
+  "stopwatch": {
+    "t": "Online Stopwatch With Split Lap Times",
+    "d": "Time workouts, cooking steps, speeches, or tasks accurately with start, pause, reset, and recorded split lap times in your browser.",
+    "k": [
+      "online stopwatch",
+      "lap timer",
+      "split stopwatch",
+      "millisecond stopwatch",
+      "free stopwatch"
+    ],
+    "i": "Measure elapsed intervals down to milliseconds using high resolution monotonic timing that stays accurate even if your tab loses focus. Record unlimited split laps to compare individual rounds against cumulative total time.",
+    "s": [
+      "Press start to begin counting elapsed time accurately.",
+      "Click lap during any round to save both split and cumulative time.",
+      "Pause to freeze the reading or reset to clear all recorded laps."
+    ],
+    "f": [
+      [
+        "Does background tab throttling ruin the clock?",
+        "No. Elapsed time is computed from system clock timestamps rather than incrementing a counter, so returning to the tab shows the true elapsed duration."
+      ],
+      [
+        "How does a lap split differ from total time?",
+        "Total time tracks everything since you pressed start, while a lap split measures only the gap between the previous lap mark and the current one."
+      ]
+    ]
+  },
+  "timer": {
+    "t": "Countdown Timer With Alarm and Presets",
+    "d": "Set a minutes and seconds countdown timer with one tap presets and an audible alert for cooking, studying, workouts, or meetings.",
+    "k": [
+      "countdown timer",
+      "online timer",
+      "kitchen timer",
+      "alarm timer",
+      "minutes timer"
+    ],
+    "i": "Launch a distraction free countdown in seconds for baking, planks, focus sprints, or timed talks. Quick presets save setup time, and the built in chime rings clearly when the clock hits zero.",
+    "s": [
+      "Tap a quick duration preset or enter custom hours, minutes, and seconds.",
+      "Start the countdown and pause or add time whenever needed.",
+      "Stop the audible alert when the timer finishes and reset for the next run."
+    ],
+    "f": [
+      [
+        "Why might the alarm chime stay silent?",
+        "Browsers block audio playback until you interact with the page. Clicking start inside the tab unlocks sound permissions for when the timer finishes."
+      ],
+      [
+        "Does switching tabs slow down the countdown?",
+        "No. The timer calculates remaining time directly against a fixed end timestamp, so switching apps never delays the finish moment."
+      ]
+    ]
+  },
+  "pomodoro-timer": {
+    "t": "Pomodoro Timer for 25, 5 and 15 Rounds",
+    "d": "Run structured 25 minute focus sessions, 5 minute short breaks, and 15 minute long breaks with audible cues and round tracking.",
+    "k": [
+      "pomodoro timer",
+      "25 minute focus timer",
+      "study timer",
+      "work break timer",
+      "pomodoro clock"
+    ],
+    "i": "Work in calm, bounded focus blocks followed by scheduled pauses that prevent mental fatigue. Default intervals use the classic 25 minute work, 5 minute short break, and 15 minute long break cycle after every four sessions.",
+    "s": [
+      "Start the 25 minute focus timer and stick to one task.",
+      "Take the 5 minute short break when the chime signals completion.",
+      "After four completed rounds, step away for the 15 minute long break."
+    ],
+    "f": [
+      [
+        "Can the 25 minute interval be customized?",
+        "Yes. Classic Pomodoro uses 25 and 5 minutes, though deep coding or writing sessions often pair well with 50 minute focus blocks and 10 minute breaks."
+      ],
+      [
+        "Why take a long break after four rounds?",
+        "Stepping away for 15 minutes clears working memory and resets attention before starting a second cluster of deep focus blocks."
+      ]
+    ]
+  },
+  "bmi-calculator": {
+    "t": "BMI Calculator for Metric and Imperial",
+    "d": "Calculate body mass index from weight and height in kg/cm or lb/ft, and see the matching healthy weight range for your height.",
+    "k": [
+      "bmi calculator",
+      "body mass index",
+      "healthy weight range",
+      "metric bmi",
+      "imperial bmi"
+    ],
+    "i": "Check your body mass index using either metric kilograms and centimeters or imperial pounds and feet. Alongside standard adult categories, the result displays the healthy weight span corresponding directly to your height.",
+    "s": [
+      "Select metric units (kg, cm) or imperial units (lb, ft/in).",
+      "Enter your current height and body weight accurately.",
+      "Read your BMI score, category band, and healthy weight range."
+    ],
+    "f": [
+      [
+        "What formula calculates BMI?",
+        "In metric units, divide weight in kilograms by height in meters squared. In imperial units, divide weight in pounds by height in inches squared and multiply by 703."
+      ],
+      [
+        "Does BMI distinguish muscle from body fat?",
+        "No. BMI relies solely on height and weight, so heavily muscular athletes can score in the overweight band despite having low body fat."
+      ]
+    ]
+  },
+  "calorie-calculator": {
+    "t": "Calorie Calculator for BMR and TDEE",
+    "d": "Estimate resting metabolic rate (BMR) and daily maintenance calories (TDEE) with targets for steady weight loss or gain.",
+    "k": [
+      "calorie calculator",
+      "tdee calculator",
+      "bmr calculator",
+      "maintenance calories",
+      "daily calorie needs"
+    ],
+    "i": "Work out how many calories your body burns each day by pairing Mifflin St Jeor resting energy math with your weekly activity level. Compare maintenance calories against moderate deficit and surplus targets cleanly.",
+    "s": [
+      "Enter age, sex, height, and current weight in metric or imperial units.",
+      "Select your typical weekly activity level from sedentary to athlete.",
+      "Read your BMR, maintenance TDEE, and daily cut or bulk estimates."
+    ],
+    "f": [
+      [
+        "Which equation powers BMR here?",
+        "Mifflin St Jeor is the widely favored clinical formula, multiplying weight in kg by 10, height in cm by 6.25, subtracting age times 5, then adding 5 for men or subtracting 161 for women."
+      ],
+      [
+        "How big of a deficit equals one pound per week?",
+        "One pound of body tissue holds roughly 3500 calories, so trimming about 500 calories below maintenance daily targets about one pound lost per week on average."
+      ]
+    ]
+  },
+  "age-calculator": {
+    "t": "Age Calculator in Years, Months and Days",
+    "d": "Find your exact age broken into years, months, days, total weeks, and total days lived, plus a countdown to your next birthday.",
+    "k": [
+      "age calculator",
+      "exact age",
+      "how old am i",
+      "days until birthday",
+      "date of birth calculator"
+    ],
+    "i": "Calculate exact age between a birth date and today or any historical milestone date. Breaks the span cleanly into years, months, and days while showing total days lived and the weekday of your upcoming birthday.",
+    "s": [
+      "Enter your date of birth using the calendar selector.",
+      "Optionally change the target date to check age on a past or future day.",
+      "Read exact years, months, days, total days lived, and next birthday."
+    ],
+    "f": [
+      [
+        "How are February 29 birthdays counted in normal years?",
+        "Most legal jurisdictions observe a leap day birthday on either February 28 or March 1 during non leap years, while total elapsed days still count every true calendar day."
+      ],
+      [
+        "Why can months differ from dividing days by 30?",
+        "Calendar months vary from 28 to 31 days, so exact age counts whole calendar month boundaries first and adds the remaining days separately."
+      ]
+    ]
+  },
+  "fuel-cost-calculator": {
+    "t": "Fuel Cost Calculator for Road Trips",
+    "d": "Estimate total gas or diesel cost and fuel volume needed for any drive using trip distance, MPG or L/100km, and local pump price.",
+    "k": [
+      "fuel cost calculator",
+      "gas trip calculator",
+      "road trip fuel",
+      "mpg cost math",
+      "liters per 100km"
+    ],
+    "i": "Budget a road trip or daily commute before filling up by pairing route distance with your vehicle's fuel economy and pump price. Switch directly across miles per gallon, kilometers per liter, and liters per 100 kilometers.",
+    "s": [
+      "Enter trip distance in miles or kilometers for one way or round trip.",
+      "Input your car's rated economy in MPG, km/L, or L/100km.",
+      "Add the local fuel price to see total volume and trip cost."
+    ],
+    "f": [
+      [
+        "How do you convert US MPG to L/100km?",
+        "Divide 235.215 by the US MPG figure. Because UK gallons are larger, UK MPG uses 282.481 divided by MPG instead."
+      ],
+      [
+        "What formula calculates total trip gas cost?",
+        "Divide trip distance by vehicle distance per unit of fuel to get gallons or liters burned, then multiply by the price per gallon or liter."
+      ]
+    ]
+  },
+  "electricity-cost-calculator": {
+    "t": "Electricity Cost Calculator per kWh",
+    "d": "Calculate how much any appliance or PC costs to run per day, month, and year from wattage, daily hours, and utility rate per kWh.",
+    "k": [
+      "electricity cost calculator",
+      "appliance power cost",
+      "kwh calculator",
+      "wattage cost tool",
+      "energy bill estimator"
+    ],
+    "i": "Spot energy hogs before the utility bill arrives by converting device wattage and runtime into daily, monthly, and annual costs. Great for comparing space heaters, air conditioners, gaming PCs, refrigerators, and home servers.",
+    "s": [
+      "Enter the device power draw in watts or kilowatts.",
+      "Type how many hours per day the appliance runs on average.",
+      "Input your electricity price per kWh to see daily, monthly, and yearly cost."
+    ],
+    "f": [
+      [
+        "How do watts convert into kilowatt hours (kWh)?",
+        "Multiply device watts by hours run, then divide by 1000. A 1500 watt heater running for 2 hours consumes exactly 3 kWh."
+      ],
+      [
+        "Why is real refrigerator cost lower than its nameplate wattage?",
+        "Appliances with thermostats cycle their compressor off between cooling bursts, so actual energy draw is typically a fraction of peak label wattage."
+      ]
+    ]
+  },
+  "pace-calculator": {
+    "t": "Running Pace Calculator and Race Times",
+    "d": "Compute running pace per mile or kilometer, average speed, and projected finish times for 5K, 10K, half marathon, and marathon.",
+    "k": [
+      "running pace calculator",
+      "pace per mile",
+      "pace per km",
+      "marathon time predictor",
+      "race split calculator"
+    ],
+    "i": "Switch cleanly between finish time, distance, and per mile or per kilometer running pace for workouts and race pacing. See equivalent splits across 5K, 10K, half marathon, and full marathon distances automatically.",
+    "s": [
+      "Select a race preset like 5K or marathon, or enter a custom distance.",
+      "Provide either your finish time or your target pace per km or mile.",
+      "Read your matching pace, speed, and projected splits across standard races."
+    ],
+    "f": [
+      [
+        "How do you convert pace per km to pace per mile?",
+        "Multiply pace seconds per kilometer by 1.609344, since one international mile equals 1.609344 kilometers. A 5:00/km pace equals roughly 8:03/mile."
+      ],
+      [
+        "What exact distances are half and full marathons?",
+        "A standard marathon measures exactly 42.195 kilometers (26.2188 miles), and a half marathon measures half of that at 21.0975 kilometers (13.1094 miles)."
+      ]
+    ]
+  }
+}

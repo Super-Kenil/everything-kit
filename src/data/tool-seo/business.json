@@ -1,0 +1,650 @@
+{
+  "salary-calculator": {
+    "t": "Hourly to Annual Salary Calculator",
+    "d": "Convert between hourly, weekly, biweekly, monthly, and annual pay with custom hours and weeks worked. Instant browser math with no signup.",
+    "k": [
+      "hourly to salary",
+      "salary calculator",
+      "annual pay converter",
+      "wage to annual salary",
+      "paycheck rate calculator"
+    ],
+    "i": "Translate an hourly wage into weekly, monthly, and yearly totals or reverse an annual offer back down to what you earn per hour. Adjust hours per week and weeks worked per year to reflect part time schedules or unpaid leave.",
+    "s": [
+      "Enter your pay amount and pick the matching period such as hourly or yearly.",
+      "Adjust weekly hours and paid weeks per year if your schedule differs from standard.",
+      "Compare the converted hourly, weekly, monthly, and annual figures below."
+    ],
+    "f": [
+      [
+        "How many hours are in a standard work year?",
+        "A typical full time schedule assumes 40 hours per week for 52 weeks, totaling 2,080 paid hours per year before accounting for unpaid time off."
+      ],
+      [
+        "Are income taxes deducted from these numbers?",
+        "No, the calculator converts gross pay only, so subtract federal, state, and benefit withholdings separately to estimate take home pay."
+      ]
+    ]
+  },
+  "roi-calculator": {
+    "t": "ROI Calculator with Annualized Return",
+    "d": "Calculate return on investment, net profit, and annualized ROI from starting cost, final value, and time held. Fast local math with zero signup.",
+    "k": [
+      "roi calculator",
+      "return on investment",
+      "annualized roi",
+      "investment return math",
+      "profit roi formula"
+    ],
+    "i": "Measure how well a campaign, asset, or equipment purchase paid off by comparing final value against initial spend and holding duration. Seeing both total ROI and annualized return lets you compare short and long projects fairly.",
+    "s": [
+      "Enter your initial investment cost and the final return or current value.",
+      "Add the time period in years or months to calculate annualized return.",
+      "Review net gain, total ROI percentage, and annualized growth rate."
+    ],
+    "f": [
+      [
+        "Why does annualized ROI matter alongside total ROI?",
+        "A 20 percent gain over six months beats a 20 percent gain over five years, so annualizing puts investments with different timelines on the same scale."
+      ],
+      [
+        "Can ROI be negative?",
+        "Yes, whenever the returned value finishes below the initial cost, ROI displays as a negative percentage showing the share of capital lost."
+      ]
+    ]
+  },
+  "freelance-rate-calculator": {
+    "t": "Freelance Hourly and Day Rate Calculator",
+    "d": "Work out your target freelance hourly and day rate from desired income, overhead costs, billable hours, and tax reserve. Runs locally.",
+    "k": [
+      "freelance rate calculator",
+      "hourly rate calculator",
+      "day rate calculator",
+      "contractor pricing tool",
+      "consultant rate math"
+    ],
+    "i": "Build a sustainable hourly and day rate by factoring in target take home pay, software and insurance expenses, tax rate, and realistic billable weeks. Avoid underpricing once admin, sales, and vacation time eat into your calendar.",
+    "s": [
+      "Enter your target annual income, yearly business expenses, and expected tax percentage.",
+      "Set realistic billable hours per week and working weeks per year.",
+      "Read the minimum hourly and day rate required to hit your goal."
+    ],
+    "f": [
+      [
+        "How many hours per week should freelancers count as billable?",
+        "Most independent consultants bill 20 to 30 hours a week once proposals, invoicing, emails, and client calls take up the rest."
+      ],
+      [
+        "Why do freelance rates look higher than employee hourly pay?",
+        "Contractors cover self employment taxes, health insurance, software subscriptions, unpaid holidays, and gaps between projects out of their gross rate."
+      ]
+    ]
+  },
+  "invoice-generator": {
+    "t": "Free Invoice Generator with PDF Export",
+    "d": "Create clean invoices with line items, taxes, discounts, and payment terms, then export straight to PDF. Runs in your browser with no signup.",
+    "k": [
+      "invoice generator",
+      "free pdf invoice",
+      "create invoice online",
+      "invoice maker no signup",
+      "client billing pdf"
+    ],
+    "i": "Build itemized invoices complete with business details, due dates, tax rates, discounts, and custom notes, then download a crisp PDF immediately. Everything renders locally in your browser so client totals never sit on third party servers.",
+    "s": [
+      "Fill in your business info, client address, invoice number, and due date.",
+      "Add line items with quantities, unit prices, and any tax or discount.",
+      "Preview the finished document and export or print it as a PDF."
+    ],
+    "f": [
+      [
+        "Are my invoice details stored in the cloud?",
+        "No, document generation happens right in your browser, so client addresses, line items, and totals stay private on your device."
+      ],
+      [
+        "What should every invoice include to get paid faster?",
+        "Include a unique invoice number, issue date, clear due date, itemized descriptions, subtotal, tax breakdown, and exact payment instructions."
+      ]
+    ]
+  },
+  "receipt-generator": {
+    "t": "Payment Receipt Generator, PDF Export",
+    "d": "Create clean printable payment receipts with line items, payment method, and date. Generate PDFs privately in your browser with no signup.",
+    "k": [
+      "receipt generator",
+      "payment receipt pdf",
+      "free receipt maker",
+      "printable receipt",
+      "cash receipt template"
+    ],
+    "i": "Issue proof of payment receipts showing who paid, what was purchased, payment method, and date received. Export a tidy PDF ready to email or print without paying for accounting software or logging into an account.",
+    "s": [
+      "Enter seller details, payer name, receipt number, and payment date.",
+      "List the items or services paid for along with the payment method.",
+      "Download or print the finished PDF receipt for your records."
+    ],
+    "f": [
+      [
+        "How does a receipt differ from an invoice?",
+        "An invoice requests payment before money changes hands, while a receipt confirms payment has already been received and settles the balance."
+      ],
+      [
+        "Can I note partial payments on a receipt?",
+        "Yes, add the amount received in the line items and note any remaining balance due inside the notes field."
+      ]
+    ]
+  },
+  "quote-generator": {
+    "t": "Quote and Estimate Generator, Free PDF",
+    "d": "Draft itemized price quotes and project estimates with validity dates and tax totals. Save clean PDFs in your browser with zero signup.",
+    "k": [
+      "quote generator",
+      "estimate generator pdf",
+      "price quote maker",
+      "client quote template",
+      "project estimate pdf"
+    ],
+    "i": "Prepare clear price quotes for prospective clients with itemized scope, tax calculations, and an expiration date that locks in your pricing window. Download a polished PDF directly from your browser without uploading customer details.",
+    "s": [
+      "Add your company details, prospect info, quote number, and valid until date.",
+      "Enter estimated line items, quantities, rates, and applicable tax.",
+      "Review totals and export the estimate as a shareable PDF."
+    ],
+    "f": [
+      [
+        "Why should every quote list a validity date?",
+        "An expiration window protects you from supplier price hikes or shifting schedules if a prospect waits months to approve the estimate."
+      ],
+      [
+        "Does a quote legally commit both sides like a signed contract?",
+        "A quote is generally an offer to perform work at a stated price until approved in writing, so pair larger jobs with a signed scope agreement."
+      ]
+    ]
+  },
+  "bill-generator": {
+    "t": "Simple Bill Generator for Quick PDFs",
+    "d": "Create a straightforward customer bill with itemized charges, total due, and payment notes. Download as PDF in your browser with no signup.",
+    "k": [
+      "bill generator",
+      "simple bill maker",
+      "create bill pdf",
+      "quick customer bill",
+      "printable bill"
+    ],
+    "i": "Skip bloated accounting dashboards when you just need a tidy bill for a customer order, repair, or one off job. Type the charges, confirm the total, and save a printable PDF right from your browser.",
+    "s": [
+      "Enter your business name, customer info, and bill date.",
+      "Add each product or service charge and quantity.",
+      "Download or print the finished PDF bill."
+    ],
+    "f": [
+      [
+        "When should I use a simple bill instead of a full invoice?",
+        "A simple bill works well for immediate retail, repair, or cash jobs that do not need purchase order references or complex net 60 billing terms."
+      ],
+      [
+        "Is there any watermark on the PDF?",
+        "No, exported PDFs remain clean and ready to hand or email directly to your customer."
+      ]
+    ]
+  },
+  "expense-report": {
+    "t": "Expense Report Generator, Free PDF",
+    "d": "Build itemized employee expense reports with dates, categories, and reimbursement totals. Export clean PDFs in your browser with zero signup.",
+    "k": [
+      "expense report generator",
+      "reimbursement report pdf",
+      "itemized expense sheet",
+      "travel expense form",
+      "free expense report"
+    ],
+    "i": "Organize travel meals, mileage, lodging, and supply purchases into a single reimbursement sheet that adds totals automatically. Save a clean PDF for payroll approval without keeping sensitive receipt summaries on external servers.",
+    "s": [
+      "Enter employee details, department or project, and reporting period.",
+      "Add each expense row with date, description, category, and amount.",
+      "Check the reimbursement total and export the report as a PDF."
+    ],
+    "f": [
+      [
+        "What details help an expense report clear approval faster?",
+        "Include the exact purchase date, merchant or purpose, expense category, and attach matching receipts alongside the exported PDF."
+      ],
+      [
+        "Are employee totals stored anywhere after I close the tab?",
+        "No, the report renders locally inside your browser so private reimbursement entries stay strictly on your device."
+      ]
+    ]
+  },
+  "packing-slip": {
+    "t": "Packing Slip Generator Without Prices",
+    "d": "Create shipment packing slips showing SKUs, quantities, and delivery details with zero prices listed. Save printable PDFs right in your browser.",
+    "k": [
+      "packing slip generator",
+      "printable packing slip",
+      "shipping slip maker",
+      "packing list pdf",
+      "order slip no prices"
+    ],
+    "i": "Generate clean warehouse packing slips that list every shipped item, SKU, and quantity without exposing wholesale prices or invoice totals. Print and tuck the sheet right inside the parcel so recipients can check contents on arrival.",
+    "s": [
+      "Enter shipper and recipient addresses along with the order or tracking reference.",
+      "List each product description, SKU, and shipped quantity.",
+      "Export or print the PDF slip to include inside the box."
+    ],
+    "f": [
+      [
+        "Why leave prices off a packing slip?",
+        "Packing slips frequently accompany gifts, drop shipped parcels, or deliveries received by warehouse staff who only need to verify item counts."
+      ],
+      [
+        "What helps recipients reconcile partial shipments?",
+        "List the exact quantity placed in that parcel and mention any backordered items in the delivery notes."
+      ]
+    ]
+  },
+  "profit-margin": {
+    "t": "Profit Margin and Markup Calculator",
+    "d": "Calculate gross profit, profit margin percentage, and markup from cost and selling price instantly. Browser based math with zero signup.",
+    "k": [
+      "profit margin calculator",
+      "gross margin math",
+      "margin vs markup",
+      "profit percentage",
+      "cost price margin"
+    ],
+    "i": "Enter what an item costs and what you sell it for to see exact dollar profit, gross margin percentage, and markup percentage side by side. Spot thin margins fast before running discounts or wholesale deals.",
+    "s": [
+      "Enter your unit cost or total cost of goods sold.",
+      "Enter your selling price or gross revenue.",
+      "Compare dollar profit, profit margin percentage, and equivalent markup."
+    ],
+    "f": [
+      [
+        "What is the difference between profit margin and markup?",
+        "Margin divides profit by the selling price, while markup divides profit by cost, so a 50 dollar cost sold for 100 dollars is a 50 percent margin but a 100 percent markup."
+      ],
+      [
+        "Can profit margin ever exceed 100 percent?",
+        "No, because profit is capped by selling price unless cost is negative, whereas markup can climb past 100 percent easily."
+      ]
+    ]
+  },
+  "markup-calculator": {
+    "t": "Markup Calculator for Selling Price",
+    "d": "Find the right selling price and gross profit from unit cost and desired markup percentage. Runs instantly in your browser with no signup.",
+    "k": [
+      "markup calculator",
+      "selling price calculator",
+      "cost plus markup",
+      "retail pricing math",
+      "markup percentage"
+    ],
+    "i": "Work out what to charge by entering your unit cost and target markup percentage, then verify the dollar profit and resulting gross margin immediately. Useful for retail pricing, quotes, and menu costing.",
+    "s": [
+      "Enter the unit cost you pay to make or source the product.",
+      "Set the markup percentage you want to add on top.",
+      "Read the suggested selling price, unit profit, and resulting margin."
+    ],
+    "f": [
+      [
+        "How do you calculate selling price from markup?",
+        "Multiply cost by one plus the markup decimal; for example, a 40 dollar cost with a 50 percent markup gives a 60 dollar selling price."
+      ],
+      [
+        "Does a 30 percent markup equal a 30 percent margin?",
+        "No, a 30 percent markup produces a 23.08 percent gross margin because margin is measured against the higher selling price instead of cost."
+      ]
+    ]
+  },
+  "break-even-calculator": {
+    "t": "Break Even Calculator, Units and Revenue",
+    "d": "Find the exact units and revenue needed to cover fixed and variable costs. Test pricing scenarios right in your browser with zero signup.",
+    "k": [
+      "break even calculator",
+      "break even units",
+      "break even revenue",
+      "fixed variable costs",
+      "contribution margin"
+    ],
+    "i": "Plug in monthly fixed overhead, unit price, and variable cost per unit to see how many sales it takes to stop losing money. Adjust price or cost assumptions to stress test launch plans before signing leases or buying inventory.",
+    "s": [
+      "Enter total fixed costs such as rent, software, and salaries.",
+      "Enter your selling price and variable cost per unit.",
+      "Read the break even unit count, required revenue, and contribution margin."
+    ],
+    "f": [
+      [
+        "What counts as a contribution margin?",
+        "Contribution margin equals selling price minus variable cost per unit, showing how much each sale puts toward paying off fixed overhead."
+      ],
+      [
+        "What happens if variable cost exceeds selling price?",
+        "You lose money on every extra unit sold, so no sales volume can reach break even until you raise prices or cut direct costs."
+      ]
+    ]
+  },
+  "revenue-calculator": {
+    "t": "Revenue Growth and Projection Calculator",
+    "d": "Project monthly and cumulative revenue from starting revenue, growth rate, and time horizon. Run scenarios in your browser with no signup.",
+    "k": [
+      "revenue calculator",
+      "revenue projection",
+      "monthly growth forecast",
+      "compound revenue math",
+      "sales forecast tool"
+    ],
+    "i": "Forecast how current monthly revenue compounds over time under steady percentage growth. Test conservative and optimistic growth assumptions side by side to size hiring plans, runway, and yearly sales targets.",
+    "s": [
+      "Enter your current monthly revenue figure.",
+      "Set an expected monthly growth percentage and number of months.",
+      "Review projected ending monthly revenue and total cumulative sales."
+    ],
+    "f": [
+      [
+        "Is the growth modeled as simple or compound?",
+        "Monthly growth compounds each period, so a 10 percent monthly rate multiplies the previous month rather than adding a flat initial amount."
+      ],
+      [
+        "Does this subtract churn or refunds automatically?",
+        "Use net monthly growth rate after churn and refunds to keep long range forecasts realistic."
+      ]
+    ]
+  },
+  "commission-calculator": {
+    "t": "Sales Commission and Earnings Calculator",
+    "d": "Calculate sales commission payout and total earnings from deal value, commission rate, and base salary. Instant math in your browser.",
+    "k": [
+      "commission calculator",
+      "sales commission math",
+      "total earnings payout",
+      "base plus commission",
+      "rep payout calculator"
+    ],
+    "i": "Enter closed deal revenue, commission percentage, and optional base salary to check total rep compensation immediately. Handy for verifying monthly payouts, modeling quota attainment, or comparing job offers.",
+    "s": [
+      "Enter total sales volume or deal value closed.",
+      "Set the commission rate percentage and optional base pay.",
+      "Review the exact commission amount and combined total earnings."
+    ],
+    "f": [
+      [
+        "Should commission be calculated on gross or net sales?",
+        "Most companies pay on net collected revenue after discounts, taxes, and refunds, so adjust the sales figure accordingly before calculating."
+      ],
+      [
+        "Can I check variable tiers with this?",
+        "Run each tier segment separately with its own rate and sum the commission outputs to match tiered accelerator plans."
+      ]
+    ]
+  },
+  "roas-calculator": {
+    "t": "ROAS Calculator for Return on Ad Spend",
+    "d": "Measure return on ad spend as a multiplier and percentage from campaign revenue and ad cost. Fast browser math with no signup.",
+    "k": [
+      "roas calculator",
+      "return on ad spend",
+      "ad spend roi",
+      "ppc roas formula",
+      "campaign return math"
+    ],
+    "i": "Divide attributed ad revenue by total media spend to see whether a campaign generates enough return to stay profitable. Pair the ROAS ratio with your gross margin so you never mistake strong revenue for healthy profit.",
+    "s": [
+      "Enter the revenue directly generated by your ad campaign.",
+      "Enter your total advertising spend for the same period.",
+      "Read your ROAS multiplier and percentage return immediately."
+    ],
+    "f": [
+      [
+        "What ROAS ratio counts as breaking even?",
+        "Break even ROAS equals 1 divided by your gross margin; at a 50 percent margin you need at least a 2x ROAS just to cover product cost and ad spend."
+      ],
+      [
+        "How does ROAS differ from ROI?",
+        "ROAS compares revenue strictly to ad spend, while ROI accounts for profit after product costs, shipping, agency fees, and overhead."
+      ]
+    ]
+  },
+  "conversion-rate": {
+    "t": "Conversion Rate Calculator Online",
+    "d": "Calculate conversion rate percentage from total visitors and completed actions instantly. Runs in your browser with zero signup.",
+    "k": [
+      "conversion rate calculator",
+      "cvr calculator",
+      "landing page conversion",
+      "visitor conversion math",
+      "ecommerce cvr"
+    ],
+    "i": "Find out what share of visitors complete a purchase, signup, or form submission by dividing conversions by total traffic. Compare landing page tests and traffic channels on equal footing without opening a spreadsheet.",
+    "s": [
+      "Enter the total number of visitors, sessions, or clicks.",
+      "Enter how many completed the target conversion action.",
+      "Read the conversion rate percentage right away."
+    ],
+    "f": [
+      [
+        "What counts as a conversion?",
+        "Any measurable goal you track, such as a paid checkout, newsletter opt in, demo booking, or trial signup, fits the same formula."
+      ],
+      [
+        "Should I use sessions or unique users in the denominator?",
+        "Pick whichever matches your analytics tool and keep the definition consistent across time periods so trend comparisons stay valid."
+      ]
+    ]
+  },
+  "ctr-calculator": {
+    "t": "CTR Calculator for Click Through Rate",
+    "d": "Compute click through rate percentage from ad or search impressions and clicks. Fast client side calculator with zero signup required.",
+    "k": [
+      "ctr calculator",
+      "click through rate",
+      "ad ctr formula",
+      "seo ctr calculator",
+      "impressions to clicks"
+    ],
+    "i": "Divide total clicks by impressions to gauge how strongly search snippets, email links, or ad creatives pull attention. Spot underperforming headlines early before wasting impressions or raising bid budgets.",
+    "s": [
+      "Enter the total number of impressions served.",
+      "Enter the total number of clicks recorded.",
+      "Read the calculated click through rate percentage."
+    ],
+    "f": [
+      [
+        "What formula calculates click through rate?",
+        "CTR equals clicks divided by impressions multiplied by 100; for instance, 45 clicks from 1,500 impressions equals a 3 percent CTR."
+      ],
+      [
+        "Is a higher CTR always better for paid ads?",
+        "High CTR signals relevance, yet pair it with conversion rate to be sure curious clicks are not draining budget without turning into sales."
+      ]
+    ]
+  },
+  "cpm-calculator": {
+    "t": "CPM Calculator, Cost per Thousand Views",
+    "d": "Calculate cost per thousand impressions from total ad spend and impressions served. Simple browser math with zero signup or tracking.",
+    "k": [
+      "cpm calculator",
+      "cost per thousand",
+      "cost per mille",
+      "ad cpm formula",
+      "display ad cost"
+    ],
+    "i": "Measure how much you pay to put an ad in front of 1,000 viewers across display, video, or paid social placements. Compare CPM across networks and audiences before shifting media budget toward cheaper reach.",
+    "s": [
+      "Enter your total campaign spend.",
+      "Enter the total number of ad impressions delivered.",
+      "Read the exact cost per thousand impressions below."
+    ],
+    "f": [
+      [
+        "What does the M in CPM stand for?",
+        "M stands for mille, the Latin word for thousand, so CPM represents the price paid for 1,000 ad impressions."
+      ],
+      [
+        "When should marketers optimize for CPM over CPC?",
+        "Awareness and launch campaigns lean on CPM to buy broad reach, while direct response campaigns track cost per click or acquisition."
+      ]
+    ]
+  },
+  "cpc-calculator": {
+    "t": "CPC Calculator for Cost per Click",
+    "d": "Calculate exact cost per click from total advertising spend and total clicks received. Fast local calculator with no signup required.",
+    "k": [
+      "cpc calculator",
+      "cost per click",
+      "paid search cpc",
+      "ppc click cost",
+      "ad spend per click"
+    ],
+    "i": "Divide total campaign cost by recorded clicks to measure what each paid visitor actually costs across search or social ads. Compare CPC alongside landing page conversion rate to work out your true cost per lead.",
+    "s": [
+      "Enter the total ad budget spent on the campaign or ad group.",
+      "Enter the total clicks generated during the same window.",
+      "Check the resulting cost per click value."
+    ],
+    "f": [
+      [
+        "How can you lower an expensive CPC?",
+        "Tighten keyword targeting, test stronger ad copy to raise click through rate, and remove irrelevant search terms that waste spend."
+      ],
+      [
+        "Is average CPC identical to max CPC bid?",
+        "No, platforms generally charge just enough to outrank the next advertiser below you, so average CPC often comes in below your maximum bid."
+      ]
+    ]
+  },
+  "invoice-hours": {
+    "t": "Timesheet to Invoice Hours Calculator",
+    "d": "Turn tracked hours and hourly rates into a clean invoice PDF fast. Runs locally in your browser with zero uploads and no signup.",
+    "k": [
+      "timesheet to invoice",
+      "invoice hours calculator",
+      "billable hours pdf",
+      "hourly invoice maker",
+      "freelance timesheet"
+    ],
+    "i": "Convert weekly or monthly logged hours into itemized invoice rows multiplied by your hourly rate, complete with taxes and due dates. Save a polished PDF ready to send to your client without manually tallying spreadsheets.",
+    "s": [
+      "Enter your sender details, client info, and invoice date.",
+      "Add each task with hours worked and hourly rate.",
+      "Verify the calculated total and export the finished PDF invoice."
+    ],
+    "f": [
+      [
+        "Should I enter 1 hour 30 minutes as 1.30 or 1.5?",
+        "Always convert minutes into decimal hours, so 1 hour 30 minutes becomes 1.5 and 15 minutes becomes 0.25 to keep totals accurate."
+      ],
+      [
+        "Do my client hours get saved on a server?",
+        "No, every calculation and PDF export runs strictly inside your browser tab."
+      ]
+    ]
+  },
+  "purchase-order": {
+    "t": "Purchase Order Generator, Free PDF",
+    "d": "Create numbered purchase orders with vendor info, SKUs, quantities, and delivery terms. Export clean PDFs in your browser with no signup.",
+    "k": [
+      "purchase order generator",
+      "free po pdf",
+      "create purchase order",
+      "supplier order form",
+      "po template pdf"
+    ],
+    "i": "Draft formal purchase orders for suppliers listing PO number, shipping address, itemized quantities, unit prices, and expected delivery date. Download a print ready PDF right from your browser so procurement records stay consistent.",
+    "s": [
+      "Enter your buyer details, supplier address, and unique PO number.",
+      "List each item SKU, description, quantity, and agreed unit cost.",
+      "Review totals and export the purchase order as a PDF."
+    ],
+    "f": [
+      [
+        "How does a purchase order differ from an invoice?",
+        "The buyer sends a purchase order to authorize a purchase before shipping, while the seller sends an invoice afterward to request payment."
+      ],
+      [
+        "Why include a PO number on every order?",
+        "Matching the PO number against packing slips and supplier invoices helps accounting confirm goods were approved before paying."
+      ]
+    ]
+  },
+  "proforma-invoice": {
+    "t": "Proforma Invoice Generator, Free PDF",
+    "d": "Generate preliminary proforma invoices for international quotes, deposits, and customs paperwork. Export PDFs locally with zero signup.",
+    "k": [
+      "proforma invoice generator",
+      "free proforma pdf",
+      "customs invoice maker",
+      "preliminary invoice",
+      "export proforma"
+    ],
+    "i": "Prepare a preliminary proforma invoice summarizing goods, prices, shipping, and payment terms before final shipment or customs clearance. Export a clean PDF straight from your browser without creating an account.",
+    "s": [
+      "Enter exporter, buyer, shipping details, and proforma reference number.",
+      "Add itemized goods with quantities, unit prices, and applicable charges.",
+      "Download the finished PDF to share with buyers or customs brokers."
+    ],
+    "f": [
+      [
+        "Is a proforma invoice recorded as accounts receivable?",
+        "No, a proforma is a preliminary sales document used for buyer approval, deposits, or customs estimates; only a final tax invoice posts to accounting books."
+      ],
+      [
+        "When do businesses typically ask for a proforma invoice?",
+        "International buyers use them to secure import permits, arrange wire deposits, or estimate duties before goods ship."
+      ]
+    ]
+  },
+  "credit-note": {
+    "t": "Credit Note Generator, Free PDF Export",
+    "d": "Issue clean credit notes for refunds, returns, or invoice corrections with reference numbers. Save PDFs in your browser with no signup.",
+    "k": [
+      "credit note generator",
+      "free credit memo pdf",
+      "invoice refund document",
+      "credit note template",
+      "create credit note"
+    ],
+    "i": "Adjust an already issued invoice cleanly by generating a formal credit note referencing the original invoice number, returned items, and credited tax. Keep clean audit trails for refunds and billing corrections without accounting bloat.",
+    "s": [
+      "Enter business and customer details plus the original invoice reference number.",
+      "List the returned items, price adjustments, or refunded amounts.",
+      "Export the PDF credit note to send alongside the refund or balance adjustment."
+    ],
+    "f": [
+      [
+        "Why issue a credit note instead of deleting an old invoice?",
+        "Issued invoices must stay intact for tax and audit trails; a credit note formally reduces or cancels the owed balance without breaking sequential numbering."
+      ],
+      [
+        "Can a credit note cover a partial refund?",
+        "Yes, list only the returned units or discounted adjustment amount so the remaining original invoice balance stays accurate."
+      ]
+    ]
+  },
+  "ats-resume-checker": {
+    "t": "ATS Resume Checker and Keyword Match",
+    "d": "Score your resume against a job description with on device ATS checks, keyword gaps, and ranked fixes. Private with zero file uploads.",
+    "k": [
+      "ats resume checker",
+      "resume keyword matcher",
+      "ats score tool",
+      "check resume job description",
+      "resume scanner local"
+    ],
+    "i": "Paste your resume and target job description to spot missing keywords, weak formatting patterns, and high impact improvements before applying. Analysis runs completely on your device so personal career history is never uploaded.",
+    "s": [
+      "Paste or upload your resume text and the target job description.",
+      "Run the on device ATS audit to score keyword coverage and formatting checks.",
+      "Work through the ranked fixes to close gaps before submitting your application."
+    ],
+    "f": [
+      [
+        "What formatting mistakes trip up ATS parsers?",
+        "Multi column tables, text embedded inside graphics, unusual section headers, and missing standard contact details frequently scramble parsed fields."
+      ],
+      [
+        "Is my resume stored or sent to an AI API?",
+        "No, scoring, keyword extraction, and gap checks run locally inside your browser so your resume stays private on your machine."
+      ]
+    ]
+  }
+}

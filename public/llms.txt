@@ -1,12 +1,12 @@
 # Everything Kit
 
-> Everything Kit is a free collection of 630 browser-based tools across 13 categories: Images, PDF, Data, Developer, Text, Design, Files, Utilities, Business, Social, Security, Media, IT Tools. Every tool is privacy-first and runs in your browser—we don't know who you are or what you open, nothing is uploaded, there is no sign-up, and tools keep working offline after the first visit.
+> Everything Kit is a free collection of 657 browser-based tools across 13 categories: Images, PDF, Data, Developer, Text, Design, Files, Utilities, Business, Social, Security, Media, IT Tools. Every tool is privacy-first and runs in your browser—we don't know who you are or what you open, nothing is uploaded, there is no sign-up, and tools keep working offline after the first visit.
 
 ## Key facts
 
 - Price: Free. No account, no watermark, no daily limits.
 - Privacy: Files and text are processed on the user's device; nothing is uploaded.
-- Tools: 630 tools in 13 categories (630 implemented and live).
+- Tools: 657 tools in 13 categories (657 implemented and live).
 - Offline: Works offline after the first load.
 - Platforms: Any modern browser (Chrome, Safari, Edge, Firefox) on phone, tablet or desktop.
 - Android: Native Android app is in development; the web app is the current production release.
@@ -24,27 +24,31 @@
 
 ## Categories
 
-- [Image Tools](https://everything.sknl.dev/images): Edit, convert, optimize and transform images, privacy-first. (99 tools)
-- [PDF Tools](https://everything.sknl.dev/pdf): Work with PDFs privately. Merge, split, organize, sign and convert. (60 tools)
-- [Data Tools](https://everything.sknl.dev/data): Explore, clean, chart and convert CSV and JSON. (45 tools)
-- [Developer Tools](https://everything.sknl.dev/developer): Formatters, encoders, decoders, generators and references. (178 tools)
+- [Image Tools](https://everything.sknl.dev/images): Edit, convert, optimize and transform images, privacy-first. (115 tools)
+- [PDF Tools](https://everything.sknl.dev/pdf): Work with PDFs privately. Merge, split, organize, sign and convert. (63 tools)
+- [Data Tools](https://everything.sknl.dev/data): Explore, clean, chart and convert CSV and JSON. (47 tools)
+- [Developer Tools](https://everything.sknl.dev/developer): Formatters, encoders, decoders, generators and references. (184 tools)
 - [Text Tools](https://everything.sknl.dev/text): Write, clean, count and transform text. (68 tools)
 - [Design Tools](https://everything.sknl.dev/design): Color, gradients, CSS, SVG and typography. (47 tools)
-- [File Tools](https://everything.sknl.dev/files): Inspect, archive, rename, compare and analyze files. (17 tools)
+- [File Tools](https://everything.sknl.dev/files): Inspect, archive, rename, compare and analyze files. (16 tools)
 - [Utilities](https://everything.sknl.dev/utilities): Unit converters and everyday calculators. (90 tools)
 - [Business Tools](https://everything.sknl.dev/business): Invoices, receipts, quotes and the numbers behind a business. (33 tools)
 - [Social Media Tools](https://everything.sknl.dev/social): Post images, captions, hashtags and character limits for every platform. (33 tools)
-- [Privacy & Security](https://everything.sknl.dev/security): Passwords, secrets, metadata removal and redaction. (36 tools)
-- [Media Tools](https://everything.sknl.dev/media): Inspect and trim audio, extract video frames, make GIFs. (41 tools)
+- [Privacy & Security](https://everything.sknl.dev/security): Passwords, secrets, metadata removal and redaction. (35 tools)
+- [Media Tools](https://everything.sknl.dev/media): Inspect and trim audio, extract video frames, make GIFs. (43 tools)
 - [IT Tools](https://everything.sknl.dev/it-tools): Bcrypt, ULID, BIP39, TOML/XML converters, MAC/IPv6 network, phone, IBAN and developer utilities. (31 tools)
 
 ## Tools
 
-### Image Tools (99 tools)
+### Image Tools (115 tools)
 
 - [Photo Editor](https://everything.sknl.dev/tools/photo-editor): Crop, adjust, filter, annotate and layer photos
 - [Screenshot Studio](https://everything.sknl.dev/tools/screenshot-studio): Frame screenshots with backgrounds, shadows and annotations
 - [Image Compressor](https://everything.sknl.dev/tools/image-compress): Make images smaller with a live quality preview
+- [AVIF Compressor](https://everything.sknl.dev/tools/avif-compress): Compress AVIF images privately in your browser with quality control and before or after view
+- [WebP Compressor](https://everything.sknl.dev/tools/webp-compress): Reduce WebP image file size with live quality preview and optional resize limits
+- [JPG Compressor](https://everything.sknl.dev/tools/jpg-compress): Compress JPEG and JPG photos with a live quality slider and instant size comparison
+- [PNG Compressor](https://everything.sknl.dev/tools/png-compress): Shrink PNG files in your browser with metadata removal, resize controls, and optional WebP or AVIF export
 - [Image Converter](https://everything.sknl.dev/tools/image-convert): Convert between PNG, JPEG, WebP and AVIF
 - [Image Resizer](https://everything.sknl.dev/tools/image-resize): Resize by pixels or percentage with aspect lock
 - [PDF to Images](https://everything.sknl.dev/tools/pdf-to-images): Render pages to PNG or JPEG at any DPI
@@ -88,7 +92,6 @@
 - [Gamma Correction](https://everything.sknl.dev/tools/gamma-correction): Brighten or darken midtones
 - [Hue Shift](https://everything.sknl.dev/tools/hue-shift): Rotate every color around the color wheel
 - [Solarize](https://everything.sknl.dev/tools/solarize-image): Partially inverted, surreal tones
-- [Color Blindness Check (Image)](https://everything.sknl.dev/tools/image-color-blindness): Preview a screenshot or chart under four types of color blindness
 - [Image Viewer](https://everything.sknl.dev/tools/image-viewer): Zoom, pan and flip through images with the keyboard
 - [Rotate, Flip & Crop (Batch)](https://everything.sknl.dev/tools/image-transform): Rotate, flip, crop to a ratio and frame, one image or hundreds
 - [Image Flipper](https://everything.sknl.dev/tools/image-flip): Mirror an image horizontally or vertically
@@ -114,6 +117,12 @@
 - [AVIF to PNG](https://everything.sknl.dev/tools/avif-to-png): Convert AVIF images to PNG, one or many
 - [BMP to PNG](https://everything.sknl.dev/tools/bmp-to-png): Convert BMP images to PNG, one or many
 - [GIF to PNG](https://everything.sknl.dev/tools/gif-to-png): Convert GIF images to PNG, one or many
+- [GIF to JPG](https://everything.sknl.dev/tools/gif-to-jpg): Save a static GIF frame as a compact JPG photo inside your browser
+- [BMP to JPG](https://everything.sknl.dev/tools/bmp-to-jpg): Convert uncompressed BMP bitmaps to lightweight JPG images in bulk
+- [AVIF to WebP](https://everything.sknl.dev/tools/avif-to-webp): Convert AVIF images to widely supported WebP files, one or many at once
+- [WebP to AVIF](https://everything.sknl.dev/tools/webp-to-avif): Convert WebP images to smaller AVIF files in your browser with no upload
+- [JPG to AVIF](https://everything.sknl.dev/tools/jpg-to-avif): Convert JPG and JPEG photos to modern AVIF format with batch ZIP download
+- [PNG to AVIF](https://everything.sknl.dev/tools/png-to-avif): Convert PNG images to compact AVIF files, single or bulk, right in your browser
 - [GIF Maker](https://everything.sknl.dev/tools/gif-maker): Animated GIFs from a sequence of images
 - [Favicon Generator](https://everything.sknl.dev/tools/favicon-generator): favicon.ico, PNG favicons, Apple touch and PWA icons from a logo or letter
 - [Letter / Emoji Favicon](https://everything.sknl.dev/tools/text-favicon): A favicon from a letter, initials or an emoji
@@ -141,8 +150,15 @@
 - [CSS Pattern Generator](https://everything.sknl.dev/tools/css-pattern-generator): Patterns you can copy as pure CSS backgrounds
 - [GIF Frame Extractor](https://everything.sknl.dev/tools/gif-frames): Split an animated GIF into individual frames
 - [Webcam Photo](https://everything.sknl.dev/tools/webcam-photo): Take photos with your camera, with a countdown
+- [PNG to ICO](https://everything.sknl.dev/tools/png-to-ico): Convert PNG images into a Windows ICO icon with multiple sizes and transparency
+- [JPG to ICO](https://everything.sknl.dev/tools/jpg-to-ico): Turn JPG photos into a Windows ICO file with 16 to 256 pixel icon sizes
+- [SVG to ICO](https://everything.sknl.dev/tools/svg-to-ico): Export vector SVG logos as a crisp Windows ICO icon file in your browser
+- [SVG to JPG](https://everything.sknl.dev/tools/svg-to-jpg): Rasterize SVG vectors to lightweight JPG images with a solid background
+- [SVG to WebP](https://everything.sknl.dev/tools/svg-to-webp): Convert SVG graphics to compact transparent WebP images in bulk
+- [BMP to WebP](https://everything.sknl.dev/tools/bmp-to-webp): Convert large BMP bitmaps into smaller WebP images inside your browser
+- [GIF to WebP](https://everything.sknl.dev/tools/gif-to-webp): Export a static GIF frame as a compact WebP image with no upload
 
-### PDF Tools (60 tools)
+### PDF Tools (63 tools)
 
 - [PDF Studio](https://everything.sknl.dev/tools/pdf-studio): Organize, annotate, sign and watermark, all in one workspace
 - [Compress PDF](https://everything.sknl.dev/tools/pdf-compress): Privacy-first PDF compression to reduce file size
@@ -204,8 +220,11 @@
 - [Resize PDF Pages](https://everything.sknl.dev/tools/pdf-resize): Scale pages to A4, Letter, A3, A5 or Legal
 - [Add Margins to PDF](https://everything.sknl.dev/tools/pdf-margins): Add white space around pages for binding or notes
 - [Merge Front & Back Scans](https://everything.sknl.dev/tools/pdf-interleave): Interleave two PDFs: front 1, back 1, front 2…
+- [JPG to PDF](https://everything.sknl.dev/tools/jpg-to-pdf): Combine one or many JPG photos into a single PDF with custom page sizes
+- [PNG to PDF](https://everything.sknl.dev/tools/png-to-pdf): Turn PNG images into a clean PDF document arranged in any order
+- [WebP to PDF](https://everything.sknl.dev/tools/webp-to-pdf): Convert WebP pictures into a single downloadable PDF inside your browser
 
-### Data Tools (45 tools)
+### Data Tools (47 tools)
 
 - [CSV Studio](https://everything.sknl.dev/tools/csv-studio): Explore, profile, clean, chart and export tabular data
 - [JSON Studio](https://everything.sknl.dev/tools/json-studio): Format, validate, explore and convert JSON
@@ -252,8 +271,10 @@
 - [JSON-LD Framed](https://everything.sknl.dev/tools/jsonld-framed): Reshape a JSON-LD graph using a JSON-LD frame
 - [JSON-LD to N-Quads](https://everything.sknl.dev/tools/jsonld-n-quads): Serialize a JSON-LD document to RDF N-Quads triples
 - [JSON-LD Normalized](https://everything.sknl.dev/tools/jsonld-normalized): Canonicalize a JSON-LD document using URDNA2015
+- [TSV to JSON](https://everything.sknl.dev/tools/tsv-to-json): Convert tab separated TSV tables into typed JSON arrays locally
+- [JSON to TSV](https://everything.sknl.dev/tools/json-to-tsv): Flatten JSON arrays into clean tab separated TSV rows for spreadsheets
 
-### Developer Tools (178 tools)
+### Developer Tools (184 tools)
 
 - [Regex Tester](https://everything.sknl.dev/tools/regex-tester): Live matching, capture groups and replace
 - [Diff Checker](https://everything.sknl.dev/tools/diff-checker): Compare text, JSON or code side by side
@@ -433,6 +454,12 @@
 - [Flow to TypeScript](https://everything.sknl.dev/tools/flow-to-typescript): Convert Flow exact objects, maybe types and $utilities to TypeScript
 - [Flow to Declaration](https://everything.sknl.dev/tools/flow-to-dts): Generate TypeScript .d.ts declarations from Flow source
 - [JavaScript to TypeScript](https://everything.sknl.dev/tools/javascript-to-typescript): Infer TypeScript annotations from JavaScript values and JSDoc
+- [JSON to YAML](https://everything.sknl.dev/tools/json-to-yaml): Convert JSON objects into readable YAML config files with custom indentation
+- [Base64 to Image](https://everything.sknl.dev/tools/base64-to-image): Decode Base64 strings and data URLs back into downloadable PNG, JPG, or WebP files
+- [SHA 256 Generator](https://everything.sknl.dev/tools/sha256-generator): Compute SHA 256 hashes and HMAC digests for text or local files
+- [SHA 512 Generator](https://everything.sknl.dev/tools/sha512-generator): Generate SHA 512 checksums in hex or Base64 right inside your browser
+- [UUID v4 Generator](https://everything.sknl.dev/tools/uuid-v4-generator): Generate random UUID v4 identifiers in bulk with format toggles
+- [UUID v7 Generator](https://everything.sknl.dev/tools/uuid-v7-generator): Create time ordered UUID v7 IDs ready for database primary keys
 
 ### Text Tools (68 tools)
 
@@ -555,7 +582,7 @@
 - [SVG to JSX](https://everything.sknl.dev/tools/svg-to-jsx): Convert SVG markup into clean React JSX/TSX components
 - [SVG to React Native](https://everything.sknl.dev/tools/svg-to-react-native): Convert SVG markup into react-native-svg components
 
-### File Tools (17 tools)
+### File Tools (16 tools)
 
 - [File Inspector](https://everything.sknl.dev/tools/file-inspector): Type, signature, metadata and hex for any file
 - [ZIP Extractor](https://everything.sknl.dev/tools/zip-tool): Browse a ZIP and extract selected files
@@ -567,7 +594,6 @@
 - [Duplicate File Finder](https://everything.sknl.dev/tools/duplicate-files): Find identical files by content hash
 - [File Compare](https://everything.sknl.dev/tools/file-compare): Check whether two files are byte-for-byte identical
 - [Folder Overview](https://everything.sknl.dev/tools/folder-inspector): Count files by type across a dropped folder
-- [Archive Browser](https://everything.sknl.dev/tools/zip-browser): Look inside ZIP files without extracting
 - [Hex Viewer](https://everything.sknl.dev/tools/hex-viewer): Raw bytes of any file in hex and ASCII, with search and an inspector
 - [Contact Sheet](https://everything.sknl.dev/tools/contact-sheet): Lay out many images in a captioned grid
 - [MIME Type Lookup](https://everything.sknl.dev/tools/mime-lookup): Find the MIME type for an extension, or the reverse
@@ -740,7 +766,7 @@
 - [Small Caps Text](https://everything.sknl.dev/tools/small-caps-text): sᴍᴀʟʟ ᴄᴀᴘs Unicode text
 - [Bubble Text](https://everything.sknl.dev/tools/bubble-text): Ⓒⓘⓡⓒⓛⓔⓓ and squared letters
 
-### Privacy & Security (36 tools)
+### Privacy & Security (35 tools)
 
 - [Password Generator](https://everything.sknl.dev/tools/password-generator): Strong random passwords with entropy estimate
 - [Text Redactor](https://everything.sknl.dev/tools/text-redactor): Black out emails, phone numbers, cards and names
@@ -757,7 +783,6 @@
 - [Secret Key Generator](https://everything.sknl.dev/tools/secret-generator): 256-bit keys as hex, Base64 or Base64URL
 - [EXIF Viewer](https://everything.sknl.dev/tools/exif-viewer): See exactly what your photos reveal
 - [EXIF Remover](https://everything.sknl.dev/tools/exif-remover): Remove location and camera data from photos
-- [Token Inspector](https://everything.sknl.dev/tools/jwt-inspect): Check a JWT's claims and expiry before using it
 - [Random Hex Generator](https://everything.sknl.dev/tools/random-hex): Secure random hexadecimal strings
 - [Random Base64 / Key Generator](https://everything.sknl.dev/tools/random-base64): Secure random bytes as hex, Base64 and Base64URL
 - [PIN Generator](https://everything.sknl.dev/tools/pin-generator): Random numeric PINs
@@ -779,7 +804,7 @@
 - [JWT Generator / Signer](https://everything.sknl.dev/tools/jwt-generator): Sign JWTs with HS256, RS256, PS256, ES256 or EdDSA
 - [File Inspector](https://everything.sknl.dev/tools/file-inspector): Type, signature, metadata and hex for any file
 
-### Media Tools (41 tools)
+### Media Tools (43 tools)
 
 - [Audio Inspector](https://everything.sknl.dev/tools/audio-inspector): Format, duration, sample rate, tags and waveform
 - [Audio Trimmer](https://everything.sknl.dev/tools/audio-trimmer): Cut a section of audio and save it as WAV
@@ -798,7 +823,6 @@
 - [Compress Video](https://everything.sknl.dev/tools/video-compress): Smaller video by lowering resolution and bitrate
 - [Resize Video](https://everything.sknl.dev/tools/video-resize): Scale a video down to any size
 - [Remove Audio from Video](https://everything.sknl.dev/tools/mute-video): A silent copy of your video
-- [Images to GIF](https://everything.sknl.dev/tools/gif-maker-media): Turn a set of images into an animated GIF
 - [Screen Recorder](https://everything.sknl.dev/tools/screen-recorder): Record your screen, a window or a tab, with mic and system audio
 - [Webcam Recorder](https://everything.sknl.dev/tools/webcam-recorder): Record video from your camera and microphone
 - [Voice Recorder](https://everything.sknl.dev/tools/voice-recorder): Record audio from your microphone, save as WebM/M4A or WAV
@@ -822,6 +846,9 @@
 - [Change Video Speed](https://everything.sknl.dev/tools/video-speed): Speed up or slow down a video (audio pitch is kept)
 - [Video Converter (WebM / MP4)](https://everything.sknl.dev/tools/video-converter): Re-encode a video to WebM or MP4, whatever this browser can encode
 - [GIF Maker](https://everything.sknl.dev/tools/gif-maker): Animated GIFs from a sequence of images
+- [MP3 to WAV](https://everything.sknl.dev/tools/mp3-to-wav): Decode MP3 tracks locally and export uncompressed PCM WAV audio
+- [MP4 to WebM](https://everything.sknl.dev/tools/mp4-to-webm): Convert MP4 videos into WebM format right inside your browser
+- [WebM to MP4](https://everything.sknl.dev/tools/webm-to-mp4): Re encode WebM recordings into MP4 files when your browser supports MP4
 
 ### IT Tools (31 tools)
 

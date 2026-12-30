@@ -32,7 +32,7 @@ export default function JsonCsvTool({
   const [direction, setDirection] = useState<Direction>(
     presetString(preset, "direction", ["json-to-csv", "csv-to-json"] as const) ?? "json-to-csv",
   );
-  const [delimiter, setDelimiter] = useState(",");
+  const [delimiter, setDelimiter] = useState(presetString(preset, "delimiter") ?? ",");
   const [inferTypes, setInferTypes] = useState(true);
   const [nest, setNest] = useState(true);
 

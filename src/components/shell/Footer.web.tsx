@@ -53,6 +53,9 @@ export function Footer() {
             </span>
           </div>
           <nav aria-label="Site" className="flex flex-wrap gap-5">
+            <Link href="/all-tools" className="no-underline hover:text-foreground hover:underline">
+              All tools
+            </Link>
             <a
               href={site.projectsUrl}
               target="_blank"

@@ -1,0 +1,1622 @@
+{
+  "camel-case": {
+    "t": "camelCase Converter Online Free",
+    "d": "Turn phrases, headings, and snake or kebab identifiers into clean camelCase right in your browser. Instant output, one click copy, and no signup.",
+    "k": [
+      "camelcase converter",
+      "convert to camelcase",
+      "camel case generator",
+      "text to camelcase online",
+      "variable name converter"
+    ],
+    "i": "Rename messy titles and database column names into JavaScript ready camelCase identifiers in seconds. Every word after the first gets capitalized with spaces and punctuation stripped cleanly inside your browser.",
+    "s": [
+      "Paste a phrase, variable list, or column header into the input box.",
+      "Review the converted camelCase string as it updates live.",
+      "Click copy and drop the identifier straight into your code."
+    ],
+    "f": [
+      [
+        "How are acronyms like API or URL handled in camelCase?",
+        "Uppercase runs get normalized into standard casing so names stay readable, turning user API id into userApiId rather than broken letter chains."
+      ],
+      [
+        "Can I convert several identifiers at once?",
+        "Yes, paste multiple lines at once and each line converts separately so you can map an entire list of fields in one pass."
+      ]
+    ]
+  },
+  "pascal-case": {
+    "t": "PascalCase Converter for Code",
+    "d": "Convert plain text, snake case, or kebab case strings into PascalCase for classes, React components, and TypeScript types. Runs locally with zero uploads.",
+    "k": [
+      "pascalcase converter",
+      "convert to pascalcase",
+      "pascal case generator",
+      "upper camel case tool",
+      "react component name formatter"
+    ],
+    "i": "Class names, React components, and C# methods all expect every word to start with a capital letter. Paste any rough phrase here and get crisp PascalCase output without touching a regex.",
+    "s": [
+      "Type or paste your phrase, slug, or underscore name into the editor.",
+      "Check the formatted PascalCase result generated immediately.",
+      "Copy the finished name directly into your class or component file."
+    ],
+    "f": [
+      [
+        "What is the difference between PascalCase and camelCase?",
+        "PascalCase capitalizes the very first letter as well as every following word, while camelCase keeps the opening word lowercase."
+      ],
+      [
+        "Does it strip spaces, underscores, and punctuation?",
+        "Yes, common word separators and stray symbols are removed so the result stays a valid identifier in most programming languages."
+      ]
+    ]
+  },
+  "snake-case": {
+    "t": "snake_case Converter Online",
+    "d": "Change camelCase, PascalCase, or plain English phrases into lowercase snake_case for Python variables, SQL columns, and API payloads. Free and private.",
+    "k": [
+      "snake case converter",
+      "convert to snake_case",
+      "python variable formatter",
+      "sql column name converter",
+      "text to underscore case"
+    ],
+    "i": "Python scripts and SQL schemas prefer lowercase words joined by underscores over mixed capitalization. Drop in camelCase keys, CSV headers, or plain notes to produce clean snake_case instantly.",
+    "s": [
+      "Enter a single label or paste a batch of column headers.",
+      "Watch spaces and capital letters collapse into lowercase underscores.",
+      "Copy the snake_case output into your query, migration, or script."
+    ],
+    "f": [
+      [
+        "Does it split camelCase words before adding underscores?",
+        "Yes, transitions between lowercase and uppercase letters are detected automatically so orderTotalAmount becomes order_total_amount."
+      ],
+      [
+        "Will it keep numbers attached cleanly?",
+        "Digits stay in place while extra punctuation gets removed, giving predictable names for versioned fields like item_2 or v2_status."
+      ]
+    ]
+  },
+  "kebab-case": {
+    "t": "kebab case Converter for CSS and URLs",
+    "d": "Format phrases, camelCase names, and titles into lowercase kebab case strings ideal for CSS classes, HTML attributes, and file names. Instant browser tool.",
+    "k": [
+      "kebab case converter",
+      "convert to kebab case",
+      "css class name formatter",
+      "hyphen case generator",
+      "spinal case text tool"
+    ],
+    "i": "Stylesheets, HTML data attributes, and npm package names rely on lowercase words joined by hyphens. Convert titles or JavaScript keys into neat kebab case strings without manual editing.",
+    "s": [
+      "Paste your text, component name, or title into the input field.",
+      "Inspect the lowercase hyphenated output created automatically.",
+      "Copy the string for your CSS selector, filename, or route."
+    ],
+    "f": [
+      [
+        "How does kebab case differ from a URL slug?",
+        "Kebab case keeps the word structure of identifiers including camelCase splits, whereas URL slug tools focus on stripping accents, stop symbols, and messy title punctuation for SEO paths."
+      ],
+      [
+        "Is kebab case safe for file names across operating systems?",
+        "Yes, lowercase ASCII letters, digits, and single separators avoid case sensitivity conflicts and space escaping problems on Linux, macOS, and Windows."
+      ]
+    ]
+  },
+  "slug-generator": {
+    "t": "URL Slug Generator Online Free",
+    "d": "Turn blog titles, product names, and accented text into short, readable URL slugs. Lowercases words, removes clutter, and runs strictly in your browser.",
+    "k": [
+      "url slug generator",
+      "slugify text online",
+      "seo slug maker",
+      "title to slug converter",
+      "permalink generator"
+    ],
+    "i": "Messy titles full of quotes, accents, and extra spaces make ugly links that break when shared. Paste a headline to turn it into a clean, readable permalink ready for any blog or storefront.",
+    "s": [
+      "Paste your article headline, category title, or product name.",
+      "Review the trimmed lowercase slug with punctuation cleaned out.",
+      "Copy the finished path into your CMS, router, or sitemap."
+    ],
+    "f": [
+      [
+        "What happens to accented letters like café or résumé?",
+        "Diacritics are normalized to plain ASCII equivalents so titles stay readable in browsers and share cleanly without percent encoding clutter."
+      ],
+      [
+        "Why do shorter URL slugs help search visibility?",
+        "Clean slugs tell both visitors and crawlers what the page covers at a glance and avoid fragile punctuation or tracking noise."
+      ]
+    ]
+  },
+  "whitespace-visualizer": {
+    "t": "Whitespace Visualizer for Hidden Chars",
+    "d": "Reveal tabs, trailing spaces, non breaking spaces, and invisible Unicode characters hiding in pasted text. Debug formatting and copy issues right away.",
+    "k": [
+      "whitespace visualizer",
+      "show hidden characters",
+      "find invisible characters",
+      "detect nbsp in text",
+      "reveal tabs and spaces"
+    ],
+    "i": "Copied text from PDFs, Slack, or Word often carries sneaky non breaking spaces and stray tabs that break parsers and code reviews. Paste any snippet here to expose every invisible character on screen.",
+    "s": [
+      "Paste the suspicious text, code snippet, or email body.",
+      "Scan the highlighted markers for tabs, trailing spaces, and NBSPs.",
+      "Replace or clean the hidden characters before reusing your text."
+    ],
+    "f": [
+      [
+        "Why does a non breaking space break my code or CSV import?",
+        "A non breaking space looks identical to a regular ASCII space but uses code point U+00A0, so strict parsers and string comparisons fail to match it."
+      ],
+      [
+        "Can this spot tabs mixed with spaces for indentation?",
+        "Yes, tab stops and ordinary spaces render with distinct visual glyphs so inconsistent indentation jumps out immediately."
+      ]
+    ]
+  },
+  "constant-case": {
+    "t": "CONSTANT_CASE Converter Online",
+    "d": "Convert phrases and variable names into uppercase CONSTANT_CASE for environment variables, config flags, and fixed constants. Fast, free, and client side.",
+    "k": [
+      "constant case converter",
+      "screaming snake case",
+      "env variable name generator",
+      "convert to constant_case",
+      "uppercase underscore tool"
+    ],
+    "i": "Environment variables, error codes, and module constants stand out fastest in uppercase letters separated by underscores. Feed in plain labels or camelCase names and copy clean CONSTANT_CASE right back out.",
+    "s": [
+      "Paste a setting label, API key name, or mixed case variable.",
+      "Verify the uppercase underscore result as it updates live.",
+      "Copy the constant straight into your .env file or source code."
+    ],
+    "f": [
+      [
+        "Is CONSTANT_CASE the same as SCREAMING_SNAKE_CASE?",
+        "Yes, both names describe uppercase words separated by underscores, which is standard for environment variables and compile time constants."
+      ],
+      [
+        "Does it handle already camelCased strings properly?",
+        "Yes, word boundaries are split before uppercasing so maxRetryCount turns neatly into MAX_RETRY_COUNT instead of one long word."
+      ]
+    ]
+  },
+  "dot-case": {
+    "t": "dot.case Converter Online Free",
+    "d": "Convert text, camelCase, or snake case keys into lowercase dot.case notation for config paths, i18n keys, and Java properties. Runs locally in browser.",
+    "k": [
+      "dot case converter",
+      "convert to dot.case",
+      "i18n key formatter",
+      "property path generator",
+      "text to dot notation"
+    ],
+    "i": "Translation files, Java properties, and nested config lookups depend on consistent dot separated keys. Paste readable labels or mixed naming styles to generate clean dot.case paths in seconds.",
+    "s": [
+      "Type or paste your config labels, headers, or variable names.",
+      "Check the lowercase period separated output immediately.",
+      "Copy the formatted keys into your JSON, YAML, or properties file."
+    ],
+    "f": [
+      [
+        "Where is dot.case most commonly used?",
+        "Developers use it for localization keys like nav.settings.profile, application property files, structured logging fields, and CSS or DNS namespaces."
+      ],
+      [
+        "Does it remove extra punctuation between words?",
+        "Yes, duplicate separators and stray symbols collapse into single periods so you never end up with broken double dots."
+      ]
+    ]
+  },
+  "path-case": {
+    "t": "path/case Converter for Routes and Dirs",
+    "d": "Turn phrases, camelCase names, and titles into forward slash path/case strings for routes, folders, and API endpoints. Zero server uploads required.",
+    "k": [
+      "path case converter",
+      "convert to path/case",
+      "slash case generator",
+      "folder path formatter",
+      "route string converter"
+    ],
+    "i": "When organizing documentation folders, API routes, or asset buckets, slash separated paths keep hierarchies predictable. Convert any list of names or mixed case strings into neat path/case format instantly.",
+    "s": [
+      "Paste your module names, headings, or identifier strings.",
+      "Review the lowercase forward slash output generated live.",
+      "Copy the resulting paths into your router config or file tree."
+    ],
+    "f": [
+      [
+        "Does path/case work well for URL routes?",
+        "Yes, lowercase segments split by forward slashes map cleanly onto REST endpoints, static site folders, and object storage prefixes."
+      ],
+      [
+        "What happens if my input already has slashes or spaces?",
+        "Spaces, underscores, and other dividers are normalized into single forward slashes so you do not get empty segments."
+      ]
+    ]
+  },
+  "lowercase": {
+    "t": "Lowercase Text Converter Online",
+    "d": "Convert uppercase or mixed case text into clean lowercase in one click. Works on paragraphs, emails, code lists, and pasted drafts with zero signup.",
+    "k": [
+      "lowercase converter",
+      "convert text to lowercase",
+      "caps to lowercase",
+      "all lowercase generator",
+      "change case to lower"
+    ],
+    "i": "Accidentally typed an entire note with Caps Lock on or pulled ALL CAPS data from a spreadsheet export? Paste it here to drop every letter to lowercase while keeping punctuation and line breaks intact.",
+    "s": [
+      "Paste your uppercase or mixed case text into the editor.",
+      "See the entire block converted to lowercase right away.",
+      "Copy the cleaned text back into your document or spreadsheet."
+    ],
+    "f": [
+      [
+        "Does converting to lowercase keep numbers and line breaks?",
+        "Yes, only alphabetic characters change case while numbers, symbols, indentation, and paragraph spacing stay untouched."
+      ],
+      [
+        "Is there a limit on how much text I can lowercase at once?",
+        "Everything runs directly inside your browser memory, so large documents and multi thousand row exports convert without upload caps."
+      ]
+    ]
+  },
+  "uppercase": {
+    "t": "UPPERCASE Text Converter Online",
+    "d": "Change any sentence, heading, or list to ALL CAPS instantly. Keeps spacing, digits, and line breaks intact while running privately inside your browser.",
+    "k": [
+      "uppercase converter",
+      "convert text to uppercase",
+      "all caps generator",
+      "lowercase to uppercase",
+      "capitalize all letters"
+    ],
+    "i": "Need bold banner copy, acronym headers, or uniform form labels in ALL CAPS without retyping a word? Paste your text and switch every letter to uppercase in a single glance.",
+    "s": [
+      "Drop your lowercase or mixed case text into the input panel.",
+      "Check the ALL CAPS output as it updates instantly.",
+      "Copy the converted lines into your design, sheet, or slide."
+    ],
+    "f": [
+      [
+        "Are accented and non English letters uppercased properly?",
+        "Yes, standard Unicode case mapping turns characters like é, ñ, and ü into É, Ñ, and Ü instead of skipping them."
+      ],
+      [
+        "Does it affect URLs or punctuation symbols?",
+        "Punctuation stays identical, though you should double check case sensitive URL paths or tokens before pasting them back."
+      ]
+    ]
+  },
+  "title-case": {
+    "t": "Title Case Converter for Headlines",
+    "d": "Capitalize blog titles, book names, and email subjects in clean Title Case. Paste plain or all caps text and copy polished headlines right away.",
+    "k": [
+      "title case converter",
+      "headline capitalization tool",
+      "capitalize titles online",
+      "convert to title case",
+      "blog title formatter"
+    ],
+    "i": "Fixing headline capitalization by hand slows down every editorial draft and newsletter. Paste your rough title or all caps subject line here to format it in clean, readable Title Case instantly.",
+    "s": [
+      "Paste one headline or a list of titles into the box.",
+      "Review the capitalized Title Case output immediately.",
+      "Copy the polished title into your CMS, doc, or email tool."
+    ],
+    "f": [
+      [
+        "Does it handle multiple headlines pasted line by line?",
+        "Yes, paste a whole spreadsheet column of article titles and each line formats independently while preserving your line breaks."
+      ],
+      [
+        "Should I still review brand names and acronyms afterward?",
+        "Always take a quick look at stylized brands like iPhone, macOS, or NASA since automated rules do not always know custom brand casing."
+      ]
+    ]
+  },
+  "sentence-case": {
+    "t": "Sentence case Converter Online",
+    "d": "Turn shouting ALL CAPS notes or awkward Title Case lines into natural Sentence case. Capitalizes sentence starts cleanly right inside your browser.",
+    "k": [
+      "sentence case converter",
+      "convert to sentence case",
+      "fix caps lock text",
+      "capitalize first letter of sentence",
+      "all caps to normal text"
+    ],
+    "i": "Long paragraphs pasted in all caps or over capitalized headlines feel loud and tiring to read. Drop them here to reset letters to lowercase and capitalize the opening word of every sentence automatically.",
+    "s": [
+      "Paste your ALL CAPS block, draft, or heading into the input.",
+      "Scan the normalized Sentence case text for proper nouns.",
+      "Copy the readable copy straight back into your doc or email."
+    ],
+    "f": [
+      [
+        "How does it know where a new sentence begins?",
+        "It looks for terminal punctuation like periods, question marks, and exclamation points followed by spacing and capitalizes the next word."
+      ],
+      [
+        "Will it preserve names like London or acronyms like PDF?",
+        "Generic conversion lowercases everything except sentence starts, so give proper nouns and acronyms a quick pass after converting."
+      ]
+    ]
+  },
+  "markdown-editor": {
+    "t": "Markdown Editor with Live Preview",
+    "d": "Write and edit Markdown side by side with a live, sanitized preview. Format headings, lists, tables, and code blocks right in your browser with no account.",
+    "k": [
+      "markdown editor online",
+      "live markdown preview",
+      "write markdown in browser",
+      "sanitized markdown editor",
+      "free markdown pad"
+    ],
+    "i": "Draft README files, technical specs, or blog posts without wrestling with slow desktop apps or clunky exports. Type Markdown on one side and verify headings, tables, and fenced code blocks rendered safely on the other.",
+    "s": [
+      "Start typing Markdown or paste an existing .md document.",
+      "Check the sanitized live preview for layout, links, and tables.",
+      "Copy the finished Markdown source or rendered output when done."
+    ],
+    "f": [
+      [
+        "Why does the live preview sanitize HTML?",
+        "Sanitizing strips unsafe script tags and inline event handlers so pasting untrusted Markdown notes cannot run unexpected code in your browser."
+      ],
+      [
+        "Does my draft stay private while editing?",
+        "Yes, rendering happens entirely on the client side with no server storage, so internal docs and private notes never leave your device."
+      ]
+    ]
+  },
+  "text-cleaner": {
+    "t": "Text Cleaner to Trim and Dedupe",
+    "d": "Trim extra whitespace, remove duplicate lines, strip blank entries, and sort messy pasted text in one place. Fast browser cleanup with zero uploads.",
+    "k": [
+      "text cleaner online",
+      "clean up messy text",
+      "trim and dedupe text",
+      "remove extra spaces and lines",
+      "format pasted text"
+    ],
+    "i": "Text pulled from emails, PDFs, or spreadsheets almost always arrives full of stray spaces, blank gaps, and repeated entries. Combine trimming, deduplication, and sorting here to tidy an entire paste in seconds.",
+    "s": [
+      "Paste the raw list, export, or messy draft into the workspace.",
+      "Toggle the cleanup actions you need such as trim, dedupe, or sort.",
+      "Copy the spotless text back to your sheet, editor, or CRM."
+    ],
+    "f": [
+      [
+        "Does the cleanup order matter when deduplicating?",
+        "Yes, trimming leading and trailing spaces first ensures lines that only differed by hidden padding are recognized as exact duplicates."
+      ],
+      [
+        "Can I sort the remaining lines after removing duplicates?",
+        "Yes, stack sorting directly after trimming and deduplicating so you finish with an ordered, noise free list in one step."
+      ]
+    ]
+  },
+  "word-counter": {
+    "t": "Word Counter Online Real Time",
+    "d": "Count words, characters, and lines live as you type or paste essays, blog posts, and captions. Fast, distraction free, and completely private in browser.",
+    "k": [
+      "word counter",
+      "online word count tool",
+      "count words as you type",
+      "essay word counter",
+      "free word checker"
+    ],
+    "i": "Hitting a strict essay cap or trimming a tight email draft goes faster with instant feedback on every line. Type or paste any text and watch your word count update on every keystroke.",
+    "s": [
+      "Click the editor and start typing or paste your full draft.",
+      "Read the live word count updating immediately at the top.",
+      "Edit until you hit your target length and copy your text out."
+    ],
+    "f": [
+      [
+        "Does pasting text with extra spaces inflate the word count?",
+        "No, consecutive spaces, tabs, and line breaks are collapsed when tokenizing so blank gaps are never counted as extra words."
+      ],
+      [
+        "Are my drafts saved or sent to any server?",
+        "No, counting runs locally inside your browser tab, making it safe for unpublished articles, client work, and private essays."
+      ]
+    ]
+  },
+  "case-converter": {
+    "t": "Case Converter for Text and Code",
+    "d": "Switch any text between UPPER, lower, Title, Sentence, camelCase, PascalCase, snake_case, and kebab case in one place. Instant local conversion.",
+    "k": [
+      "case converter",
+      "text case changer",
+      "convert upper to lower",
+      "title and sentence case tool",
+      "code case converter"
+    ],
+    "i": "Stop jumping between separate utilities every time you need to swap a heading into Title Case or a field label into snake_case. Paste your text once and switch cleanly across prose and coding styles.",
+    "s": [
+      "Paste a sentence, heading, list, or variable name into the box.",
+      "Select the target style from prose cases or developer formats.",
+      "Copy the converted result straight to your clipboard."
+    ],
+    "f": [
+      [
+        "Which text and coding cases are included?",
+        "You can jump between uppercase, lowercase, title case, sentence case, and developer formats like camelCase, PascalCase, snake_case, and kebab case."
+      ],
+      [
+        "Can I try different cases without losing my original paste?",
+        "Yes, switch freely between modes from the same input so you can compare formatting styles before copying the one you want."
+      ]
+    ]
+  },
+  "markdown-preview": {
+    "t": "Markdown Preview Full Width Viewer",
+    "d": "Paste or load a Markdown file and read it rendered full width with clean typography and safe HTML sanitization. Ideal for reviewing READMEs and docs.",
+    "k": [
+      "markdown preview online",
+      "markdown file viewer",
+      "render markdown full width",
+      "readme preview tool",
+      "md viewer in browser"
+    ],
+    "i": "Reading raw asterisks, pipes, and bracketed links inside a plain text file hides layout mistakes until after you push. Drop your Markdown here to inspect the full width rendered document cleanly before publishing.",
+    "s": [
+      "Paste your Markdown text or open a local .md document.",
+      "Read through headings, code blocks, tables, and links full width.",
+      "Spot any broken syntax and update your source file before commit."
+    ],
+    "f": [
+      [
+        "How is Markdown Preview different from the Markdown Editor?",
+        "Markdown Preview gives your rendered document the full width of the screen for relaxed reading and QA review instead of splitting space with an edit pane."
+      ],
+      [
+        "Can I preview tables and fenced code blocks safely?",
+        "Yes, standard formatting renders cleanly while potentially dangerous inline scripts are stripped before display."
+      ]
+    ]
+  },
+  "text-analyzer": {
+    "t": "Text Analyzer for Words and Read Time",
+    "d": "Inspect word count, sentence length, paragraph totals, and estimated reading time in one clean summary. Spot bloated drafts directly in your browser.",
+    "k": [
+      "text analyzer online",
+      "analyze text statistics",
+      "reading time and word count",
+      "sentence and paragraph stats",
+      "writing readability check"
+    ],
+    "i": "Before sending a proposal or hitting publish, a quick structural check catches rambling paragraphs and pacing issues fast. Paste your draft to view words, sentences, paragraphs, and estimated reading time together.",
+    "s": [
+      "Paste your article, script, email, or report into the input area.",
+      "Review the breakdown of words, sentences, paragraphs, and read time.",
+      "Tighten long blocks until the structure fits your audience."
+    ],
+    "f": [
+      [
+        "What metrics help spot dense, hard to read drafts?",
+        "Watch sentence count alongside total words and paragraphs; very few sentences holding high word counts signal run on phrasing worth splitting."
+      ],
+      [
+        "Is the reading time estimate based on silent reading?",
+        "Yes, it estimates typical silent adult reading speed so you can give blog visitors or newsletter readers a realistic time expectation."
+      ]
+    ]
+  },
+  "character-counter": {
+    "t": "Character Counter With and Without Spaces",
+    "d": "Count characters with spaces, without spaces, and total UTF 8 byte size live. Ideal for meta tags, SMS limits, database columns, and social bios.",
+    "k": [
+      "character counter",
+      "count characters without spaces",
+      "utf8 byte counter",
+      "text length checker",
+      "meta description character count"
+    ],
+    "i": "Strict limits on SMS messages, title tags, social bios, and VARCHAR database columns rarely forgive a single extra character. Paste your copy to see counts with spaces, without spaces, and exact byte length instantly.",
+    "s": [
+      "Type or paste your headline, bio, SMS copy, or database value.",
+      "Check totals for characters with spaces, without spaces, and bytes.",
+      "Trim your wording until both character and byte limits pass."
+    ],
+    "f": [
+      [
+        "Why can byte count be higher than the character count?",
+        "Standard ASCII letters take 1 byte each, while accented letters and emoji require 2 to 4 bytes in UTF 8 encoding."
+      ],
+      [
+        "Which count matters for SEO meta descriptions and social posts?",
+        "Most web fields and social platforms count characters including spaces, so use that total when checking caps for titles, bios, and snippets."
+      ]
+    ]
+  },
+  "reading-time": {
+    "t": "Reading Time & Speaking Time Calculator",
+    "d": "Estimate how long any article takes to read silently or deliver aloud as a talk or video script. Instant calculation right inside your browser.",
+    "k": [
+      "reading time calculator",
+      "speaking time estimator",
+      "script duration calculator",
+      "how long to read words",
+      "podcast script timer"
+    ],
+    "i": "Planning a five minute keynote, YouTube intro, or honest blog read time badge starts with knowing your true pace. Paste your draft to compare silent reading duration with natural speaking time immediately.",
+    "s": [
+      "Paste your blog post, newsletter, presentation notes, or script.",
+      "Compare the estimated silent reading time and speaking time.",
+      "Adjust your draft length to hit your target publish or stage slot."
+    ],
+    "f": [
+      [
+        "Why is speaking time noticeably longer than reading time?",
+        "People read silently much faster than they pronounce words clearly aloud, leaving room for natural pauses and emphasis during talks."
+      ],
+      [
+        "Should I add extra buffer for slides or audience questions?",
+        "Yes, leave 10 to 20 percent extra breathing room if you plan to click through demos, read code, or pause for laughs."
+      ]
+    ]
+  },
+  "remove-duplicate-lines": {
+    "t": "Remove Duplicate Lines Online Free",
+    "d": "Deduplicate email lists, logs, and CSV columns while keeping the first occurrence of every line. Fast browser processing with no data sent anywhere.",
+    "k": [
+      "remove duplicate lines",
+      "dedupe list online",
+      "delete repeated lines",
+      "unique lines extractor",
+      "duplicate line remover"
+    ],
+    "i": "Merged email lists, scraped URLs, and server logs quickly fill up with repeated rows that skew counts and waste time. Paste your list here to keep only the first occurrence of every unique line.",
+    "s": [
+      "Paste your newline separated list, log dump, or spreadsheet column.",
+      "Watch repeated lines get stripped while original order stays intact.",
+      "Copy the unique list back into your sheet or script."
+    ],
+    "f": [
+      [
+        "Does removing duplicates shuffle the order of my lines?",
+        "No, it keeps the very first appearance of each line and drops only later repeats, preserving your original ordering."
+      ],
+      [
+        "Why did two similar lines both stay in the list?",
+        "Differences in capitalization or trailing spaces make lines look distinct, so trim whitespace first if near duplicates should match."
+      ]
+    ]
+  },
+  "sort-lines": {
+    "t": "Sort Lines Alphabetically or by Length",
+    "d": "Sort lists alphabetically, naturally for numbers, or by line length directly in your browser. Organize imports, tags, names, and CSV rows in seconds.",
+    "k": [
+      "sort lines online",
+      "alphabetical list sorter",
+      "natural sort text",
+      "sort lines by length",
+      "order text lines"
+    ],
+    "i": "Unordered tag lists, CSS properties, and exported names are hard to scan and spot gaps in. Paste your lines and arrange them alphabetically, naturally with embedded numbers, or from shortest to longest line.",
+    "s": [
+      "Paste your list with one item per line into the editor.",
+      "Choose alphabetical, natural numeric, or line length sorting.",
+      "Copy the neatly ordered result directly into your file."
+    ],
+    "f": [
+      [
+        "What does natural sort do differently from plain alphabetical?",
+        "Natural sort reads whole numbers so item2 comes before item10, instead of putting item10 first based on the digit 1."
+      ],
+      [
+        "When is sorting by line length useful?",
+        "Length sorting helps spot unusually long URLs, overlong log lines, or compact CSS declarations you want to group cleanly."
+      ]
+    ]
+  },
+  "reverse-lines": {
+    "t": "Reverse Lines Order Online Free",
+    "d": "Flip the line order of logs, timestamps, and lists from bottom to top in one click. Keeps each individual line intact and runs locally in browser.",
+    "k": [
+      "reverse lines online",
+      "flip line order",
+      "invert text list",
+      "bottom to top sorter",
+      "reverse log entries"
+    ],
+    "i": "Exports and chat transcripts often arrive newest first when you actually need to read them chronologically from the beginning. Paste the block to flip line order upside down without reversing the letters inside each line.",
+    "s": [
+      "Paste your multi line list, log output, or chronological notes.",
+      "Check the flipped output starting from your former last line.",
+      "Copy the reversed sequence straight into your doc or ticket."
+    ],
+    "f": [
+      [
+        "Does Reverse Lines reverse characters inside each sentence?",
+        "No, every word and letter inside a line stays normal; only the vertical sequence from top to bottom gets inverted."
+      ],
+      [
+        "When is flipping lines most helpful?",
+        "It works great for reversing newest first server logs, inverted CSV histories, changelogs, and bottom up bullet lists."
+      ]
+    ]
+  },
+  "remove-empty-lines": {
+    "t": "Remove Empty Lines from Text",
+    "d": "Delete blank lines and double spaced gaps from pasted articles, code blocks, and exports immediately. Clean, compact output with no server upload.",
+    "k": [
+      "remove empty lines",
+      "delete blank lines online",
+      "strip empty rows text",
+      "compact multi line text",
+      "remove line gaps"
+    ],
+    "i": "Copying content out of PDFs, emails, or rich web pages often leaves an empty gap between every single line. Paste the messy text here to collapse blank lines out while keeping real line breaks intact.",
+    "s": [
+      "Paste the text containing extra blank rows into the input.",
+      "Inspect the tightened output with empty lines removed.",
+      "Copy the compact list or code block back to your editor."
+    ],
+    "f": [
+      [
+        "Are lines that only contain spaces or tabs treated as empty?",
+        "Whitespace only lines look blank visually; trimming or removing whitespace lines ensures invisible spaces do not sneak past cleanup."
+      ],
+      [
+        "Does it merge separate sentences onto a single line?",
+        "No, non empty lines keep their own line breaks so lists, CSV rows, and code statements stay cleanly separated."
+      ]
+    ]
+  },
+  "extract-urls": {
+    "t": "Extract URLs from Text Online",
+    "d": "Pull every HTTP and HTTPS link out of emails, logs, HTML, or messy notes into a clean list. Fast local extraction with zero data leaving your device.",
+    "k": [
+      "extract urls from text",
+      "url extractor online",
+      "pull links from text",
+      "find all links in document",
+      "grab urls list"
+    ],
+    "i": "Digging manually through long newsletters, support tickets, or raw HTML just to harvest links wastes minutes fast. Paste the entire block and collect every URL cleanly on its own line in seconds.",
+    "s": [
+      "Paste your email body, web source, log file, or plain notes.",
+      "Review the extracted list of links found inside the text.",
+      "Copy the URLs into your spreadsheet, crawler, or bookmark list."
+    ],
+    "f": [
+      [
+        "Can I pull links from HTML source or JSON payloads?",
+        "Yes, scanning raw text picks out embedded URLs regardless of whether they sit inside prose, attributes, or log entries."
+      ],
+      [
+        "What should I check after extracting URLs from prose?",
+        "Take a quick glance at the end of sentences in case a trailing period or closing parenthesis touched the link in the original message."
+      ]
+    ]
+  },
+  "extract-emails": {
+    "t": "Extract Email Addresses from Text",
+    "d": "Find and list every email address hidden inside messy text, threads, spreadsheets, or HTML snippets. Runs entirely locally for full privacy.",
+    "k": [
+      "extract emails from text",
+      "email extractor online",
+      "find email addresses",
+      "pull emails list",
+      "parse emails from paste"
+    ],
+    "i": "Pulling contact addresses out of forwarded reply chains, attendee notes, or raw CSV dumps by eye always misses someone. Paste the block here and gather every email address into a clean copy ready list.",
+    "s": [
+      "Paste the email thread, document text, or raw contact dump.",
+      "Inspect the extracted email addresses listed cleanly.",
+      "Copy the result straight into your spreadsheet or mailing list."
+    ],
+    "f": [
+      [
+        "Are my contact lists uploaded to any external server?",
+        "No, extraction runs strictly in browser memory, so private customer addresses and internal directories stay on your computer."
+      ],
+      [
+        "How should I clean repeated addresses from a reply thread?",
+        "Run the extracted list through Remove Duplicate Lines afterward if the same colleague appeared in multiple quoted headers."
+      ]
+    ]
+  },
+  "extract-hashtags": {
+    "t": "Extract Hashtags from Social Posts",
+    "d": "Collect every #hashtag from captions, threads, and campaign drafts into a tidy list. Great for auditing tags, saving sets, and tracking social copy.",
+    "k": [
+      "extract hashtags",
+      "hashtag extractor online",
+      "pull hashtags from caption",
+      "collect instagram hashtags",
+      "list hashtags from text"
+    ],
+    "i": "Sorting through weeks of captions to see which tags you actually used is tedious when they sit buried in paragraphs. Paste your posts here to gather every hashtag cleanly so you can reuse or prune your set.",
+    "s": [
+      "Paste one caption or several social posts into the input box.",
+      "View every pulled #hashtag grouped neatly on screen.",
+      "Copy the list for your analytics sheet or next post draft."
+    ],
+    "f": [
+      [
+        "Will it capture tags with numbers or underscores?",
+        "Yes, modern hashtags like #Web3 or #dev_tips are extracted as full tags instead of cutting off before digits or underscores."
+      ],
+      [
+        "Can I paste multiple captions at the same time?",
+        "Yes, drop an entire batch of posts together to harvest every tag across a whole campaign in one quick pass."
+      ]
+    ]
+  },
+  "extract-mentions": {
+    "t": "Extract @Mentions from Text Online",
+    "d": "Pull every @username mention out of social posts, comments, Slack threads, and release notes. Instant private parsing directly inside your browser.",
+    "k": [
+      "extract mentions",
+      "mention extractor online",
+      "find @usernames in text",
+      "pull twitter handles",
+      "collect instagram mentions"
+    ],
+    "i": "Giving credit in giveaway roundups, release notes, or community recaps means catching every handle without typo slips. Paste your thread or comment dump and list every @mention neatly in one go.",
+    "s": [
+      "Paste your comment thread, social export, or Slack message.",
+      "Check the clean list of extracted @handles.",
+      "Copy the mentions for your shoutout, spreadsheet, or audit."
+    ],
+    "f": [
+      [
+        "Does it confuse email addresses with @mentions?",
+        "Proper mention matching ignores the domain portion of normal emails so addresses like sam@example.com do not show up as @example."
+      ],
+      [
+        "Can I grab contributor handles from GitHub release notes?",
+        "Yes, pasting PR descriptions or changelogs cleanly pulls @usernames so you can thank everyone without missing a name."
+      ]
+    ]
+  },
+  "lorem-ipsum": {
+    "t": "Lorem Ipsum Generator Online Free",
+    "d": "Generate placeholder paragraphs, sentences, or exact word counts of classic Lorem Ipsum copy for mockups, wireframes, and layouts. One click copy.",
+    "k": [
+      "lorem ipsum generator",
+      "placeholder text generator",
+      "dummy text paragraphs",
+      "fake copy for mockups",
+      "latin placeholder text"
+    ],
+    "i": "Testing font hierarchy, card widths, and responsive grids works better when boxes hold realistic text lengths instead of single words. Pick paragraphs, sentences, or an exact word count and drop clean filler straight into your design.",
+    "s": [
+      "Choose paragraphs, sentences, or an exact word count.",
+      "Set the quantity needed to fill your layout container.",
+      "Copy the generated placeholder text into Figma, HTML, or docs."
+    ],
+    "f": [
+      [
+        "Why do designers still use Lorem Ipsum instead of real words?",
+        "Neutral Latin style filler lets reviewers evaluate spacing, line height, and visual balance without getting distracted by unfinished copy."
+      ],
+      [
+        "Can I generate a short exact word count for tight UI cards?",
+        "Yes, switch to word mode when testing buttons, badges, or narrow teasers where a full paragraph would break the grid."
+      ]
+    ]
+  },
+  "text-diff": {
+    "t": "Text Diff Checker Compare Two Texts",
+    "d": "Compare two versions of any text, draft, config, or contract side by side. Spot added, removed, and changed lines clearly with full browser privacy.",
+    "k": [
+      "text diff checker",
+      "compare two texts online",
+      "find differences between text",
+      "online diff tool",
+      "side by side text compare"
+    ],
+    "i": "Catching a single changed word, missing comma, or altered config value across two long pastes takes forever by eye. Place the original and updated versions side by side to highlight every difference immediately.",
+    "s": [
+      "Paste the original text into the first panel.",
+      "Paste the edited or newer version into the second panel.",
+      "Scan the highlighted additions and deletions line by line."
+    ],
+    "f": [
+      [
+        "Is this safe for comparing contracts or private config files?",
+        "Yes, diffing runs completely inside your browser tab so sensitive clauses, keys, and drafts never touch a remote server."
+      ],
+      [
+        "What types of text work best with a diff check?",
+        "It works cleanly for code snippets, JSON configs, CSV exports, legal drafts, essay revisions, and email edits."
+      ]
+    ]
+  },
+  "find-replace": {
+    "t": "Find and Replace Text or Regex",
+    "d": "Search and replace words, substrings, or regex patterns across large text blocks right in your browser. Instant preview and clean one click copy.",
+    "k": [
+      "find and replace online",
+      "regex find and replace",
+      "bulk text replacer",
+      "replace words in text",
+      "search and replace tool"
+    ],
+    "i": "Renaming old URLs, swapping delimiters, or fixing repeated typos across hundreds of lines should not require opening a heavy IDE. Use plain text matching or regular expressions to replace every occurrence in one shot.",
+    "s": [
+      "Paste your source text into the main editor area.",
+      "Enter the search term or regex pattern along with its replacement.",
+      "Verify the updated output and copy the finished text."
+    ],
+    "f": [
+      [
+        "When should I switch from plain search to regex mode?",
+        "Use regex when patterns vary, such as stripping timestamps, matching any digit sequence, or capturing parts of a line to rearrange."
+      ],
+      [
+        "Can I replace text with nothing to delete matches completely?",
+        "Yes, leave the replacement field empty to erase every matched word, prefix, or symbol across the entire paste."
+      ]
+    ]
+  },
+  "line-numbers": {
+    "t": "Add or Remove Line Numbers Online",
+    "d": "Prefix every line with sequential numbers or strip existing numbering cleanly from code snippets, logs, and pasted lists. Instant browser utility.",
+    "k": [
+      "add line numbers online",
+      "remove line numbers",
+      "number lines in text",
+      "strip code line numbers",
+      "line numbering tool"
+    ],
+    "i": "Sometimes you need numbered lines to reference code during a review, and other times a copied snippet drags stubborn line numbers along with it. Toggle numbering on or strip existing prefixes cleanly in seconds.",
+    "s": [
+      "Paste your code snippet, poem, script, or log excerpt.",
+      "Choose whether to add sequential numbers or remove existing ones.",
+      "Copy the formatted output directly back to your editor."
+    ],
+    "f": [
+      [
+        "Does removing line numbers handle copied code from docs or blogs?",
+        "Yes, stripping leading numeric prefixes cleans up snippets copied from tutorials or PDFs so they paste back into your IDE ready to run."
+      ],
+      [
+        "When is adding line numbers useful outside of programming?",
+        "People add numbers to interview transcripts, legal clauses, proofreading notes, and step checklists so reviewers can point to exact lines."
+      ]
+    ]
+  },
+  "markdown-to-html": {
+    "t": "Markdown to HTML Converter Online",
+    "d": "Convert Markdown documents into clean, sanitized HTML markup ready for CMS editors, static pages, and email templates. Runs locally in browser.",
+    "k": [
+      "markdown to html",
+      "convert md to html online",
+      "markdown html converter",
+      "sanitized html from markdown",
+      "md to web html"
+    ],
+    "i": "Writing in Markdown feels fast, yet plenty of CMS fields, newsletters, and embed blocks still ask for raw HTML. Paste your Markdown to generate clean, sanitized HTML tags ready to drop straight into your page.",
+    "s": [
+      "Paste your Markdown source with headings, lists, links, or code.",
+      "Check the sanitized HTML output generated automatically.",
+      "Copy the HTML snippet directly into your site, app, or CMS."
+    ],
+    "f": [
+      [
+        "Why is the generated HTML sanitized automatically?",
+        "Sanitizing removes risky tags and inline JavaScript attributes so the output is safer to embed inside blogs, docs, and web apps."
+      ],
+      [
+        "Will it preserve tables, links, and code blocks?",
+        "Yes, standard Markdown structures convert directly into semantic HTML elements like headings, lists, tables, links, and preformatted code."
+      ]
+    ]
+  },
+  "html-to-markdown": {
+    "t": "HTML to Markdown Converter Online",
+    "d": "Convert raw HTML pages and rich text snippets into clean Markdown syntax with safety sanitization first. Great for migrating docs, blogs, and notes.",
+    "k": [
+      "html to markdown",
+      "convert html to md",
+      "html markdown converter",
+      "migrate web page to markdown",
+      "rich text to markdown"
+    ],
+    "i": "Moving legacy blog posts or CMS exports into GitHub docs, Notion, or Obsidian means shedding verbose HTML tags fast. Paste your markup to sanitize it first and turn headings, links, and lists into tidy Markdown.",
+    "s": [
+      "Paste your HTML snippet or exported article markup into the input.",
+      "Review the sanitized Markdown output with clean syntax.",
+      "Copy the .md text straight into your repo, wiki, or editor."
+    ],
+    "f": [
+      [
+        "Why does the converter sanitize HTML before turning it into Markdown?",
+        "Cleaning scripts, hidden frames, and junk markup first prevents unsafe content and leftover boilerplate from polluting your converted notes."
+      ],
+      [
+        "What happens to headings, bold text, links, and lists?",
+        "Semantic tags map directly to hashes, asterisks, bracketed links, and list markers so document structure survives intact."
+      ]
+    ]
+  },
+  "markdown-toc": {
+    "t": "Markdown TOC Generator GitHub Style",
+    "d": "Build a nested Markdown table of contents with GitHub compatible anchor links straight from your headings. Speed up READMEs, guides, and docs.",
+    "k": [
+      "markdown toc generator",
+      "table of contents markdown",
+      "github markdown anchor links",
+      "generate readme toc",
+      "markdown heading index"
+    ],
+    "i": "Long README files and technical handbooks are hard to navigate without a clickable index near the top. Paste your Markdown document to build an indented table of contents using GitHub style heading anchors automatically.",
+    "s": [
+      "Paste your full Markdown document containing headings.",
+      "Review the generated nested list with matching anchor slugs.",
+      "Copy the table of contents into the top of your README or guide."
+    ],
+    "f": [
+      [
+        "Do the generated anchor links work on GitHub?",
+        "Yes, headings are lowercased, punctuation is stripped, and spaces become hyphens to match GitHub auto generated heading IDs."
+      ],
+      [
+        "What happens if two headings share the exact same name?",
+        "Duplicate headings receive numbered suffixes automatically so every link jumps to the right section instead of colliding."
+      ]
+    ]
+  },
+  "markdown-link-extractor": {
+    "t": "Markdown Link Extractor Online",
+    "d": "Extract every inline link, image source, and reference definition from a Markdown file into a clean list. Fast auditing for broken or outdated URLs.",
+    "k": [
+      "markdown link extractor",
+      "extract links from md",
+      "find markdown images",
+      "audit readme links",
+      "list markdown references"
+    ],
+    "i": "Updating old documentation or checking affiliate links across a big Markdown file gets messy fast when URLs sit scattered everywhere. Paste your .md document to gather inline links, image paths, and reference links together.",
+    "s": [
+      "Paste your Markdown file, blog draft, or README content.",
+      "Inspect the separated list of links, images, and references.",
+      "Copy the URLs to audit redirects, assets, or broken pages."
+    ],
+    "f": [
+      [
+        "Does it catch image syntax and reference style links too?",
+        "Yes, it finds standard bracket links, exclamation image embeds, and bottom of file reference definitions so nothing gets overlooked."
+      ],
+      [
+        "How does this help when migrating a docs site?",
+        "Listing every asset path and internal link lets you spot broken relative paths before moving files into a new folder structure."
+      ]
+    ]
+  },
+  "markdown-formatter": {
+    "t": "Markdown Formatter Clean MD Syntax",
+    "d": "Standardize inconsistent Markdown headings, bullet markers, and blank line spacing in seconds. Keep READMEs and team docs clean without CLI setup.",
+    "k": [
+      "markdown formatter",
+      "format markdown online",
+      "beautify md file",
+      "clean markdown spacing",
+      "markdown prettifier"
+    ],
+    "i": "When multiple writers edit the same doc, bullets mix asterisks with dashes and blank lines pile up unevenly. Paste your raw Markdown to normalize headings, list markers, and vertical spacing into clean, consistent formatting.",
+    "s": [
+      "Paste your unformatted or messy Markdown document.",
+      "Review the standardized headings, bullets, and spacing.",
+      "Copy the tidy Markdown back into your repository or wiki."
+    ],
+    "f": [
+      [
+        "Does formatting change the actual meaning of my document?",
+        "No, formatting standardizes spacing and list syntax while keeping your words, links, headings, and rendered structure intact."
+      ],
+      [
+        "Why standardize Markdown before committing to Git?",
+        "Consistent style produces cleaner pull request diffs so reviewers focus on content changes instead of random whitespace shifts."
+      ]
+    ]
+  },
+  "duplicate-word-finder": {
+    "t": "Duplicate Word Finder Catch Doubles",
+    "d": "Spot overused words and sneaky accidental doubles like 'the the' inside essays, articles, and scripts. Quick proofreading pass right in your browser.",
+    "k": [
+      "duplicate word finder",
+      "find repeated words",
+      "check double words text",
+      "overused word checker",
+      "catch the the typo"
+    ],
+    "i": "Our brains silently skip over accidental double words like 'the the' or repeated favorites scattered across a draft. Paste your writing to surface repeated consecutive doubles and high frequency words before you hit publish.",
+    "s": [
+      "Paste your article, cover letter, essay, or email draft.",
+      "Scan the flagged consecutive doubles and overused word counts.",
+      "Tighten phrasing and fix slips directly before sending."
+    ],
+    "f": [
+      [
+        "Does it catch doubles split across a line break or capitalization?",
+        "Look closely at flagged pairs; checking case insensitively catches slips like 'That that' or a repeated word wrapping to the next line."
+      ],
+      [
+        "Should I cut every frequently repeated word?",
+        "Not common glue words like 'the' or 'and'; focus on repeated verbs, adjectives, and nouns that make prose feel repetitive."
+      ]
+    ]
+  },
+  "repeated-phrase-finder": {
+    "t": "Repeated Phrase Finder for Writers",
+    "d": "Detect recurring two, three, or longer word phrases across your draft to cut filler and sharpen style. Runs privately with instant browser feedback.",
+    "k": [
+      "repeated phrase finder",
+      "find duplicate phrases",
+      "recurring phrase checker",
+      "word sequence counter",
+      "writing repetition checker"
+    ],
+    "i": "Even polished writers fall into crutch phrases like 'in order to' or 'at the end of the day' without noticing. Paste your draft to reveal every phrase repeated more than once so editing stays sharp.",
+    "s": [
+      "Paste your blog post, sales page, speech, or manuscript chapter.",
+      "Review the ranked list of phrases appearing multiple times.",
+      "Rewrite filler repetitions for tighter, fresher reading."
+    ],
+    "f": [
+      [
+        "How does this differ from a duplicate word finder?",
+        "Instead of counting single words, it tracks multi word sequences so recurring habits, slogans, and accidental copy paste loops stand out."
+      ],
+      [
+        "Can SEO editors use this to avoid keyword stuffing?",
+        "Yes, checking repeated phrases makes it obvious when a target term appears too often inside the same short section."
+      ]
+    ]
+  },
+  "shuffle-lines": {
+    "t": "Shuffle Lines Random List Generator",
+    "d": "Randomize the order of lines in quizzes, giveaway entries, playlists, or test lists right in your browser. Fair instant shuffling with zero uploads.",
+    "k": [
+      "shuffle lines online",
+      "randomize list order",
+      "random line sorter",
+      "mix up text list",
+      "shuffle names generator"
+    ],
+    "i": "Need to scramble quiz answers, mix giveaway names, or test an algorithm against shuffled inputs? Paste your list one item per line and randomize the entire order in a single click.",
+    "s": [
+      "Paste your list of names, questions, or items, one per line.",
+      "Trigger shuffle to randomly reorder every entry.",
+      "Copy the scrambled result or shuffle again for a fresh order."
+    ],
+    "f": [
+      [
+        "Does shuffling drop or duplicate any of my entries?",
+        "No, every original line stays in the output exactly once; only their vertical positions change."
+      ],
+      [
+        "Can I reshuffle until I get another arrangement?",
+        "Yes, click again anytime to generate a brand new randomized permutation from the same input list."
+      ]
+    ]
+  },
+  "trim-whitespace": {
+    "t": "Trim Whitespace Start and End of Lines",
+    "d": "Strip stray leading and trailing spaces or tabs from every line of text. Fix dirty CSV exports, code pastes, and match errors right in your browser.",
+    "k": [
+      "trim whitespace online",
+      "remove leading spaces",
+      "strip trailing spaces",
+      "trim each line text",
+      "clean line padding"
+    ],
+    "i": "Hidden spaces clinging to the start or end of a line silently break VLOOKUP matches, SQL filters, and Git diffs. Paste your block to slice off leading and trailing padding from every line simultaneously.",
+    "s": [
+      "Paste your list, spreadsheet column, or code block.",
+      "See spaces and tabs stripped cleanly from both ends of every line.",
+      "Copy the trimmed text straight back into your tool."
+    ],
+    "f": [
+      [
+        "Does trimming touch spaces in the middle of a sentence?",
+        "No, words keep their normal spacing inside each line; only invisible padding before the first character and after the last disappears."
+      ],
+      [
+        "When should I avoid trimming leading whitespace?",
+        "Be careful with indentation sensitive languages like Python or YAML, where leading spaces define code block nesting."
+      ]
+    ]
+  },
+  "remove-extra-spaces": {
+    "t": "Remove Extra Spaces Between Words",
+    "d": "Collapse double spaces, stray gaps, and pasted padding down to single clean spaces across your text. Instant browser cleanup for docs and emails.",
+    "k": [
+      "remove extra spaces",
+      "collapse multiple spaces",
+      "double space remover",
+      "fix spacing in text",
+      "single space formatter"
+    ],
+    "i": "Documents copied from PDFs, scanned OCR text, or old word processors frequently contain awkward double and triple gaps mid sentence. Paste your text to squeeze every run of multiple spaces down to a single space instantly.",
+    "s": [
+      "Paste the text containing uneven word gaps into the input box.",
+      "Verify that repeated spaces collapse neatly to one space.",
+      "Copy the evenly spaced text back into your document or form."
+    ],
+    "f": [
+      [
+        "Does this fix old double spaces after periods too?",
+        "Yes, any run of two or more consecutive spaces between sentences or words compresses cleanly into standard single spacing."
+      ],
+      [
+        "How is this different from Trim Whitespace?",
+        "Trim Whitespace cleans only the outer edges of lines, while Remove Extra Spaces also collapses awkward gaps inside your sentences."
+      ]
+    ]
+  },
+  "strip-html-tags": {
+    "t": "Strip HTML Tags to Plain Text",
+    "d": "Convert raw HTML markup into clean readable plain text with all tags removed. Pull clean copy from web snippets, emails, and CMS exports fast.",
+    "k": [
+      "strip html tags",
+      "html to plain text",
+      "remove html markup online",
+      "clean html code to text",
+      "extract text from html"
+    ],
+    "i": "Copying descriptions out of a CMS database or email template often leaves a tangle of divs, spans, and anchor tags behind. Paste the HTML to strip every tag and grab only the clean readable words.",
+    "s": [
+      "Paste your raw HTML snippet, email source, or table markup.",
+      "Review the plain text output with all angle bracket tags gone.",
+      "Copy the clean copy into your doc, spreadsheet, or preview field."
+    ],
+    "f": [
+      [
+        "Are HTML entities like &amp; or &nbsp; handled cleanly?",
+        "Common entities decode into readable text characters instead of leaving ugly ampersand codes scattered through your paragraphs."
+      ],
+      [
+        "Is the pasted HTML executed in my browser?",
+        "No, tags are parsed purely as text or safely stripped without running scripts, tracking pixels, or external embeds."
+      ]
+    ]
+  },
+  "smart-quotes": {
+    "t": "Smart Quotes to Straight Quotes",
+    "d": "Replace curly typographic quotes and apostrophes with plain straight ASCII quotes for code, JSON, CSV, and plain text editors. One click local fix.",
+    "k": [
+      "smart quotes to straight",
+      "curly quotes converter",
+      "replace curly apostrophes",
+      "straight quotes tool",
+      "fix quotes for code"
+    ],
+    "i": "Word processors love swapping straight quotes for curly typographic marks that instantly break JSON files, shell scripts, and SQL strings. Paste your snippet to turn every smart quote and curly apostrophe back into plain ASCII.",
+    "s": [
+      "Paste your text, JSON, SQL, or code snippet with curly quotes.",
+      "Watch opening and closing smart marks convert to straight ASCII.",
+      "Copy the safe string right back into your editor or terminal."
+    ],
+    "f": [
+      [
+        "Why do curly quotes cause syntax errors in code and JSON?",
+        "Parsers strictly expect straight ASCII double and single quotes, so Unicode curly variants trigger unexpected character errors."
+      ],
+      [
+        "Does it convert single apostrophes as well as double quotes?",
+        "Yes, both curly double quotation marks and curly single apostrophes normalize cleanly to standard keyboard characters."
+      ]
+    ]
+  },
+  "extract-numbers": {
+    "t": "Extract Numbers from Text Online",
+    "d": "Pull every integer, decimal, or numeric value out of messy sentences, invoices, logs, and notes into a clean list. Fast client side parsing.",
+    "k": [
+      "extract numbers from text",
+      "number extractor online",
+      "pull digits from text",
+      "find numbers in string",
+      "parse values from notes"
+    ],
+    "i": "Grabbing totals, IDs, metrics, or measurements buried inside chat notes and invoices takes patience when done by hand. Paste the raw block here to extract every numeric value cleanly onto its own line.",
+    "s": [
+      "Paste your invoice text, report paragraph, log line, or notes.",
+      "Check the clean list of integers and decimals extracted.",
+      "Copy the numbers straight into Excel, Sheets, or a calculator."
+    ],
+    "f": [
+      [
+        "Does it keep decimal points and formatted numbers together?",
+        "Values like 19.95 or grouped digits stay intact as single items rather than splitting awkwardly around punctuation."
+      ],
+      [
+        "Will it also pull numbers embedded inside order codes?",
+        "Yes, numeric substrings inside IDs or mixed text get detected so give the list a quick scan if you only want standalone totals."
+      ]
+    ]
+  },
+  "extract-phone-numbers": {
+    "t": "Extract Phone Numbers from Text",
+    "d": "Find and list phone numbers formatted with spaces, dots, parentheses, or country codes inside any pasted text. Private local browser extraction.",
+    "k": [
+      "extract phone numbers",
+      "phone number extractor online",
+      "find phone numbers in text",
+      "pull contact numbers list",
+      "parse phone digits"
+    ],
+    "i": "Scanning contact pages, forwarded emails, or CRM exports for phone numbers is slow when formats vary wildly across countries. Paste the entire message to gather every detected phone number cleanly in one list.",
+    "s": [
+      "Paste your email thread, notes, directory page, or raw text.",
+      "Review the detected phone numbers extracted neatly.",
+      "Copy the list into your CRM, spreadsheet, or contact book."
+    ],
+    "f": [
+      [
+        "Which phone formats can it detect?",
+        "It recognizes common local and international layouts including parentheses, spaces, dots, and leading plus country codes."
+      ],
+      [
+        "Could long order IDs or dates sometimes look like phone numbers?",
+        "Occasionally yes, so glance over the extracted list before bulk importing numbers into a dialer or messaging tool."
+      ]
+    ]
+  },
+  "sentence-counter": {
+    "t": "Sentence Counter & Avg Length Tool",
+    "d": "Count total sentences, average sentence length, and quick readability signals for essays, blog drafts, and emails. Live private browser check.",
+    "k": [
+      "sentence counter",
+      "average sentence length",
+      "readability sentence checker",
+      "count sentences in text",
+      "writing pacing tool"
+    ],
+    "i": "Long, winding sentences tire readers out long before your best point lands. Paste any draft to measure exact sentence count, check average words per sentence, and spot pacing issues in seconds.",
+    "s": [
+      "Paste your essay, article, newsletter, or report text.",
+      "Check the total sentence count and average words per sentence.",
+      "Split overly long sentences until readability feels crisp."
+    ],
+    "f": [
+      [
+        "What is a comfortable average sentence length for web copy?",
+        "Aiming around 12 to 18 words per sentence keeps blogs, landing pages, and emails breezy to skim on phones."
+      ],
+      [
+        "Do exclamation points and question marks count as sentence endings?",
+        "Yes, periods, question marks, and exclamation marks all split sentences accurately while avoiding blanks from stray whitespace."
+      ]
+    ]
+  },
+  "paragraph-counter": {
+    "t": "Paragraph Counter Words per Block",
+    "d": "Count paragraphs and check average words per paragraph in articles, essays, and scripts. Spot intimidating walls of text before hitting publish.",
+    "k": [
+      "paragraph counter",
+      "count paragraphs online",
+      "words per paragraph",
+      "check text structure",
+      "essay paragraph count"
+    ],
+    "i": "Even strong writing looks daunting on a phone screen when a paragraph stretches past ten lines. Paste your draft to count total paragraphs and see how many words pack into each block.",
+    "s": [
+      "Paste your article, report, chapter, or blog draft.",
+      "Review the paragraph count and average words per block.",
+      "Break up heavy paragraphs for easier reading across screens."
+    ],
+    "f": [
+      [
+        "How does the tool tell one paragraph from the next?",
+        "Line breaks separating text blocks define paragraphs, while completely empty gap rows are ignored so totals stay accurate."
+      ],
+      [
+        "How short should online blog paragraphs usually stay?",
+        "Keeping most web paragraphs around 40 to 80 words creates natural white space and stops mobile readers from bouncing."
+      ]
+    ]
+  },
+  "line-counter": {
+    "t": "Line Counter Total Blank & Longest",
+    "d": "Count total lines, non empty lines, blank lines, and find the longest line length in code, CSVs, logs, or poetry. Fast client side inspection.",
+    "k": [
+      "line counter online",
+      "count lines in text",
+      "longest line finder",
+      "blank line counter",
+      "csv row counter"
+    ],
+    "i": "Checking row counts in a CSV paste, spotting an unexpectedly wide log entry, or auditing blank lines takes just a second here. Paste any block to see total lines, blank lines, and the longest line immediately.",
+    "s": [
+      "Paste your CSV excerpt, code snippet, log file, or list.",
+      "Read totals for all lines, blank lines, and maximum width.",
+      "Use the counts to verify imports or locate oversized rows."
+    ],
+    "f": [
+      [
+        "Why is finding the longest line helpful when debugging?",
+        "An unusually long line in a CSV or SQL dump often points straight to an unescaped quote or merged record missing a newline."
+      ],
+      [
+        "Do I need to account for the header row in CSV pastes?",
+        "Yes, subtract one from the non empty total if your pasted spreadsheet includes column labels on the first line."
+      ]
+    ]
+  },
+  "markdown-diff": {
+    "t": "Markdown Diff Compare Two MD Files",
+    "d": "Compare two Markdown documents line by line to inspect edits in READMEs, docs, and blog drafts before publishing. Runs securely inside your browser.",
+    "k": [
+      "markdown diff",
+      "compare two markdown files",
+      "md diff checker online",
+      "readme version compare",
+      "line by line markdown diff"
+    ],
+    "i": "Reviewing changes across two drafts of a README, changelog, or policy doc gets tricky without clear visual markers. Paste the original and updated Markdown to inspect every added or removed line right away.",
+    "s": [
+      "Paste the previous Markdown draft into the left pane.",
+      "Paste the revised Markdown version into the right pane.",
+      "Review line by line additions, edits, and deletions clearly."
+    ],
+    "f": [
+      [
+        "Why compare raw Markdown instead of only reading the rendered page?",
+        "Checking source lines exposes changed URLs, anchor IDs, code fence languages, and heading levels that look invisible visually."
+      ],
+      [
+        "Is Markdown Diff private for unreleased product documentation?",
+        "Yes, all comparison happens locally in your browser so confidential specs and internal handbooks never leave your machine."
+      ]
+    ]
+  },
+  "fancy-text-generator": {
+    "t": "Fancy Text Generator 30 Unicode Fonts",
+    "d": "Transform plain words into 30 Unicode text styles including bold, script, bubbles, and upside down text that paste into bios, captions, and chats.",
+    "k": [
+      "fancy text generator",
+      "unicode font generator",
+      "cool text for bio",
+      "copy and paste fonts",
+      "aesthetic text styles"
+    ],
+    "i": "Standard social bios and chat apps strip HTML formatting, leaving plain letters looking flat. Type once to preview 30 copy ready Unicode styles from bold and script to bubbles and upside down text.",
+    "s": [
+      "Type your name, bio line, caption, or short phrase.",
+      "Browse all 30 generated Unicode styles updating live.",
+      "Copy your favorite style and paste it into any app or bio."
+    ],
+    "f": [
+      [
+        "Why can these fancy styles paste where normal fonts cannot?",
+        "They use real Unicode mathematical and symbol characters rather than CSS fonts, so platforms display them as ordinary text."
+      ],
+      [
+        "Should I use decorative Unicode for entire paragraphs?",
+        "Save fancy text for short names or headings because screen readers spell stylized symbols awkwardly and search engines index plain text better."
+      ]
+    ]
+  },
+  "bold-text-generator": {
+    "t": "Bold Text Generator Copy Paste Unicode",
+    "d": "Turn normal words into crisp bold Unicode letters that paste directly into LinkedIn, Instagram, X, and Discord where rich formatting is missing.",
+    "k": [
+      "bold text generator",
+      "copy paste bold letters",
+      "unicode bold font",
+      "bold text for linkedin",
+      "instagram bold bio text"
+    ],
+    "i": "Most social feeds and comment boxes remove the bold button, making key lines blend into the wall of text. Generate true bold Unicode characters here and paste emphasis straight into your post or bio.",
+    "s": [
+      "Enter the headline, phrase, or label you want emphasized.",
+      "Select the bold Unicode output generated immediately.",
+      "Copy and paste the bold text into your post, bio, or comment."
+    ],
+    "f": [
+      [
+        "Why do some older Android phones show empty boxes?",
+        "Rare devices with limited system fonts miss extended mathematical Unicode glyphs, though modern iOS, Android, macOS, and Windows render them cleanly."
+      ],
+      [
+        "Will bold Unicode text hurt accessibility if overused?",
+        "Keep it to short highlights because some screen readers announce bold mathematical symbols character by character instead of as normal words."
+      ]
+    ]
+  },
+  "italic-text-generator": {
+    "t": "Italic Text Generator Unicode Copy",
+    "d": "Generate slanted italic Unicode text that pastes cleanly into bios, tweets, comments, and chat messages with no markdown or formatting toolbar needed.",
+    "k": [
+      "italic text generator",
+      "copy paste italic font",
+      "unicode slanted text",
+      "italic text for instagram",
+      "cursive italic maker"
+    ],
+    "i": "Quote titles, book names, or quiet asides lose their tone in plain text boxes that block standard italics. Convert your phrase into slanted Unicode letters ready to paste anywhere in seconds.",
+    "s": [
+      "Type your quote, book title, or emphasis phrase.",
+      "Preview the slanted italic Unicode text live.",
+      "Copy the styled line into your bio, caption, or reply."
+    ],
+    "f": [
+      [
+        "Are these real italic characters or CSS styling?",
+        "They are dedicated Unicode mathematical italic letters, which is why the slant survives inside plain text fields and social bios."
+      ],
+      [
+        "Can I mix italic words with ordinary text in the same post?",
+        "Yes, style only the phrase you want to emphasize so the rest of your message stays crisp and easy to scan."
+      ]
+    ]
+  },
+  "cursive-text-generator": {
+    "t": "Cursive Text Generator Script Unicode",
+    "d": "Convert plain letters into flowing script and cursive Unicode text for aesthetic bios, usernames, and decorative captions. Copy and paste anywhere.",
+    "k": [
+      "cursive text generator",
+      "script font copy paste",
+      "unicode calligraphy text",
+      "aesthetic cursive bio",
+      "fancy script letters"
+    ],
+    "i": "Handwritten flair gives profile headers, invite snippets, and display names a personal touch without creating an image file. Type any short phrase to generate flowing script Unicode letters ready to paste straight in.",
+    "s": [
+      "Type a short display name, tagline, or caption.",
+      "Check the flowing script Unicode preview updating instantly.",
+      "Copy and paste the cursive text into your profile or post."
+    ],
+    "f": [
+      [
+        "Does cursive Unicode work on Instagram, TikTok, and Discord?",
+        "Yes, most modern mobile and desktop apps support mathematical script letters, though previewing your bio once catches any font quirks."
+      ],
+      [
+        "Why avoid cursive Unicode for passwords or searchable brand names?",
+        "Special glyphs behave differently from plain ASCII letters, so search boxes and login fields may not match them properly."
+      ]
+    ]
+  },
+  "strikethrough-text": {
+    "t": "Strikethrough Text Generator Copy Paste",
+    "d": "Cross out words using Unicode combining strikethrough marks that paste into X, Instagram, SMS, and emails without Markdown or rich text buttons.",
+    "k": [
+      "strikethrough text generator",
+      "crossed out text online",
+      "unicode strike through",
+      "copy paste strikethrough",
+      "cross out words for social"
+    ],
+    "i": "Playful edits, price drops, and sarcastic corrections hit harder when you can cross out a word right inside plain text. Generate Unicode strikethrough text that keeps its line through every letter wherever you paste it.",
+    "s": [
+      "Enter the word, old price, or phrase you want crossed out.",
+      "Preview the combining strikethrough marks applied to every letter.",
+      "Copy the crossed out phrase straight into your post or chat."
+    ],
+    "f": [
+      [
+        "How does strikethrough work without an HTML tag?",
+        "It attaches Unicode combining character U+0336 after every letter, telling the font renderer to draw a horizontal bar across it."
+      ],
+      [
+        "Why does deleting one crossed out letter take two backspaces?",
+        "Each visible letter holds both the base character and its combining stroke, so standard editors erase the bar first and the letter second."
+      ]
+    ]
+  },
+  "upside-down-text": {
+    "t": "Upside Down Text Generator Flip Words",
+    "d": "Flip words upside down and backward into readable inverted Unicode characters for jokes, playful bios, and Discord nicknames. Instant copy and paste.",
+    "k": [
+      "upside down text generator",
+      "flip text upside down",
+      "inverted unicode text",
+      "reverse flipped letters",
+      "upside down font maker"
+    ],
+    "i": "Grabbing attention in a comment thread or Discord handle is easy when your message literally lands on its head. Type a phrase to swap letters for inverted Unicode matches and reverse the reading direction automatically.",
+    "s": [
+      "Type your short joke, handle, or phrase into the input box.",
+      "Review the flipped upside down Unicode result.",
+      "Copy and paste the inverted text into chats, bios, or posts."
+    ],
+    "f": [
+      [
+        "Why does it reverse character order as well as flipping letters?",
+        "Rotating a whole line 180 degrees flips both the shape of each letter and its left to right order so it still reads upside down."
+      ],
+      [
+        "Do every letter and symbol have an exact upside down match?",
+        "Most lowercase letters look remarkably accurate, while a handful of capitals and rare symbols fall back to closest visual twins."
+      ]
+    ]
+  },
+  "small-caps-text": {
+    "t": "Small Caps Text Generator Unicode",
+    "d": "Convert lowercase text into compact Unicode small caps letters for clean headings, Discord channels, and minimalist social bios. Instant copy paste.",
+    "k": [
+      "small caps generator",
+      "unicode small capitals",
+      "tiny caps text copy paste",
+      "mini caps font online",
+      "aesthetic small caps bio"
+    ],
+    "i": "Small caps give labels, role names, and profile bios an editorial edge without shouting like full uppercase letters. Type your phrase to transform ordinary letters into compact Unicode small capitals ready to paste.",
+    "s": [
+      "Type your heading, channel name, or short bio text.",
+      "Check the compact small caps Unicode result live.",
+      "Copy the styled letters straight into your app or profile."
+    ],
+    "f": [
+      [
+        "Why do one or two letters look slightly different in small caps?",
+        "Unicode borrows small capital glyphs from phonetic alphabets, and a couple of letters like x lack official dedicated small cap code points."
+      ],
+      [
+        "Where does small caps text look sharpest?",
+        "Short Discord section headers, minimal bio subtitles, and video title labels benefit most from the balanced height."
+      ]
+    ]
+  },
+  "bubble-text": {
+    "t": "Bubble Text Generator Circled Letters",
+    "d": "Wrap letters and digits inside circled bubble and squared Unicode symbols for eye catching usernames, badges, and captions. Fast copy and paste.",
+    "k": [
+      "bubble text generator",
+      "circled letters copy paste",
+      "squared unicode text",
+      "round letter font maker",
+      "bubble font for bio"
+    ],
+    "i": "Numbered steps, playful gamer tags, and standout bio headers pop immediately inside crisp circles or tiny square tiles. Type any short word to wrap letters in bubble and squared Unicode shapes ready to copy.",
+    "s": [
+      "Enter a short word, initials, or step label.",
+      "Pick between circled bubble or squared Unicode styles.",
+      "Copy the wrapped letters into your username, list, or post."
+    ],
+    "f": [
+      [
+        "Can I paste circled digits inside regular text notes?",
+        "Yes, enclosed Unicode numerals like ① and ② paste smoothly into checklists, plain text notes, and slides without extra icons."
+      ],
+      [
+        "Why do some apps spread bubble letters slightly wider?",
+        "Each circle occupies a full emblem width inside standard fonts, so keep bubble text short so narrow bio lines do not wrap awkwardly."
+      ]
+    ]
+  },
+  "fancy-to-plain-text": {
+    "t": "Fancy Text to Plain Text Converter",
+    "d": "Strip bold, script, bubble, italic, and combining Unicode styling back into clean normal ASCII letters. Make stylized text readable and searchable again.",
+    "k": [
+      "fancy text to plain text",
+      "remove unicode font styling",
+      "convert stylized text normal",
+      "clean fancy bio text",
+      "strip combining marks text"
+    ],
+    "i": "Copied a headline or username full of bold script symbols, bubble glyphs, or messy strikethrough marks that break search and screen readers? Paste it here to convert decorative Unicode straight back into clean plain letters.",
+    "s": [
+      "Paste the stylized bold, script, bubble, or crossed out text.",
+      "Review the normalized plain ASCII letters generated live.",
+      "Copy the readable text into your database, doc, or form."
+    ],
+    "f": [
+      [
+        "When is converting fancy Unicode back to plain text essential?",
+        "It helps sanitize scraped usernames, clean pasted social copy for SEO, and fix accessibility for screen readers that choke on decorative glyphs."
+      ],
+      [
+        "Does it strip combining strikethrough and accent clutter too?",
+        "Yes, decorative combining marks and mathematical letter variants are mapped back down to standard everyday letters and digits."
+      ]
+    ]
+  }
+}

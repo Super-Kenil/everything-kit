@@ -32,6 +32,7 @@ const DEFAULT_HTML = `<h1>Hello!</h1><p>Welcome to the <strong>HTML WYSIWYG Edit
 const VOID_TAGS = new Set(["area", "base", "br", "col", "embed", "hr", "img", "input", "link", "meta", "source", "track", "wbr"]);
 
 function formatHtmlOutput(raw: string): string {
+  if (typeof window === "undefined") return raw;
   const clean = DOMPurify.sanitize(raw);
   const tokens = clean.match(/<!--[\s\S]*?-->|<[^>]+>|[^<]+/g) ?? [];
   const lines: string[] = [];

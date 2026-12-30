@@ -1,0 +1,1163 @@
+{
+  "gif-frames": {
+    "t": "GIF Frame Extractor Online",
+    "d": "Split any animated GIF into individual frame images right in your browser, inspect each frame clearly, and save the ones you want with zero uploads.",
+    "k": [
+      "gif frame extractor",
+      "split gif into frames",
+      "extract images from gif",
+      "gif to png frames",
+      "animated gif splitter"
+    ],
+    "i": "Break apart an animated GIF to grab a crisp still frame, study animation timing, or clean up individual sprites. Extraction runs completely inside your browser so your GIFs stay private and you never have to wait for server processing.",
+    "s": [
+      "Drop an animated GIF onto the page or choose one from your device.",
+      "Wait a moment while the extractor splits the animation into individual frames.",
+      "Preview the frame grid and save the specific images you want to keep."
+    ],
+    "f": [
+      [
+        "Can I pull out just one frame instead of saving every frame?",
+        "Yes. Browse the extracted frames and save whichever single moment or set of frames you need."
+      ],
+      [
+        "Does splitting a GIF work without uploading the file?",
+        "Yes. Your browser decodes every GIF frame locally, keeping private memes, recordings, and product demos on your device."
+      ]
+    ]
+  },
+  "webcam-photo": {
+    "t": "Webcam Photo Capture with Countdown",
+    "d": "Take photos straight from your webcam inside the browser with a built in countdown timer, then save the snapshot locally with no signup or upload.",
+    "k": [
+      "webcam photo online",
+      "take picture with webcam",
+      "browser camera countdown",
+      "webcam snapshot tool",
+      "online photo booth"
+    ],
+    "i": "Snap a quick headshot, document photo, or test shot using the camera already attached to your computer. The built in countdown gives you a moment to step back and frame yourself before the image saves straight to your device.",
+    "s": [
+      "Allow camera access when your browser prompts for webcam permission.",
+      "Set your countdown timer and line up inside the live camera preview.",
+      "Trigger the shutter, review the captured photo, and download it locally."
+    ],
+    "f": [
+      [
+        "Does the webcam stream leave my computer?",
+        "No. The live video feed and captured snapshots stay strictly inside your browser and are never sent to a remote server."
+      ],
+      [
+        "Why does the preview look blank before I start?",
+        "Browsers block webcam access until you grant permission in the address bar prompt and no other app is locking the camera."
+      ]
+    ]
+  },
+  "tone-generator": {
+    "t": "Online Tone Generator for Any Frequency",
+    "d": "Generate pure sine, square, saw, and triangle audio tones at any frequency directly in your browser for speaker checks, tuning, and audio testing.",
+    "k": [
+      "online tone generator",
+      "frequency generator",
+      "sine wave generator",
+      "square saw triangle tone",
+      "audio test tone"
+    ],
+    "i": "Produce steady reference tones across the audible spectrum using sine, square, saw, or triangle waveforms. Everything is synthesized live with browser audio, making it useful for dialing in instruments, testing headphones, or checking room acoustics.",
+    "s": [
+      "Pick a waveform shape from sine, square, saw, or triangle.",
+      "Set your target frequency in hertz and start with a comfortable volume.",
+      "Play the tone live to test speakers, tune gear, or check hearing response."
+    ],
+    "f": [
+      [
+        "Which waveform is best for testing speakers cleanly?",
+        "A sine wave contains only the fundamental frequency without extra harmonics, making distortion or cabinet rattle easier to hear."
+      ],
+      [
+        "Could loud test tones damage headphones or hearing?",
+        "Yes, especially high frequencies or square waves. Always turn your system volume down before hitting play, then raise it slowly."
+      ]
+    ]
+  },
+  "noise-generator": {
+    "t": "White, Pink and Brown Noise Generator",
+    "d": "Play continuous white, pink, and brown noise right in your browser for deep focus, better sleep, sound masking, or acoustic testing with no downloads.",
+    "k": [
+      "white noise generator",
+      "pink noise generator",
+      "brown noise generator",
+      "background noise focus",
+      "sleep noise online"
+    ],
+    "i": "Generate steady masking sound on the fly without looping choppy audio tracks that give away the seam. Switch between crisp white noise, balanced pink noise, and warmer brown noise directly inside your browser for focus, rest, or audio checks.",
+    "s": [
+      "Choose between white, pink, or brown noise depending on the tone you prefer.",
+      "Adjust the playback volume to mask distracting room sounds comfortably.",
+      "Leave the tab running while you work, sleep, or run speaker tests."
+    ],
+    "f": [
+      [
+        "How do white, pink, and brown noise actually sound different?",
+        "White sounds bright and hissy like static, pink sounds softer like steady rain, and brown drops higher frequencies for a deep rumble."
+      ],
+      [
+        "Does this stream large audio files from the internet?",
+        "No. The noise is synthesized live inside your browser using math, so playback never loops audibly or burns mobile data."
+      ]
+    ]
+  },
+  "metronome": {
+    "t": "Online Metronome 30 to 260 BPM",
+    "d": "Practice in time with an accurate browser metronome featuring beat accents from 30 to 260 BPM, running cleanly on your device with no ads or signup.",
+    "k": [
+      "online metronome",
+      "bpm metronome",
+      "metronome with accents",
+      "practice metronome browser",
+      "tempo click track"
+    ],
+    "i": "Keep steady tempo during practice sessions with crisp audio clicks scheduled tightly by browser audio timing. Dial anywhere from slow 30 BPM subdivisions up to brisk 260 BPM passages and accent the downbeat so bars stay easy to feel.",
+    "s": [
+      "Set your target tempo between 30 and 260 BPM using the controls.",
+      "Configure beat accents to mark the downbeat clearly for your time signature.",
+      "Start the click track and keep the tab open while you practice."
+    ],
+    "f": [
+      [
+        "Why does this metronome stay steady compared to basic timers?",
+        "It uses browser audio scheduling rather than rough page intervals, keeping clicks tight even while other tasks run."
+      ],
+      [
+        "Can I hear clicks if my phone is on silent mode?",
+        "Mobile browsers often mute web audio when the hardware silent switch is flipped on, so turn silent mode off for practice."
+      ]
+    ]
+  },
+  "audio-inspector": {
+    "t": "Audio Inspector for Tags and Metadata",
+    "d": "Inspect any audio file's format, duration, sample rate, embedded tags, and waveform inside your browser without uploading recordings to a server.",
+    "k": [
+      "audio inspector online",
+      "audio metadata viewer",
+      "check sample rate audio",
+      "read audio tags browser",
+      "audio file info"
+    ],
+    "i": "Check technical audio details fast before dropping a clip into a video editor, podcast feed, or sampler. Open any file locally to view its format, length, sample rate, tags, and waveform preview without transmitting audio anywhere.",
+    "s": [
+      "Drop an audio file onto the inspector or pick one from disk.",
+      "Read the detected format, duration, sample rate, and embedded tag details.",
+      "Check the rendered waveform to spot clipping, silence, or abrupt endings."
+    ],
+    "f": [
+      [
+        "Why should I check sample rate before editing audio?",
+        "Mixing 44.1 kHz and 48 kHz recordings without realizing it can cause pitch or timing mismatches in certain DAWs and video tools."
+      ],
+      [
+        "Do my unreleased tracks get uploaded when checking tags?",
+        "No. Every metadata field and waveform preview is computed locally in your browser from the file you selected."
+      ]
+    ]
+  },
+  "audio-trimmer": {
+    "t": "Audio Trimmer and Cut to WAV",
+    "d": "Cut the exact section you want from any audio file and save the trimmed clip as WAV right inside your browser with no file uploads or watermarks.",
+    "k": [
+      "audio trimmer online",
+      "cut audio to wav",
+      "trim mp3 in browser",
+      "clip audio locally",
+      "free audio cutter"
+    ],
+    "i": "Snip out intros, mistakes, or ringtone clips from a longer recording without opening a heavy audio editor. Select your start and end points directly in the browser and download a clean uncompressed WAV copy of just the section you need.",
+    "s": [
+      "Load your audio file by dropping it onto the trimmer workspace.",
+      "Set the start and end positions for the segment you want to keep.",
+      "Preview the selection and export the cut section as a WAV file."
+    ],
+    "f": [
+      [
+        "Why does the trimmed clip save as WAV instead of MP3?",
+        "WAV stores uncompressed audio cleanly without adding another round of lossy compression, making it ideal for further editing."
+      ],
+      [
+        "Does trimming alter the original file on my computer?",
+        "No. The original stays untouched on your drive while the trimmed section downloads as a separate WAV file."
+      ]
+    ]
+  },
+  "video-frames": {
+    "t": "Video Frame Extractor to Images",
+    "d": "Capture crisp still frames from any video at exact timestamps or regular intervals inside your browser, saving image snapshots with no server uploads.",
+    "k": [
+      "video frame extractor",
+      "extract frames from video",
+      "save video frame as image",
+      "video to png frames",
+      "capture frame interval"
+    ],
+    "i": "Pull high resolution stills from a clip for thumbnails, bug reports, or reference boards without fumbling with screenshot shortcuts. Pick an exact moment or extract frames on a fixed interval straight inside your browser while the video stays local.",
+    "s": [
+      "Open a video file directly from your computer or drag it onto the page.",
+      "Choose a specific timestamp or set a repeating interval for extraction.",
+      "Grab the captured frames and download them as image files."
+    ],
+    "f": [
+      [
+        "Is extracting frames sharper than taking a screen capture?",
+        "Yes. Pulling frames straight from the decoded video keeps the native video resolution instead of scaling to your monitor window."
+      ],
+      [
+        "Can I extract stills from large private screen recordings?",
+        "Yes. Decoding happens locally in your browser tab, so large video files never waste bandwidth uploading to a server."
+      ]
+    ]
+  },
+  "video-trim": {
+    "t": "Trim Video Clips in Your Browser",
+    "d": "Cut a clip out of any video directly in your browser using real time recording output, keeping private footage on your device with zero uploads.",
+    "k": [
+      "trim video online",
+      "cut video clip browser",
+      "video trimmer no upload",
+      "shorten video locally",
+      "clip video free"
+    ],
+    "i": "Remove dead air at the start or end of a recording without uploading gigabytes to an online editor. Set your clip range and let your browser encode the trimmed video in real time so your original footage never leaves your machine.",
+    "s": [
+      "Load your video file into the trimmer from local storage.",
+      "Mark the start and end times for the section you want to keep.",
+      "Run the real time export and download your trimmed video copy."
+    ],
+    "f": [
+      [
+        "Why does trimming take about as long as the clip length?",
+        "Because your browser encodes the kept segment again in real time, a 20 second output clip takes roughly 20 seconds to render."
+      ],
+      [
+        "Will the original video file get overwritten?",
+        "No. Your browser saves the trimmed clip as a brand new file while leaving the original recording intact."
+      ]
+    ]
+  },
+  "audio-waveform": {
+    "t": "Audio Waveform Viewer and Image Export",
+    "d": "Render a clean waveform image from any audio file straight in your browser for podcasts, music previews, or cover art with no uploads required.",
+    "k": [
+      "audio waveform viewer",
+      "generate waveform image",
+      "waveform maker online",
+      "visualize audio file",
+      "audio to waveform png"
+    ],
+    "i": "Turn any song, voice memo, or podcast episode into a crisp visual waveform you can inspect or save as an image. Rendering runs directly on your device so you can see dynamic range and export clean graphics without uploading audio.",
+    "s": [
+      "Drop any audio file onto the viewer to decode it locally.",
+      "Wait for the waveform image to render across the full clip length.",
+      "Inspect peaks and quiet stretches or save the rendered waveform graphic."
+    ],
+    "f": [
+      [
+        "What can a waveform quickly tell me about a recording?",
+        "Dense flat blocks usually signal heavy compression or clipping, while clear gaps reveal pauses, breaths, and quiet intros."
+      ],
+      [
+        "Does rendering a waveform upload my audio file?",
+        "No. The audio is decoded and drawn right onto a canvas inside your browser tab."
+      ]
+    ]
+  },
+  "video-inspector": {
+    "t": "Video Metadata Inspector and Preview",
+    "d": "Inspect a video's duration, resolution, and frame preview inside your browser without uploading large clips or installing media info software.",
+    "k": [
+      "video metadata viewer",
+      "video inspector online",
+      "check video resolution",
+      "video duration checker",
+      "video info browser"
+    ],
+    "i": "Verify video dimensions, total runtime, and visual content before uploading a clip to social platforms or handing it to a client. Because inspection happens locally, even multi gigabyte screen captures load fast without waiting on network transfers.",
+    "s": [
+      "Select or drag a video file from your device onto the page.",
+      "Review the reported duration and pixel resolution details.",
+      "Scrub or glance at the frame preview to confirm you picked the right clip."
+    ],
+    "f": [
+      [
+        "Why might some video formats fail to preview in the browser?",
+        "Browsers only decode codecs they natively support, so uncommon container or codec combos may not load for playback."
+      ],
+      [
+        "Is there a file size limit for checking metadata locally?",
+        "There is no server upload cap because the browser inspects the file directly from disk."
+      ]
+    ]
+  },
+  "video-thumbnails": {
+    "t": "Video Thumbnail Grid Generator",
+    "d": "Generate an evenly spaced grid of thumbnail previews from any video directly in your browser for quick visual contact sheets with zero uploads.",
+    "k": [
+      "video thumbnails generator",
+      "video contact sheet",
+      "grid of video frames",
+      "even spaced video previews",
+      "video storyboard maker"
+    ],
+    "i": "See an entire video at a glance by capturing evenly spaced thumbnails arranged into one clean contact sheet grid. Great for reviewing long recordings, organizing footage libraries, or sharing quick visual summaries without scrubbing through timelines.",
+    "s": [
+      "Load a video file locally into the thumbnail grid tool.",
+      "Choose how many evenly spaced preview frames you want in the layout.",
+      "Generate the sheet and save the finished thumbnail grid image."
+    ],
+    "f": [
+      [
+        "How does the tool choose which frames appear in the grid?",
+        "It divides the total runtime into equal intervals so the sheet covers the opening, middle, and ending of the clip evenly."
+      ],
+      [
+        "Do long recordings need to upload before thumbnails appear?",
+        "No. Your browser seeks through the local file and stitches the thumbnail grid directly on your device."
+      ]
+    ]
+  },
+  "video-to-gif": {
+    "t": "Video to GIF Converter in Browser",
+    "d": "Turn a short video clip into a shareable animated GIF straight inside your browser without watermarks, signup forms, or uploading raw footage.",
+    "k": [
+      "video to gif converter",
+      "convert clip to gif",
+      "mp4 to gif browser",
+      "make animated gif from video",
+      "no watermark gif maker"
+    ],
+    "i": "Convert short product demos, bug captures, or funny moments into lightweight animated GIFs that loop automatically in chats and docs. Everything encodes locally in your browser tab so you skip upload queues and keep your clips private.",
+    "s": [
+      "Drop a short video file into the converter or pick one from disk.",
+      "Select the portion and settings you want for your animated loop.",
+      "Encode the animation locally and download the finished GIF file."
+    ],
+    "f": [
+      [
+        "Why do GIFs sometimes turn out much larger than the source video?",
+        "GIF uses older frame compression without modern video motion prediction, so shorter clips and smaller dimensions keep file sizes reasonable."
+      ],
+      [
+        "Will there be a watermark stamped onto my GIF?",
+        "No. Every converted animation downloads completely clean with no branding or overlays."
+      ]
+    ]
+  },
+  "audio-spectrogram": {
+    "t": "Audio Spectrogram and Pitch Viewer",
+    "d": "Visualize audio frequencies over time as a spectrogram and spot the dominant pitch directly in your browser with no uploads or audio software needed.",
+    "k": [
+      "audio spectrogram online",
+      "frequency analyzer browser",
+      "find dominant pitch audio",
+      "spectrogram viewer",
+      "visualize audio frequencies"
+    ],
+    "i": "See what a waveform alone hides by plotting frequency energy across time as a detailed spectrogram image. Spot hums, whistles, overtones, and the dominant pitch inside any recording while keeping the entire audio file on your computer.",
+    "s": [
+      "Open an audio file directly inside the spectrogram viewer.",
+      "Inspect the frequency plot across time to locate strong bands or unwanted noise.",
+      "Read the dominant pitch readout to identify the core tone in the clip."
+    ],
+    "f": [
+      [
+        "What makes a spectrogram different from a standard waveform?",
+        "A waveform shows loudness over time, while a spectrogram splits loudness across frequency bands so you can see pitches and noise floors."
+      ],
+      [
+        "Can this help track down background hum in voice recordings?",
+        "Yes. Constant mains hum or fan whine shows up immediately as straight horizontal lines running across the plot."
+      ]
+    ]
+  },
+  "extract-audio": {
+    "t": "Extract Audio from Video as WAV",
+    "d": "Pull the soundtrack from any video file and save it as uncompressed WAV with optional trimming and fades right in your browser, with zero uploads.",
+    "k": [
+      "extract audio from video",
+      "video to wav converter",
+      "save video soundtrack",
+      "rip audio from mp4 browser",
+      "trim extracted audio"
+    ],
+    "i": "Separate spoken dialogue, music, or sound effects from a video without installing desktop converters. Load the video locally, optionally trim the range or add smooth fades, and export a clean WAV soundtrack directly from your browser.",
+    "s": [
+      "Drop your video file onto the page or choose it from disk.",
+      "Optionally set trim points and apply fade in or fade out envelopes.",
+      "Extract and download the isolated soundtrack as an uncompressed WAV file."
+    ],
+    "f": [
+      [
+        "Why export extracted video audio as WAV?",
+        "Saving to WAV avoids another round of lossy encoding so you can edit, transcribe, or master the track cleanly later."
+      ],
+      [
+        "Do big video files have to upload just to grab the audio?",
+        "No. The soundtrack is decoded and exported completely inside your browser tab."
+      ]
+    ]
+  },
+  "audio-volume": {
+    "t": "Change Audio Volume Online",
+    "d": "Make quiet recordings louder or loud tracks quieter with optional fades directly in your browser, downloading a clean processed file with no uploads.",
+    "k": [
+      "change audio volume",
+      "make audio louder online",
+      "lower audio volume browser",
+      "boost voice recording",
+      "audio gain tool"
+    ],
+    "i": "Fix overly quiet voice memos or dial back hot sound effects without launching a full multitrack studio. Adjust the overall gain level, add gentle fades if needed, and export your updated audio right inside your browser.",
+    "s": [
+      "Load the audio file you want to make louder or quieter.",
+      "Adjust the volume level and turn on optional fades at either end.",
+      "Preview the updated balance and save your processed audio file."
+    ],
+    "f": [
+      [
+        "What happens if I boost volume too high?",
+        "Pushing peaks past maximum digital level causes clipping and harsh distortion, so listen to loud spots before exporting."
+      ],
+      [
+        "Does adjusting volume send my audio to a cloud server?",
+        "No. Gain changes and fades are rendered locally inside your browser."
+      ]
+    ]
+  },
+  "audio-fade": {
+    "t": "Audio Fade In and Fade Out Tool",
+    "d": "Add smooth fade in and fade out transitions to any audio clip right in your browser to eliminate harsh cuts and pops, with zero uploads needed.",
+    "k": [
+      "audio fade in out",
+      "fade audio online",
+      "smooth audio ending",
+      "remove click audio start",
+      "add fade to mp3 wav"
+    ],
+    "i": "Hard cuts at the beginning or end of a recording often sound abrupt or produce tiny clicks. Apply smooth fade in and fade out ramps inside your browser so intros ease in naturally and endings trail off cleanly.",
+    "s": [
+      "Drop your audio clip into the fade tool.",
+      "Set the length of your fade in and fade out transitions.",
+      "Preview the softened edges and download the finished audio file."
+    ],
+    "f": [
+      [
+        "How long should a fade be just to prevent clicks?",
+        "A very short fade of a fraction of a second removes pops at edits without noticeably delaying the start of speech or music."
+      ],
+      [
+        "Can I apply a fade out only while leaving the start untouched?",
+        "Yes. Set the fade in duration to zero and adjust only the fade out length to taper the end."
+      ]
+    ]
+  },
+  "video-crop": {
+    "t": "Crop Video to 1:1, 9:16, 4:5 or 16:9",
+    "d": "Reframe any video to 1:1, 9:16, 4:5, or 16:9 aspect ratios right in your browser for social feeds and widescreen displays, with no file uploads.",
+    "k": [
+      "crop video online",
+      "crop video to 9:16",
+      "crop video to 1:1",
+      "change video aspect ratio",
+      "reframe video browser"
+    ],
+    "i": "Turn landscape recordings into vertical clips for shorts, square posts, or portrait feeds without handing footage to a third party service. Choose standard aspect presets like 1:1, 9:16, 4:5, or 16:9 and export the cropped video locally.",
+    "s": [
+      "Load your source video file directly inside the browser cropper.",
+      "Pick your target preset ratio from 1:1, 9:16, 4:5, or 16:9 and frame the shot.",
+      "Export the cropped video copy directly to your computer."
+    ],
+    "f": [
+      [
+        "Will cropping stretch or distort the image?",
+        "No. Cropping trims pixels outside your chosen frame ratio so faces and text keep their natural proportions."
+      ],
+      [
+        "Which preset works best for vertical phone videos?",
+        "Choose 9:16 for full screen vertical stories and shorts, or 4:5 when you want a tall feed post that takes extra height."
+      ]
+    ]
+  },
+  "video-compress": {
+    "t": "Compress Video File Size in Browser",
+    "d": "Shrink large videos by lowering resolution and bitrate right inside your browser so clips fit email or chat limits without uploading private footage.",
+    "k": [
+      "compress video online",
+      "reduce video file size",
+      "shrink video bitrate",
+      "compress mp4 in browser",
+      "smaller video no upload"
+    ],
+    "i": "Cut down oversized screen recordings and phone clips before sending them over chat, email, or bug trackers. Lower the resolution and target bitrate right in your browser to trade excess file weight for fast sharing while keeping footage local.",
+    "s": [
+      "Drop the large video file you want to shrink onto the page.",
+      "Lower the output resolution and bitrate settings to target a smaller size.",
+      "Encode locally and save the lighter copy for easy sharing."
+    ],
+    "f": [
+      [
+        "Which setting shrinks file size the fastest?",
+        "Lowering bitrate directly caps data per second, while dropping resolution helps keep the picture cleaner at lower bitrates."
+      ],
+      [
+        "Is quality loss permanent on my original video?",
+        "No. Your original stays untouched on disk, so you can always try a higher bitrate if the compressed copy looks too soft."
+      ]
+    ]
+  },
+  "video-resize": {
+    "t": "Resize Video Dimensions in Browser",
+    "d": "Scale any video down to custom pixel dimensions directly in your browser without watermarks or server uploads, keeping aspect ratio intact.",
+    "k": [
+      "resize video online",
+      "scale video resolution",
+      "change video dimensions",
+      "downscale video browser",
+      "resize mp4 locally"
+    ],
+    "i": "Downscale heavy 4K footage or oversized desktop captures to practical web dimensions before embedding or sharing. Set your desired target size inside the browser and render a lighter resized file locally without sending clips anywhere.",
+    "s": [
+      "Select or drag your video file into the resizer.",
+      "Enter the smaller width or height you need for the output video.",
+      "Process the resized copy locally and download it to your device."
+    ],
+    "f": [
+      [
+        "Should I downscale a video instead of only cropping it?",
+        "Yes, if you want to keep the entire picture visible while reducing pixel count for faster playback and smaller file sizes."
+      ],
+      [
+        "Does resizing keep my footage private?",
+        "Yes. Scaling and encoding run locally inside your browser tab without uploading video frames to any server."
+      ]
+    ]
+  },
+  "mute-video": {
+    "t": "Remove Audio from Video Locally",
+    "d": "Create a completely silent copy of any video by stripping its audio track straight inside your browser, with zero uploads and no watermarks added.",
+    "k": [
+      "remove audio from video",
+      "mute video online",
+      "strip sound from video",
+      "silent video maker",
+      "delete audio track browser"
+    ],
+    "i": "Strip embarrassing background chatter, desk bumps, or stray mic noise out of screen captures before sharing them in chats or documentation. Export a clean silent copy directly in your browser without sending private recordings to external servers.",
+    "s": [
+      "Drop the video file containing unwanted sound into the tool.",
+      "Verify the clip is ready for silent output processing.",
+      "Save the new muted copy of your video with its audio track stripped."
+    ],
+    "f": [
+      [
+        "Does muting delete the audio from my original file?",
+        "No. It produces a separate silent copy so your original video keeps its sound intact for backup."
+      ],
+      [
+        "Can I mute a sensitive internal screen recording safely?",
+        "Yes. Audio removal happens right inside your browser so internal footage stays off external servers."
+      ]
+    ]
+  },
+  "screen-recorder": {
+    "t": "Online Screen Recorder with Audio",
+    "d": "Record your full screen, a single window, or a browser tab with optional microphone and system audio right in your browser, with zero uploads.",
+    "k": [
+      "online screen recorder",
+      "record screen in browser",
+      "screen recorder with audio",
+      "record tab with sound",
+      "free screen capture"
+    ],
+    "i": "Capture walkthroughs, bug reproductions, or quick tutorials directly inside your browser with no extra desktop app to install. Pick your whole display, a specific window, or one tab, include mic or system sound as needed, and save locally.",
+    "s": [
+      "Choose whether to record your full screen, an app window, or a single tab.",
+      "Toggle microphone or system audio capture depending on what you want recorded.",
+      "Start recording, stop when finished, and download the video straight to your device."
+    ],
+    "f": [
+      [
+        "Why is system audio missing when recording a window or screen?",
+        "Browser support for capturing system audio varies by operating system, and tab sharing usually provides the most reliable internal audio."
+      ],
+      [
+        "Where does my screen recording get saved?",
+        "Video stays in browser memory until you stop and download it locally; nothing streams to a remote server."
+      ]
+    ]
+  },
+  "webcam-recorder": {
+    "t": "Webcam Recorder with Microphone",
+    "d": "Record video straight from your webcam and microphone inside your browser, then save the clip locally with no account, watermark, or cloud upload.",
+    "k": [
+      "webcam recorder online",
+      "record camera in browser",
+      "webcam video with mic",
+      "browser video recorder",
+      "free webcam capture"
+    ],
+    "i": "Record quick video updates, introductions, or webcam checks straight from the browser tab you already have open. Capture both camera and microphone locally so private takes never sit on a third party cloud waiting to download.",
+    "s": [
+      "Grant browser permission for both your camera and microphone.",
+      "Check your framing and audio input before hitting the record button.",
+      "Stop recording when done and download the saved video clip to disk."
+    ],
+    "f": [
+      [
+        "Can I record video without saving it to anyone else's cloud?",
+        "Yes. Recording happens locally inside your browser tab and downloads directly onto your computer."
+      ],
+      [
+        "Why might my webcam fail to start in the recorder?",
+        "Another call app like Zoom or Meet may already be using the camera, or camera permission might be blocked in site settings."
+      ]
+    ]
+  },
+  "voice-recorder": {
+    "t": "Online Voice Recorder to WebM, M4A or WAV",
+    "d": "Record clean microphone audio directly in your browser and download your take as WebM, M4A, or uncompressed WAV with zero uploads or accounts needed.",
+    "k": [
+      "online voice recorder",
+      "record mic in browser",
+      "voice recorder to wav",
+      "microphone recorder online",
+      "save audio webm m4a wav"
+    ],
+    "i": "Capture voice notes, podcast drafts, or quick sound ideas using your microphone without opening a desktop DAW. Choose compressed WebM or M4A output for tiny files, or export uncompressed WAV when you plan to edit the recording later.",
+    "s": [
+      "Allow microphone access when your browser asks for permission.",
+      "Start recording your voice or acoustic source and stop when finished.",
+      "Download your finished take as WebM, M4A, or uncompressed WAV."
+    ],
+    "f": [
+      [
+        "When should I pick WAV over WebM or M4A?",
+        "Pick WAV when you want lossless quality for editing or archiving, and choose WebM or M4A for compact clips that share easily."
+      ],
+      [
+        "Does the recorder upload my voice notes while capturing?",
+        "No. Audio stays entirely inside your browser session until you save the file to your device."
+      ]
+    ]
+  },
+  "audio-speed": {
+    "t": "Change Audio Speed Like a Tape",
+    "d": "Speed up or slow down any audio file where pitch follows speed just like a classic tape machine, processed completely locally inside your browser.",
+    "k": [
+      "change audio speed",
+      "speed up audio with pitch",
+      "tape speed effect online",
+      "slow down audio tape style",
+      "varispeed audio browser"
+    ],
+    "i": "Recreate classic varispeed tape effects where speeding a clip up raises the pitch and slowing it down deepens the voice. Processing runs right in your browser so you can experiment with creative playback speeds without uploading samples.",
+    "s": [
+      "Load your audio clip by dropping it into the speed tool.",
+      "Dial the playback rate higher or lower to hear speed and pitch move together.",
+      "Render and download your varispeed audio file locally."
+    ],
+    "f": [
+      [
+        "How is tape style speed different from tempo change?",
+        "Here pitch moves naturally with playback speed like a vinyl record or cassette, instead of keeping voices at their original pitch."
+      ],
+      [
+        "Does doubling the speed cut the clip length in half?",
+        "Yes. A 2x rate plays twice as fast, halves the duration, and raises the pitch by one full octave."
+      ]
+    ]
+  },
+  "audio-tempo": {
+    "t": "Change Audio Tempo and Keep Pitch",
+    "d": "Make audio faster or slower without the chipmunk effect by preserving original pitch right inside your browser, great for speech and music practice.",
+    "k": [
+      "change audio tempo keep pitch",
+      "speed up audio no chipmunk",
+      "slow down song keep pitch",
+      "time stretch audio online",
+      "practice audio slower"
+    ],
+    "i": "Slow down a tricky guitar solo to learn every note or speed up a lecture while keeping voices natural. Time stretching adjusts duration without shifting pitch like a tape deck, and everything processes locally inside your browser.",
+    "s": [
+      "Drop your song, podcast, or recording into the tempo changer.",
+      "Select a slower or faster tempo factor while keeping pitch locked.",
+      "Preview the result and export the time stretched audio file."
+    ],
+    "f": [
+      [
+        "Why does slowing down a song help with learning instruments?",
+        "Keeping the original pitch means you can play along in the same key without retuning your instrument while catching fast passages."
+      ],
+      [
+        "Can extreme tempo changes sound slightly watery?",
+        "Yes. Pushing speech or music far beyond normal speeds introduces audible stretching artifacts, so moderate steps sound cleanest."
+      ]
+    ]
+  },
+  "audio-pitch": {
+    "t": "Audio Pitch Shifter in Semitones",
+    "d": "Shift any audio clip up or down in semitones while preserving its exact length right inside your browser, with no file uploads or plugin installs.",
+    "k": [
+      "audio pitch shifter",
+      "shift pitch semitones",
+      "change song key online",
+      "pitch shift keep length",
+      "transpose audio browser"
+    ],
+    "i": "Transpose a backing track to fit your vocal range or tweak a sound effect higher or lower without changing its timing. Shift pitch cleanly by semitones directly inside your browser so your audio stays strictly on your computer.",
+    "s": [
+      "Open the audio file you want to transpose higher or lower.",
+      "Choose how many semitones up or down to shift the pitch.",
+      "Render the shifted copy while keeping original duration and download it."
+    ],
+    "f": [
+      [
+        "Will shifting pitch change the tempo or length of my song?",
+        "No. The clip keeps its original duration and beat alignment while only the musical pitch moves up or down."
+      ],
+      [
+        "How many semitones equal a full octave jump?",
+        "Twelve semitones move the audio one full octave higher or lower, though small shifts of one to three semitones sound most natural."
+      ]
+    ]
+  },
+  "reverse-audio": {
+    "t": "Reverse Audio Online Backwards",
+    "d": "Flip any audio recording backwards directly inside your browser to create reverse swells, sound effects, or hidden message checks with zero uploads.",
+    "k": [
+      "reverse audio online",
+      "play audio backwards",
+      "flip recording reverse",
+      "reverse mp3 wav browser",
+      "backwards sound maker"
+    ],
+    "i": "Build cinematic reverse cymbal swells, quirky vocal effects, or simply hear what a clip sounds like played tail first. Your browser reverses the decoded samples right on your device so you can preview and save the flipped file quickly.",
+    "s": [
+      "Drop an audio recording or sound effect into the tool.",
+      "Process the file so the audio timeline flips from end to start.",
+      "Play back the reversed sound and save the output file locally."
+    ],
+    "f": [
+      [
+        "What kinds of sounds work best for reverse transitions?",
+        "Cymbals, piano chords, and reverb tails turn into smooth rising swells that build tension right before a drop or cut."
+      ],
+      [
+        "Does reversing audio lose sound quality?",
+        "Flipping sample order is mathematically lossless, though saving into a fresh export format keeps the result separate from your original."
+      ]
+    ]
+  },
+  "normalize-audio": {
+    "t": "Normalize Audio Peak Level Online",
+    "d": "Raise quiet recordings so the loudest peak hits your chosen target level cleanly inside your browser, keeping full dynamics and zero uploads.",
+    "k": [
+      "normalize audio online",
+      "peak normalize audio",
+      "boost quiet audio evenly",
+      "audio level normalizer",
+      "match peak volume browser"
+    ],
+    "i": "Bring under recorded voice clips or quiet tracks up to a healthy level without manually guessing gain amounts. Peak normalization measures the single loudest sample and raises the whole clip evenly so it hits your target ceiling cleanly.",
+    "s": [
+      "Load your quiet audio recording into the normalizer.",
+      "Set your target peak ceiling just below clipping if you want headroom.",
+      "Apply normalization locally and download the leveled audio file."
+    ],
+    "f": [
+      [
+        "Does peak normalization change the balance between quiet and loud parts?",
+        "No. It shifts the entire recording up or down by one constant gain value, preserving all natural dynamics."
+      ],
+      [
+        "Why set the target slightly below 0 dB instead of hitting 0 dB exactly?",
+        "Leaving a tiny bit of headroom prevents clipping later when you convert the file to lossy formats like MP3 or AAC."
+      ]
+    ]
+  },
+  "remove-silence": {
+    "t": "Remove Silence from Audio Recordings",
+    "d": "Automatically cut long dead pauses and trim silent starts and ends from podcasts or voice recordings right in your browser with no file uploads.",
+    "k": [
+      "remove silence from audio",
+      "cut pauses voice recording",
+      "trim silent start end",
+      "strip dead air podcast",
+      "auto trim audio silence"
+    ],
+    "i": "Tighten rambling voice memos, lectures, or raw podcast takes by stripping awkward dead air automatically. The tool spots quiet stretches and trims silent lead ins and endings right inside your browser so your recordings stay private.",
+    "s": [
+      "Drop your voice recording or audio track onto the page.",
+      "Adjust silence detection settings to control how aggressively pauses get cut.",
+      "Run processing and download the tightened audio file locally."
+    ],
+    "f": [
+      [
+        "Could aggressive settings accidentally clip soft consonants or breaths?",
+        "Yes. If the threshold sits too high, quiet speech endings can get trimmed, so preview after processing to make sure words sound natural."
+      ],
+      [
+        "Does removing pauses keep private interviews off external servers?",
+        "Yes. Silence scanning and trimming run completely inside your browser tab."
+      ]
+    ]
+  },
+  "stereo-to-mono": {
+    "t": "Stereo to Mono and Channel Converter",
+    "d": "Mix stereo recordings down to mono, duplicate mono to stereo, swap left and right channels, or extract one channel right inside your browser.",
+    "k": [
+      "stereo to mono converter",
+      "mono to stereo duplicate",
+      "swap left right audio",
+      "extract left right channel",
+      "audio channel splitter"
+    ],
+    "i": "Fix recordings where a microphone only captured on the left side, or combine stereo stems cleanly down to a single mono channel. Mix, duplicate, swap, or extract individual channels locally inside your browser with zero uploads.",
+    "s": [
+      "Load your stereo or mono audio file into the channel tool.",
+      "Pick your mode to mix down to mono, duplicate to stereo, swap, or isolate a channel.",
+      "Render the corrected layout locally and download the updated file."
+    ],
+    "f": [
+      [
+        "How do I fix an interview where voices only play in one ear?",
+        "Extract the working channel or convert the file to mono so the same voice plays evenly through both speakers or headphones."
+      ],
+      [
+        "What does swapping channels actually do?",
+        "It moves everything from the left channel to the right and vice versa, which fixes flipped mic setups or reversed stereo tracks."
+      ]
+    ]
+  },
+  "audio-converter": {
+    "t": "Audio to WAV Converter 16, 24 or 32 Bit",
+    "d": "Convert MP3, M4A, Ogg, FLAC, or video audio tracks into clean WAV files with selectable 16, 24, or 32 bit depth and sample rate in your browser.",
+    "k": [
+      "audio to wav converter",
+      "mp3 to wav online",
+      "flac m4a ogg to wav",
+      "convert audio 24 bit wav",
+      "change wav sample rate"
+    ],
+    "i": "Turn MP3, M4A, Ogg, FLAC, or even audio pulled from video files into standardized uncompressed WAV ready for any editor or sampler. Pick 16, 24, or 32 bit depth and your required sample rate while everything converts locally.",
+    "s": [
+      "Drop an MP3, M4A, Ogg, FLAC, or video file into the converter.",
+      "Choose your output bit depth from 16, 24, or 32 bit plus your target sample rate.",
+      "Convert locally and download your fresh uncompressed WAV file."
+    ],
+    "f": [
+      [
+        "Does converting an MP3 to WAV restore lost quality?",
+        "No. Converting stops further compression loss and gives editors an uncompressed file, but audio discarded by MP3 cannot come back."
+      ],
+      [
+        "Which sample rate and bit depth should I pick for video editing?",
+        "48 kHz at 24 bit is standard for most video timelines, while 44.1 kHz at 16 bit matches classic CD audio."
+      ]
+    ]
+  },
+  "audio-joiner": {
+    "t": "Audio Joiner with Gaps and Crossfades",
+    "d": "Merge multiple audio clips into one continuous track with optional silent gaps or smooth crossfades right inside your browser, with no uploads needed.",
+    "k": [
+      "audio joiner online",
+      "merge audio files browser",
+      "combine mp3 wav clips",
+      "join audio with crossfade",
+      "stitch podcast tracks"
+    ],
+    "i": "Combine separate voice segments, intros, outros, or song ideas into one continuous recording without opening a full DAW. Arrange your clips in order, add breathing room with gaps or blend transitions with crossfades, and export directly from your browser.",
+    "s": [
+      "Add all the audio clips you want to stitch together into one track.",
+      "Order the clips and choose silent gaps or smooth crossfades between joins.",
+      "Render the combined timeline locally and download the finished file."
+    ],
+    "f": [
+      [
+        "When should I pick a crossfade over a silent gap?",
+        "Crossfades blend overlapping tails smoothly for music or ambient beds, while gaps work best between separate spoken thoughts or tracks."
+      ],
+      [
+        "Can I combine recordings that started in different formats?",
+        "Yes. Your browser decodes supported audio files into a unified buffer before joining them into a single export."
+      ]
+    ]
+  },
+  "frequency-sweep": {
+    "t": "Audio Frequency Sweep Generator",
+    "d": "Play a continuous tone gliding smoothly from low to high frequencies in your browser to test speakers, subwoofers, headphones, or hearing range.",
+    "k": [
+      "frequency sweep generator",
+      "audio sweep test",
+      "test speaker resonance",
+      "hearing range sweep",
+      "sine sweep online"
+    ],
+    "i": "Sweep smoothly from deep bass up into airy highs to uncover rattling speaker enclosures, dead spots in a room, or rough limits of your hearing. The glide generates live inside your browser audio engine with zero downloads needed.",
+    "s": [
+      "Set your starting low frequency, ending high frequency, and sweep duration.",
+      "Lower your device volume first so sudden resonant peaks stay comfortable.",
+      "Start the sweep and listen closely for rattles, dropouts, or volume dips."
+    ],
+    "f": [
+      [
+        "What does a buzzing rattle during a low sweep usually mean?",
+        "A cabinet panel, desk object, or loose screw is resonating at that exact frequency and needs tightening or padding."
+      ],
+      [
+        "Why might my speakers go quiet near the very bottom of the sweep?",
+        "Small laptop and phone speakers physically cannot move enough air to reproduce deep bass frequencies strongly."
+      ]
+    ]
+  },
+  "binaural-beats": {
+    "t": "Binaural Beats Generator for Headphones",
+    "d": "Generate slightly different tones in your left and right ears inside your browser to create binaural beats while wearing stereo headphones.",
+    "k": [
+      "binaural beats generator",
+      "online binaural tones",
+      "headphone beat frequency",
+      "focus binaural audio",
+      "stereo sine beats"
+    ],
+    "i": "Send one steady frequency to your left ear and a slightly offset pitch to your right ear so your brain perceives a gentle rhythmic pulse. Synthesized live with browser audio oscillators so you can tune the beat cleanly without streaming audio loops.",
+    "s": [
+      "Put on stereo headphones so left and right ears receive separate channels.",
+      "Choose your carrier tone and the beat offset frequency between each ear.",
+      "Start playback at a gentle background volume for focus or relaxation."
+    ],
+    "f": [
+      [
+        "Do binaural beats work through regular speakers?",
+        "No. Speakers blend both tones in the room air before reaching your ears, so you need headphones for proper channel separation."
+      ],
+      [
+        "How does the beat frequency get calculated?",
+        "It equals the exact difference in hertz between the left and right tones, such as 200 Hz left and 210 Hz right producing a 10 Hz beat."
+      ]
+    ]
+  },
+  "dtmf-generator": {
+    "t": "DTMF Telephone Keypad Tone Generator",
+    "d": "Generate authentic dual tone telephone keypad sounds for any sequence of digits right inside your browser for testing, audio cues, or projects.",
+    "k": [
+      "dtmf tone generator",
+      "phone keypad tones online",
+      "dual tone multi frequency",
+      "dial tone sound generator",
+      "telephone touch tones"
+    ],
+    "i": "Type any phone number or keypad sequence including star and hash symbols to play the exact dual tone pairs real touch tone phones produce. Everything synthesizes cleanly in your browser using pure paired sine waves.",
+    "s": [
+      "Type the digits or tap the keypad characters you want to generate.",
+      "Adjust playback timing or tone duration if you need faster or slower dialing.",
+      "Play the authentic DTMF sequence live straight from your speakers."
+    ],
+    "f": [
+      [
+        "What makes each phone keypad button sound distinct?",
+        "Every key combines one specific row frequency and one column frequency simultaneously, forming a unique dual tone chord."
+      ],
+      [
+        "Can these sounds trigger real automated phone menus?",
+        "Sometimes, when played clearly near a microphone without heavy room echo, though real line audio works more reliably."
+      ]
+    ]
+  },
+  "video-rotate": {
+    "t": "Rotate and Flip Video in Browser",
+    "d": "Turn sideways videos upright or mirror clips horizontally and vertically straight inside your browser with zero uploads and no watermarks added.",
+    "k": [
+      "rotate video online",
+      "flip video horizontally",
+      "turn sideways video upright",
+      "mirror video browser",
+      "fix rotated video"
+    ],
+    "i": "Fix phone footage that got recorded sideways or unmirror selfie videos with backwards text in seconds. Rotate to the correct orientation or flip horizontally and vertically right inside your browser without uploading private clips.",
+    "s": [
+      "Load your sideways or mirrored video file directly into the tool.",
+      "Choose the rotation angle or horizontal and vertical flip you need.",
+      "Preview the upright framing and save the corrected video file locally."
+    ],
+    "f": [
+      [
+        "When should I flip a video instead of rotating it?",
+        "Rotate when the horizon is sideways or upside down, and flip horizontally when text or signs appear mirrored backwards."
+      ],
+      [
+        "Does fixing orientation modify the original clip on my disk?",
+        "No. It exports a fresh upright video copy while leaving your source file unchanged."
+      ]
+    ]
+  },
+  "video-speed": {
+    "t": "Change Video Speed and Keep Audio Pitch",
+    "d": "Speed up or slow down any video right inside your browser while keeping the audio pitch natural, ideal for tutorials, time lapses, and slow motion.",
+    "k": [
+      "change video speed online",
+      "speed up video keep pitch",
+      "slow motion video browser",
+      "adjust playback speed mp4",
+      "video speed controller"
+    ],
+    "i": "Condense long screen captures into brisk walkthroughs or slow down quick actions so every detail is easy to follow. Audio pitch stays natural rather than turning high or booming, and the entire export runs locally inside your browser.",
+    "s": [
+      "Open the video clip you want to speed up or slow down.",
+      "Pick your target playback multiplier for faster or slower motion.",
+      "Export the retimed clip locally and download your updated video."
+    ],
+    "f": [
+      [
+        "Will voices sound squeaky when I speed up a tutorial video?",
+        "No. Audio pitch preservation keeps spoken dialogue sounding natural even when the video moves faster."
+      ],
+      [
+        "Why does slow motion sometimes look choppy?",
+        "Slowing down a 30 fps clip spreads fewer frames across each second; clips shot at 60 fps stay noticeably smoother."
+      ]
+    ]
+  },
+  "video-converter": {
+    "t": "Video Converter for WebM and MP4",
+    "d": "Convert videos between formats into WebM or MP4 using your browser's built in encoder right on your device, with zero uploads or watermarks.",
+    "k": [
+      "video converter online",
+      "convert video to webm",
+      "convert video to mp4",
+      "browser video encoder",
+      "webm mp4 converter no upload"
+    ],
+    "i": "Encode videos again into modern WebM or MP4 formats straight inside your browser without uploading heavy files to slow conversion queues. Output options match whatever codecs your current browser supports natively, keeping footage completely private.",
+    "s": [
+      "Load the source video file from your computer into the converter.",
+      "Pick WebM or MP4 depending on what your browser can encode.",
+      "Run the local conversion and download the newly encoded video file."
+    ],
+    "f": [
+      [
+        "Why are certain output formats unavailable in my browser?",
+        "Browser video encoding depends on built in system and browser codecs, so Chrome, Safari, and Firefox expose different format options."
+      ],
+      [
+        "Is there a watermark or length cap when converting locally?",
+        "No. Conversions run directly on your hardware without server limits, login walls, or watermark stamps."
+      ]
+    ]
+  },
+  "mp3-to-wav": {
+    "t": "MP3 to WAV Converter Free, No Upload",
+    "d": "Decode MP3 audio tracks locally and export uncompressed PCM WAV files ready for editors and DAWs. Runs directly inside your browser.",
+    "k": [
+      "mp3 to wav",
+      "convert mp3 to wav",
+      "mp3 to wav converter",
+      "mp3 to pcm wav",
+      "audio mp3 to wav"
+    ],
+    "i": "Convert compressed MP3 files into uncompressed WAV audio for video editors, soundboards, and audio tools that prefer PCM input. Decoding runs inside your browser with selectable sample rate and bit depth.",
+    "s": [
+      "Drop an MP3 file into the audio loader above.",
+      "Choose your target sample rate and bit depth if changing defaults.",
+      "Preview the waveform and download the exported WAV track."
+    ],
+    "f": [
+      [
+        "Will converting MP3 to WAV restore lost quality?",
+        "No. Decoding writes existing audio as uncompressed PCM samples, so it improves editor compatibility rather than restoring lost detail."
+      ],
+      [
+        "Which sample rates can I export?",
+        "Choose from 8000 Hz up to 96000 Hz, or keep the source track sample rate unchanged."
+      ]
+    ]
+  },
+  "mp4-to-webm": {
+    "t": "MP4 to WebM Converter in Your Browser",
+    "d": "Convert MP4 videos into web ready WebM files with bitrate, frame rate, and resolution controls. Local encoding with zero server upload.",
+    "k": [
+      "mp4 to webm",
+      "convert mp4 to webm",
+      "mp4 to webm converter",
+      "video to webm online",
+      "compress mp4 to webm"
+    ],
+    "i": "Re encode MP4 video clips into open WebM format directly in your browser using MediaRecorder. Trim length, scale resolution, or mute audio before exporting with no upload queue.",
+    "s": [
+      "Drop an MP4 file into the converter above.",
+      "Confirm WebM is selected as the output format and tune quality or scale.",
+      "Start encoding and download your finished WebM file when complete."
+    ],
+    "f": [
+      [
+        "How fast does browser video conversion run?",
+        "MediaRecorder encodes frames in real time, so a 30 second clip takes about 30 seconds to export."
+      ],
+      [
+        "Can I remove the audio track during conversion?",
+        "Yes. Check the mute option before exporting to produce a silent WebM clip."
+      ]
+    ]
+  },
+  "webm-to-mp4": {
+    "t": "WebM to MP4 Converter Free Online",
+    "d": "Re encode WebM recordings into MP4 format locally where your browser supports MP4 recording. Trim, resize, and save with zero uploads.",
+    "k": [
+      "webm to mp4",
+      "convert webm to mp4",
+      "webm to mp4 converter",
+      "screen recording to mp4",
+      "webm video to mp4"
+    ],
+    "i": "Turn browser screen captures and WebM clips into MP4 files for sharing on apps that reject WebM. Encoding runs locally on your machine and respects your chosen bitrate, scale, and trim range.",
+    "s": [
+      "Drop a WebM recording into the box above.",
+      "Leave MP4 selected as the target format and adjust quality if needed.",
+      "Run the export and save your MP4 video locally."
+    ],
+    "f": [
+      [
+        "Does every browser support MP4 export?",
+        "MP4 output depends on your browser MediaRecorder codec support, such as modern Safari or Chrome builds with H.264 support. Otherwise WebM is used as fallback."
+      ],
+      [
+        "Does my WebM video leave my computer?",
+        "No. Decoding and re encoding happen completely inside your browser tab."
+      ]
+    ]
+  },
+  "gif-maker": {
+    "t": "GIF Maker from Multiple Images Online",
+    "d": "Create animated GIFs from a sequence of images right in your browser. Set frame delay, reorder slides, and download your looping GIF with no uploads.",
+    "k": [
+      "gif maker",
+      "images to gif",
+      "animated gif creator",
+      "create gif from photos",
+      "make gif in browser"
+    ],
+    "i": "Turn a sequence of screenshots, product angles, or illustrated frames into a smooth looping animated GIF directly inside your browser. Reorder frames, set playback delay, preview the motion live, and export ready to paste in docs or chat.",
+    "s": [
+      "Upload the ordered sequence of images you want to animate.",
+      "Arrange frame order and tune the frame delay or playback speed.",
+      "Preview the animation loop and download your finished GIF."
+    ],
+    "f": [
+      [
+        "Why do photographic GIFs look speckled or very large?",
+        "GIF supports only 256 colors per frame, which forces gradients to dither; graphics and UI captures produce much cleaner, smaller GIFs."
+      ],
+      [
+        "How do I keep a GIF animation light for chat or documentation?",
+        "Resize large frames before assembling and use fewer frames with slightly longer pauses between key moments."
+      ]
+    ]
+  }
+}

@@ -1,0 +1,1703 @@
+{
+  "pdf-to-images": {
+    "t": "PDF to Images Converter, PNG & JPG",
+    "d": "Convert every PDF page to PNG or JPEG at the DPI you pick. Adjust resolution, choose specific pages, and download images directly from your browser.",
+    "k": [
+      "pdf to images",
+      "convert pdf to png or jpg",
+      "pdf page to image",
+      "render pdf at custom dpi",
+      "export pdf pages as images"
+    ],
+    "i": "Turn PDF pages into crisp PNG or JPEG files at any resolution from quick web previews to 300 DPI print exports. Everything renders locally in your browser so private contracts and scans never leave your device.",
+    "s": [
+      "Drop in your PDF and choose PNG or JPEG output.",
+      "Pick a target DPI and select all pages or specific ranges.",
+      "Render the pages and download individual files or a ZIP archive."
+    ],
+    "f": [
+      [
+        "Which DPI should I pick for PDF to image conversion?",
+        "Use 72 to 150 DPI for screens, emails, and slides. Choose 300 DPI when you need sharp text for printing or zooming in closely."
+      ],
+      [
+        "Should I export pages as PNG or JPEG?",
+        "Pick PNG for sharp text, diagrams, and crisp line art without compression artifacts. Pick JPEG when your PDF is mostly photos and you want smaller files."
+      ]
+    ]
+  },
+  "images-to-pdf": {
+    "t": "Images to PDF Converter, Combine Pics",
+    "d": "Combine PNG, JPEG, and WebP images into one tidy PDF. Reorder pages, pick paper sizes, adjust margins, and export locally with zero uploads.",
+    "k": [
+      "images to pdf",
+      "combine photos into pdf",
+      "jpg to pdf converter",
+      "png to pdf online",
+      "merge images into one pdf"
+    ],
+    "i": "Bundle scans, screenshots, receipts, or photos into a single paginated PDF in seconds. Drag thumbnails to reorder them, match standard paper sizes like A4 or Letter, and build the final file right in your browser.",
+    "s": [
+      "Add your PNG, JPEG, or WebP images from disk.",
+      "Drag thumbnails into order and choose page size, orientation, and margins.",
+      "Generate and download your combined PDF file."
+    ],
+    "f": [
+      [
+        "Can I mix landscape and portrait photos in one PDF?",
+        "Yes. Leave orientation on auto so each page rotates to match its image, or lock every page to portrait or landscape for uniform printing."
+      ],
+      [
+        "Will large phone photos make the PDF huge?",
+        "High resolution images increase file size directly. If the output feels too heavy for email, run it through the Compress PDF tool afterward."
+      ]
+    ]
+  },
+  "pdf-images": {
+    "t": "Extract PDF Images, Save Embedded Pics",
+    "d": "Pull original embedded images straight out of any PDF without re rendering pages. Preview dimensions, pick the ones you want, and save locally.",
+    "k": [
+      "extract images from pdf",
+      "save pdf images",
+      "get embedded pictures from pdf",
+      "pdf image extractor",
+      "export original pdf photos"
+    ],
+    "i": "Grab the raw photos, logos, and scans stored inside a PDF instead of taking blurry screenshots of whole pages. Inspection and extraction run directly in your browser so you keep original resolution and color data.",
+    "s": [
+      "Open the PDF to scan its internal image objects.",
+      "Browse the extracted thumbnails along with their pixel dimensions.",
+      "Download single images or grab the whole set in one archive."
+    ],
+    "f": [
+      [
+        "How is extracting images different from PDF to Images?",
+        "PDF to Images flattens an entire page including text and vector graphics into one picture. Extraction pulls out only the standalone raster images embedded inside the file."
+      ],
+      [
+        "Why are vector logos or charts missing from the results?",
+        "Charts and logos drawn with vector paths are not stored as raster bitmaps, so there is no embedded image to pull. Use PDF Screenshot or PDF to PNG for those."
+      ]
+    ]
+  },
+  "pdf-studio": {
+    "t": "PDF Studio, Edit, Annotate & Sign",
+    "d": "Work on PDFs in one browser workspace. Reorder pages, add annotations, place signatures, and stamp watermarks locally with no account or upload.",
+    "k": [
+      "pdf studio",
+      "all in one pdf workspace",
+      "edit and sign pdf locally",
+      "annotate and organize pdf",
+      "private browser pdf suite"
+    ],
+    "i": "Handle everyday document tasks without bouncing between five separate tools. Organize pages, mark up text, drop in a signature, and apply a watermark inside one fast browser workspace that keeps files on your device.",
+    "s": [
+      "Open a PDF to load pages, tools, and live previews in the workspace.",
+      "Switch between organizing, annotating, signing, and watermarking as needed.",
+      "Export a single updated PDF containing every change you made."
+    ],
+    "f": [
+      [
+        "When should I pick PDF Studio instead of a single tool?",
+        "Use PDF Studio when one document needs several edits together, like reordering pages, signing, and adding a watermark. Single tools are quicker for one job."
+      ],
+      [
+        "Does saving overwrite my original PDF file?",
+        "No. Exporting creates a brand new download so your original document stays untouched on disk until you decide to replace it."
+      ]
+    ]
+  },
+  "pdf-compress": {
+    "t": "Compress PDF, Reduce File Size Locally",
+    "d": "Shrink oversized PDFs right in your browser with no file uploads. Lower image resolution, drop redundant data, and compare before and after sizes.",
+    "k": [
+      "compress pdf",
+      "reduce pdf file size",
+      "shrink pdf locally",
+      "compress pdf without upload",
+      "make pdf smaller"
+    ],
+    "i": "Trim bloated PDFs down to email or portal upload limits without handing private files to a remote server. Adjust compression strength to balance crisp text against smaller embedded images, then check the exact byte savings.",
+    "s": [
+      "Load the PDF you want to shrink and inspect its starting size.",
+      "Choose a compression preset or tune image quality and DPI.",
+      "Compare the new file size and download the smaller PDF."
+    ],
+    "f": [
+      [
+        "Why did a text only PDF barely shrink?",
+        "PDF compression mainly reduces embedded raster images. Documents built mostly from fonts and vector lines are already compact, so check PDF Size Analyzer first."
+      ],
+      [
+        "Will compressing make my PDF blurry?",
+        "Stronger presets downsample photos and scans to lower DPI. Start with a balanced preset and inspect small text or signatures before sending."
+      ]
+    ]
+  },
+  "pdf-merge": {
+    "t": "Merge PDF Files, Combine in Any Order",
+    "d": "Combine two or more PDFs into one clean document right in your browser. Arrange file order, keep text selectable, and export with zero uploads.",
+    "k": [
+      "merge pdf",
+      "combine pdf files",
+      "join pdfs into one",
+      "merge pdf without upload",
+      "concatenate pdf documents"
+    ],
+    "i": "Join separate chapters, invoices, or signed packets into a single PDF in the exact order you want. Processing stays completely local in your browser, so combining sensitive files takes seconds and stays private.",
+    "s": [
+      "Select or drop two or more PDF files onto the page.",
+      "Drag the listed documents up or down to set the final sequence.",
+      "Merge the queue and download your combined PDF."
+    ],
+    "f": [
+      [
+        "Are merged PDFs still searchable?",
+        "Yes. Combining PDFs copies original pages, fonts, and text layers directly rather than converting pages to images, so text stays selectable and crisp."
+      ],
+      [
+        "What if one of the input PDFs has a password?",
+        "Encrypted files cannot be merged until decrypted. Remove the password first with our PDF password removal tool, then add the open copy to your merge queue."
+      ]
+    ]
+  },
+  "pdf-editor": {
+    "t": "PDF Editor, Add Text, Sign & Fill Forms",
+    "d": "Edit PDFs directly in your browser. Add text, insert images, fill forms, sign pages, organize thumbnails, and redact sensitive details with no upload.",
+    "k": [
+      "pdf editor",
+      "edit pdf in browser",
+      "fill pdf form and sign",
+      "add text and images to pdf",
+      "free local pdf editor"
+    ],
+    "i": "Type onto forms, drop in images, move pages around, place signatures, and permanently black out private text inside one clean editor. Your document stays on your computer from start to finish with no signup required.",
+    "s": [
+      "Open your PDF in the editor and jump to the page you need.",
+      "Use the toolbar to add text, images, signatures, form values, or redactions.",
+      "Review every page and download the finished PDF."
+    ],
+    "f": [
+      [
+        "Can I edit existing paragraphs inside a PDF?",
+        "You can add new text blocks, cover or redact old text, insert images, and fill interactive forms. True reflow editing of original embedded paragraphs is not how PDFs store layout."
+      ],
+      [
+        "Should I flatten a form after filling it out?",
+        "Yes, if you want recipients to see fixed answers instead of editable fields. Export from the editor or pass the file through Flatten PDF Form."
+      ]
+    ]
+  },
+  "pdf-split": {
+    "t": "Split PDF by Range or Every N Pages",
+    "d": "Break one PDF into smaller files by custom page ranges, single pages, or fixed chunks. Run everything locally in your browser and save as a ZIP.",
+    "k": [
+      "split pdf",
+      "split pdf by page range",
+      "separate pdf pages",
+      "split pdf into single pages",
+      "divide pdf every n pages"
+    ],
+    "i": "Chop a bulky packet into individual documents by typing page ranges, bursting every single page, or splitting every N pages. Your PDF never hits a server, and every output keeps full vector sharpness and selectable text.",
+    "s": [
+      "Upload a PDF from your device to view its total page count.",
+      "Choose custom ranges, every single page, or fixed N page chunks.",
+      "Split the file and download each part or one bundled ZIP."
+    ],
+    "f": [
+      [
+        "What format should I use for custom ranges?",
+        "Separate individual pages with commas and spans with to or standard range syntax inside the range box. Check the preview chip list before exporting to confirm each output."
+      ],
+      [
+        "Does splitting a PDF reduce quality?",
+        "No. Pages are copied structurally into new PDF files without rasterizing, so fonts, links, and embedded images remain untouched."
+      ]
+    ]
+  },
+  "pdf-unlock": {
+    "t": "Remove PDF Password & Restrictions",
+    "d": "Strip an open password or clear printing and copying limits from a PDF you own. Decrypt locally in your browser with no server uploads.",
+    "k": [
+      "remove pdf password",
+      "pdf password remover",
+      "remove pdf restrictions",
+      "allow printing locked pdf",
+      "decrypt pdf locally"
+    ],
+    "i": "Save an open copy of a PDF when you already know its password or want to lift copy and print restrictions on files you are allowed to edit. Decryption happens inside your browser tab so credentials stay strictly private.",
+    "s": [
+      "Load the protected PDF you have permission to decrypt.",
+      "Enter the current open password if the file prompts for one.",
+      "Process the file and download the unrestricted PDF."
+    ],
+    "f": [
+      [
+        "Can this crack an unknown PDF open password?",
+        "No. Modern AES encryption requires the correct open password to decrypt the contents. This tool removes the lock cleanly once you supply it."
+      ],
+      [
+        "Why do some PDFs remove restrictions without a password?",
+        "Permission only PDFs encrypt with a blank user password so viewers can display them. The tool can rewrite those files without the print or copy flags."
+      ]
+    ]
+  },
+  "pdf-redact": {
+    "t": "Redact PDF Securely, True Text Removal",
+    "d": "Permanently remove sensitive text by searching terms or drawing boxes, then flatten pages. Scrubs underlying content locally with zero uploads.",
+    "k": [
+      "redact pdf",
+      "permanently black out pdf text",
+      "secure pdf redaction",
+      "remove sensitive info from pdf",
+      "flatten redacted pdf"
+    ],
+    "i": "Drawing a black rectangle in an ordinary PDF editor leaves the secret words sitting underneath where anyone can copy them. This tool searches terms or lets you box areas, then flattens pages so removed text cannot be recovered.",
+    "s": [
+      "Open the PDF and switch between box selection or text search.",
+      "Mark every name, number, or region you want permanently wiped.",
+      "Apply redaction to flatten the pages and download the clean PDF."
+    ],
+    "f": [
+      [
+        "Why is flattening required for safe redaction?",
+        "Flattening burns the redacted boxes into rendered page graphics and discards the original text layer underneath, preventing copy, search, or metadata recovery."
+      ],
+      [
+        "Should I also scrub metadata after redacting?",
+        "Yes. Document info fields can still hold an author name or title, so run the finished file through Remove PDF Metadata before sharing publicly."
+      ]
+    ]
+  },
+  "pdf-viewer": {
+    "t": "PDF Viewer, Fast Private Browser Reader",
+    "d": "Read PDFs smoothly in your browser with sharp zoom, page jump, and instant text search. Nothing uploads to a server and no plugin is needed.",
+    "k": [
+      "pdf viewer",
+      "online pdf reader",
+      "private browser pdf viewer",
+      "search text in pdf",
+      "view pdf locally"
+    ],
+    "i": "Open any PDF immediately in a clean reader built for focus instead of cluttered browser menus. Jump across pages, zoom closely on fine print, and search phrases while your document stays strictly on your own machine.",
+    "s": [
+      "Drop a PDF file into the viewer or choose one from disk.",
+      "Scroll, zoom to fit width or page, and jump straight to any page number.",
+      "Use the search bar to locate matching words and cycle through hits."
+    ],
+    "f": [
+      [
+        "Why can I not search text in a scanned PDF?",
+        "Scanned documents store pictures of paper rather than a hidden text layer. You would need OCR software first to attach searchable words to those page images."
+      ],
+      [
+        "Does this viewer cache my file online?",
+        "No. Files stay in local browser memory only while the tab is open and disappear as soon as you close or refresh the page."
+      ]
+    ]
+  },
+  "pdf-extract": {
+    "t": "Extract PDF Pages Into a New Document",
+    "d": "Select specific pages from a PDF by clicking thumbnails or typing numbers, then save them as a fresh PDF. Runs fast in your browser with no uploads.",
+    "k": [
+      "extract pdf pages",
+      "save selected pdf pages",
+      "pull pages from pdf",
+      "create new pdf from pages",
+      "pick pdf pages online"
+    ],
+    "i": "Grab only the signature sheet, invoice, or chapter you actually need from a long document. Click the thumbnails you want to keep and export a fresh PDF while leaving your original file completely intact.",
+    "s": [
+      "Load your PDF to browse thumbnail previews of every page.",
+      "Click pages to select them or type page numbers directly.",
+      "Export the chosen subset as a brand new PDF file."
+    ],
+    "f": [
+      [
+        "Does extracting pages alter my source PDF?",
+        "No. Your original file stays untouched on disk and only the selected pages are copied into the new download."
+      ],
+      [
+        "Can I extract pages in a custom order?",
+        "Yes, if you want them rearranged too. Save the subset here or jump into Reorder Pages to drag the kept pages into any sequence."
+      ]
+    ]
+  },
+  "pdf-delete-pages": {
+    "t": "Delete PDF Pages, Drop Unwanted Sheets",
+    "d": "Remove blank, duplicate, or outdated pages from any PDF in seconds. Click thumbnails to mark cuts, keep the rest intact, and export locally.",
+    "k": [
+      "delete pdf pages",
+      "remove pages from pdf",
+      "drop unwanted pdf pages",
+      "cut pages out of pdf",
+      "delete pages locally"
+    ],
+    "i": "Clean up bloated packets by clicking out blank scanner backs, cover sheets, or outdated addenda. Everything updates right inside your browser, preserving selectable text, fonts, and crisp layout on every remaining page.",
+    "s": [
+      "Open the PDF to display all pages as a clickable thumbnail grid.",
+      "Click every page you want removed so it is clearly marked.",
+      "Export the trimmed PDF with the remaining pages in order."
+    ],
+    "f": [
+      [
+        "Can I undo a page selection before exporting?",
+        "Yes. Clicking a marked page again restores it immediately, and nothing is removed until you press export and save the new file."
+      ],
+      [
+        "When is Remove Pages by Range faster?",
+        "If you already know you want to drop pages 10 to 40 from a long manual, typing the range beats clicking thirty individual thumbnails."
+      ]
+    ]
+  },
+  "pdf-reorder": {
+    "t": "Reorder PDF Pages, Drag to Rearrange",
+    "d": "Fix out of order scans or rearrange slides by dragging PDF page thumbnails into the right sequence. Saves locally with zero loss in quality.",
+    "k": [
+      "reorder pdf pages",
+      "rearrange pdf pages",
+      "change pdf page order",
+      "drag and drop pdf pages",
+      "sort pdf pages locally"
+    ],
+    "i": "Fix mixed up feeder scans or restructure a presentation deck just by dragging thumbnails around a grid. Original vector graphics, hyperlinks, and searchable text move with every page without any quality loss.",
+    "s": [
+      "Open your PDF to populate the sortable page grid.",
+      "Drag individual thumbnails left or right until the sequence looks right.",
+      "Download the newly ordered PDF document."
+    ],
+    "f": [
+      [
+        "Will page numbers printed on the pages update automatically?",
+        "No. Printed page numbers are static content on each page, so they move with the page. Use Add Page Numbers afterward if you want fresh numbering."
+      ],
+      [
+        "Does reordering work on mixed page sizes?",
+        "Yes. Landscape charts and portrait text sheets retain their exact dimensions and rotation after you rearrange them."
+      ]
+    ]
+  },
+  "pdf-rotate": {
+    "t": "Rotate PDF Pages, Fix Sideways Scans",
+    "d": "Rotate individual PDF pages or the entire file left, right, or upside down. Save the corrected orientation permanently inside your browser.",
+    "k": [
+      "rotate pdf",
+      "rotate pdf pages permanently",
+      "fix sideways pdf scan",
+      "turn pdf page 90 degrees",
+      "rotate single page in pdf"
+    ],
+    "i": "Straighten upside down forms or sideways spreadsheets once so they open correctly for every reader on every device. Turn a single awkward page or rotate the entire document in 90 degree steps without re encoding images.",
+    "s": [
+      "Load your PDF and inspect each page thumbnail.",
+      "Rotate individual pages or apply a 90 or 180 degree turn to all pages.",
+      "Export the PDF so the fixed orientation is saved permanently."
+    ],
+    "f": [
+      [
+        "Does rotating a PDF hurt image sharpness?",
+        "No. PDF rotation updates a lightweight metadata flag on the page object, so embedded images and text remain identical down to the byte."
+      ],
+      [
+        "Why do some viewers still ignore rotated pages?",
+        "Older preview widgets occasionally ignore rotation flags, though modern browsers and Acrobat respect them fully. Re saving here writes clean standard values."
+      ]
+    ]
+  },
+  "pdf-duplicate": {
+    "t": "Duplicate PDF Pages Inside a Document",
+    "d": "Copy any PDF page one or more times inside the same document. Great for repeated forms, templates, or multi copy packets with zero uploads.",
+    "k": [
+      "duplicate pdf pages",
+      "copy pages inside pdf",
+      "repeat a pdf page",
+      "clone pdf page",
+      "add duplicate page to pdf"
+    ],
+    "i": "Clone a blank intake form, approval sheet, or sign off page directly inside an existing PDF instead of merging copies of the file over and over. Everything executes locally in your browser with sharp original quality.",
+    "s": [
+      "Open your PDF to see thumbnails of every page.",
+      "Click duplicate on any page as many times as you need copies.",
+      "Save the updated PDF with all duplicated pages included."
+    ],
+    "f": [
+      [
+        "Does duplicating pages bloat the file size?",
+        "Smart PDF writers can share underlying page resources, so copying a page usually adds far less size than importing the same image separately."
+      ],
+      [
+        "Can I reorder the copies after duplicating them?",
+        "Yes. Once saved, open the file in Page Organizer or Reorder Pages if you want copies distributed between specific sections."
+      ]
+    ]
+  },
+  "pdf-reverse": {
+    "t": "Reverse PDF Pages, Flip Entire Order",
+    "d": "Flip a PDF from back to front in one click. Perfect for fixing backward stacks from paper scanners while keeping every file private locally.",
+    "k": [
+      "reverse pdf pages",
+      "flip pdf page order",
+      "invert pdf order",
+      "back to front pdf",
+      "reverse scanned pdf"
+    ],
+    "i": "Scanned a stack of paper starting from the last page? Flip the whole document back to front in one click right inside your browser, keeping fonts, images, and page sizes intact without touching a remote server.",
+    "s": [
+      "Drop in the PDF whose page order is backward.",
+      "Preview the reversed sequence from last page to first.",
+      "Export the corrected document to your computer."
+    ],
+    "f": [
+      [
+        "When is reversing pages most useful?",
+        "It solves face up scanner stacks that output page 20 before page 1, and it helps prepare printed drafts when your printer stacks pages in reverse."
+      ],
+      [
+        "What about front and back duplex scans?",
+        "If you scanned all fronts forward and all backs backward as two separate PDFs, reverse the backs PDF first and then combine them with Merge Front & Back Scans."
+      ]
+    ]
+  },
+  "pdf-organizer": {
+    "t": "PDF Page Organizer, Visual Grid Tool",
+    "d": "Manage any PDF on a visual thumbnail grid. Drag to reorder, rotate crooked pages, duplicate sheets, or drop extras locally with no signup.",
+    "k": [
+      "pdf page organizer",
+      "organize pdf pages visually",
+      "pdf thumbnail grid editor",
+      "sort rotate delete pdf pages",
+      "arrange pdf locally"
+    ],
+    "i": "See an entire document at a glance instead of guessing from page numbers alone. Drag pages into order, rotate sideways scans, duplicate forms, and delete junk sheets from one quick visual grid right in your browser.",
+    "s": [
+      "Open your PDF to view every page side by side in a grid.",
+      "Reorder, rotate, duplicate, or remove pages using the thumbnail controls.",
+      "Export the reorganized PDF with your final layout locked in."
+    ],
+    "f": [
+      [
+        "How is Page Organizer different from Reorder Pages?",
+        "Reorder Pages focuses purely on dragging pages into a new order. Page Organizer gives you rotate, duplicate, and delete controls on the same thumbnail board."
+      ],
+      [
+        "Can it handle long reports comfortably?",
+        "Yes. Thumbnails render efficiently in your browser, though very large multi hundred page scans may take a few extra seconds to paint initially."
+      ]
+    ]
+  },
+  "pdf-annotate": {
+    "t": "PDF Annotator, Highlight, Draw & Comment",
+    "d": "Mark up PDFs directly in your browser. Highlight lines, underline key clauses, draw freehand notes, and add comments with zero server uploads.",
+    "k": [
+      "pdf annotator",
+      "annotate pdf in browser",
+      "highlight and comment pdf",
+      "draw on pdf locally",
+      "markup pdf without upload"
+    ],
+    "i": "Review contracts, grade essays, or circle edits on proof sheets without printing a single page. Highlight text, underline passages, sketch arrows, and leave clear notes while keeping confidential drafts safely inside your browser.",
+    "s": [
+      "Load your PDF and zoom to a comfortable reading size.",
+      "Pick a highlight, underline, draw, or note tool and mark the page.",
+      "Download the annotated PDF with your markups baked in."
+    ],
+    "f": [
+      [
+        "Will my highlights show up in Preview and Acrobat?",
+        "Yes. Markups are saved directly onto the PDF pages when exported so recipients see them in standard desktop and mobile PDF readers."
+      ],
+      [
+        "Should I use this tool for hiding secret text?",
+        "No. Freehand black marker strokes do not erase text underneath. Use Redact PDF whenever information must be permanently removed."
+      ]
+    ]
+  },
+  "pdf-sign": {
+    "t": "Sign PDF Online, Draw or Type Signature",
+    "d": "Draw a handwritten signature or type your name, drop it onto any PDF page, resize it cleanly, and download locally with no account needed.",
+    "k": [
+      "sign pdf",
+      "draw signature on pdf",
+      "type signature pdf",
+      "add signature to pdf locally",
+      "sign document in browser"
+    ],
+    "i": "Finish agreements, permission slips, and invoices without hunting for a printer and pen. Draw your signature with a mouse or trackpad or pick a clean typed style, position it accurately, and export straight from your browser.",
+    "s": [
+      "Open the PDF and scroll to the signature line.",
+      "Draw your signature or type your name, then place and resize it on the page.",
+      "Save the signed PDF directly to your device."
+    ],
+    "f": [
+      [
+        "Is a drawn signature stored on your servers?",
+        "No. Your signature image is created in browser memory only while you work on the file and is never uploaded or saved anywhere else."
+      ],
+      [
+        "Does this add a cryptographic certificate signature?",
+        "No. This adds a visual signature appearance suitable for everyday forms and agreements. Regulated filings that demand certificate based PKI signing require dedicated CA software."
+      ]
+    ]
+  },
+  "pdf-to-text": {
+    "t": "PDF to Text Extractor, Plain TXT Output",
+    "d": "Extract the selectable text layer from every PDF page into clean plain text. Copy directly or download a TXT file locally with zero uploads.",
+    "k": [
+      "pdf to text",
+      "extract text from pdf",
+      "convert pdf to txt",
+      "copy text layer from pdf",
+      "pdf text extractor local"
+    ],
+    "i": "Pull readable prose out of reports, articles, or contracts without messy font styling or broken page headers. Extraction reads the built in text layer right in your browser so you can copy it instantly or save a plain TXT file.",
+    "s": [
+      "Upload a PDF that contains selectable text.",
+      "Wait a moment while each page text layer is extracted in order.",
+      "Copy the plain text to your clipboard or download it as a TXT file."
+    ],
+    "f": [
+      [
+        "Why does a scanned PDF return empty text?",
+        "Paper scans are just embedded photos without character codes. Run OCR on the scan first so there is an actual text layer to extract."
+      ],
+      [
+        "Are multi column layouts preserved perfectly?",
+        "Plain text removes visual positioning, so tight magazine columns or complex tables can occasionally mix lines. Review headings before pasting into another app."
+      ]
+    ]
+  },
+  "pdf-inspector": {
+    "t": "PDF Metadata Viewer & Info Editor",
+    "d": "Inspect and edit PDF title, author, subject, keywords, and creator fields right in your browser. Save clean updated document properties locally.",
+    "k": [
+      "pdf metadata editor",
+      "view pdf metadata",
+      "edit pdf title and author",
+      "pdf document properties",
+      "change pdf info fields"
+    ],
+    "i": "Fix awkward filenames showing up as browser tab titles or check which program generated an old report. Read and update standard PDF info dictionary fields cleanly in your browser before publishing or sending files to clients.",
+    "s": [
+      "Load your PDF to display its current title, author, subject, and dates.",
+      "Edit any field you want to update or correct.",
+      "Download the PDF with your revised metadata saved inside."
+    ],
+    "f": [
+      [
+        "Why does editing the PDF title matter?",
+        "Many browsers display the internal PDF title field on the open tab instead of the filename, and search engines read it when indexing public downloads."
+      ],
+      [
+        "Does this show hidden XMP XML streams too?",
+        "Yes, inspectors highlight embedded info and note metadata presence. If your goal is wiping every hidden field completely, use Remove PDF Metadata."
+      ]
+    ]
+  },
+  "pdf-remove-metadata": {
+    "t": "Remove PDF Metadata, Strip Hidden Info",
+    "d": "Wipe author names, creator software, timestamps, and embedded XMP metadata from any PDF locally. Share cleaner, more private documents.",
+    "k": [
+      "remove pdf metadata",
+      "strip pdf author info",
+      "clean xmp metadata pdf",
+      "delete hidden pdf properties",
+      "anonymize pdf metadata"
+    ],
+    "i": "PDFs quietly carry your name, operating system, editing app, and creation dates inside hidden header fields. Scrub those standard properties and XMP packets right in your browser before uploading public files or sharing anonymous submissions.",
+    "s": [
+      "Open the PDF to inspect the metadata currently attached to it.",
+      "Clear author, title, software, keywords, and embedded XMP fields.",
+      "Save the scrubbed PDF and verify it carries blank properties."
+    ],
+    "f": [
+      [
+        "Does removing metadata alter visible page content?",
+        "No. Text, images, and layout stay identical on screen. Only hidden document info properties and XMP XML blocks are wiped."
+      ],
+      [
+        "Can metadata still reveal identity if text mentions my name?",
+        "Removing metadata only clears hidden fields. If your name or email appears on the page body, remove it with Redact PDF first."
+      ]
+    ]
+  },
+  "pdf-size-analyzer": {
+    "t": "PDF Size Analyzer, Find What Bloats It",
+    "d": "See exactly what makes a PDF heavy by breaking down images, fonts, pages, and overhead. Inspect files locally before compressing or optimizing.",
+    "k": [
+      "pdf size analyzer",
+      "why is my pdf so big",
+      "analyze pdf file size",
+      "check pdf image and font size",
+      "pdf bloat inspector"
+    ],
+    "i": "Stop guessing why a three page slide deck weighs 40 megabytes. Break down byte usage across embedded images, fonts, streams, and individual pages inside your browser so you know which fix will actually shrink the file.",
+    "s": [
+      "Drop in the heavy PDF you want to diagnose.",
+      "Review the breakdown across images, fonts, page objects, and overhead.",
+      "Use the findings to pick compression, image cleanup, or font fixes."
+    ],
+    "f": [
+      [
+        "What usually causes unexpected PDF bloat?",
+        "Uncompressed full page scans, oversized camera photos scaled down tiny on a page, and multiple duplicated font subsets account for most giant PDFs."
+      ],
+      [
+        "Does the analyzer modify my PDF?",
+        "No. It is strictly read only and never alters or uploads your file. Once you spot the culprit, jump to Compress PDF."
+      ]
+    ]
+  },
+  "pdf-watermark": {
+    "t": "Add Watermark to PDF, Diagonal Text",
+    "d": "Stamp diagonal text like DRAFT, CONFIDENTIAL, or a client name across PDF pages. Control opacity, angle, size, and color locally with no uploads.",
+    "k": [
+      "add watermark to pdf",
+      "stamp draft on pdf",
+      "diagonal text watermark pdf",
+      "confidential pdf watermark",
+      "watermark pdf locally"
+    ],
+    "i": "Mark drafts, review copies, or proof sheets clearly so nobody mistakes an unfinished version for a final signed contract. Customize text, font size, angle, opacity, and color directly in your browser without sending files anywhere.",
+    "s": [
+      "Open the PDF you want to stamp across pages.",
+      "Enter your watermark text and adjust size, angle, color, and transparency.",
+      "Preview the stamp on a page and export the watermarked PDF."
+    ],
+    "f": [
+      [
+        "Can someone remove a text watermark later?",
+        "Determined editors can sometimes delete vector watermark layers in desktop PDF apps. For stronger deterrence, flatten pages or convert sensitive proofs to images."
+      ],
+      [
+        "What opacity keeps text readable underneath?",
+        "Values around 15 to 30 percent usually make DRAFT or CONFIDENTIAL unmistakable while keeping fine print below easy to read and scan."
+      ]
+    ]
+  },
+  "pdf-page-numbers": {
+    "t": "Add Page Numbers to PDF, Custom Format",
+    "d": "Number PDF pages in the corner or center with flexible formats like Page 1 of 10. Pick starting number, font size, and margins locally.",
+    "k": [
+      "add page numbers to pdf",
+      "number pdf pages",
+      "insert page x of y in pdf",
+      "pdf pagination tool",
+      "stamp page numbers locally"
+    ],
+    "i": "Add clean page numbers after merging several reports or assembling a court packet. Pick where numbers sit, choose styles like simple digits or 1 of N, set your starting index, and skip cover sheets when needed.",
+    "s": [
+      "Load your PDF and inspect its page count.",
+      "Pick a position, number format, font size, and starting number.",
+      "Apply numbering and download the updated PDF."
+    ],
+    "f": [
+      [
+        "Can I skip the cover page when numbering?",
+        "Yes. Set the start page option so numbering begins on page two or later without stamping a number over your cover artwork."
+      ],
+      [
+        "What if pages have different sizes or orientations?",
+        "Numbers anchor relative to each page's actual width and height, so landscape inserts and portrait sheets both get tidy edge margins."
+      ]
+    ]
+  },
+  "pdf-screenshot": {
+    "t": "PDF Screenshot, Crop Page Area to PNG",
+    "d": "Capture any region of a PDF page as a sharp PNG image. Draw a crop box around a chart, table, or signature and download directly from your browser.",
+    "k": [
+      "pdf screenshot",
+      "capture area of pdf as png",
+      "crop pdf section to image",
+      "save chart from pdf",
+      "snip pdf page locally"
+    ],
+    "i": "Save one chart, diagram, or receipt box out of a crowded PDF without taking blurry operating system screen grabs. Drag a box directly over the rendered page and export a crisp, high resolution PNG straight to disk.",
+    "s": [
+      "Open the PDF and navigate to the page holding the graphic or table.",
+      "Click and drag a box around the exact region you want to capture.",
+      "Download the cropped selection as a sharp PNG file."
+    ],
+    "f": [
+      [
+        "Why is this sharper than a normal screen capture?",
+        "The tool renders the PDF page at higher internal scale before cropping, so small chart labels and thin table borders stay much crisper than raw screen pixels."
+      ],
+      [
+        "Can I capture vector logos this way?",
+        "Yes. Unlike Extract PDF Images, capturing a region renders vector shapes, fonts, and embedded photos together into one clean PNG."
+      ]
+    ]
+  },
+  "pdf-delete-blank": {
+    "t": "Remove PDF Pages by Range, Fast Drop",
+    "d": "Drop specific PDF pages and spans like 2 to 4 or 9 in one quick input. Ideal for trimming large packets locally with zero server uploads.",
+    "k": [
+      "remove pdf pages by range",
+      "delete range of pages in pdf",
+      "drop pages from pdf",
+      "cut pages 2 to 4 from pdf",
+      "batch delete pdf pages"
+    ],
+    "i": "Skip clicking dozens of thumbnails when you already know which chapters or appendix pages need to go. Type exact page numbers and spans, verify the removal count, and export a trimmed PDF right in your browser.",
+    "s": [
+      "Open your PDF to check the total page count.",
+      "Type the page numbers and ranges you want dropped.",
+      "Confirm the kept pages count and download the trimmed PDF."
+    ],
+    "f": [
+      [
+        "How is this better than clicking thumbnails in Delete Pages?",
+        "When dropping pages 15 to 60 from a long manual, typing a single range is far faster and reduces the chance of missing a sheet."
+      ],
+      [
+        "Does removing ranges re compress the remaining pages?",
+        "No. Kept pages are copied directly without re encoding images or text layers, so quality remains unchanged."
+      ]
+    ]
+  },
+  "pdf-compare": {
+    "t": "Compare PDFs, Visual Diff & Overlay",
+    "d": "Spot changes between two PDF versions using side by side, overlay, blink, and difference views with per page change scores. Runs privately locally.",
+    "k": [
+      "compare pdfs",
+      "visual pdf diff",
+      "compare two pdf versions",
+      "pdf overlay compare",
+      "find differences between pdfs"
+    ],
+    "i": "Catch sneaky edits, moved decimals, or layout shifts between draft and final PDFs. Flip between side by side, overlay, blink, and pixel difference modes with per page change scores right inside your browser.",
+    "s": [
+      "Load the original PDF and the revised PDF side by side.",
+      "Switch between side by side, overlay, blink, and difference views.",
+      "Jump straight to pages flagged with the highest change scores."
+    ],
+    "f": [
+      [
+        "What does the blink view help spot?",
+        "Blink view flashes version A and version B in the same spot so tiny font shifts, altered digits, or shifted margins pop out immediately to the eye."
+      ],
+      [
+        "Why does an identical text re export show small diff scores?",
+        "Different PDF exporters can nudge font kerning or anti aliasing by a single pixel, triggering minor visual differences even when the wording matches."
+      ]
+    ]
+  },
+  "pdf-header-footer": {
+    "t": "PDF Header & Footer, Stamp Top & Bottom",
+    "d": "Add custom headers and footers with filenames, dates, and page numbers across PDF pages. Adjust alignment, font size, and margins locally.",
+    "k": [
+      "pdf header and footer",
+      "add header to pdf",
+      "add footer to pdf",
+      "stamp filename and date on pdf",
+      "pdf running headers locally"
+    ],
+    "i": "Brand client deliverables or keep printed drafts organized with consistent text along the top and bottom edges. Insert filenames, dates, titles, or page numbers into left, center, or right slots directly in your browser.",
+    "s": [
+      "Load your PDF and pick which pages receive headers or footers.",
+      "Fill in top and bottom slots with text, dates, filename, or page tokens.",
+      "Preview spacing and export the updated PDF."
+    ],
+    "f": [
+      [
+        "Will a header cover existing text near the top edge?",
+        "If a document has tight margins, reduce the font size or run Add Margins to PDF first to create clean white room for running text."
+      ],
+      [
+        "Can I put different text on the left and right corners?",
+        "Yes. Use separate slots to place a document title on the left and the date or page number on the right cleanly."
+      ]
+    ]
+  },
+  "pdf-add-date": {
+    "t": "Add Date to PDF, Stamp Every Page",
+    "d": "Stamp today's date or any custom date across all or selected PDF pages. Pick format, corner position, and font styling locally with no uploads.",
+    "k": [
+      "add date to pdf",
+      "stamp date on pdf pages",
+      "insert today date in pdf",
+      "date stamp pdf locally",
+      "put date on every pdf page"
+    ],
+    "i": "Mark submitted forms, revision packets, or signed quotes with a clear date stamp without typing it onto each sheet by hand. Pick any date format and corner position, preview it, and save directly from your browser.",
+    "s": [
+      "Open the PDF you want to date stamp.",
+      "Choose today or a custom date, format style, position, and size.",
+      "Apply the stamp and download the dated PDF."
+    ],
+    "f": [
+      [
+        "Does the stamped date automatically change tomorrow?",
+        "No. The text is burned permanently into the page content as a fixed string, so historical records keep the exact date you exported them."
+      ],
+      [
+        "Can I stamp only the first or last page?",
+        "Yes. Restrict the target page range if you only need a date beside a signature block or cover title instead of every page."
+      ]
+    ]
+  },
+  "pdf-bates": {
+    "t": "Bates Numbering PDF, Legal Stamps",
+    "d": "Apply sequential legal Bates numbers like ACME 000001 across PDF pages. Set prefix, padding digits, start number, and corner position locally.",
+    "k": [
+      "bates numbering pdf",
+      "add bates stamps to pdf",
+      "legal sequential numbering pdf",
+      "pdf bates stamp locally",
+      "document production numbering"
+    ],
+    "i": "Index discovery bundles, exhibits, and audit packets with crisp sequential identifiers such as ACME 000001. Customize prefixes, suffixes, zero padding, and starting numbers inside your browser while sensitive legal records stay completely private.",
+    "s": [
+      "Load your PDF exhibit or packet into the tool.",
+      "Enter a prefix, digit count, starting number, and placement corner.",
+      "Stamp every page sequentially and export the numbered PDF."
+    ],
+    "f": [
+      [
+        "Can I continue numbering where a previous PDF left off?",
+        "Yes. Enter the next unused number as the starting index so Exhibit B continues cleanly right after Exhibit A's final Bates code."
+      ],
+      [
+        "Does Bates stamping cover dense legal footer text?",
+        "Always preview the corner placement first. If margins are cramped, expand the bottom edge slightly using Add Margins to PDF before stamping."
+      ]
+    ]
+  },
+  "pdf-flatten": {
+    "t": "Flatten PDF Form, Lock Filled Fields",
+    "d": "Convert fillable PDF form fields and annotations into fixed page content so values cannot be accidentally changed. Runs privately in your browser.",
+    "k": [
+      "flatten pdf form",
+      "lock filled pdf fields",
+      "make pdf form non editable",
+      "flatten pdf annotations",
+      "bake pdf form values"
+    ],
+    "i": "Turn interactive text boxes, checkboxes, and dropdowns into permanent page content before emailing completed applications or tax forms. Recipients see exact filled answers in every viewer without being able to edit or lose field values.",
+    "s": [
+      "Open your completed fillable PDF form.",
+      "Review the rendered field values to make sure nothing is cut off.",
+      "Flatten the document and download the locked PDF."
+    ],
+    "f": [
+      [
+        "Why do some viewers show blank boxes on unflattened forms?",
+        "Certain mobile previews skip interactive form appearance streams. Flattening renders those values straight onto the page so every app displays them reliably."
+      ],
+      [
+        "Can a flattened PDF form be edited back into fields later?",
+        "No. Keep your original unflattened copy saved if you expect to revise entries later, then export a fresh flattened file for submission."
+      ]
+    ]
+  },
+  "pdf-structure": {
+    "t": "PDF Structure Inspector, Technical View",
+    "d": "Inspect PDF version, page count, fonts, attachments, color spaces, and annotations in one technical overview. Read only and strictly local.",
+    "k": [
+      "pdf structure inspector",
+      "inspect pdf internals",
+      "check pdf fonts and version",
+      "pdf technical summary",
+      "analyze pdf properties"
+    ],
+    "i": "Get a quick X ray of any PDF before sending it to a printer, archive, or client portal. Review version number, fonts, color spaces, embedded files, and annotations in one read only report inside your browser.",
+    "s": [
+      "Drop a PDF file onto the inspector.",
+      "Scan the structured summary of version, pages, fonts, and embedded objects.",
+      "Jump to specialized font, color space, or attachment tools if you need deeper checks."
+    ],
+    "f": [
+      [
+        "When is a full structure check helpful?",
+        "Preflight checks before commercial printing, accessibility audits, and troubleshooting broken downloads all start by seeing what objects sit inside a file."
+      ],
+      [
+        "Does inspecting a PDF change any bytes?",
+        "No. Parsing happens strictly read only inside browser memory, leaving your original document completely unchanged on disk."
+      ]
+    ]
+  },
+  "pdf-page-counter": {
+    "t": "PDF Page Counter, Sizes & Orientation",
+    "d": "Count total PDF pages immediately and inspect paper sizes plus portrait or landscape mixes. Check batches locally in your browser with no uploads.",
+    "k": [
+      "pdf page counter",
+      "count pages in pdf",
+      "check pdf page sizes",
+      "pdf orientation breakdown",
+      "how many pages in pdf"
+    ],
+    "i": "Find out exact page counts and spot surprise landscape inserts or mixed Letter and A4 sheets before sending a job to print. Get instant totals directly in your browser without opening a heavy desktop viewer.",
+    "s": [
+      "Select or drop your PDF file into the counter.",
+      "Read the total page count along with paper size and orientation counts.",
+      "Use the breakdown to catch mixed page formats before printing."
+    ],
+    "f": [
+      [
+        "Why does mixed paper size matter for printing?",
+        "Sending a mixed Letter and A4 packet to an office copier can stall the tray or clip margins unexpectedly. Resize PDF Pages standardizes them quickly."
+      ],
+      [
+        "Does this work accurately on large documents?",
+        "Yes. Reading page tree metadata takes only a fraction of a second even when a file contains hundreds of pages."
+      ]
+    ]
+  },
+  "pdf-page-dimensions": {
+    "t": "PDF Page Size & Orientation Checker",
+    "d": "Measure exact PDF page width, height, standard paper name, rotation flag, and crop or media boxes for every page locally in your browser.",
+    "k": [
+      "pdf page dimensions",
+      "check pdf page size",
+      "pdf media box and crop box",
+      "measure pdf width and height",
+      "pdf orientation checker"
+    ],
+    "i": "Verify exact millimeter, inch, or point dimensions along with rotation and bounding boxes for every single page in a PDF. Handy for print preflight, label templates, and tracking down cropped content that looks mysteriously clipped.",
+    "s": [
+      "Open your PDF in the dimensions checker.",
+      "Inspect the per page table showing size, paper name, rotation, and boxes.",
+      "Spot outliers before sending files to print or resizing them."
+    ],
+    "f": [
+      [
+        "What is the difference between MediaBox and CropBox?",
+        "MediaBox defines the full physical sheet size, while CropBox tells PDF viewers which rectangle to display on screen. Content outside CropBox stays hidden."
+      ],
+      [
+        "Why do some PDFs report sizes in points?",
+        "The PDF spec stores geometry in PostScript points where 72 points equal one inch. The inspector converts those into familiar inches and millimeters."
+      ]
+    ]
+  },
+  "pdf-version": {
+    "t": "PDF Version Checker, Encryption & Flags",
+    "d": "Check a PDF spec version, encryption status, tagging flag, and fast web view linearization locally in your browser. Zero uploads and read only.",
+    "k": [
+      "pdf version checker",
+      "check pdf version online",
+      "is pdf encrypted or tagged",
+      "check fast web view pdf",
+      "pdf linearization checker"
+    ],
+    "i": "Confirm whether a document matches PDF 1.4, 1.7, or 2.0 requirements and check if it is encrypted, tagged for screen readers, or linearized for fast web streaming. Everything runs read only inside your browser.",
+    "s": [
+      "Drop your PDF into the checker.",
+      "Read the detected PDF version, encryption state, and structural flags.",
+      "Share or convert the file if a portal requires a different version or tagging."
+    ],
+    "f": [
+      [
+        "What is Fast Web View linearization?",
+        "A linearized PDF orders internal bytes so page one renders immediately over slow connections before the entire document finishes downloading."
+      ],
+      [
+        "What does the tagged PDF flag tell me?",
+        "Tagged PDFs store heading, paragraph, and table structure used by screen readers for accessibility. Untagged PDFs usually need remediation to pass WCAG audits."
+      ]
+    ]
+  },
+  "pdf-fonts": {
+    "t": "PDF Font Inspector, Check Embedded Fonts",
+    "d": "List every font inside a PDF and see whether it is embedded, subsetted, or likely to substitute on other devices. Read only and strictly local.",
+    "k": [
+      "pdf font inspector",
+      "list fonts in pdf",
+      "check embedded pdf fonts",
+      "find pdf font substitution",
+      "pdf font preflight"
+    ],
+    "i": "Avoid ugly shifted text on a printer's computer by checking which typefaces are actually stored inside your PDF. See font names, types, and embedding status immediately in your browser before signing off on press ready artwork.",
+    "s": [
+      "Open your PDF to scan its internal font dictionaries.",
+      "Review the list of font names, types, and subset indicators.",
+      "Watch for any unembedded fonts that could substitute on another system."
+    ],
+    "f": [
+      [
+        "Why is a font subset safe for printing?",
+        "A subset embeds only the characters actually used in the document, keeping file sizes small while still rendering every printed letter identically on any machine."
+      ],
+      [
+        "What happens when a PDF font is not embedded?",
+        "Viewers substitute a fallback typeface from the reader's computer, which can alter line breaks, push tables onto extra pages, or break special symbols."
+      ]
+    ]
+  },
+  "pdf-attachments": {
+    "t": "PDF Attachment Extractor, Save Files",
+    "d": "List and download hidden files embedded inside a PDF portfolio or attachment panel. Inspect sizes and extract locally with zero server uploads.",
+    "k": [
+      "pdf attachment extractor",
+      "extract embedded files from pdf",
+      "list pdf attachments",
+      "save files inside pdf",
+      "open pdf portfolio files"
+    ],
+    "i": "Some invoices, tax packets, and PDF portfolios tuck spreadsheets, XML receipts, or bonus PDFs right inside the document. List every hidden embedded file, inspect its name and byte size, and save what you need in your browser.",
+    "s": [
+      "Load the PDF to scan its embedded file tree.",
+      "Review the filename, type, and size of each attached item.",
+      "Click to download individual attachments straight to disk."
+    ],
+    "f": [
+      [
+        "How are attachments different from linked URLs?",
+        "Attachments live inside the PDF bytes themselves and travel offline with the file. Links simply point to external web addresses."
+      ],
+      [
+        "Should I trust unexpected embedded files?",
+        "Always check extensions carefully before opening. Treat unknown executable or script attachments from strangers with the same caution as email attachments."
+      ]
+    ]
+  },
+  "pdf-color-space": {
+    "t": "PDF Color Space Inspector, RGB & CMYK",
+    "d": "Check image color spaces including RGB, CMYK, and grayscale plus annotation types inside any PDF. Read only print preflight right in your browser.",
+    "k": [
+      "pdf color space inspector",
+      "check if pdf is cmyk or rgb",
+      "pdf print color preflight",
+      "inspect pdf image colors",
+      "pdf annotation type checker"
+    ],
+    "i": "Check whether embedded images use RGB screen colors, CMYK print inks, or grayscale before sending a brochure to press. The inspector also summarizes annotation types so you can catch leftover comments before final delivery.",
+    "s": [
+      "Open your PDF to scan embedded images and page annotations.",
+      "Check the color space counts for RGB, CMYK, grayscale, and indexed assets.",
+      "Review listed annotation types to spot stray notes or highlights."
+    ],
+    "f": [
+      [
+        "Why do printers complain about RGB images in a PDF?",
+        "RGB screens glow with light while presses print with ink, so bright neon blues and greens shift noticeably duller when converted to CMYK at print time."
+      ],
+      [
+        "Does this tool convert RGB PDFs to CMYK?",
+        "No. It is a read only preflight checker that flags what is inside the file so you can re export from your design tool with the right ICC profile."
+      ]
+    ]
+  },
+  "text-to-pdf": {
+    "t": "Text to PDF Converter, Clean Pagination",
+    "d": "Turn plain text notes, logs, or transcripts into a tidy paginated PDF. Pick paper size, margins, and font sizing locally with no server uploads.",
+    "k": [
+      "text to pdf",
+      "convert txt to pdf",
+      "plain text to pdf converter",
+      "make pdf from text locally",
+      "paginate text file to pdf"
+    ],
+    "i": "Format raw TXT files, meeting notes, or code logs into clean printable pages with readable margins and proper pagination. Paste text or drop a file, tweak spacing and font size, and export directly from your browser.",
+    "s": [
+      "Paste plain text or upload a TXT file from your computer.",
+      "Choose page size, font style, text size, and page margins.",
+      "Generate and download your formatted PDF document."
+    ],
+    "f": [
+      [
+        "Can I preserve fixed width alignment for logs or code?",
+        "Yes. Switch to a monospace font option so columns, ASCII tables, and indented code blocks line up neatly across every line."
+      ],
+      [
+        "Are long lines wrapped automatically?",
+        "Long text lines wrap cleanly within your chosen page margins and flow naturally onto new pages without clipping at the right edge."
+      ]
+    ]
+  },
+  "markdown-to-pdf": {
+    "t": "Markdown to PDF Converter, Styled Export",
+    "d": "Convert Markdown notes, READMEs, and documentation into clean styled PDFs supporting any language. Renders and prints locally inside your browser.",
+    "k": [
+      "markdown to pdf",
+      "convert md to pdf",
+      "print markdown as pdf",
+      "styled markdown pdf export",
+      "readme to pdf locally"
+    ],
+    "i": "Turn README files, technical specs, or study notes written in Markdown into polished paginated PDFs with headings, tables, lists, and code blocks. Supports international scripts cleanly and prints straight from your browser.",
+    "s": [
+      "Paste your Markdown or load an MD file into the editor.",
+      "Check the live styled preview across headings, tables, and code blocks.",
+      "Print or save the rendered document directly as a PDF."
+    ],
+    "f": [
+      [
+        "Do non Latin scripts like Hindi, Arabic, or Japanese render?",
+        "Yes. Because rendering uses your browser typography engine, any Unicode script and right to left layout supported by your system fonts displays properly."
+      ],
+      [
+        "How do I hide browser URL headers when saving?",
+        "In the browser print dialog, turn off headers and footers and enable background graphics so code block tints and table shading come through."
+      ]
+    ]
+  },
+  "docx-to-pdf": {
+    "t": "Word to PDF Converter, DOCX Local Export",
+    "d": "Convert Word DOCX documents into clean PDFs with selectable text right inside your browser. Zero uploads so resumes and contracts stay private.",
+    "k": [
+      "word to pdf",
+      "docx to pdf converter",
+      "convert docx to pdf locally",
+      "word document to pdf no upload",
+      "save docx as pdf in browser"
+    ],
+    "i": "Save resumes, letters, and reports from DOCX to PDF without opening a heavy desktop suite or uploading private drafts to a cloud converter. Output keeps selectable text and runs entirely inside your browser tab.",
+    "s": [
+      "Drop your DOCX file into the converter.",
+      "Preview the rendered document pages to verify spacing and headings.",
+      "Export and download the resulting PDF with selectable text."
+    ],
+    "f": [
+      [
+        "Will complex Word layouts match Microsoft Word pixel for pixel?",
+        "Standard headings, paragraphs, lists, and tables translate cleanly, while intricate floating text boxes or proprietary fonts may shift slightly depending on installed system fonts."
+      ],
+      [
+        "Does it accept older DOC binary files?",
+        "No. Only modern XML based DOCX files are supported in browser. Re save legacy DOC files as DOCX first before converting."
+      ]
+    ]
+  },
+  "html-to-pdf": {
+    "t": "HTML to PDF Converter, Browser Print",
+    "d": "Paste or load sanitized HTML and save it as a crisp PDF via your browser print engine. Keep layout, tables, and styles strictly local.",
+    "k": [
+      "html to pdf",
+      "convert html to pdf",
+      "save sanitized html as pdf",
+      "print html to pdf locally",
+      "html markup to pdf"
+    ],
+    "i": "Generate clean PDFs from invoice templates, email markup, or static report snippets without installing headless server tools. HTML is sanitized safely before rendering so you can preview styles and print directly from your browser.",
+    "s": [
+      "Paste your HTML snippet or upload a local HTML file.",
+      "Inspect the sanitized live preview to check layout and spacing.",
+      "Open the print dialog and save the result as a PDF."
+    ],
+    "f": [
+      [
+        "Why are script tags stripped before previewing?",
+        "Removing active JavaScript keeps untrusted HTML snippets from running malicious code while preserving your structural tags, tables, and safe CSS styling."
+      ],
+      [
+        "How can I keep background colors in the exported PDF?",
+        "Enable the background graphics checkbox inside your browser print preview dialog so colored headers, badges, and shaded table rows stay visible."
+      ]
+    ]
+  },
+  "pdf-word-counter": {
+    "t": "PDF Word Counter, Characters & Read Time",
+    "d": "Count total words, characters, estimated reading time, and per page word counts for any PDF. Runs locally inside your browser with zero uploads.",
+    "k": [
+      "pdf word counter",
+      "count words in pdf",
+      "pdf character count",
+      "pdf reading time calculator",
+      "words per page pdf"
+    ],
+    "i": "Check essay lengths, estimate translation quotes, or see how long a whitepaper takes to read without copying text into another editor. Get total word counts, character totals, reading time, and page by page breakdowns locally.",
+    "s": [
+      "Open your PDF to read its embedded text layer.",
+      "View total words, character count, and estimated reading time.",
+      "Scan the per page breakdown to see where dense sections sit."
+    ],
+    "f": [
+      [
+        "Why does a scanned book report zero words?",
+        "Image only scans have no character codes for software to tally. Run OCR first to add a text layer before counting words."
+      ],
+      [
+        "How is estimated reading time calculated?",
+        "Reading time divides the total word count by a typical silent adult reading pace of roughly 200 to 250 words per minute."
+      ]
+    ]
+  },
+  "pdf-to-html": {
+    "t": "PDF to HTML Converter, Semantic Text",
+    "d": "Convert a PDF text layer into clean, simple semantic HTML markup. Ideal for pulling article drafts onto the web locally with no server uploads.",
+    "k": [
+      "pdf to html",
+      "convert pdf to html",
+      "extract pdf as html markup",
+      "pdf text to semantic html",
+      "pdf to clean html locally"
+    ],
+    "i": "Move text from whitepapers or manuals into a CMS without dragging along broken absolute positioning divs. This tool reads the text layer in your browser and outputs lightweight semantic HTML you can paste or style cleanly.",
+    "s": [
+      "Drop a text based PDF into the converter.",
+      "Inspect the generated HTML headings and paragraphs.",
+      "Copy the markup or save it as an HTML file."
+    ],
+    "f": [
+      [
+        "Will it recreate exact magazine column designs?",
+        "No. It focuses on clean semantic text structure rather than rigid pixel clones, which makes the resulting HTML far easier to edit and responsive on mobile screens."
+      ],
+      [
+        "Does it extract embedded photos into HTML?",
+        "It converts the text layer only. If you also need images for your web page, grab them separately with Extract PDF Images."
+      ]
+    ]
+  },
+  "pdf-presentation": {
+    "t": "PDF Presentation Mode, Full Screen Deck",
+    "d": "Present any PDF slide deck in crisp full screen mode with smooth keyboard navigation and clean scaling. No desktop app or upload required.",
+    "k": [
+      "pdf presentation mode",
+      "present pdf full screen",
+      "pdf slide show viewer",
+      "view pdf like slides",
+      "keyboard navigate pdf slides"
+    ],
+    "i": "Run clean talks and design reviews straight from a PDF without distracting browser toolbars or awkward scrolling. Launch full screen slides, flip smoothly with arrow keys, and keep presentation decks strictly local on your laptop.",
+    "s": [
+      "Load your PDF slide deck into the presenter.",
+      "Click enter full screen to hide browser menus and fit the slide.",
+      "Advance or rewind slides using arrow keys or click controls."
+    ],
+    "f": [
+      [
+        "Why present from a PDF instead of PowerPoint or Keynote?",
+        "PDF decks lock fonts, spacing, and charts exactly as exported, preventing surprise layout glitches when you plug into a borrowed conference laptop."
+      ],
+      [
+        "Does presentation mode work offline after loading?",
+        "Yes. Once the PDF opens in the tab, every slide renders locally without needing an active internet connection during your talk."
+      ]
+    ]
+  },
+  "pdf-to-webp": {
+    "t": "PDF to WebP Converter, Lightweight Pics",
+    "d": "Render PDF pages directly as modern WebP images for faster web pages and smaller downloads. Choose DPI and quality inside your browser locally.",
+    "k": [
+      "pdf to webp",
+      "convert pdf to webp images",
+      "export pdf pages as webp",
+      "pdf to modern web image",
+      "pdf webp renderer local"
+    ],
+    "i": "Export PDF brochures, flyers, and previews in compact WebP format instead of bulky PNGs or outdated JPEGs. Render pages at custom DPI inside your browser and save smaller, fast loading images ready for modern websites.",
+    "s": [
+      "Open your PDF and select the pages to convert.",
+      "Pick a target DPI and WebP compression quality.",
+      "Render the set and download individual WebP files or a ZIP."
+    ],
+    "f": [
+      [
+        "Why pick WebP instead of JPEG or PNG?",
+        "WebP usually achieves noticeably smaller file sizes than JPEG at matching visual sharpness while keeping clean edges on mixed graphics and text."
+      ],
+      [
+        "What if an older browser cannot encode WebP?",
+        "Encoding depends on browser canvas support. If WebP export is unavailable on your device, switch to PDF to JPG or PDF to PNG."
+      ]
+    ]
+  },
+  "pdf-to-jpg": {
+    "t": "PDF to JPG Converter, Save JPEG Pages",
+    "d": "Convert PDF pages into compact JPEG images with adjustable quality and DPI. Great for email attachments and photo heavy decks, locally with no upload.",
+    "k": [
+      "pdf to jpg",
+      "convert pdf to jpeg",
+      "save pdf pages as jpg",
+      "pdf to jpg locally",
+      "batch pdf to jpeg"
+    ],
+    "i": "Turn slide decks, photo portfolios, or receipts into universally supported JPEG files in seconds. Tune resolution and quality so pages look sharp on screens while staying small enough for messaging apps and web forms.",
+    "s": [
+      "Select your PDF from disk and pick pages to convert.",
+      "Adjust output DPI and JPEG quality slider.",
+      "Download single JPEG images or grab every page inside one ZIP."
+    ],
+    "f": [
+      [
+        "What JPEG quality setting keeps text readable?",
+        "Values between 80 and 92 percent preserve crisp letters while preventing heavy block artifacts around dark text on white backgrounds."
+      ],
+      [
+        "When should I choose PNG over JPG?",
+        "Pick PNG for crisp diagrams, thin spreadsheet borders, or black and white text where even subtle JPEG compression fuzziness stands out."
+      ]
+    ]
+  },
+  "pdf-to-png": {
+    "t": "PDF to PNG Converter, Lossless Images",
+    "d": "Render PDF pages as crisp lossless PNG images with zero compression blur. Ideal for diagrams, fine text, and slides directly inside your browser.",
+    "k": [
+      "pdf to png",
+      "convert pdf to png lossless",
+      "export pdf pages to png",
+      "pdf to high quality png",
+      "render pdf png locally"
+    ],
+    "i": "Export razor sharp images of invoices, technical schematics, or slide graphics without the muddy halos JPEG leaves behind letters. Choose your DPI right in the browser and download lossless PNGs with zero server uploads.",
+    "s": [
+      "Load your PDF and pick which pages to export.",
+      "Choose a DPI suited for screen previews or crisp printing.",
+      "Download each PNG directly or save all pages as a ZIP archive."
+    ],
+    "f": [
+      [
+        "Why are PNG outputs larger than JPG files?",
+        "PNG uses lossless compression so every pixel of text and line art stays exact, which produces cleaner edges at the cost of bigger file sizes."
+      ],
+      [
+        "What DPI works well for embedding in slides or docs?",
+        "150 DPI keeps text sharp on high density laptop displays while avoiding needlessly gigantic PNG downloads."
+      ]
+    ]
+  },
+  "pdf-extract-odd-even": {
+    "t": "Extract Odd or Even PDF Pages Quickly",
+    "d": "Split out just odd or just even pages from any PDF in one click. Handy for manual duplex scanning, double sided printing, and booklet prep.",
+    "k": [
+      "extract odd pages from pdf",
+      "extract even pages from pdf",
+      "split odd and even pdf",
+      "duplex scan odd even tool",
+      "separate odd even pdf pages"
+    ],
+    "i": "Separate alternating sheets instantly for manual two sided printing or after feeding a stack through a single sided scanner twice. Pick odd or even pages and export a crisp subset directly from your browser without uploads.",
+    "s": [
+      "Open the PDF you want to split by parity.",
+      "Choose odd pages (1, 3, 5) or even pages (2, 4, 6).",
+      "Export the filtered PDF and repeat for the other half if needed."
+    ],
+    "f": [
+      [
+        "How does this help with manual duplex printing?",
+        "Print all odd pages first, flip the printed stack neatly back into your paper tray, then print the even pages on the blank reverse sides."
+      ],
+      [
+        "Can I recombine separate front and back scan stacks?",
+        "Yes. After scanning fronts and backs into two files, interleave them back into page order using Merge Front & Back Scans."
+      ]
+    ]
+  },
+  "pdf-protect": {
+    "t": "Protect PDF, Encrypt With AES 256",
+    "d": "Lock any PDF with an open password using strong AES 256 encryption right in your browser. Keep tax returns and contracts private with zero uploads.",
+    "k": [
+      "protect pdf",
+      "password protect pdf",
+      "encrypt pdf aes 256",
+      "lock pdf with password",
+      "add password to pdf locally"
+    ],
+    "i": "Require a strong password before anyone can view sensitive payroll sheets, medical forms, or signed contracts. Encryption uses AES 256 right inside your browser tab, so neither the document nor your password ever leaves your computer.",
+    "s": [
+      "Select the PDF file you want to lock down.",
+      "Enter a strong open password and optionally restrict copying or printing.",
+      "Encrypt the document locally and download the protected PDF."
+    ],
+    "f": [
+      [
+        "What happens if I forget the password I set?",
+        "Because AES 256 encryption cannot be bypassed and no copy is stored online, a forgotten password makes the locked file permanently unreadable."
+      ],
+      [
+        "Is AES 256 supported by standard PDF readers?",
+        "Yes. Modern versions of Chrome, Safari, Firefox, Adobe Acrobat, and Apple Preview all prompt cleanly for the password and decrypt AES 256 files."
+      ]
+    ]
+  },
+  "pdf-change-password": {
+    "t": "Change PDF Password & Access Limits",
+    "d": "Update the open password or adjust printing and copying permissions on an already protected PDF. Runs completely inside your browser locally.",
+    "k": [
+      "change pdf password",
+      "update pdf open password",
+      "replace pdf password",
+      "modify encrypted pdf permissions",
+      "change pdf security locally"
+    ],
+    "i": "Rotate an old shared password or tighten permissions on an existing protected PDF without decrypting it into a separate app first. Provide the current password, set the new credentials, and save an updated copy inside your browser.",
+    "s": [
+      "Load your encrypted PDF and enter the current password.",
+      "Type the new open password and adjust optional permission rules.",
+      "Re encrypt locally and download the updated PDF."
+    ],
+    "f": [
+      [
+        "Can I replace the password without knowing the old one?",
+        "No. You must enter the current password so the browser can legitimately decrypt the file before applying fresh encryption."
+      ],
+      [
+        "Does changing the password alter older copies I already emailed?",
+        "No. Encryption lives inside each file copy, so previously sent attachments still open with whatever password they originally carried."
+      ]
+    ]
+  },
+  "pdf-restrict": {
+    "t": "Restrict PDF Permissions, No Open Lock",
+    "d": "Disable copying, editing, or printing on a PDF while letting anyone open and read it freely without a password. Runs privately in your browser.",
+    "k": [
+      "restrict pdf permissions",
+      "disable pdf printing",
+      "prevent copying text from pdf",
+      "make pdf read only",
+      "lock pdf editing without password"
+    ],
+    "i": "Let clients open and read a proposal immediately without asking for a password while flagging printing, copying, or form changes as restricted. Apply standard PDF permission bits directly in your browser with zero file uploads.",
+    "s": [
+      "Open the PDF whose permissions you want to limit.",
+      "Toggle off printing, text copying, or document editing as needed.",
+      "Export the updated PDF with read only restrictions enabled."
+    ],
+    "f": [
+      [
+        "Are permission restrictions unbreakable security?",
+        "No. They are honored by standard viewers like Acrobat, but anyone with the file can still screenshot pages or strip flags. Use an open password for real secrecy."
+      ],
+      [
+        "Will readers need a password just to view this file?",
+        "No. Leaving the open password blank lets people read pages normally while restricting actions like copying or printing in compliant apps."
+      ]
+    ]
+  },
+  "pdf-n-up": {
+    "t": "N up PDF, Print Multiple Pages per Sheet",
+    "d": "Place 2, 4, 6, 9, or 16 PDF pages onto each printed sheet to save paper and ink. Pick grid layout, borders, and paper size locally in browser.",
+    "k": [
+      "n up pdf",
+      "multiple pages per sheet pdf",
+      "2 up or 4 up pdf",
+      "put 4 pdf pages on one sheet",
+      "combine pdf pages into grid"
+    ],
+    "i": "Shrink lecture slides, study guides, or draft proofs down to 2, 4, 6, 9, or 16 pages per sheet before printing. Adjust grid orientation, margins, and subtle divider borders inside your browser to cut paper usage drastically.",
+    "s": [
+      "Load your PDF into the N up layout tool.",
+      "Choose pages per sheet, target paper size, and optional page borders.",
+      "Generate and download the compact multi up PDF."
+    ],
+    "f": [
+      [
+        "Which layout works best for presentation handouts?",
+        "Two up portrait or four up landscape keeps slide text readable while giving attendees generous room for handwritten notes in margins."
+      ],
+      [
+        "Are fonts kept crisp when scaled down?",
+        "Yes. Pages are placed as vector PDF content rather than pixelated screenshots, so even nine up thumbnails remain remarkably sharp when printed."
+      ]
+    ]
+  },
+  "pdf-booklet": {
+    "t": "PDF Booklet Maker, Ready to Fold",
+    "d": "Impose PDF pages into printer spreads arranged for double sided printing and center folding. Build zines, programs, or manuals locally in browser.",
+    "k": [
+      "pdf booklet maker",
+      "impose pdf for folding",
+      "saddle stitch pdf booklet",
+      "print pdf as folded booklet",
+      "create zine pdf layout"
+    ],
+    "i": "Rearrange sequential PDF pages into printer spreads so you can print double sided, stack the sheets, fold down the center, and end up with a real booklet in exact reading order. No desktop layout suite required.",
+    "s": [
+      "Open your sequential PDF document.",
+      "Pick output sheet size and double sided flip orientation.",
+      "Export the imposed booklet PDF ready for duplex printing."
+    ],
+    "f": [
+      [
+        "What if my page count is not a multiple of four?",
+        "Folded booklets require multiples of four pages because each sheet holds two pages per side. Blank padding pages are added automatically at the back."
+      ],
+      [
+        "Should I print flip on short edge or long edge?",
+        "For standard side folded landscape sheets, pick flip on short edge so the reverse spreads do not print upside down."
+      ]
+    ]
+  },
+  "pdf-crop": {
+    "t": "Crop PDF Margins, Auto Trim White Space",
+    "d": "Trim oversized blank margins around PDF pages manually or with automatic white space detection. Save cleaner, tighter PDFs locally with zero uploads.",
+    "k": [
+      "crop pdf",
+      "trim pdf margins",
+      "auto crop white space pdf",
+      "remove extra borders from pdf",
+      "crop all pdf pages"
+    ],
+    "i": "Make wide margined academic papers or tiny receipts fill tablet screens cleanly by slicing away wasted empty borders. Detect white space automatically or dial in exact top, bottom, left, and right trim values inside your browser.",
+    "s": [
+      "Load your PDF to inspect current page margins.",
+      "Run automatic white space detection or adjust crop handles manually.",
+      "Apply the trim to one page or all pages and download."
+    ],
+    "f": [
+      [
+        "Does cropping permanently erase hidden content outside the box?",
+        "PDF cropping updates the visible CropBox boundary. Do not rely on cropping to hide sensitive text; use Redact PDF whenever information must be wiped."
+      ],
+      [
+        "Why is cropping helpful on e readers and tablets?",
+        "Removing wide white borders lets the actual text zoom up noticeably larger on smaller screens without horizontal scrolling."
+      ]
+    ]
+  },
+  "pdf-resize": {
+    "t": "Resize PDF Pages, Scale to A4 or Letter",
+    "d": "Scale PDF pages cleanly to A4, US Letter, A3, A5, or Legal paper sizes. Standardize mixed decks for trouble free printing inside your browser.",
+    "k": [
+      "resize pdf pages",
+      "convert pdf to a4 or letter",
+      "scale pdf paper size",
+      "change pdf dimensions",
+      "standardize pdf page sizes"
+    ],
+    "i": "Convert European A4 reports to US Letter or shrink posters down to A5 without clipping text at the edges. Match every page in a mixed bundle to one uniform sheet size locally so printers stop throwing tray mismatch warnings.",
+    "s": [
+      "Open the PDF whose paper size you want to standardize.",
+      "Pick a target size such as A4, Letter, A3, A5, or Legal.",
+      "Scale every page cleanly and download the resized PDF."
+    ],
+    "f": [
+      [
+        "Will converting A4 to Letter stretch or distort shapes?",
+        "No. Pages scale proportionally while keeping their aspect ratio intact and centering cleanly with slight whitespace along the shorter edge."
+      ],
+      [
+        "Does resizing blur vector text?",
+        "No. Content scales mathematically as PDF objects, so typography and line drawings stay sharp on high resolution printers."
+      ]
+    ]
+  },
+  "pdf-margins": {
+    "t": "Add Margins to PDF, Binding & Note Space",
+    "d": "Expand white space around PDF pages for hole punching, spiral binding, handwritten notes, or Bates stamps. Adjust each side locally in your browser.",
+    "k": [
+      "add margins to pdf",
+      "increase pdf white space",
+      "pdf binding margin tool",
+      "expand pdf page borders",
+      "add note margin to pdf"
+    ],
+    "i": "Give crowded printouts breathing room for three hole binders, spiral coils, review comments, or legal Bates stamps. Expand top, bottom, left, or right borders independently without cutting off existing text, right inside your browser.",
+    "s": [
+      "Load your PDF document into the margin tool.",
+      "Enter the extra white space to add on top, bottom, left, or right.",
+      "Preview the padded page frame and export the updated PDF."
+    ],
+    "f": [
+      [
+        "Does adding margins shrink my existing content?",
+        "No. It expands the sheet canvas outward around your content rather than squashing text down, keeping original font sizes true on standard paper."
+      ],
+      [
+        "When should I add left margin before binding?",
+        "Adding half an inch along the binding edge keeps text near the spine readable and stops hole punches from slicing into tables or headings."
+      ]
+    ]
+  },
+  "pdf-interleave": {
+    "t": "Merge Front & Back Scans, Interleave PDF",
+    "d": "Interleave two separate PDFs so pages alternate front 1, back 1, front 2, back 2. Fix single sided duplex scans locally with option to reverse backs.",
+    "k": [
+      "interleave pdf",
+      "merge front and back scans",
+      "alternate pages from two pdfs",
+      "combine odd and even pdf scans",
+      "fix single sided scanner duplex"
+    ],
+    "i": "Turn two stacks from a single sided document feeder into one properly ordered double sided PDF. Drop in your fronts file and your backs file, flip the backs automatically if scanned in reverse, and export locally.",
+    "s": [
+      "Upload the front pages PDF and the back pages PDF.",
+      "Toggle reverse order on the backs file if you scanned it from end to start.",
+      "Interleave both files and download the merged PDF."
+    ],
+    "f": [
+      [
+        "Should I reverse the back pages stack?",
+        "Yes, if you flipped the finished paper stack straight into the feeder without reshuffling, the last back page usually appears first in the scan."
+      ],
+      [
+        "What if the front and back PDFs have unequal page counts?",
+        "Check for a missed feeder sheet before merging. Any leftover pages from the longer document are appended cleanly at the end so nothing vanishes."
+      ]
+    ]
+  },
+  "jpg-to-pdf": {
+    "t": "JPG to PDF Converter Free, No Upload",
+    "d": "Combine one or many JPG photos into a single PDF document with custom page size, orientation, and margins. Runs completely inside your browser.",
+    "k": [
+      "jpg to pdf",
+      "convert jpg to pdf",
+      "jpeg to pdf converter",
+      "combine jpg into pdf",
+      "photos to pdf online"
+    ],
+    "i": "Turn scans, receipts, or camera JPG photos into one organized PDF file with your chosen page size and margin spacing. Reorder photos by dragging before exporting directly from your browser.",
+    "s": [
+      "Drop one or more JPG or JPEG files into the workspace above.",
+      "Drag thumbnails to set page order, then choose paper size, margins, and quality.",
+      "Click Create PDF and save your merged document locally."
+    ],
+    "f": [
+      [
+        "Can I match PDF pages to my photo sizes?",
+        "Yes. Choose the Fit page size option so each page wraps the image tightly without extra white borders."
+      ],
+      [
+        "Are my JPG photos uploaded anywhere?",
+        "No. Image resizing and PDF assembly happen locally in your browser using client side memory."
+      ]
+    ]
+  },
+  "png-to-pdf": {
+    "t": "PNG to PDF Converter Online Free",
+    "d": "Turn PNG screenshots and diagrams into a crisp PDF document in any order. Pick page size, orientation, margins, and export with zero uploads.",
+    "k": [
+      "png to pdf",
+      "convert png to pdf",
+      "png to pdf converter",
+      "combine png into pdf",
+      "screenshots to pdf"
+    ],
+    "i": "Bundle PNG screenshots, design exports, or transparent graphics into a clean shareable PDF file. Every PNG keeps sharp lettering while you control page layout, orientation, and spacing.",
+    "s": [
+      "Add one or several PNG images using the dropzone above.",
+      "Drag images into order and pick A4, Letter, or Fit page sizing.",
+      "Export your combined PNGs as a single PDF file."
+    ],
+    "f": [
+      [
+        "Do PNG screenshots stay sharp inside the PDF?",
+        "Yes. PNG sources stay lossless in the PDF pipeline instead of getting blurred by JPEG compression."
+      ],
+      [
+        "Can I mix portrait and landscape PNGs?",
+        "Yes. Leave orientation on Auto so each page matches the natural aspect ratio of its PNG image."
+      ]
+    ]
+  },
+  "webp-to-pdf": {
+    "t": "WebP to PDF Converter Free Online",
+    "d": "Convert WebP images into a clean PDF document right in your browser. Arrange page order, set paper size and margins, and save with no upload.",
+    "k": [
+      "webp to pdf",
+      "convert webp to pdf",
+      "webp to pdf converter",
+      "combine webp into pdf",
+      "webp image to pdf"
+    ],
+    "i": "Turn web downloaded WebP images into a universal PDF document that opens everywhere, including older viewers and print dialogs. Reorder files, adjust page margins, and download straight from your tab.",
+    "s": [
+      "Drop your WebP image files into the box above.",
+      "Drag pages into sequence and pick paper size, fit mode, and margins.",
+      "Generate and download your finished PDF file."
+    ],
+    "f": [
+      [
+        "Why convert WebP to PDF?",
+        "Many email clients, printers, and form portals reject WebP uploads while accepting PDF files reliably."
+      ],
+      [
+        "Does combining WebP files work offline?",
+        "Yes. Once the tool loads, decoding WebP and building PDFs runs locally without an internet connection."
+      ]
+    ]
+  }
+}
