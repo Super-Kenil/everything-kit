@@ -72,6 +72,7 @@ async function preloadPrimaryFont() {
   const htmlFiles = await collectHtmlFiles(outDir);
   let patched = 0;
   for (const file of htmlFiles) {
+    if (file.endsWith("/offline.html") || file.endsWith("\\offline.html")) continue;
     const html = await readFile(file, "utf8");
     if (html.includes(fontFile) && html.includes('as="font"')) continue;
     const next = html.replace("</head>", `${preloadTag}</head>`);
@@ -83,7 +84,64 @@ async function preloadPrimaryFont() {
   console.log(`Post-export: added font preload for /c/${fontFile} to ${patched} HTML files`);
 }
 
-for (const file of ["+not-found.html", "sitemap.xml", "robots.txt", "_headers", "licenses"]) {
+async function buildServiceWorker() {
+  const versionRaw = JSON.parse(await readFile(join(outDir, "version.json"), "utf8"));
+  const cacheVersion = `v1-${String(versionRaw.version ?? Date.now()).replace(/[^a-zA-Z0-9_-]/g, "")}`;
+
+  const indexHtml = await readFile(join(outDir, "index.html"), "utf8");
+  const referencedChunks = [...new Set(indexHtml.match(/\/(?:c|assets)\/[A-Za-z0-9._-]+\.(?:js|css|woff2)/g) ?? [])].sort();
+
+  const coreShell = [
+    "/",
+    "/offline.html",
+    "/manifest.webmanifest",
+    "/favicon.ico",
+    "/favicon.svg",
+    "/logo.svg",
+    "/icons/favicon-16x16.png",
+    "/icons/favicon-32x32.png",
+    "/icons/apple-touch-icon.png",
+    "/icons/icon-192.png",
+    "/icons/icon-512.png",
+    "/icons/icon-maskable-192.png",
+    "/icons/icon-maskable-512.png",
+  ];
+
+  const candidates = [...new Set([...coreShell, ...referencedChunks])];
+  const precacheUrls = [];
+  for (const url of candidates) {
+    const filePath = url === "/" ? join(outDir, "index.html") : join(outDir, url.slice(1));
+    await access(filePath);
+    precacheUrls.push(url);
+  }
+
+  const template = await readFile(join(root, "public", "sw.js"), "utf8");
+  if (
+    !template.includes('"__EK_CACHE_VERSION__"') ||
+    !template.includes("/*__EK_PRECACHE_URLS__*/[]") ||
+    !template.includes("const IS_STAMPED = false;")
+  ) {
+    throw new Error("Service worker template placeholders missing in public/sw.js");
+  }
+
+  const stamped = template
+    .replace('"__EK_CACHE_VERSION__"', JSON.stringify(cacheVersion))
+    .replace("/*__EK_PRECACHE_URLS__*/[]", JSON.stringify(precacheUrls, null, 2))
+    .replace("const IS_STAMPED = false;", "const IS_STAMPED = true;");
+
+  if (
+    stamped.includes('"__EK_CACHE_VERSION__"') ||
+    stamped.includes("/*__EK_PRECACHE_URLS__*/[]") ||
+    stamped.includes("const IS_STAMPED = false;")
+  ) {
+    throw new Error("Failed to stamp all placeholders in dist/static/sw.js");
+  }
+
+  await writeFile(join(outDir, "sw.js"), stamped, "utf8");
+  console.log(`Post-export: stamped dist/static/sw.js (${cacheVersion}, ${precacheUrls.length} precached URLs)`);
+}
+
+for (const file of ["+not-found.html", "sitemap.xml", "robots.txt", "_headers", "licenses", "offline.html", "manifest.webmanifest", "sw.js"]) {
   await access(join(outDir, file));
 }
 
@@ -92,5 +150,6 @@ await copyFile(join(root, "LICENSE"), join(outDir, "LICENSE.txt"));
 await copyFile(join(root, "THIRD_PARTY_NOTICES.md"), join(outDir, "THIRD_PARTY_NOTICES.md"));
 await addSitemapLastmod();
 await preloadPrimaryFont();
+await buildServiceWorker();
 await writeLlmsFiles(outDir);
-console.log("Post-export: wrote dist/static/404.html, LICENSE.txt, THIRD_PARTY_NOTICES.md, sitemap.xml (with lastmod), llms.txt, llms-full.txt, pricing.md");
+console.log("Post-export: wrote dist/static/404.html, LICENSE.txt, THIRD_PARTY_NOTICES.md, sitemap.xml (with lastmod), sw.js, llms.txt, llms-full.txt, pricing.md");

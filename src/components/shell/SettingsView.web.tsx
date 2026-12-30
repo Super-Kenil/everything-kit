@@ -2,7 +2,7 @@
 
 import { Link } from "one";
 import { useEffect, useState } from "react";
-import { HardDrive, Monitor, Moon, Palette, Shield, Sun, Trash2 } from "lucide-react";
+import { Download, HardDrive, Monitor, Moon, Palette, RefreshCw, Shield, Sun, Trash2 } from "lucide-react";
 import {
   AlertDialog,
   AlertDialogBackdrop,
@@ -21,6 +21,7 @@ import { Separator } from "@/components/ui/separator";
 import { Switch } from "@/components/ui/switch";
 import { toast } from "@/components/ui/toast";
 import { cn } from "@/lib/utils";
+import { applyPwaUpdate, installPwa, usePwaState } from "@/lib/pwa";
 import { site } from "@/lib/site";
 import { clearAllLocalData, estimateStorage } from "@/lib/storage/idb";
 import { loadPreferences, updatePreferences, usePreferences } from "@/lib/storage/preferences";
@@ -41,6 +42,7 @@ export function SettingsView() {
   const legacyRecentFiles = useRecentFiles();
   const recentTools = useRecentTools();
   const favorites = useFavorites();
+  const pwa = usePwaState();
   const [storage, setStorage] = useState<{ usage: number; quota: number; persisted: boolean } | null>(null);
   const [confirmClear, setConfirmClear] = useState(false);
 
@@ -224,6 +226,49 @@ export function SettingsView() {
             >
               Clear tool history
             </Button>
+          </div>
+        </CardContent>
+      </Card>
+
+      <Card>
+        <CardContent className="flex flex-wrap items-start justify-between gap-4">
+          <div className="space-y-1">
+            <CardTitle className="flex items-center gap-2 text-base">
+              <Download className="size-4 text-muted-foreground" strokeWidth={1.75} aria-hidden="true" />
+              App & offline
+            </CardTitle>
+            <CardDescription className="max-w-[54ch] text-xs leading-relaxed">
+              {pwa.installed
+                ? "Running as an installed app on this device. The home shell and previously opened tools work offline, and supported files can open directly in Everything Kit on compatible desktop browsers."
+                : pwa.canInstall
+                  ? "Install Everything Kit on this device for a dedicated window, app launcher shortcut, offline launch, and direct file opening where supported."
+                  : pwa.isIos
+                    ? "On iPhone or iPad, tap Share and choose “Add to Home Screen” to install Everything Kit."
+                    : pwa.isMacSafari
+                      ? "In Safari on macOS, choose File → Add to Dock to install Everything Kit as an app."
+                      : "Use your browser’s install option (address bar icon or menu) on Windows, macOS, Linux, ChromeOS, or Android. On Safari (macOS), choose File → Add to Dock; on iOS, tap Share → Add to Home Screen."}
+            </CardDescription>
+          </div>
+          <div className="flex shrink-0 flex-wrap items-center gap-2">
+            {pwa.updateReady && (
+              <Button variant="outline" size="sm" onClick={applyPwaUpdate}>
+                <RefreshCw className="size-3.5" aria-hidden="true" />
+                Reload to update
+              </Button>
+            )}
+            {!pwa.installed && pwa.canInstall && (
+              <Button
+                variant="default"
+                size="sm"
+                onClick={async () => {
+                  const outcome = await installPwa();
+                  if (outcome === "accepted") toast.success("App installed");
+                }}
+              >
+                <Download className="size-3.5" aria-hidden="true" />
+                Install app
+              </Button>
+            )}
           </div>
         </CardContent>
       </Card>

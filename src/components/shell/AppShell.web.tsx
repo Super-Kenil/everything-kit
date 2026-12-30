@@ -4,6 +4,7 @@ import { usePathname, useRouter } from "one";
 import { lazy, Suspense, useCallback, useEffect, useMemo, useState } from "react";
 import { Sidebar } from "@/components/shell/Sidebar";
 import { ShellContext, type Shell } from "@/components/shell/context";
+import { PwaManager } from "@/components/shell/PwaManager";
 import { Toaster } from "@/components/ui/toast";
 import {
   Drawer,
@@ -92,6 +93,20 @@ export function AppShell({ children }: { children: React.ReactNode }) {
       setDrop({ files, kind: detectKind(files[0]) });
     },
     [path, recentFiles],
+  );
+
+  const handleLaunchFiles = useCallback(
+    (files: File[]) => {
+      if (!files.length) return;
+      if (preferences.get().rememberFiles) {
+        files.slice(0, 3).forEach(async (f) => {
+          recentFiles.push({ name: f.name, size: f.size, type: f.type, at: Date.now(), thumb: await makeThumb(f) });
+        });
+      }
+      void recordRecentFiles(files, "");
+      setDrop({ files, kind: detectKind(files[0]) });
+    },
+    [recentFiles],
   );
 
   const pickFiles = useCallback(() => {
@@ -233,6 +248,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
           />
         </Suspense>
       )}
+      <PwaManager onLaunchFiles={handleLaunchFiles} />
       <Toaster />
     </ShellContext.Provider>
   );
