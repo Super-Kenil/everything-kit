@@ -263,7 +263,7 @@ export default function ImageMetadata({ initial, preset }: { initial?: { files?:
         multiple={strip}
         accept="image/*,.heic,.avif"
         title={title}
-        hint={strip ? "Removes EXIF, GPS, camera and editing data without re-compressing your photos." : "See camera settings, dates, software and whether the photo contains its GPS location."}
+        hint={strip ? "Removes EXIF, XMP, C2PA, GPS, camera and editing data without re-compressing your photos." : "See camera settings, dates, software and whether the photo contains its GPS location."}
         icon={strip ? ShieldCheck : ScanEye}
       />
       {!strip && <Notice>JPEG, PNG and WebP can be cleaned losslessly; other formats are re-encoded as PNG.</Notice>}
