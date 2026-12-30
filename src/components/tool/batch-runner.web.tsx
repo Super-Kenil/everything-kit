@@ -29,11 +29,17 @@ export function BatchRunner({
   variant,
   op,
   initialFormat,
+  accept = "image/*,.svg,.heic,.avif",
+  dropTitle,
+  dropHint,
 }: {
   initialFiles?: File[];
   variant: "batch" | "convert";
   op?: "resize" | "convert" | "compress";
   initialFormat?: ImageMime;
+  accept?: string;
+  dropTitle?: string;
+  dropHint?: string;
 }) {
   const [files, setFiles] = useState<File[]>(() =>
     initialFiles.filter((f) => f.type.startsWith("image/") || /\.(svg|heic|avif)$/i.test(f.name)),
@@ -89,7 +95,7 @@ export function BatchRunner({
   };
 
   const { open, input } = useFilePicker({
-    accept: "image/*,.svg,.heic,.avif",
+    accept,
     multiple: true,
     onFiles: addFiles,
   });
@@ -164,9 +170,9 @@ export function BatchRunner({
         <FileDropZone
           onFiles={addFiles}
           multiple
-          accept="image/*,.svg,.heic,.avif"
-          title={variant === "convert" ? "Drop images to convert" : "Drop images to process in bulk"}
-          hint="Everything is processed on this device. Results download as a ZIP."
+          accept={accept}
+          title={dropTitle ?? (variant === "convert" ? "Drop images to convert" : "Drop images to process in bulk")}
+          hint={dropHint ?? "Everything is processed on this device. Results download as a ZIP."}
           icon={Images}
           className="w-full max-w-xl"
         />

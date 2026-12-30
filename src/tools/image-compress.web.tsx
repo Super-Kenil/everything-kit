@@ -30,6 +30,9 @@ export default function ImageCompressTool({
   preset?: ToolPreset;
 }) {
   const [file, setFile] = useState<File | null>(initial?.files?.[0] ?? null);
+  const accept = presetString(preset, "accept") ?? "image/*";
+  const dropTitle = presetString(preset, "dropTitle") ?? "Drop an image to compress";
+  const dropHint = presetString(preset, "dropHint") ?? "JPEG, PNG, WebP, AVIF, for many images, use Batch Images";
   const [format, setFormat] = useState<"keep" | ImageMime>(
     presetString(preset, "format", ["image/jpeg", "image/webp", "image/avif", "keep"] as const) ?? "image/jpeg",
   );
@@ -113,9 +116,9 @@ export default function ImageCompressTool({
       <div className="flex h-full items-center justify-center p-6">
         <FileDropZone
           onFiles={(files) => setFile(files[0])}
-          accept="image/*"
-          title="Drop an image to compress"
-          hint="JPEG, PNG, WebP, AVIF, for many images, use Batch Images"
+          accept={accept}
+          title={dropTitle}
+          hint={dropHint}
           icon={ImageDown}
           className="w-full max-w-xl"
         />

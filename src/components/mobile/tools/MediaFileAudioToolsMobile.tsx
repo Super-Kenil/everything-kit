@@ -218,7 +218,7 @@ function FileZipToolsMobile({ slug }: { slug: string }) {
     setReport("");
     setBusy(true);
     try {
-      if (slug === "zip-tool" || slug === "zip-browser") {
+      if (slug === "zip-tool") {
         const bytes = await readPickedFileBytes(picked[0].uri);
         const unzipped = unzipSync(bytes);
         const entries = Object.entries(unzipped).filter(([, data]) => data.byteLength >= 0);
@@ -588,7 +588,6 @@ export const MEDIA_FILE_AUDIO_SLUGS = new Set([
   "exif-remover",
   "image-to-base64",
   "zip-tool",
-  "zip-browser",
   "zip-create",
   "file-inspector",
   "file-type-detector",

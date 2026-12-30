@@ -172,9 +172,9 @@ export default function AudioTools({ preset }: { preset?: ToolPreset }) {
       <ToolPage>
         <FileDropZone
           onFiles={(files) => setFile(files[0])}
-          accept="audio/*,video/*,.mp3,.wav,.flac,.ogg,.m4a,.aac,.opus,.mp4,.webm,.mov"
-          title="Drop an audio file"
-          hint="MP3, WAV, M4A, FLAC, Ogg, or a video's soundtrack. Decoded and processed in this browser; saved as WAV."
+          accept={presetString(preset, "accept") ?? "audio/*,video/*,.mp3,.wav,.flac,.ogg,.m4a,.aac,.opus,.mp4,.webm,.mov"}
+          title={presetString(preset, "dropTitle") ?? "Drop an audio file"}
+          hint={presetString(preset, "dropHint") ?? "MP3, WAV, M4A, FLAC, Ogg, or a video's soundtrack. Decoded and processed in this browser; saved as WAV."}
           icon={AudioLines}
         />
       </ToolPage>

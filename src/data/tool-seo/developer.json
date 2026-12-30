@@ -1,0 +1,3782 @@
+{
+  "mock-data-generator": {
+    "t": "Mock Data Generator for JSON, CSV & SQL",
+    "d": "Generate realistic fake users, orders, and records as JSON, CSV, SQL inserts, or TypeScript arrays right in your browser with custom row counts.",
+    "k": [
+      "mock data generator",
+      "fake json generator",
+      "test data creator",
+      "synthetic csv data",
+      "sql seed generator"
+    ],
+    "i": "Seed a staging database or UI prototype without touching real customer records. Pick a dataset preset, tune field choices and row counts, then export clean rows in JSON, CSV, SQL, or TypeScript format with no signup required.",
+    "s": [
+      "Select a preset entity such as users, products, or orders and set how many rows you want.",
+      "Switch the output format to JSON, CSV, SQL INSERT statements, or a typed TypeScript array.",
+      "Copy the generated dataset or download the file directly into your local project fixtures."
+    ],
+    "f": [
+      [
+        "Are the generated emails and phone numbers safe for testing?",
+        "Yes, values are synthetic placeholders generated locally in your browser rather than scraped from real people."
+      ],
+      [
+        "Can I load the SQL output straight into Postgres or MySQL?",
+        "The SQL mode produces standard INSERT statements with properly quoted strings that run cleanly in most relational engines."
+      ]
+    ]
+  },
+  "yaml-json": {
+    "t": "YAML to JSON Converter Both Ways",
+    "d": "Convert YAML to JSON or JSON back to clean YAML directly in your browser. Spot indentation mistakes fast while keeping nested structures intact.",
+    "k": [
+      "yaml to json",
+      "json to yaml",
+      "convert yaml online",
+      "yaml json converter",
+      "two way yaml converter"
+    ],
+    "i": "Config files for Kubernetes, GitHub Actions, and Docker Compose all rely on strict YAML spacing. Paste either format to convert both ways instantly, inspect nested objects cleanly, and catch syntax slips before pushing a commit.",
+    "s": [
+      "Paste your YAML manifest or JSON payload into the input editor.",
+      "Choose whether to output formatted JSON or indented YAML.",
+      "Review any syntax warning, then copy or download the converted config."
+    ],
+    "f": [
+      [
+        "What happens to YAML comments during conversion?",
+        "JSON does not support comments, so converting YAML to JSON strips comment lines while preserving keys, arrays, and scalar values."
+      ],
+      [
+        "Does it handle anchors and multi document YAML files?",
+        "Standard anchors and nested mappings parse cleanly, though multi document streams should be converted one section at a time if JSON expects a single root."
+      ]
+    ]
+  },
+  "json-minifier": {
+    "t": "JSON Minifier & Size Savings Checker",
+    "d": "Strip whitespace, tabs, and line breaks from JSON payloads to cut transfer size. See exact byte savings before and after compression in your browser.",
+    "k": [
+      "json minifier",
+      "minify json online",
+      "compress json payload",
+      "remove json whitespace",
+      "json size reducer"
+    ],
+    "i": "Pretty printed JSON is pleasant to read in an editor, yet extra spaces bloat API responses and config bundles. Paste any payload to collapse it onto one compact line and verify exactly how many bytes disappear.",
+    "s": [
+      "Paste formatted JSON or drop a local .json file into the editor.",
+      "Trigger minification to validate syntax and strip unnecessary spaces and newlines.",
+      "Check the reported byte savings and copy the single line output."
+    ],
+    "f": [
+      [
+        "Does minifying change string values or spaces inside quotes?",
+        "No, only structural whitespace outside string literals is removed, so messages, URLs, and text inside quotes stay untouched."
+      ],
+      [
+        "What if my JSON contains a trailing comma or broken bracket?",
+        "The parser stops and highlights the syntax error instead of outputting corrupt single line data."
+      ]
+    ]
+  },
+  "json-sort-keys": {
+    "t": "JSON Sort Keys Alphabetically",
+    "d": "Sort JSON object keys alphabetically at every nesting level for clean diffs and predictable snapshots. Keep array order intact inside your browser.",
+    "k": [
+      "json sort keys",
+      "alphabetize json keys",
+      "sort json recursively",
+      "canonical json order",
+      "stable json diff"
+    ],
+    "i": "Noisy pull request diffs often come from object keys shifting order between exports or language runtimes. Sort keys recursively so nested objects line up alphabetically, making snapshot comparisons and manual reviews quick and predictable.",
+    "s": [
+      "Paste the JSON object you want to normalize into the input pane.",
+      "Run recursive sorting to alphabetize keys at the root and every nested level.",
+      "Copy the sorted result or paste two sorted files into a diff tool."
+    ],
+    "f": [
+      [
+        "Does sorting keys reorder items inside JSON arrays?",
+        "No, array element order is meaningful in JSON and stays unchanged, while any objects nested inside those arrays have their own keys sorted."
+      ],
+      [
+        "Why sort keys before committing config or fixture files?",
+        "Deterministic key order removes false diff lines when different serializers export the same data structure."
+      ]
+    ]
+  },
+  "json-flatten": {
+    "t": "JSON Flatten to Dot Path Keys",
+    "d": "Flatten deeply nested JSON objects and arrays into simple dot path key value pairs. Handy for spreadsheets, translation files, and search indexing.",
+    "k": [
+      "json flatten",
+      "flatten nested json",
+      "json to dot notation",
+      "dot path json keys",
+      "flat key value json"
+    ],
+    "i": "Nested API responses do not fit cleanly into CSV columns, flat environment maps, or i18n lookup tables. Convert deep objects into single level dot path keys right in your browser while preserving values and array indexes.",
+    "s": [
+      "Paste a nested JSON object or array into the source editor.",
+      "Generate flat key value pairs using dot separated paths for each nested level.",
+      "Copy the flattened output for spreadsheets, localization tools, or database imports."
+    ],
+    "f": [
+      [
+        "How are arrays represented in flattened dot notation?",
+        "Array elements receive zero based numeric indexes in their path, such as items.0.name, so ordering can be restored later."
+      ],
+      [
+        "Can I reverse the flattened output back to nested JSON?",
+        "Yes, pass the flat object into the JSON Unflatten tool to rebuild the original hierarchy."
+      ]
+    ]
+  },
+  "json-unflatten": {
+    "t": "JSON Unflatten Dot Paths to Nested JSON",
+    "d": "Turn flat dot path JSON keys back into properly nested objects and arrays. Great for rebuilding configs from i18n sheets or environment exports.",
+    "k": [
+      "json unflatten",
+      "dot notation to json",
+      "unflatten json keys",
+      "rebuild nested json",
+      "expand dot paths"
+    ],
+    "i": "Flat translation exports, form payloads, and spreadsheet imports store hierarchy inside dot separated key names. Paste them here to reconstruct clean nested JSON objects and arrays locally before feeding the data back into your app.",
+    "s": [
+      "Paste your flat JSON object containing dot separated keys.",
+      "Expand the paths into nested objects and indexed arrays automatically.",
+      "Verify the rebuilt tree and copy the formatted JSON output."
+    ],
+    "f": [
+      [
+        "What happens when two keys collide as both value and object?",
+        "A path cannot hold both a primitive value and child keys at once, so keep sibling prefixes distinct in the flat source."
+      ],
+      [
+        "Are numeric path segments restored as JavaScript arrays?",
+        "Yes, sequential numeric segments like tags.0 and tags.1 reconstruct back into ordered JSON arrays."
+      ]
+    ]
+  },
+  "json-escape": {
+    "t": "JSON Escape String Literal Tool",
+    "d": "Escape quotes, backslashes, tabs, and newlines so raw text becomes a valid JSON string literal. Paste logs, HTML snippets, or SQL safely into payloads.",
+    "k": [
+      "json escape",
+      "escape json string",
+      "text to json literal",
+      "json string escaper",
+      "escape newlines json"
+    ],
+    "i": "Dropping multi line SQL, HTML markup, or Windows file paths into a JSON field breaks parsing unless special characters are escaped. Convert plain text into a valid quoted JSON string literal immediately with zero manual backslash counting.",
+    "s": [
+      "Paste raw text containing quotes, backslashes, or line breaks into the input box.",
+      "Escape control characters and quotes into standard JSON string syntax.",
+      "Copy the resulting literal straight into your API body or config file."
+    ],
+    "f": [
+      [
+        "Which characters get escaped for valid JSON strings?",
+        "Double quotes, backslashes, newlines, carriage returns, tabs, and other ASCII control characters are converted to backslash escape sequences."
+      ],
+      [
+        "Can I paste HTML templates inside a JSON payload after escaping?",
+        "Yes, quotes and line breaks inside the HTML become escaped sequences so the JSON document stays valid on every parser."
+      ]
+    ]
+  },
+  "json-unescape": {
+    "t": "JSON Unescape String to Plain Text",
+    "d": "Decode escaped JSON string literals back into readable multi line text. Restore quotes, tabs, backslashes, and Unicode sequences from raw log fields.",
+    "k": [
+      "json unescape",
+      "unescape json string",
+      "decode json literal",
+      "strip json escapes",
+      "json string decoder"
+    ],
+    "i": "Stack traces, email bodies, and serialized blobs often arrive stuffed with literal backslash n and escaped quotes inside API logs. Unescape them back into readable plain text so you can debug formatting and line breaks without squinting.",
+    "s": [
+      "Paste the escaped JSON string literal, with or without surrounding double quotes.",
+      "Decode backslash sequences including newlines, tabs, quotes, and Unicode escapes.",
+      "Copy the clean readable text for debugging or editing."
+    ],
+    "f": [
+      [
+        "Does it handle doubly escaped JSON inside a log line?",
+        "Run the output through unescape a second time to peel off nested serialization layers until the plain text appears."
+      ],
+      [
+        "Are Unicode escape sequences like \\u00e9 decoded too?",
+        "Yes, standard hex Unicode escapes convert directly back to their matching characters."
+      ]
+    ]
+  },
+  "json-path": {
+    "t": "JSONPath Tester & Query Evaluator",
+    "d": "Test JSONPath expressions against sample JSON payloads in real time. Try wildcards, slices, recursive descent, and filter queries inside your browser.",
+    "k": [
+      "jsonpath tester",
+      "json path query",
+      "evaluate jsonpath",
+      "test json filter",
+      "jsonpath expression"
+    ],
+    "i": "Writing a brittle JSONPath expression blind wastes time inside automation pipelines and API gateways. Paste a real payload, type queries like $.store.book[*].title, and verify every matched value right away before copying the expression into code.",
+    "s": [
+      "Paste the JSON document you want to query into the data pane.",
+      "Enter a JSONPath expression using dots, wildcards, slices, or filter predicates.",
+      "Inspect the matched results array immediately and adjust the query until exact."
+    ],
+    "f": [
+      [
+        "What is the difference between $.a.b and $..b in JSONPath?",
+        "A single dot walks one direct child key from the root, while double dots scan recursively through every nested object and array."
+      ],
+      [
+        "Do I need to install jq or a CLI to check expressions?",
+        "No, evaluation happens client side in your browser with instant feedback on every keystroke."
+      ]
+    ]
+  },
+  "json-to-typescript": {
+    "t": "JSON to TypeScript Interface Generator",
+    "d": "Generate clean TypeScript interfaces from any JSON sample. Infer nested objects, arrays, optional fields, and union types right inside your browser.",
+    "k": [
+      "json to typescript",
+      "json to ts interface",
+      "generate typescript types",
+      "infer types from json",
+      "api json to ts"
+    ],
+    "i": "Hand writing TypeScript definitions for large third party webhook payloads invites typos and drifted field types. Paste a real response sample to emit nested interfaces immediately, then refine optional flags or names in your editor.",
+    "s": [
+      "Paste a representative JSON response or nested object into the editor.",
+      "Set your preferred root interface name and review inferred nested types.",
+      "Copy the generated TypeScript definitions into your types file."
+    ],
+    "f": [
+      [
+        "How does the generator handle mixed types inside an array?",
+        "When array items differ in shape or primitive type, it combines them into a union type instead of dropping fields."
+      ],
+      [
+        "Are null values marked cleanly in the output interfaces?",
+        "Yes, nullable properties include null in their union so strictNullChecks stays happy when you paste the types."
+      ]
+    ]
+  },
+  "csv-to-sql": {
+    "t": "CSV to SQL INSERT & CREATE TABLE",
+    "d": "Convert CSV rows into SQL INSERT statements plus an optional CREATE TABLE schema. Escape quotes and infer column types directly in your browser.",
+    "k": [
+      "csv to sql",
+      "csv to sql insert",
+      "generate create table",
+      "convert csv to sql",
+      "spreadsheet to sql"
+    ],
+    "i": "Moving a spreadsheet into Postgres, MySQL, or SQLite takes more than paste when quotes, nulls, and numeric columns mix together. Drop in a CSV file to emit ready to run INSERT batches and an inferred CREATE TABLE statement.",
+    "s": [
+      "Paste CSV text or load a local spreadsheet export with a header row.",
+      "Enter your target table name and toggle CREATE TABLE generation if needed.",
+      "Copy or download the SQL script to execute against your database."
+    ],
+    "f": [
+      [
+        "How are apostrophes inside CSV text fields escaped?",
+        "Single quotes are doubled according to standard SQL syntax so names and notes insert without breaking query parsing."
+      ],
+      [
+        "What if a CSV cell is blank?",
+        "Empty cells can map cleanly to NULL or empty values depending on column content, avoiding invalid integer inserts."
+      ]
+    ]
+  },
+  "json-to-sql": {
+    "t": "JSON to SQL INSERT Statement Converter",
+    "d": "Turn an array of JSON objects into escaped SQL INSERT statements fast. Ideal for seeding local databases from API exports or test fixtures.",
+    "k": [
+      "json to sql",
+      "json to sql insert",
+      "convert json to sql",
+      "sql seed from json",
+      "json array to insert"
+    ],
+    "i": "API dumps usually arrive as JSON arrays, whereas relational databases expect typed INSERT statements. Paste your objects to build properly quoted SQL rows right away, handling nested objects, booleans, and null values cleanly.",
+    "s": [
+      "Paste a JSON array of objects sharing your target record structure.",
+      "Specify the SQL table name you want to populate.",
+      "Copy the generated INSERT statements or save them as a .sql seed file."
+    ],
+    "f": [
+      [
+        "How are nested objects or arrays stored inside SQL columns?",
+        "Nested values are serialized as escaped JSON strings so they fit safely into JSON, JSONB, or TEXT columns."
+      ],
+      [
+        "What if different objects in the array are missing some keys?",
+        "The generator gathers the union of keys across records and fills missing properties with NULL in those rows."
+      ]
+    ]
+  },
+  "mock-csv": {
+    "t": "Mock CSV Generator from Custom Schema",
+    "d": "Build synthetic CSV datasets with custom column names, types, and row counts. Export clean test spreadsheets for analytics, ETL pipelines, or demos.",
+    "k": [
+      "mock csv generator",
+      "fake csv data",
+      "sample csv creator",
+      "synthetic dataset csv",
+      "test csv download"
+    ],
+    "i": "Testing a CSV importer or BI dashboard is risky when you only have production exports full of personal records. Define the columns your schema expects, pick how many rows to synthesize, and download a clean dataset in seconds.",
+    "s": [
+      "Define your CSV column headers and pick a data type for each field.",
+      "Choose the total row count and delimiter style your importer expects.",
+      "Preview the sample rows and download or copy the finished CSV file."
+    ],
+    "f": [
+      [
+        "Does it properly quote values that contain commas?",
+        "Yes, any generated field containing commas, quotes, or line breaks follows RFC 4180 CSV quoting rules."
+      ],
+      [
+        "Can I match exact column headers from my existing importer?",
+        "Rename any column freely to mirror your database schema or upload template before exporting."
+      ]
+    ]
+  },
+  "regex-tester": {
+    "t": "Regex Tester with Live Capture Groups",
+    "d": "Test regular expressions in real time with match highlighting, numbered capture groups, flags, and replacement previews inside your browser.",
+    "k": [
+      "regex tester",
+      "regular expression test",
+      "regex capture groups",
+      "live regex debugger",
+      "regex replace preview"
+    ],
+    "i": "Small mistakes with greedy quantifiers or missing multiline flags make regular expressions behave oddly on real inputs. Paste sample text, tweak your pattern and flags live, and watch every match, capture group, and replacement update as you type.",
+    "s": [
+      "Enter your regex pattern and toggle flags like global, case insensitive, or multiline.",
+      "Paste sample input text to highlight matches and inspect numbered capture groups.",
+      "Switch to replace mode to preview substitutions before copying into code."
+    ],
+    "f": [
+      [
+        "Which regex flavor does this tester evaluate?",
+        "Patterns run using your browser JavaScript RegExp engine, supporting lookaheads, named groups, and Unicode property escapes."
+      ],
+      [
+        "Why does my pattern only highlight the first occurrence?",
+        "Enable the global g flag so the engine scans past the first match across the entire sample text."
+      ]
+    ]
+  },
+  "diff-checker": {
+    "t": "Diff Checker Side by Side Comparison",
+    "d": "Compare text, JSON, or source code side by side to spot added, removed, and changed lines instantly. Runs locally with no file uploads.",
+    "k": [
+      "diff checker",
+      "compare text online",
+      "side by side diff",
+      "code diff tool",
+      "json compare tool"
+    ],
+    "i": "Reviewing two config files, prompt revisions, or API responses by eye misses subtle whitespace and single character edits. Paste both versions to highlight every insertion and deletion clearly inside your browser without sending sensitive text anywhere.",
+    "s": [
+      "Paste the original version on the left and the updated version on the right.",
+      "Review highlighted additions, removals, and inline character changes side by side.",
+      "Toggle comparison options or edit either pane to recheck differences immediately."
+    ],
+    "f": [
+      [
+        "Is pasted source code or config text uploaded to a server?",
+        "No, line and character comparison runs entirely in your browser memory, so private snippets stay local."
+      ],
+      [
+        "Can I spot tiny JSON value edits across large payloads?",
+        "Yes, paired line diffs highlight both the modified line and the exact characters that changed within it."
+      ]
+    ]
+  },
+  "uuid-generator": {
+    "t": "UUID Generator for v4 and v7 IDs",
+    "d": "Generate cryptographically random UUID v4 or time ordered UUID v7 identifiers in bulk. Copy single IDs or lists straight into tests and schemas.",
+    "k": [
+      "uuid generator",
+      "uuid v4 generator",
+      "uuid v7 generator",
+      "bulk uuid online",
+      "random guid creator"
+    ],
+    "i": "Database primary keys, idempotency tokens, and test fixtures often need unique identifiers on demand. Create single or batched RFC compliant UUID v4 random IDs or sortable time ordered UUID v7 values right in your browser.",
+    "s": [
+      "Choose between random UUID v4 or time ordered UUID v7 generation.",
+      "Set how many identifiers you need and pick preferred casing or formatting.",
+      "Copy individual IDs or grab the full batch list with one click."
+    ],
+    "f": [
+      [
+        "When should I pick UUID v7 instead of UUID v4?",
+        "UUID v7 embeds a millisecond timestamp prefix so inserts sort chronologically, which reduces B tree index fragmentation in databases."
+      ],
+      [
+        "Are these IDs generated with cryptographic randomness?",
+        "Yes, random bits come from your browser Web Crypto API rather than Math.random."
+      ]
+    ]
+  },
+  "base64": {
+    "t": "Base64 Encoder for Text & Data URLs",
+    "d": "Encode plain text, UTF 8 characters, or local files into Base64 strings and ready to use data URLs. Runs completely offline inside your browser.",
+    "k": [
+      "base64 encoder",
+      "encode base64 online",
+      "text to base64",
+      "file to data url",
+      "image base64 encode"
+    ],
+    "i": "HTTP Basic headers, inline SVG icons, and JSON attachments all rely on Base64 to carry binary bytes safely as text. Encode UTF 8 strings or drop in a local file to generate clean Base64 output or a data URL immediately.",
+    "s": [
+      "Type or paste text, or choose a local file from your computer.",
+      "Select standard Base64 output or a full MIME prefixed data URL.",
+      "Copy the encoded string straight into CSS, HTML, or API headers."
+    ],
+    "f": [
+      [
+        "How much larger is Base64 output than the original input?",
+        "Base64 encodes every three bytes into four ASCII characters, expanding raw payload size by roughly thirty three percent."
+      ],
+      [
+        "Does it handle emojis and non English UTF 8 text properly?",
+        "Yes, text is encoded to UTF 8 bytes first so multibyte characters survive round trip encoding without errors."
+      ]
+    ]
+  },
+  "timestamp-converter": {
+    "t": "Unix Timestamp Converter & ISO 8601",
+    "d": "Convert Unix epoch seconds or milliseconds to ISO 8601, UTC, and local time zones. Parse human dates back into exact epoch timestamps fast.",
+    "k": [
+      "timestamp converter",
+      "unix epoch converter",
+      "epoch to date",
+      "iso 8601 converter",
+      "milliseconds to date"
+    ],
+    "i": "Reading ten digit or thirteen digit epoch numbers out of database rows and JWT claims gets old fast. Paste seconds, milliseconds, or an ISO 8601 string to compare UTC, local time, and relative offset at a glance.",
+    "s": [
+      "Paste a Unix timestamp in seconds or milliseconds, or enter a calendar date.",
+      "Check automatic detection and compare UTC, ISO 8601, and local time zone outputs.",
+      "Copy the exact epoch integer or formatted date string back into your query."
+    ],
+    "f": [
+      [
+        "How can I tell seconds from milliseconds quickly?",
+        "Current Unix seconds have ten digits, while JavaScript style millisecond timestamps have thirteen digits."
+      ],
+      [
+        "Does Unix time change between time zones?",
+        "No, Unix epoch always counts elapsed seconds since January 1, 1970 UTC; only the displayed wall clock time shifts by zone."
+      ]
+    ]
+  },
+  "url-cleaner": {
+    "t": "URL Cleaner Remove Tracking Parameters",
+    "d": "Strip utm, fbclid, gclid, and other tracking query parameters from shared links while keeping real page parameters intact inside your browser.",
+    "k": [
+      "url cleaner",
+      "remove tracking params",
+      "strip fbclid gclid",
+      "clean link online",
+      "tracking parameter remover"
+    ],
+    "i": "Links copied from newsletters and social feeds carry long chains of click identifiers that clutter messages and leak browsing context. Paste any messy URL to remove known marketing and ad trackers while preserving meaningful params like search queries or video timestamps.",
+    "s": [
+      "Paste the long link containing ad or campaign tracking parameters.",
+      "Review which query parameters are flagged as trackers and stripped automatically.",
+      "Copy the shortened clean URL before sharing or bookmarking it."
+    ],
+    "f": [
+      [
+        "Will stripping trackers break product IDs or pagination links?",
+        "No, only recognized analytics and click tracking keys are removed, leaving functional parameters like id, page, or v untouched."
+      ],
+      [
+        "Which common tracking parameters are cleaned out?",
+        "It strips utm fields, fbclid, gclid, msclkid, mc_eid, and similar attribution tags frequently appended by ads and email blasts."
+      ]
+    ]
+  },
+  "regex-library": {
+    "t": "Regex Patterns Library Ready to Copy",
+    "d": "Browse practical regular expressions for emails, URLs, IP addresses, dates, slugs, and phone numbers. Inspect examples and copy patterns cleanly.",
+    "k": [
+      "regex patterns",
+      "common regex library",
+      "email regex pattern",
+      "url regex example",
+      "date regex list"
+    ],
+    "i": "Starting from scratch for everyday validation patterns leads to subtle edge cases and wasted trial runs. Grab tested regular expressions for emails, URLs, ISO dates, hex colors, and more, read what each token matches, and paste straight into your code.",
+    "s": [
+      "Search or browse the pattern catalog by validation task such as email, URL, or date.",
+      "Read the short explanation and sample matching strings to check edge cases.",
+      "Copy the regex pattern or open it in a tester to tune for your exact rules."
+    ],
+    "f": [
+      [
+        "Should a regex alone validate every possible email address?",
+        "Simple patterns catch obvious typos quickly, while real deliverability should still be verified by sending a confirmation email."
+      ],
+      [
+        "Do I need to adjust slashes or flags for Python or Go?",
+        "Copy the core pattern without JavaScript delimiters when passing it into Python re, Go regexp, or PCRE libraries."
+      ]
+    ]
+  },
+  "base64-decode": {
+    "t": "Base64 Decoder for Text & Binary Files",
+    "d": "Decode Base64 strings and data URLs back into readable UTF 8 text or downloadable files. Fix URL safe variants locally inside your browser.",
+    "k": [
+      "base64 decoder",
+      "decode base64 online",
+      "base64 to text",
+      "base64 to file",
+      "data url decoder"
+    ],
+    "i": "Debugging API payloads, email MIME parts, or encoded config secrets often means peeling off a layer of Base64 first. Paste standard or URL safe encoded text to recover readable UTF 8 output or save decoded bytes straight back as a file.",
+    "s": [
+      "Paste the Base64 string or complete data URL into the decoder box.",
+      "View the decoded UTF 8 text or detected binary file preview immediately.",
+      "Copy the restored text or download the decoded output file."
+    ],
+    "f": [
+      [
+        "What if my encoded string misses trailing equals padding?",
+        "Base64Url tokens often drop padding characters; the decoder normalizes URL safe characters and padding before reading bytes."
+      ],
+      [
+        "Why does decoded binary data show strange symbols as text?",
+        "Images, PDFs, and zips contain raw non text bytes, so use the file download option instead of copying them as plain text."
+      ]
+    ]
+  },
+  "url-encoder": {
+    "t": "URL Encoder & Query Parameter Builder",
+    "d": "Percent encode text, symbols, and query values safely for URLs. Inspect parsed query parameters side by side so links never break on special characters.",
+    "k": [
+      "url encoder",
+      "percent encode text",
+      "encode uri component",
+      "query string encoder",
+      "escape url characters"
+    ],
+    "i": "Unescaped spaces, ampersands, and hash symbols quietly split query strings and truncate redirect URLs. Paste text or a full link to percent encode reserved characters accurately and verify how each parameter parses before shipping it.",
+    "s": [
+      "Paste raw text, a path segment, or a query parameter value into the editor.",
+      "Choose component encoding for parameter values or full URL encoding for links.",
+      "Copy the percent encoded string straight into your request or anchor tag."
+    ],
+    "f": [
+      [
+        "When should I use encodeURIComponent instead of encodeURI?",
+        "Use encodeURIComponent for individual parameter values so characters like &, =, and ? get escaped, and encodeURI only for complete URLs."
+      ],
+      [
+        "How should spaces be encoded in query strings?",
+        "Percent encoding writes spaces as %20, which works everywhere, whereas HTML form encoding writes them as plus signs."
+      ]
+    ]
+  },
+  "url-decoder": {
+    "t": "URL Decoder for Percent Encoded Links",
+    "d": "Decode percent encoded URLs and query strings back into readable text. Unpack %20 spaces, UTF 8 characters, and nested callback links locally.",
+    "k": [
+      "url decoder",
+      "decode percent encoding",
+      "unescape url online",
+      "decode query string",
+      "read encoded link"
+    ],
+    "i": "OAuth redirects, analytics logs, and search URLs turn unreadable once nested links get encoded two or three times over. Paste the encoded address to restore readable characters, spaces, and parameter values right away in your browser.",
+    "s": [
+      "Paste your percent encoded URL or raw query string into the input pane.",
+      "Review the decoded characters and readable key value parameters instantly.",
+      "Copy the clean text or run decoding again if the link was double encoded."
+    ],
+    "f": [
+      [
+        "Why do some strings still contain %25 after one decode?",
+        "A %25 sequence represents a literal percent sign, which usually means the link was encoded twice before you received it."
+      ],
+      [
+        "Are plus signs always treated as spaces when decoding?",
+        "In HTML form query strings, plus signs represent spaces, while inside URL path segments they always remain literal plus characters."
+      ]
+    ]
+  },
+  "html-entities": {
+    "t": "HTML Encoder & Entity Escape Tool",
+    "d": "Escape angle brackets, quotes, ampersands, and special symbols into safe HTML entities. Display raw code snippets cleanly inside web pages.",
+    "k": [
+      "html encoder",
+      "escape html entities",
+      "html special chars",
+      "encode code for html",
+      "html entity converter"
+    ],
+    "i": "Embedding raw markup, XML examples, or user text directly inside HTML causes broken layouts and unintended script tags. Convert reserved characters into safe named or numeric entities so the browser renders every symbol literally as text.",
+    "s": [
+      "Paste plain text or markup snippets containing angle brackets and quotes.",
+      "Encode reserved characters into standard HTML entity references automatically.",
+      "Copy the escaped output straight into your HTML template or email body."
+    ],
+    "f": [
+      [
+        "Which characters must always be escaped in HTML content?",
+        "Always escape <, >, and & inside element bodies, and also escape single and double quotes inside HTML attribute values."
+      ],
+      [
+        "Does escaping entities alone replace a full XSS defense?",
+        "Escaping protects plain text HTML contexts, while inline JavaScript, URLs, and CSS attributes require context specific sanitization."
+      ]
+    ]
+  },
+  "html-decode": {
+    "t": "HTML Decoder Turn Entities to Text",
+    "d": "Convert HTML entities like &amp;, &lt;, &quot;, and numeric codes back into plain readable characters. Runs safely inside your browser.",
+    "k": [
+      "html decoder",
+      "decode html entities",
+      "convert amp to text",
+      "unescape html string",
+      "html numeric entities"
+    ],
+    "i": "RSS feeds, scraped titles, and CMS exports frequently carry stray &amp; and numeric apostrophe entities into places meant for plain text. Paste the encoded snippet to convert named, decimal, and hex entities back into clean characters.",
+    "s": [
+      "Paste the text containing named or numeric HTML entities into the input box.",
+      "Decode every entity sequence into its exact readable Unicode character.",
+      "Copy the plain text output without executing any embedded tags."
+    ],
+    "f": [
+      [
+        "Can decoding HTML entities accidentally run script tags?",
+        "No, decoded output is treated strictly as inert plain text strings rather than injected into live DOM markup."
+      ],
+      [
+        "Does it support both decimal and hex numeric character references?",
+        "Yes, both decimal forms like &#39; and hexadecimal references like &#x27; decode cleanly to their matching characters."
+      ]
+    ]
+  },
+  "hash-generator": {
+    "t": "Hash Generator SHA 256, SHA 512 & HMAC",
+    "d": "Compute SHA 1, SHA 256, SHA 384, SHA 512, and HMAC digests for text directly in your browser using Web Crypto. Zero uploads and instant output.",
+    "k": [
+      "hash generator",
+      "sha 256 generator",
+      "hmac signature tool",
+      "sha 512 hash online",
+      "text checksum tool"
+    ],
+    "i": "Checking webhook signatures, content checksums, or cache keys should never expose secrets to an outside server. Enter your text and optional secret key to compute cryptographic SHA digests and HMAC values locally via the browser Web Crypto API.",
+    "s": [
+      "Enter or paste the text payload you want to hash.",
+      "Pick SHA 1, SHA 256, SHA 384, or SHA 512 and optionally add a secret for HMAC.",
+      "Copy the hex digest output or compare it directly against your expected checksum."
+    ],
+    "f": [
+      [
+        "Can I reverse a SHA 256 hash back to the original input?",
+        "No, cryptographic hash functions are strictly one way, so matching an input requires hashing candidate values and comparing digests."
+      ],
+      [
+        "Is SHA 256 safe to use for hashing user passwords directly?",
+        "No, password storage needs a slow salted algorithm like Argon2, scrypt, or bcrypt rather than a fast message digest."
+      ]
+    ]
+  },
+  "nanoid-generator": {
+    "t": "Nano ID Generator with Custom Alphabet",
+    "d": "Generate short, URL safe random Nano IDs with custom lengths and alphabets. Check length options and copy single or batch IDs locally.",
+    "k": [
+      "nanoid generator",
+      "short random id",
+      "url safe id maker",
+      "custom alphabet id",
+      "nano id online"
+    ],
+    "i": "Standard 36 character UUIDs look bulky inside share links, invite codes, and short database slugs. Generate compact URL safe Nano IDs with full control over character alphabet, length, and batch count using your browser cryptographic random generator.",
+    "s": [
+      "Set your target ID length and adjust the character alphabet if needed.",
+      "Pick how many unique IDs to produce in a single batch.",
+      "Copy the generated Nano IDs straight into fixtures, routes, or config files."
+    ],
+    "f": [
+      [
+        "Why choose Nano ID over a standard UUID?",
+        "Its larger URL safe 64 symbol alphabet packs strong collision resistance into 21 characters instead of 36."
+      ],
+      [
+        "Are visually ambiguous characters safe to remove from the alphabet?",
+        "Yes, stripping 0, O, I, and l makes human typed invite codes easier to read, though slightly increasing length restores equivalent entropy."
+      ]
+    ]
+  },
+  "sql-formatter": {
+    "t": "SQL Formatter & Multi Dialect Beautifier",
+    "d": "Format messy SQL queries with clean indentation and keyword casing across PostgreSQL, MySQL, SQLite, and standard SQL directly in your browser.",
+    "k": [
+      "sql formatter",
+      "format sql online",
+      "sql beautifier",
+      "postgres query format",
+      "mysql sql indenter"
+    ],
+    "i": "Reading a single line SQL query packed with joins, subqueries, and CASE branches hides logic bugs fast. Paste your statement, choose the matching SQL dialect, and get crisp indentation and uppercase keywords ready for code reviews.",
+    "s": [
+      "Paste the raw SQL query into the input editor.",
+      "Select your SQL dialect such as PostgreSQL, MySQL, or SQLite and indentation style.",
+      "Copy the formatted query with aligned clauses back into your codebase."
+    ],
+    "f": [
+      [
+        "Does formatting alter query execution or column aliases?",
+        "No, whitespace and keyword casing change for readability while table references, string literals, and query semantics remain identical."
+      ],
+      [
+        "Why does selecting the right SQL dialect matter?",
+        "Dialects differ in identifier quotes, operators, and placeholder syntax, so picking yours keeps formatting accurate."
+      ]
+    ]
+  },
+  "sql-minifier": {
+    "t": "SQL Minifier Single Line Compressor",
+    "d": "Collapse formatted SQL queries onto one compact line by stripping extra whitespace and optional comments. Handy for logs, configs, and inline code.",
+    "k": [
+      "sql minifier",
+      "minify sql online",
+      "single line sql",
+      "compress sql query",
+      "strip sql whitespace"
+    ],
+    "i": "Embedding formatted SQL inside JSON configs, CLI flags, or single line log filters gets messy with dozens of line breaks. Collapse your query into one clean line while keeping quoted strings and keyword spacing completely safe.",
+    "s": [
+      "Paste the multi line SQL statement into the source box.",
+      "Run minification to collapse indentation, line breaks, and unnecessary spaces.",
+      "Copy the compact single line query for your script or config file."
+    ],
+    "f": [
+      [
+        "Are spaces inside quoted SQL string values kept intact?",
+        "Yes, string literals remain untouched so text filters and inserted messages never get altered."
+      ],
+      [
+        "Does minifying make a query run faster on the database?",
+        "Execution plans stay the same; minification mainly saves space inside configs, network payloads, and query logs."
+      ]
+    ]
+  },
+  "yaml-formatter": {
+    "t": "YAML Formatter, Validator & JSON Output",
+    "d": "Validate YAML syntax, fix inconsistent indentation, and pretty print clean configs right in your browser. Convert to JSON whenever you need to verify.",
+    "k": [
+      "yaml formatter",
+      "yaml validator online",
+      "format yaml file",
+      "fix yaml indentation",
+      "check yaml syntax"
+    ],
+    "i": "One stray tab or misaligned list item can break an entire CI workflow or Kubernetes deployment. Paste your YAML to validate structure instantly, normalize indentation spacing, and optionally inspect the parsed JSON representation side by side.",
+    "s": [
+      "Paste your YAML configuration or workflow snippet into the editor.",
+      "Check line level validation messages and apply consistent space indentation.",
+      "Copy the formatted YAML or switch view to inspect the equivalent JSON."
+    ],
+    "f": [
+      [
+        "Why does YAML reject tab characters for indentation?",
+        "The YAML specification forbids tabs in leading indentation because tab widths vary across editors; spaces keep nesting unambiguous."
+      ],
+      [
+        "What is the most common YAML mistake in config files?",
+        "Unquoted strings containing colons, booleans like yes or no, and inconsistent two space versus four space indentation cause most errors."
+      ]
+    ]
+  },
+  "xml-formatter": {
+    "t": "XML Formatter, Minifier & Validator",
+    "d": "Pretty print nested XML, minify payloads onto one line, or validate well formed tags directly in your browser with clear error details.",
+    "k": [
+      "xml formatter",
+      "pretty print xml",
+      "xml beautifier online",
+      "minify xml payload",
+      "format soap svg xml"
+    ],
+    "i": "Raw SOAP responses, sitemaps, and exported SVG files often arrive crushed onto one unreadable line. Format XML with clear nesting to trace attributes and elements, or collapse it back down when you need compact wire output.",
+    "s": [
+      "Paste your XML document, feed, or SOAP payload into the editor.",
+      "Choose indentation width to pretty print, or switch to minify for one line output.",
+      "Confirm validation passes with zero mismatched tags before copying the result."
+    ],
+    "f": [
+      [
+        "Does it work for SVG files, RSS feeds, and sitemaps?",
+        "Yes, any well formed XML dialect including SVG markup, RSS, Atom, and sitemap files formats and validates cleanly."
+      ],
+      [
+        "What happens if a closing tag is missing or out of order?",
+        "The parser reports the exact syntax problem so you can fix the broken element before reformatting."
+      ]
+    ]
+  },
+  "xml-validator": {
+    "t": "XML Validator Well Formed Syntax Check",
+    "d": "Check XML documents for unclosed tags, bad attribute quotes, and mismatched nesting. Pinpoint exact error lines locally inside your browser.",
+    "k": [
+      "xml validator",
+      "validate xml online",
+      "check xml syntax",
+      "well formed xml test",
+      "find xml tag error"
+    ],
+    "i": "Broken XML breaks sitemaps, payment feeds, and RSS readers silently until a parser rejects the entire file. Paste your markup to verify it is strictly well formed and see the exact line and column of any syntax mistake.",
+    "s": [
+      "Paste your XML snippet or entire document into the validator pane.",
+      "Run the check to verify matching tags, quoted attributes, and proper nesting.",
+      "Jump to any reported error line, fix the markup, and recheck until clean."
+    ],
+    "f": [
+      [
+        "What is the difference between well formed and schema valid XML?",
+        "Well formed means syntax rules like matching tags pass; schema valid means the elements also obey an external XSD or DTD contract."
+      ],
+      [
+        "Why do bare ampersands cause XML validation errors?",
+        "XML reserves & for entity references, so literal ampersands inside text or URLs must be written as &amp;."
+      ]
+    ]
+  },
+  "cron-helper": {
+    "t": "Cron Expression Helper & Next Runs",
+    "d": "Translate five field cron expressions into plain English and preview upcoming scheduled run times. Spot timezone and syntax mistakes before deploying.",
+    "k": [
+      "cron expression helper",
+      "explain cron schedule",
+      "cron next run times",
+      "crontab parser online",
+      "cron syntax checker"
+    ],
+    "i": "Mixing up day of month and day of week in a crontab can trigger billing jobs at the wrong hour or skip weekends entirely. Paste any cron expression to read it in plain English and inspect the exact upcoming run timestamps.",
+    "s": [
+      "Enter a five field cron expression or start from a common schedule preset.",
+      "Read the plain English summary covering minutes, hours, days, and months.",
+      "Check the list of upcoming execution timestamps to confirm timing matches intent."
+    ],
+    "f": [
+      [
+        "What order are the five standard cron fields written in?",
+        "From left to right they represent minute, hour, day of month, month, and day of week."
+      ],
+      [
+        "Which time zone do servers usually apply to crontab schedules?",
+        "Most Linux servers and CI runners default to UTC unless explicitly configured otherwise, so confirm before scheduling local business hours."
+      ]
+    ]
+  },
+  "http-status": {
+    "t": "HTTP Status Codes Reference Guide",
+    "d": "Look up every HTTP status code from 1xx to 5xx with plain meanings and practical API usage. Search quickly when debugging failed requests.",
+    "k": [
+      "http status codes",
+      "http error codes list",
+      "401 vs 403 meaning",
+      "502 bad gateway fix",
+      "rest status reference"
+    ],
+    "i": "Picking the right status code makes API errors obvious, while confusing 401 with 403 or 301 with 302 stalls debugging. Search every standard code from 100 through 599 to check its exact meaning and when servers should return it.",
+    "s": [
+      "Type a status number like 429 or search by keyword such as redirect or timeout.",
+      "Read the plain explanation and typical server or API scenario for that code.",
+      "Pick the accurate response code for your endpoint or diagnose the failing client call."
+    ],
+    "f": [
+      [
+        "What is the real difference between 401 and 403?",
+        "401 Unauthorized means valid authentication is missing or expired, while 403 Forbidden means the user is known but lacks permission."
+      ],
+      [
+        "When should an API return 422 instead of 400?",
+        "Use 400 for malformed syntax such as broken JSON, and 422 when syntax parses fine yet business or field validation rules fail."
+      ]
+    ]
+  },
+  "mime-lookup": {
+    "t": "MIME Type Lookup by Extension or Type",
+    "d": "Find the right MIME Content Type for any file extension, or look up extensions matching a media type. Fast lookup for uploads and API headers.",
+    "k": [
+      "mime type lookup",
+      "content type by extension",
+      "find file mime type",
+      "extension from mime",
+      "http content type list"
+    ],
+    "i": "Serving fonts, WebP images, or ES modules with the wrong Content Type header causes browsers to block or download files incorrectly. Search by file extension or media type to verify exact standard MIME values before setting headers or upload filters.",
+    "s": [
+      "Enter a file extension like .svg or a media type such as application/json.",
+      "Inspect matching standard MIME types and associated file extensions.",
+      "Copy the exact header value for your server config or upload validator."
+    ],
+    "f": [
+      [
+        "What is the standard MIME type for modern JavaScript files?",
+        "Servers should send text/javascript for JavaScript files and ES modules so browsers execute them strictly."
+      ],
+      [
+        "When should a server fall back to the generic binary octet stream type?",
+        "Use the generic octet stream download type for unknown binary files that browsers should save rather than try to render inline."
+      ]
+    ]
+  },
+  "user-agent": {
+    "t": "User Agent Inspector & Browser Parser",
+    "d": "Parse any User Agent string into browser, rendering engine, OS version, and device type. Debug bot traffic, compatibility issues, and logs fast.",
+    "k": [
+      "user agent inspector",
+      "parse user agent",
+      "ua string decoder",
+      "check browser from ua",
+      "user agent analyzer"
+    ],
+    "i": "Raw User Agent headers look like soup packed with legacy Mozilla tokens and engine numbers. Paste any UA string from your server logs to break out the real browser, engine, operating system, and device category clearly.",
+    "s": [
+      "Paste a User Agent string from server logs or inspect your current browser header.",
+      "Read the parsed breakdown for browser name, version, engine, OS, and device.",
+      "Use the findings to reproduce bug reports or spot automated crawlers."
+    ],
+    "f": [
+      [
+        "Why does almost every User Agent start with Mozilla/5.0?",
+        "Decades of browser sniffing forced modern browsers to include historical tokens so legacy sites would not serve broken pages."
+      ],
+      [
+        "Is User Agent parsing always reliable for security checks?",
+        "No, clients can spoof the header freely, so treat it only as a hint for analytics or formatting rather than access control."
+      ]
+    ]
+  },
+  "browser-info": {
+    "t": "Browser Info, Screen & Capabilities",
+    "d": "Inspect your current browser version, screen resolution, viewport size, device pixel ratio, timezone, and supported web APIs on one clean page.",
+    "k": [
+      "browser info checker",
+      "my screen resolution",
+      "viewport size tester",
+      "device pixel ratio",
+      "browser capabilities"
+    ],
+    "i": "QA bug reports fall flat when testers forget their exact viewport width, zoom scale, or platform locale. Open this page to capture screen dimensions, pixel ratio, user language, timezone, and feature support straight from the running browser.",
+    "s": [
+      "Open the page in the browser or device you want to inspect.",
+      "Review live viewport size, screen resolution, pixel ratio, and API capability flags.",
+      "Copy the snapshot details straight into your bug ticket or device matrix."
+    ],
+    "f": [
+      [
+        "How does viewport size differ from screen resolution?",
+        "Screen resolution measures the whole monitor, while viewport size reflects only the inner page area available inside browser chrome."
+      ],
+      [
+        "Is any hardware fingerprint stored or transmitted?",
+        "No, properties are read directly from local browser APIs solely to display them on your screen."
+      ]
+    ]
+  },
+  "keyboard-tester": {
+    "t": "Keyboard Inspector & Keycode Tester",
+    "d": "Press any key to inspect event.key, event.code, modifier states, and common shortcut conflicts right inside your browser with live readout.",
+    "k": [
+      "keyboard tester",
+      "key code inspector",
+      "javascript key event",
+      "event key vs code",
+      "shortcut conflict check"
+    ],
+    "i": "Building custom hotkeys gets tricky once macOS Command, international layouts, and browser shortcuts collide. Press any key combination to see exact JavaScript event.key, event.code, and modifier flags live as the browser receives them.",
+    "s": [
+      "Click into the tester window and press any key or shortcut combo.",
+      "Read the reported event.key, physical event.code, and active modifier keys.",
+      "Verify shortcut behavior across layouts before wiring listeners into your app."
+    ],
+    "f": [
+      [
+        "What is the difference between event.key and event.code?",
+        "event.key reflects the printed character after layout and shift, while event.code identifies the physical key position on the keyboard."
+      ],
+      [
+        "Why do some shortcuts still trigger browser tabs instead?",
+        "Certain reserved system and tab shortcuts are intercepted by the browser or OS before page scripts can cancel them."
+      ]
+    ]
+  },
+  "hex-encoder": {
+    "t": "Hex Encoder Text to UTF 8 Bytes",
+    "d": "Convert plain text into space separated hexadecimal UTF 8 bytes instantly. Inspect raw byte encoding for ASCII, symbols, and emojis in browser.",
+    "k": [
+      "hex encoder",
+      "text to hex online",
+      "utf 8 to hex bytes",
+      "string to hexadecimal",
+      "ascii hex converter"
+    ],
+    "i": "Low level protocols, binary file headers, and debugging dumps represent strings as two character hexadecimal bytes. Type any text to see its exact UTF 8 hex byte sequence immediately, including multibyte symbols and emoji characters.",
+    "s": [
+      "Enter or paste the text string you want to encode.",
+      "Choose your preferred formatting style such as spaced bytes or compact output.",
+      "Copy the hexadecimal byte stream for packet inspection or code literals."
+    ],
+    "f": [
+      [
+        "Why do emojis produce four hex bytes instead of one?",
+        "ASCII characters fit in a single UTF 8 byte, whereas emojis require four bytes to encode their higher Unicode code points."
+      ],
+      [
+        "Is hex encoding a form of encryption?",
+        "No, hex is just an alternative base 16 representation of raw bytes that anyone can decode immediately back to text."
+      ]
+    ]
+  },
+  "hex-decoder": {
+    "t": "Hex Decoder Bytes Back to Text",
+    "d": "Decode hexadecimal byte strings back into readable UTF 8 text directly in your browser. Accepts spaces, colons, or continuous hex pairs cleanly.",
+    "k": [
+      "hex decoder",
+      "hex to text online",
+      "decode hexadecimal",
+      "hex bytes to utf 8",
+      "packet hex reader"
+    ],
+    "i": "Packet captures, serial logs, and database blobs frequently dump readable text as raw hexadecimal bytes. Paste spaced, prefixed, or packed hex digits to decode the underlying UTF 8 string right away without writing a quick script.",
+    "s": [
+      "Paste the hexadecimal byte sequence with or without spaces or separators.",
+      "Decode valid byte pairs back into readable UTF 8 characters automatically.",
+      "Copy the restored message or inspect invalid byte warnings if digits are odd."
+    ],
+    "f": [
+      [
+        "What if the hex input has an odd number of characters?",
+        "Each byte requires exactly two hex digits, so fix missing leading zeros or truncated characters before decoding."
+      ],
+      [
+        "Does it accept 0x prefixes or colon separated bytes?",
+        "Yes, common byte separators are ignored cleanly so hex copied straight from debuggers decodes without manual cleanup."
+      ]
+    ]
+  },
+  "binary-converter": {
+    "t": "Text to Binary 8 Bit Converter",
+    "d": "Convert text into 8 bit binary bytes or translate binary sequences back into readable UTF 8 text. Great for bit flags, classes, and debugging.",
+    "k": [
+      "text to binary",
+      "binary to text",
+      "8 bit binary converter",
+      "utf 8 binary tool",
+      "ascii binary translator"
+    ],
+    "i": "Learning bitwise masks or checking raw byte encoding is clearer when you can see every zero and one lined up per byte. Convert text into padded 8 bit binary groups and translate binary strings right back into readable characters.",
+    "s": [
+      "Paste plain text or a sequence of 8 bit binary byte groups.",
+      "Convert in either direction between readable text and binary ones and zeros.",
+      "Copy the padded 8 bit output or decoded message."
+    ],
+    "f": [
+      [
+        "Why is every byte padded to eight binary digits?",
+        "Fixed 8 bit grouping preserves byte boundaries so computers know exactly where one character byte ends and the next begins."
+      ],
+      [
+        "Can non ASCII characters convert to binary cleanly?",
+        "Yes, UTF 8 encoding turns accented letters and emojis into multiple consecutive 8 bit bytes that round trip cleanly."
+      ]
+    ]
+  },
+  "ascii-converter": {
+    "t": "Text to ASCII Decimal Codes Converter",
+    "d": "Convert characters to decimal ASCII byte values and turn numeric code lists back into readable text right inside your browser.",
+    "k": [
+      "text to ascii codes",
+      "ascii to text online",
+      "decimal byte values",
+      "character code converter",
+      "string to ascii"
+    ],
+    "i": "Checking hidden whitespace, sorting rules, or legacy serial payloads gets simpler when you can read each character decimal code directly. Convert text into numeric ASCII values or decode space separated decimal byte lists back to strings.",
+    "s": [
+      "Type plain text or paste a list of decimal byte values.",
+      "Convert between readable characters and numeric decimal codes immediately.",
+      "Copy the byte array values for tests, parsing logic, or classroom examples."
+    ],
+    "f": [
+      [
+        "What decimal range belongs to standard ASCII characters?",
+        "Standard ASCII spans codes 0 through 127, covering control characters, digits, uppercase and lowercase English letters, and punctuation."
+      ],
+      [
+        "How does it handle characters outside standard ASCII?",
+        "Extended characters emit their UTF 8 byte values so full Unicode text converts without silently dropping symbols."
+      ]
+    ]
+  },
+  "octal-converter": {
+    "t": "Text to Octal Byte Values Converter",
+    "d": "Convert text characters into base 8 octal byte values right in your browser. Useful for escape sequences, shell scripts, and legacy encodings.",
+    "k": [
+      "text to octal",
+      "octal byte converter",
+      "base 8 text encoder",
+      "string to octal",
+      "octal escape codes"
+    ],
+    "i": "Unix tools, printf escapes, and legacy wire formats still represent byte values in base 8 octal notation. Enter any text to convert characters into accurate octal byte groups without doing manual base conversion math.",
+    "s": [
+      "Enter or paste the text you want expressed in octal notation.",
+      "Generate space separated base 8 byte values matching each character byte.",
+      "Copy the octal sequence into shell commands, logs, or reference notes."
+    ],
+    "f": [
+      [
+        "Why do some Unix tools still use octal numbers?",
+        "Three binary bits map neatly onto one octal digit, which historically simplified compact representations like chmod permission masks."
+      ],
+      [
+        "What is the highest value a single byte reaches in octal?",
+        "A full 8 bit byte of 255 decimal writes as 377 in base 8 octal."
+      ]
+    ]
+  },
+  "unicode-converter": {
+    "t": "Unicode Escape Converter \\u Sequences",
+    "d": "Convert text to JavaScript or JSON \\u escape sequences and decode escaped code points back into readable characters inside your browser.",
+    "k": [
+      "unicode escape converter",
+      "text to unicode escape",
+      "decode \\u sequences",
+      "json unicode escaper",
+      "javascript escape text"
+    ],
+    "i": "Keeping source files pure ASCII while representing curly quotes, math symbols, or emojis requires \\u escape syntax. Flip text back and forth between readable characters and exact JavaScript or JSON Unicode escape sequences immediately.",
+    "s": [
+      "Paste readable text containing non ASCII symbols or existing \\u escape sequences.",
+      "Convert to escaped notation or decode escapes back into live characters.",
+      "Copy the result straight into JSON payloads, regexes, or JavaScript strings."
+    ],
+    "f": [
+      [
+        "How are emojis above U+FFFF escaped in JavaScript strings?",
+        "JavaScript uses either UTF 16 surrogate pairs of two \\u escapes or the ES6 brace form \\u{1F600}."
+      ],
+      [
+        "Do \\u escapes behave identically in JSON and JavaScript?",
+        "Standard four digit \\uXXXX escapes work in both, while brace notation \\u{...} is valid only in JavaScript."
+      ]
+    ]
+  },
+  "code-point-converter": {
+    "t": "Text to Unicode Code Points U+0041",
+    "d": "Display exact Unicode U+XXXX code point notation for every character in your string, including emojis, accents, and invisible control symbols.",
+    "k": [
+      "unicode code points",
+      "text to u+0041",
+      "character code point",
+      "find unicode value",
+      "emoji code point list"
+    ],
+    "i": "Debugging font fallbacks, combining accents, or strange invisible spaces requires seeing the exact Unicode identity behind each glyph. Paste any text to reveal every character in standard U+ notation from basic ASCII up through emojis.",
+    "s": [
+      "Paste a word, symbol, emoji, or snippet with suspicious characters.",
+      "Read each character mapped cleanly to its exact U+ code point notation.",
+      "Copy the code point list for CSS content rules, bug reports, or regexes."
+    ],
+    "f": [
+      [
+        "Why does one visible emoji sometimes show several code points?",
+        "Composite emojis join base glyphs, skin tone modifiers, and zero width joiners into a single visual sequence."
+      ],
+      [
+        "How many hex digits appear in standard U+ notation?",
+        "Code points are zero padded to at least four uppercase hex digits, expanding to five or six digits for higher planes."
+      ]
+    ]
+  },
+  "base32-encoder": {
+    "t": "Base32 Encoder & Decoder RFC 4648",
+    "d": "Encode text to RFC 4648 Base32 or decode Base32 strings back to plain text. Commonly used for TOTP authenticator secrets and case insensitive IDs.",
+    "k": [
+      "base32 encoder",
+      "base32 decoder",
+      "rfc 4648 base32",
+      "totp secret encoding",
+      "decode base32 online"
+    ],
+    "i": "Authenticator setup keys and DNS friendly identifiers rely on RFC 4648 Base32 because its alphabet avoids ambiguous punctuation and stays case insensitive. Encode or decode Base32 strings locally in your browser without sending secrets anywhere.",
+    "s": [
+      "Paste plain text to encode or an RFC 4648 Base32 secret to decode.",
+      "Switch direction and verify padding or character set accuracy.",
+      "Copy the encoded token or decoded string straight into your tool."
+    ],
+    "f": [
+      [
+        "Which characters make up the standard RFC 4648 Base32 alphabet?",
+        "It uses uppercase letters A through Z plus digits 2 through 7, deliberately skipping 0, 1, 8, and 9 to cut visual mistakes."
+      ],
+      [
+        "Why do TOTP authenticator apps use Base32 secrets?",
+        "Users can transcribe or read Base32 strings aloud safely without worrying about lowercase versus uppercase sensitivity."
+      ]
+    ]
+  },
+  "rot13": {
+    "t": "ROT13 Encoder & Decoder Letter Cipher",
+    "d": "Rotate English letters by 13 places to encode or decode ROT13 text instantaneously. Great for hiding puzzle hints, spoilers, and forum clues.",
+    "k": [
+      "rot13 converter",
+      "rot13 decoder online",
+      "letter rotation cipher",
+      "decode spoiler text",
+      "caesar shift 13"
+    ],
+    "i": "ROT13 swaps every letter with the one thirteen places away in the alphabet, so running it twice returns the original message unchanged. Paste clues, spoilers, or encoded strings to flip them back and forth immediately.",
+    "s": [
+      "Paste plain or ROT13 obscured text into the editor.",
+      "Apply the 13 place shift to rotate letters while keeping case and punctuation.",
+      "Copy the converted output or run it again to restore the original text."
+    ],
+    "f": [
+      [
+        "Why does ROT13 use the exact same step to encode and decode?",
+        "The English alphabet has 26 letters, so shifting twice by 13 completes a full loop of 26 back to the starting letter."
+      ],
+      [
+        "Should ROT13 ever be used to protect passwords or private data?",
+        "No, it provides zero real security and only serves to obscure spoilers, jokes, or puzzle answers from accidental glances."
+      ]
+    ]
+  },
+  "morse-code": {
+    "t": "Morse Code Translator Text & Dots",
+    "d": "Translate plain text into International Morse code dots and dashes, or decode Morse signals back into readable letters right inside your browser.",
+    "k": [
+      "morse code translator",
+      "text to morse code",
+      "decode morse signals",
+      "dots and dashes tool",
+      "international morse"
+    ],
+    "i": "Translating International Morse code by chart gets tedious once numbers and punctuation enter the message. Paste plain text to emit clean spaced dots and dashes, or feed Morse signals back in to read the decoded words immediately.",
+    "s": [
+      "Type readable text or paste space separated Morse code sequences.",
+      "Toggle conversion direction to translate letters, numbers, and punctuation.",
+      "Copy the translated Morse output or decoded text message."
+    ],
+    "f": [
+      [
+        "How are spaces between letters and words marked in Morse?",
+        "Individual letters are separated by spaces while whole words are commonly split with a forward slash or wider gap."
+      ],
+      [
+        "Does it support digits and basic punctuation marks?",
+        "Yes, standard International Morse sequences cover A through Z, digits 0 through 9, and common punctuation."
+      ]
+    ]
+  },
+  "unicode-inspector": {
+    "t": "Unicode Character Inspector & Bytes",
+    "d": "Inspect every character code point, UTF 8 bytes, UTF 16 units, and category. Catch invisible spaces, homoglyphs, and weird copy paste glitches.",
+    "k": [
+      "unicode inspector",
+      "find hidden characters",
+      "inspect utf 8 bytes",
+      "detect homoglyph text",
+      "zero width space check"
+    ],
+    "i": "Mystery syntax errors often trace back to smart quotes, non breaking spaces, or invisible zero width joiners snuck in by copy paste. Inspect every character side by side with its code point, UTF 8 and UTF 16 bytes, and Unicode category.",
+    "s": [
+      "Paste the suspicious string, identifier, or copied code snippet.",
+      "Scan the character table for code points, byte counts, and category labels.",
+      "Spot invisible spaces or lookalike letters and replace them cleanly."
+    ],
+    "f": [
+      [
+        "How do I recognize a hidden zero width space in text?",
+        "It shows no visible glyph on screen yet appears in the inspector table as U+200B with category formatting details."
+      ],
+      [
+        "Why show both UTF 8 and UTF 16 byte breakdowns?",
+        "Databases and network payloads mostly count UTF 8 bytes, whereas JavaScript string length counts UTF 16 code units."
+      ]
+    ]
+  },
+  "url-parser": {
+    "t": "URL Parser Break Down Link Parts",
+    "d": "Split any URL into protocol, username, host, port, pathname, query parameters, and hash fragment. Inspect complex links cleanly in your browser.",
+    "k": [
+      "url parser online",
+      "break down url parts",
+      "inspect url host path",
+      "parse link fragment",
+      "url anatomy tool"
+    ],
+    "i": "Long API callbacks and deep links hide ports, trailing slashes, and encoded fragments that are easy to miss in a plain text bar. Paste any URL to separate every structural component cleanly and inspect decoded query parameters below.",
+    "s": [
+      "Paste the complete URL including protocol, path, query, and hash.",
+      "Review each parsed piece: scheme, host, port, path, params, and fragment.",
+      "Copy individual components or spot subtle redirect bugs fast."
+    ],
+    "f": [
+      [
+        "Is the hash fragment sent to the web server?",
+        "No, everything starting from # stays strictly inside the browser for scrolling or client routing and never hits HTTP server logs."
+      ],
+      [
+        "Why does the port field look blank on standard links?",
+        "Default ports 80 for HTTP and 443 for HTTPS are omitted automatically by URL parsers unless explicitly overridden."
+      ]
+    ]
+  },
+  "utm-cleaner": {
+    "t": "UTM Cleaner Remove Campaign Tags",
+    "d": "Strip utm_source, utm_medium, utm_campaign, utm_term, and utm_content from marketing links while keeping functional query parameters intact.",
+    "k": [
+      "utm cleaner",
+      "remove utm parameters",
+      "strip utm tags link",
+      "clean campaign url",
+      "remove google analytics"
+    ],
+    "i": "Before pasting an article link into docs, slides, or chat channels, stripping noisy campaign tags keeps URLs short and readable. Paste any tagged link to delete every UTM parameter cleanly while preserving page queries and anchors.",
+    "s": [
+      "Paste the URL containing utm_source, utm_medium, or other campaign tags.",
+      "Verify which UTM fields are removed and that functional params remain.",
+      "Copy the tidy link ready for sharing or documentation."
+    ],
+    "f": [
+      [
+        "Does removing UTM tags change the destination page?",
+        "No, UTM parameters exist purely for analytics attribution, so the cleaned URL loads the exact same page content."
+      ],
+      [
+        "Are URL hash anchors preserved after cleaning?",
+        "Yes, section anchors such as #pricing stay intact right at the end of the cleaned link."
+      ]
+    ]
+  },
+  "query-string-builder": {
+    "t": "Query String Builder Encoded Params",
+    "d": "Build valid URL query strings visually from key value rows. Automatically percent encode spaces and symbols with zero manual ampersand typos.",
+    "k": [
+      "query string builder",
+      "build url parameters",
+      "encoded query maker",
+      "key value url builder",
+      "api query generator"
+    ],
+    "i": "Hand crafting long query strings with nested symbols invites missing ampersands and broken encoding. Add each key and value as a clean row, watch the properly encoded ?key=value output assemble live, and paste it straight onto your endpoint.",
+    "s": [
+      "Add rows with each parameter key and its raw unencoded value.",
+      "Toggle or reorder entries and optionally include a base URL prefix.",
+      "Copy the fully encoded query string straight into your request or link."
+    ],
+    "f": [
+      [
+        "Do I need to manually type %20 for spaces in values?",
+        "No, enter normal plain text values and the builder handles percent encoding automatically."
+      ],
+      [
+        "Can I add repeated keys for array style query filters?",
+        "Yes, adding multiple rows with the same key emits valid repeated parameters accepted by most REST frameworks."
+      ]
+    ]
+  },
+  "query-string-parser": {
+    "t": "Query String Parser Decode All Params",
+    "d": "Parse any URL or raw query string into a clean table of decoded keys and values. Spot duplicate params and encoding issues immediately.",
+    "k": [
+      "query string parser",
+      "parse url parameters",
+      "decode query params",
+      "read url params table",
+      "split query string"
+    ],
+    "i": "Reading ten encoded filter parameters chained onto a single line hides typos and unexpected duplicate keys. Paste a full URL or just the query portion to break every parameter out into a readable decoded key value table.",
+    "s": [
+      "Paste a full URL or raw query string starting with or without a question mark.",
+      "Inspect every parameter key paired with its decoded value on separate rows.",
+      "Copy individual values or verify repeated keys cleanly."
+    ],
+    "f": [
+      [
+        "What happens if the same parameter key appears twice?",
+        "Both occurrences appear separately in order so you can see exactly what a server receives rather than silently overwriting the first value."
+      ],
+      [
+        "Can I paste just the part after the question mark?",
+        "Yes, both full URLs and standalone query strings parse into clean decoded rows."
+      ]
+    ]
+  },
+  "utm-builder": {
+    "t": "UTM Link Builder for Campaign Tracking",
+    "d": "Create properly formatted campaign URLs with utm_source, utm_medium, utm_campaign, term, and content parameters. Copy clean tracking links fast.",
+    "k": [
+      "utm link builder",
+      "campaign url builder",
+      "create utm parameters",
+      "google analytics utm",
+      "marketing tracking link"
+    ],
+    "i": "Inconsistent casing or missing campaign tags split analytics reports across duplicate rows. Fill in your base URL plus source, medium, and campaign fields to generate clean encoded tracking links ready for newsletters, social posts, and paid ads.",
+    "s": [
+      "Paste your destination landing page URL into the base link field.",
+      "Fill in utm_source, utm_medium, utm_campaign, and optional term or content.",
+      "Copy the encoded campaign URL and keep naming lowercase for clean reports."
+    ],
+    "f": [
+      [
+        "Should UTM values be lowercase or mixed case?",
+        "Always stick to lowercase, since analytics tools treat Email and email as separate traffic sources."
+      ],
+      [
+        "Can I add UTM tags to a link that already has query parameters?",
+        "Yes, the builder appends new UTM keys cleanly with & instead of adding a duplicate question mark."
+      ]
+    ]
+  },
+  "http-client": {
+    "t": "Browser HTTP Client REST API Tester",
+    "d": "Send GET, POST, PUT, PATCH, and DELETE requests right from your browser. Edit headers and JSON bodies, then inspect status codes and responses.",
+    "k": [
+      "http client online",
+      "browser api tester",
+      "send post request",
+      "rest client browser",
+      "test api endpoint"
+    ],
+    "i": "Quickly sanity check a public API or webhook endpoint without launching a heavy desktop app. Set the HTTP method, headers, query parameters, and JSON payload, then send requests directly from your browser and inspect formatted responses.",
+    "s": [
+      "Choose an HTTP method and enter the target API endpoint URL.",
+      "Add custom request headers and a JSON or text body for write requests.",
+      "Send the call and inspect response status, timing, headers, and formatted body."
+    ],
+    "f": [
+      [
+        "Why do some API requests fail with a CORS error?",
+        "Requests originate from your browser, so the remote server must return matching Access Control Allow Origin headers for browser tools to read responses."
+      ],
+      [
+        "Can I send Authorization bearer tokens in requests?",
+        "Yes, add an Authorization header directly, though avoid testing sensitive production admin secrets against unfamiliar endpoints."
+      ]
+    ]
+  },
+  "curl-converter": {
+    "t": "cURL Converter to Fetch, Axios & Python",
+    "d": "Turn any cURL command into working JavaScript fetch, Axios, Python requests, Go, or PHP code. Keep headers, auth, and JSON bodies intact.",
+    "k": [
+      "curl converter",
+      "curl to fetch",
+      "curl to python",
+      "curl to axios",
+      "convert curl to code"
+    ],
+    "i": "API docs love handing out long cURL snippets when your application needs real code. Paste a copied cURL command to translate methods, headers, basic auth, and request bodies cleanly into fetch, Axios, Python, Go, or PHP.",
+    "s": [
+      "Paste the raw cURL command copied from documentation or browser DevTools.",
+      "Pick your target language or HTTP client such as fetch, Axios, Python, Go, or PHP.",
+      "Review headers and body formatting, then copy the snippet into your project."
+    ],
+    "f": [
+      [
+        "Can I paste a Copy as cURL snippet from Chrome DevTools?",
+        "Yes, pasted multi line DevTools cURL snippets with headers and cookies parse into clean client code."
+      ],
+      [
+        "Does it carry JSON bodies across cleanly?",
+        "Yes, data payload flags convert into properly serialized JSON bodies with matching Content Type headers."
+      ]
+    ]
+  },
+  "curl-generator": {
+    "t": "cURL Generator Build Request Commands",
+    "d": "Build accurate cURL commands from a visual request form. Set HTTP method, headers, query parameters, and body without memorizing shell quoting.",
+    "k": [
+      "curl generator",
+      "build curl command",
+      "curl post builder",
+      "create curl snippet",
+      "shell curl maker"
+    ],
+    "i": "Escaping single quotes inside a JSON cURL command by hand takes three tries to get right on the terminal. Fill in the endpoint, method, headers, and payload using clean form fields to copy a shell ready command immediately.",
+    "s": [
+      "Enter your target URL and pick the HTTP method.",
+      "Add headers, auth tokens, query parameters, and any request body.",
+      "Copy the formatted cURL command and run it directly in your terminal."
+    ],
+    "f": [
+      [
+        "Does it quote JSON payloads safely for bash and zsh?",
+        "Yes, generated commands wrap JSON bodies cleanly so shell variables and spaces do not break execution."
+      ],
+      [
+        "Can I generate GET requests with multiple custom headers?",
+        "Add as many header rows as needed and each one emits cleanly as its own header argument."
+      ]
+    ]
+  },
+  "fetch-generator": {
+    "t": "JavaScript fetch() Code Generator",
+    "d": "Generate clean async JavaScript fetch() snippets from any HTTP request setup. Includes method, headers, JSON body, and response handling.",
+    "k": [
+      "fetch code generator",
+      "javascript fetch maker",
+      "async fetch snippet",
+      "generate fetch post",
+      "browser fetch builder"
+    ],
+    "i": "Writing repetitive fetch boilerplate with headers, stringified bodies, and status checks gets tedious fast. Configure the request fields once to copy ready to paste async JavaScript code for browser apps, Node 18+, Deno, or Bun.",
+    "s": [
+      "Enter the target URL and select GET, POST, PUT, PATCH, or DELETE.",
+      "Add custom headers and paste your JSON body payload if needed.",
+      "Copy the generated fetch() snippet straight into your TypeScript or JS file."
+    ],
+    "f": [
+      [
+        "Does fetch() reject automatically on HTTP 404 or 500 errors?",
+        "No, fetch() only rejects on network failures, so check response.ok before parsing or trusting response data."
+      ],
+      [
+        "Will the generated snippet run inside Node as well as browsers?",
+        "Yes, Node 18 and newer include native global fetch() matching standard browser syntax."
+      ]
+    ]
+  },
+  "axios-generator": {
+    "t": "Axios Code Generator for HTTP Requests",
+    "d": "Build ready to copy Axios request code with headers, params, auth, and JSON bodies. Works cleanly for browser apps and Node.js services.",
+    "k": [
+      "axios code generator",
+      "generate axios request",
+      "axios post snippet",
+      "axios config builder",
+      "node axios maker"
+    ],
+    "i": "Getting Axios config keys straight between data, params, and headers prevents silent bugs on POST calls. Enter your endpoint, method, and payload visually to copy crisp async Axios code ready for React, Vue, or Node backends.",
+    "s": [
+      "Set the request URL and choose the HTTP method.",
+      "Fill in headers, query parameters, and request body fields.",
+      "Copy the clean Axios call directly into your API client module."
+    ],
+    "f": [
+      [
+        "How does Axios handle JSON payloads compared to fetch?",
+        "Axios serializes JavaScript objects placed in data automatically and throws errors on non 2xx response codes by default."
+      ],
+      [
+        "Where do query string parameters go in an Axios config?",
+        "Pass them inside the params object so Axios encodes and appends them cleanly instead of concatenating strings by hand."
+      ]
+    ]
+  },
+  "httpie-generator": {
+    "t": "HTTPie Command Generator for APIs",
+    "d": "Create clean, readable HTTPie CLI commands for any REST request. Set method, headers, query params, and typed JSON fields without syntax guesswork.",
+    "k": [
+      "httpie generator",
+      "httpie command builder",
+      "httpie json syntax",
+      "api cli generator",
+      "curl alternative cli"
+    ],
+    "i": "HTTPie reads far more cleanly than raw cURL, though mixing := raw JSON fields with = strings still trips people up. Configure your endpoint, headers, and payload visually to copy accurate terminal ready HTTPie commands every time.",
+    "s": [
+      "Pick the HTTP method and enter the destination endpoint URL.",
+      "Add request headers, query params, and JSON body values.",
+      "Copy the generated http command and run it in your terminal."
+    ],
+    "f": [
+      [
+        "What is the difference between = and := in HTTPie?",
+        "A single = sends a JSON string value, whereas := parses raw JSON types like numbers, booleans, arrays, or objects."
+      ],
+      [
+        "Does HTTPie automatically set JSON Content Type headers?",
+        "Yes, passing key value body items defaults requests to application/json and pretty prints responses."
+      ]
+    ]
+  },
+  "http-headers-reference": {
+    "t": "HTTP Headers Reference & Lookup Guide",
+    "d": "Look up common HTTP request and response headers with clear meanings, examples, and caching or security notes. Search fast while debugging.",
+    "k": [
+      "http headers reference",
+      "request headers list",
+      "response headers guide",
+      "cache control header",
+      "security headers info"
+    ],
+    "i": "Checking whether a directive belongs on Cache Control, Vary, or Content Security Policy slows down performance and security fixes. Browse every everyday request and response header with plain explanations and example values in one searchable spot.",
+    "s": [
+      "Search by header name such as Authorization, Cache Control, or CORS.",
+      "Check whether it applies to requests, responses, or both.",
+      "Read its practical behavior and copy valid example syntax."
+    ],
+    "f": [
+      [
+        "Are HTTP header names case sensitive?",
+        "No, HTTP treats header names case insensitively, though HTTP/2 and HTTP/3 transmit them in lowercase by convention."
+      ],
+      [
+        "Which header controls browser caching duration directly?",
+        "Cache Control sets freshness directives like max age, private, or no store for both browsers and shared CDN caches."
+      ]
+    ]
+  },
+  "git-commands": {
+    "t": "Git Command Reference & Undo Recipes",
+    "d": "Find everyday Git commands for branching, rebasing, stashing, and safely undoing mistakes. Copy exact commands with plain explanations.",
+    "k": [
+      "git command reference",
+      "everyday git commands",
+      "git undo recipes",
+      "git cheat sheet",
+      "fix wrong commit git"
+    ],
+    "i": "Memorizing every flag for undoing a bad commit or recovering a detached HEAD is stressful right before a release. Browse practical Git commands grouped by task, including safe undo recipes for commits, merges, stashes, and pushed history.",
+    "s": [
+      "Search or jump to the Git task you need such as undo, stash, or rebase.",
+      "Read the short warning note to confirm whether the command rewrites history.",
+      "Copy the exact command and substitute your branch or commit reference."
+    ],
+    "f": [
+      [
+        "When should I choose git revert instead of git reset?",
+        "Use git revert on shared branches because it adds a new undo commit without rewriting history teammates already pulled."
+      ],
+      [
+        "Can I recover a commit after running an accidental hard reset?",
+        "Often yes; run git reflog quickly to find the old commit hash before Git garbage collection expires it."
+      ]
+    ]
+  },
+  "ascii-table": {
+    "t": "ASCII Table All 128 Characters & Codes",
+    "d": "Browse all 128 standard ASCII characters with decimal, hex, octal, and binary values side by side. Filter printable glyphs and control codes fast.",
+    "k": [
+      "ascii table",
+      "128 ascii characters",
+      "ascii hex decimal",
+      "control characters list",
+      "ascii binary chart"
+    ],
+    "i": "When reading protocol specs or debugging stray byte values, jumping between decimal, hex, octal, and binary slows you down. Scan the complete 128 entry ASCII chart including control codes 0 through 31 and every printable character on one clean grid.",
+    "s": [
+      "Search by character, abbreviation like LF, or numeric code value.",
+      "Compare decimal, hex, octal, and 8 bit binary columns side by side.",
+      "Copy the symbol or exact byte representation you need."
+    ],
+    "f": [
+      [
+        "What is the difference between ASCII codes 0 to 31 and 32 to 126?",
+        "Codes 0 through 31 are non printable control characters like tab and newline, while 32 through 126 are space and visible glyphs."
+      ],
+      [
+        "Why is 127 included separately at the end of ASCII?",
+        "Code 127 represents the historical DEL control character, making 128 total values inside a seven bit encoding."
+      ]
+    ]
+  },
+  "gitignore-generator": {
+    "t": "Gitignore Generator Multi Stack Tool",
+    "d": "Combine clean .gitignore rules for Node, Python, Go, Rust, Next.js, IDEs, and operating systems into one ready to commit file in seconds.",
+    "k": [
+      "gitignore generator",
+      "create gitignore file",
+      "node python gitignore",
+      "nextjs gitignore",
+      "combine gitignore rules"
+    ],
+    "i": "Committing .env secrets, node_modules, or macOS .DS_Store clutter pollutes repo history right from day one. Select every language, framework, editor, and OS your team uses to combine clean, deduplicated .gitignore templates ready for your repository root.",
+    "s": [
+      "Select the languages, frameworks, IDEs, and operating systems in your stack.",
+      "Preview the combined .gitignore rules grouped cleanly by template.",
+      "Copy the text or download it directly as .gitignore at your project root."
+    ],
+    "f": [
+      [
+        "Why does a tracked file keep showing changes after adding it to .gitignore?",
+        ".gitignore only skips untracked files; untrack an already committed file with git rm cached while keeping the local copy."
+      ],
+      [
+        "Should I combine IDE and OS rules with language templates?",
+        "Yes, adding macOS, Windows, and editor entries stops teammates on different machines from committing personal junk files."
+      ]
+    ]
+  },
+  "conventional-commit": {
+    "t": "Conventional Commit Message Builder",
+    "d": "Compose valid Conventional Commits with type, scope, description, body, and breaking change footer. Copy clean messages ready for release tools.",
+    "k": [
+      "conventional commit builder",
+      "commit message format",
+      "semantic commit tool",
+      "feat fix commit helper",
+      "breaking change commit"
+    ],
+    "i": "Automated changelogs and semantic release tools depend on consistent commit headers like feat(auth): or fix:. Pick your commit type, optional scope, and breaking change flag to generate a spec compliant message without memorizing formatting rules.",
+    "s": [
+      "Choose a commit type such as feat, fix, refactor, docs, or chore.",
+      "Add an optional scope, short imperative summary, and breaking change note.",
+      "Copy the formatted header and footer directly into your git commit command."
+    ],
+    "f": [
+      [
+        "How do breaking changes bump version numbers automatically?",
+        "Adding an exclamation mark after the type or a BREAKING CHANGE footer signals release tools to trigger a major version increment."
+      ],
+      [
+        "What makes a good commit subject line?",
+        "Keep it short, lowercase, and imperative so it clearly completes the sentence describing what applying the commit does."
+      ]
+    ]
+  },
+  "git-branch-name": {
+    "t": "Git Branch Name Generator Clean Slugs",
+    "d": "Turn a ticket ID and plain task description into a clean, consistent Git branch name. Pick a prefix and format without typos or bad characters.",
+    "k": [
+      "git branch name generator",
+      "clean branch naming",
+      "ticket branch slug",
+      "branch naming helper",
+      "feature branch name"
+    ],
+    "i": "Spaces, stray punctuation, and uppercase letters in branch names break shell scripts and clutter pull request lists. Enter a branch prefix, ticket code, and task title to generate a neat lowercase slug ready to paste into checkout.",
+    "s": [
+      "Pick a branch prefix such as feat, fix, chore, or hotfix.",
+      "Type your optional ticket ID and a short plain description of the task.",
+      "Copy the normalized branch name or checkout command for your terminal."
+    ],
+    "f": [
+      [
+        "Which characters should you avoid in Git branch names?",
+        "Skip spaces, tildes, carets, colons, question marks, and consecutive dots, since Git rejects or restricts them in refs."
+      ],
+      [
+        "Why include a prefix like feat or fix on branch names?",
+        "Prefixes keep branch lists grouped logically and help CI pipelines apply matching checks or preview labels."
+      ]
+    ]
+  },
+  "semver-calculator": {
+    "t": "SemVer Calculator Compare & Check Ranges",
+    "d": "Parse, compare, and bump Semantic Versioning numbers, plus test versions against npm caret and tilde ranges right inside your browser.",
+    "k": [
+      "semver calculator",
+      "compare semver versions",
+      "npm version range check",
+      "bump semantic version",
+      "caret vs tilde npm"
+    ],
+    "i": "Pre release tags and npm caret ranges behave differently once a package moves from 0.x to 1.0. Parse any version, preview major, minor, or patch bumps, compare precedence order, and test whether a candidate version satisfies an npm range.",
+    "s": [
+      "Enter a semantic version string or pair of versions to compare precedence.",
+      "Test major, minor, patch, or pre release bumps and check exact npm ranges.",
+      "Confirm match results before editing package.json dependencies or publishing."
+    ],
+    "f": [
+      [
+        "How does caret ^1.2.3 differ from tilde ~1.2.3 in npm?",
+        "Caret allows minor and patch updates below 2.0.0, whereas tilde locks the minor version and accepts only patch updates below 1.3.0."
+      ],
+      [
+        "Why is 0.2.3 treated differently by caret ranges?",
+        "Under SemVer zero major versions, caret locks the minor slot too because breaking changes may occur on minor bumps prior to 1.0.0."
+      ]
+    ]
+  },
+  "semver-parser": {
+    "t": "SemVer Parser Online for Version Strings",
+    "d": "Break down any semantic version string into major, minor, patch, prerelease, and build metadata parts with instant spec validation and clear error flags.",
+    "k": [
+      "semver parser",
+      "parse semantic version",
+      "semver validator online",
+      "version string breakdown",
+      "prerelease metadata parser"
+    ],
+    "i": "Paste a package version string to split it into major, minor, patch, prerelease, and build segments following the SemVer 2.0.0 rules. Invalid tokens are flagged right away so release scripts and dependency checks never trip over a malformed tag.",
+    "s": [
+      "Paste or type a semantic version string into the input box.",
+      "Inspect the parsed major, minor, patch, prerelease, and build fields.",
+      "Check validation status and copy the clean breakdown for your release notes."
+    ],
+    "f": [
+      [
+        "Does build metadata change version precedence?",
+        "No, SemVer 2.0.0 ignores anything after the plus sign when comparing versions. Only major, minor, patch, and prerelease identifiers decide which release is newer."
+      ],
+      [
+        "Why do some tags fail strict SemVer parsing?",
+        "Leading zeros on numeric segments, spaces, or missing patch numbers violate the spec. Remove any leading v prefix if your tooling requires strict bare versions."
+      ]
+    ]
+  },
+  "github-url-parser": {
+    "t": "GitHub URL Parser for Repos and Raw Links",
+    "d": "Extract owner, repo, branch, and file path from any GitHub URL, plus generate raw file, git clone, and archive ZIP download links instantly.",
+    "k": [
+      "github url parser",
+      "github raw link generator",
+      "parse github repo url",
+      "github zip download url",
+      "git clone url extractor"
+    ],
+    "i": "Drop in a GitHub tree, blob, or repository link to unpack its owner, repo name, branch or commit ref, and nested file path. You also get ready to copy raw content, clone, and ZIP archive URLs without rebuilding paths by hand.",
+    "s": [
+      "Paste any GitHub repository, folder, or file URL into the parser.",
+      "Review the detected owner, repository, ref, and relative file path.",
+      "Copy the generated raw, SSH clone, HTTPS clone, or ZIP link."
+    ],
+    "f": [
+      [
+        "Can it handle branches that contain slashes?",
+        "The parser matches standard ref patterns, though ambiguous slashes inside branch names can look like subdirectories. Verify the split between ref and path when using nested feature branch names."
+      ],
+      [
+        "Why do raw GitHub links use a different hostname?",
+        "Files served as plain text come from raw.githubusercontent.com rather than github.com so browsers receive raw bytes without the repository page chrome."
+      ]
+    ]
+  },
+  "sql-insert-generator": {
+    "t": "SQL INSERT Generator for Four Dialects",
+    "d": "Generate batched SQL INSERT statements for PostgreSQL, MySQL, SQLite, and SQL Server with proper identifier quoting and escaped string values.",
+    "k": [
+      "sql insert generator",
+      "batch insert sql online",
+      "postgresql insert generator",
+      "mysql insert script builder",
+      "sqlite sql server inserts"
+    ],
+    "i": "Turn tabular rows or structured records into ready to run batch INSERT scripts tailored for PostgreSQL, MySQL, SQLite, or SQL Server. Quoting rules, NULL handling, and string escaping match your target dialect so imports run without syntax surprises.",
+    "s": [
+      "Pick your target database dialect from PostgreSQL, MySQL, SQLite, or SQL Server.",
+      "Enter your table name, columns, and row data values.",
+      "Copy or download the batched INSERT statements for your migration script."
+    ],
+    "f": [
+      [
+        "Why does quoting differ across SQL dialects?",
+        "MySQL wraps identifiers in backticks, SQL Server uses square brackets, and PostgreSQL and SQLite use double quotes. Picking the right dialect prevents reserved word errors during seeding."
+      ],
+      [
+        "Should I batch rows into multi value inserts?",
+        "Yes, grouping rows into a single INSERT cuts round trips and speeds up local seeding dramatically. Keep batch sizes moderate if your database enforces a max packet or parameter limit."
+      ]
+    ]
+  },
+  "sql-in-clause": {
+    "t": "SQL IN Clause Generator from Any List",
+    "d": "Convert raw IDs, emails, or newline values into a formatted SQL IN list with quotes, deduplication, and chunking options ready to paste into queries.",
+    "k": [
+      "sql in clause generator",
+      "list to sql in online",
+      "comma separated sql values",
+      "format ids for sql query",
+      "sql in list converter"
+    ],
+    "i": "Paste a messy column of IDs from a spreadsheet or log file and turn it into a clean SQL IN list in seconds. Choose numeric or quoted text formatting, trim stray spaces, and drop duplicates before running your query.",
+    "s": [
+      "Paste values separated by newlines, commas, spaces, or tabs.",
+      "Select string quoting, numeric mode, and duplicate removal if needed.",
+      "Copy the formatted IN clause straight into your SQL editor."
+    ],
+    "f": [
+      [
+        "Should numeric IDs be wrapped in single quotes?",
+        "Leave integer IDs unquoted so the database uses indexes cleanly without type casting. Quote strings, UUIDs, and emails, and escape any embedded apostrophes by doubling them."
+      ],
+      [
+        "What if my database limits items inside an IN clause?",
+        "Some engines like Oracle cap a single IN list at 1000 items. Split huge lists into smaller batches joined with OR, or load them into a temporary table and join instead."
+      ]
+    ]
+  },
+  "mock-json": {
+    "t": "Mock JSON Generator from Any Schema",
+    "d": "Generate realistic synthetic JSON records from a field schema locally for API mocking, frontend prototypes, and automated integration tests.",
+    "k": [
+      "mock json generator",
+      "synthetic json data online",
+      "fake api response builder",
+      "json test data generator",
+      "schema to mock json"
+    ],
+    "i": "Build arrays of realistic placeholder JSON objects from a simple field schema without installing a package or calling an external server. Great for prototyping UI tables, writing integration tests, and mocking endpoints before the backend ships.",
+    "s": [
+      "Define your fields, types, and desired record count in the schema editor.",
+      "Generate a fresh batch of synthetic JSON records with one click.",
+      "Copy or download the mock payload for your app or test suite."
+    ],
+    "f": [
+      [
+        "Does any generated data leave my machine?",
+        "No, all mock records are created locally in your browser memory. Nothing is uploaded or stored on a remote server, so you can mirror private internal schemas safely."
+      ],
+      [
+        "Can I regenerate data with fresh values quickly?",
+        "Yes, rerun generation whenever you want a new set of randomized names, emails, dates, or numbers matching the exact same object structure."
+      ]
+    ]
+  },
+  "html-formatter": {
+    "t": "HTML Formatter and Beautifier Online",
+    "d": "Beautify minified or messy HTML with consistent indentation, clean line breaks, and properly aligned nested tags for easier reading and diffs.",
+    "k": [
+      "html formatter",
+      "html beautifier online",
+      "pretty print html",
+      "indent html code",
+      "clean up messy html"
+    ],
+    "i": "Paste cramped markup or exported template output to reformat it with consistent indentation and readable tag nesting. Inline elements, void tags, and code blocks stay tidy so diffs remain clear during reviews and debugging.",
+    "s": [
+      "Paste raw or minified HTML into the editor pane.",
+      "Pick your preferred indentation width with spaces or tabs.",
+      "Copy the formatted markup back into your project file."
+    ],
+    "f": [
+      [
+        "Will formatting HTML change how the page renders?",
+        "Whitespace between block tags does not alter layout, though whitespace inside pre, code, or inline elements can affect spacing. Check sensitive inline snippets after formatting."
+      ],
+      [
+        "Are self closing void tags handled properly?",
+        "Yes, standard HTML void elements like img, br, input, and meta do not push indentation deeper, keeping following sibling elements aligned with their real parent."
+      ]
+    ]
+  },
+  "html-minifier": {
+    "t": "HTML Minifier Online for Smaller Pages",
+    "d": "Compress HTML by stripping comments, redundant whitespace, and blank lines locally to cut transfer size before deploying static pages or emails.",
+    "k": [
+      "html minifier",
+      "minify html online",
+      "compress html code",
+      "remove html comments",
+      "shrink html file size"
+    ],
+    "i": "Strip comments, blank lines, and extra indentation from HTML snippets or email templates to trim payload size before shipping. Everything runs locally in the browser so internal markup and unreleased landing pages stay completely private.",
+    "s": [
+      "Paste your readable HTML markup into the input panel.",
+      "Run minification to strip comments and collapse safe whitespace.",
+      "Compare the size savings and copy the compact output."
+    ],
+    "f": [
+      [
+        "Can collapsing whitespace break text layout?",
+        "Yes, content inside pre, textarea, script, and style tags relies on exact whitespace and newlines. Safe minifiers leave those regions untouched while tightening surrounding markup."
+      ],
+      [
+        "Is minifying HTML still useful with gzip or Brotli?",
+        "Compression shrinks repeated whitespace nicely, yet removing comments and unnecessary characters still lowers raw byte size and speeds up HTML parsing on low power devices."
+      ]
+    ]
+  },
+  "css-formatter": {
+    "t": "CSS Formatter and Beautifier Online",
+    "d": "Format compressed or messy CSS stylesheets with clean selectors, indented declarations, and readable media queries ready for reviews and debugging.",
+    "k": [
+      "css formatter",
+      "css beautifier online",
+      "pretty print css",
+      "unminify css code",
+      "format stylesheets online"
+    ],
+    "i": "Expand one line production bundles or inconsistent stylesheets into crisp, indented CSS rules and nested media queries. Having every property on its own line makes overriding styles, spotting duplicate rules, and scanning git diffs much faster.",
+    "s": [
+      "Paste minified or unevenly indented CSS into the editor.",
+      "Choose your indentation style and formatting preferences.",
+      "Copy the readable stylesheet into your codebase or DevTools."
+    ],
+    "f": [
+      [
+        "Does formatting CSS handle media and supports blocks?",
+        "Yes, nested at rules like @media, @supports, and @keyframes indent their inner selector blocks cleanly so breakpoints remain easy to scan."
+      ],
+      [
+        "Will semicolons or custom property values change?",
+        "Custom property names, calc expressions, URL strings, and quoted content values are preserved as written so layout behavior stays identical."
+      ]
+    ]
+  },
+  "css-minifier": {
+    "t": "CSS Minifier Online for Compact Styles",
+    "d": "Minify CSS stylesheets safely by stripping comments and unnecessary whitespace while keeping quoted strings, data URIs, and calc math intact.",
+    "k": [
+      "css minifier",
+      "minify css online",
+      "compress stylesheet",
+      "strip css comments",
+      "shrink css bundle size"
+    ],
+    "i": "Compress readable CSS into a single compact payload with comments, extra spaces, and redundant semicolons removed. Strings, data URIs, and calc expressions stay intact so your minified stylesheet behaves identically in every browser.",
+    "s": [
+      "Paste your development CSS stylesheet into the input box.",
+      "Minify the code and check the resulting byte reduction.",
+      "Copy the compact CSS into your static asset or inline style tag."
+    ],
+    "f": [
+      [
+        "Why do spaces matter inside CSS calc functions?",
+        "The CSS specification requires whitespace around plus and minus operators inside calc expressions. A safe minifier preserves those spaces so math expressions do not break."
+      ],
+      [
+        "Are quoted strings and URLs kept safe?",
+        "Yes, characters inside quotes or url tokens are skipped when removing whitespace or comment markers so embedded data URIs and content text stay unchanged."
+      ]
+    ]
+  },
+  "html-playground": {
+    "t": "HTML CSS JS Playground in a Safe Sandbox",
+    "d": "Write and preview HTML, CSS, and JavaScript together in a locked down browser sandbox with instant rendering and zero signup or local setup.",
+    "k": [
+      "html css js playground",
+      "online code sandbox",
+      "live html preview editor",
+      "frontend scratchpad online",
+      "test html css js"
+    ],
+    "i": "Prototype a component, reproduce a layout quirk, or test a quick DOM snippet with separate HTML, CSS, and JavaScript panes beside a live preview. Code runs inside a locked down sandbox iframe so experiments stay isolated.",
+    "s": [
+      "Type or paste your markup, styles, and script in the three panes.",
+      "Watch the live sandbox preview update as you edit.",
+      "Refine your snippet and copy the working code back to your repo."
+    ],
+    "f": [
+      [
+        "What does the locked down sandbox restrict?",
+        "The preview iframe uses strict sandbox rules to isolate scripts from the parent page and block unsafe actions while still letting normal DOM and CSS experiments run."
+      ],
+      [
+        "Do I need an account to test snippets?",
+        "No signup is required and everything executes locally in your browser. Use it as a fast scratchpad for demos, bug reproductions, or interview practice."
+      ]
+    ]
+  },
+  "css-playground": {
+    "t": "CSS Playground with Live HTML Preview",
+    "d": "Experiment with CSS rules, flexbox, grid, and animations against live HTML markup with instant visual feedback and zero build step required.",
+    "k": [
+      "css playground",
+      "live css editor online",
+      "test css with html",
+      "flexbox grid sandbox",
+      "interactive css tester"
+    ],
+    "i": "Edit CSS selectors, spacing, grid tracks, or keyframe animations right next to live HTML and watch every tweak render immediately. It is a fast way to nail down responsive rules without restarting a bundler or editing project files.",
+    "s": [
+      "Edit the sample HTML or paste the markup you want to style.",
+      "Write CSS rules in the stylesheet pane and observe the live preview.",
+      "Copy the finished styles straight into your application stylesheet."
+    ],
+    "f": [
+      [
+        "Can I test custom fonts or media queries here?",
+        "Yes, media queries respond to the preview pane dimensions, and standard CSS properties including custom variables, grid, flexbox, and animations work directly in the browser."
+      ],
+      [
+        "Why test layout rules in an isolated playground?",
+        "Removing global resets and framework utility classes lets you verify pure CSS behavior quickly before bringing a rule back into a large codebase."
+      ]
+    ]
+  },
+  "javascript-playground": {
+    "t": "JavaScript Playground with Built In Console",
+    "d": "Run JavaScript snippets in an isolated browser sandbox with an inline console and no network access to test logic safely and quickly.",
+    "k": [
+      "javascript playground",
+      "run js online console",
+      "js scratchpad browser",
+      "test javascript snippet",
+      "offline js sandbox"
+    ],
+    "i": "Execute plain JavaScript logic and inspect console logs, return values, and thrown errors right in your browser. Network access is blocked inside the sandbox, making it ideal for algorithm checks, regex drills, and data transformations.",
+    "s": [
+      "Write or paste a JavaScript snippet into the code editor.",
+      "Run the script to capture console output and any error stack traces.",
+      "Adjust edge cases, retest, and copy your working snippet."
+    ],
+    "f": [
+      [
+        "Why is network access disabled in this playground?",
+        "Blocking outbound fetch and XHR calls ensures untrusted or copied snippets cannot leak pasted data or hit external endpoints while you test pure logic."
+      ],
+      [
+        "What console methods show up in the output pane?",
+        "Standard logging calls such as console.log, console.warn, and console.error are captured inline along with runtime exceptions so you can debug without opening DevTools."
+      ]
+    ]
+  },
+  "regex-escape": {
+    "t": "Regex Escape Tool for Literal Matching",
+    "d": "Escape special regular expression characters so user text, file paths, or URLs match literally inside JavaScript, Python, or PCRE patterns.",
+    "k": [
+      "regex escape",
+      "escape special regex chars",
+      "literal string to regex",
+      "regex metacharacter escaper",
+      "safe regex pattern builder"
+    ],
+    "i": "Convert raw text containing dots, brackets, plus signs, or dollar symbols into a properly escaped regex fragment that matches literally. Escaping untrusted search terms also prevents unintended backtracking or broken expressions at runtime.",
+    "s": [
+      "Paste the literal string, path, or URL you want to match.",
+      "Review the escaped output with regex metacharacters neutralized.",
+      "Copy the safe fragment into your regular expression constructor."
+    ],
+    "f": [
+      [
+        "Which characters need escaping in a regex?",
+        "Common metacharacters include dot, asterisk, plus, question mark, caret, dollar, backslash, pipe, parentheses, square brackets, and curly braces because they control pattern logic instead of matching themselves."
+      ],
+      [
+        "When should I escape strings inside character classes?",
+        "Rules differ slightly inside square brackets, where backslashes, closing brackets, and carets carry special meaning. Always test the final expression against edge inputs."
+      ]
+    ]
+  },
+  "regex-splitter": {
+    "t": "Regex Splitter Online for Structured Text",
+    "d": "Split text on any regular expression pattern, inspect each resulting segment, and tune flags or empty token handling without guessing.",
+    "k": [
+      "regex splitter",
+      "split string by regex",
+      "online text splitter regex",
+      "regex delimiter tester",
+      "split logs by pattern"
+    ],
+    "i": "Test a regular expression delimiter against real logs, CSV lines, or prose and inspect every resulting chunk side by side. Tuning pattern flags and boundaries interactively avoids guessing how split behaves on edge delimiters.",
+    "s": [
+      "Enter your regular expression delimiter and any needed flags.",
+      "Paste the source text you want to break into pieces.",
+      "Inspect the indexed output chunks and copy the list."
+    ],
+    "f": [
+      [
+        "What happens if my split pattern includes a capture group?",
+        "In JavaScript, capturing groups inside split inject the matched separator text into the output array. Use a non capturing group when you only want clean delimiters."
+      ],
+      [
+        "How do I avoid accidental infinite loops on empty matches?",
+        "Patterns that match zero width positions at the start or end can produce surprising empty items. Trim empty tokens or tighten the quantifier before pasting the pattern into code."
+      ]
+    ]
+  },
+  "regex-match-extractor": {
+    "t": "Regex Match Extractor for Capture Groups",
+    "d": "Pull every regex match or numbered capture group from logs, HTML, or config text into a clean copyable list with local client side processing.",
+    "k": [
+      "regex match extractor",
+      "extract regex capture groups",
+      "pull all regex matches",
+      "online regex scraper",
+      "extract emails urls regex"
+    ],
+    "i": "Pull every matching token or specific capture group out of raw log dumps, markup, or config files into a tidy list. Everything runs client side so sensitive production logs stay on your machine while you inspect results.",
+    "s": [
+      "Paste the source text or log output into the input area.",
+      "Write your regular expression and pick full match or a capture group.",
+      "Copy or export the extracted lines for analysis or scripts."
+    ],
+    "f": [
+      [
+        "Do I need the global flag to extract every match?",
+        "Yes, without the global flag a regex stops after the first hit. Enabling global scans the entire text and collects every occurrence in order."
+      ],
+      [
+        "Can I pull only one column out of a complex pattern?",
+        "Wrap the target value in parentheses and select that capture group index or name to output just the inner text without surrounding log noise."
+      ]
+    ]
+  },
+  "jwt-generator": {
+    "t": "JWT Generator and Signer Online",
+    "d": "Create and sign JSON Web Tokens locally with HS256, RS256, PS256, ES256, or EdDSA using Web Crypto so keys never leave your device.",
+    "k": [
+      "jwt generator",
+      "jwt signer online",
+      "sign jwt hs256 rs256",
+      "create eddsa es256 jwt",
+      "local jwt token builder"
+    ],
+    "i": "Assemble custom JWT headers and payload claims and sign them locally with HS256, RS256, PS256, ES256, or EdDSA. Signing happens via browser Web Crypto so secrets and private keys never touch a remote server.",
+    "s": [
+      "Pick a signing algorithm and edit the header and JSON claims.",
+      "Paste your HMAC secret or PEM private key for signing.",
+      "Copy the signed compact JWT for API tests or local debugging."
+    ],
+    "f": [
+      [
+        "Which algorithm should I pick for test tokens?",
+        "Use HS256 with a shared secret for quick single service testing. Choose RS256, PS256, ES256, or EdDSA when services verify tokens with a public key."
+      ],
+      [
+        "Are my private keys uploaded when signing?",
+        "No, token signing runs entirely in your browser using the Web Crypto API. Even so, stick to dedicated development keys when testing in any browser tab."
+      ]
+    ]
+  },
+  "subnet-calculator": {
+    "t": "Subnet and CIDR Calculator for IPv4",
+    "d": "Compute network address, broadcast address, subnet mask, wildcard mask, and usable host range for any IPv4 CIDR block instantly.",
+    "k": [
+      "subnet calculator",
+      "cidr calculator ipv4",
+      "ipv4 host range lookup",
+      "subnet mask calculator",
+      "network broadcast address"
+    ],
+    "i": "Enter any IPv4 address with a CIDR prefix length to compute its network ID, broadcast address, dotted subnet mask, wildcard mask, and usable host count. Useful when sizing VPC subnets, writing firewall rules, or debugging routing overlaps.",
+    "s": [
+      "Enter an IPv4 address and CIDR prefix length such as /24.",
+      "Inspect the calculated network, broadcast, mask, and host boundaries.",
+      "Copy the exact range for firewall ACLs or cloud network configs."
+    ],
+    "f": [
+      [
+        "How many usable hosts are in a /24 subnet?",
+        "A /24 block holds 256 total addresses, with 254 usable for hosts after reserving the network ID and broadcast address. Point to point /31 links follow RFC 3021 and allow two hosts."
+      ],
+      [
+        "Why does a /32 CIDR represent just one address?",
+        "A /32 prefix fixes all 32 bits of the IPv4 address, leaving zero host bits. Cloud firewalls and static routes use /32 to match a single host."
+      ]
+    ]
+  },
+  "cidr-splitter": {
+    "t": "Subnet Splitter for Equal CIDR Blocks",
+    "d": "Divide any IPv4 CIDR block into equal smaller subnets with instant network IDs, broadcast addresses, and usable host counts.",
+    "k": [
+      "cidr splitter",
+      "subnet splitter online",
+      "divide network into subnets",
+      "split ipv4 cidr block",
+      "vpc subnet planner"
+    ],
+    "i": "Split a parent IPv4 CIDR block into evenly sized child subnets for separate availability zones, staging environments, or VLANs. Each resulting slice lists its prefix, mask, and usable host bounds so you never leave accidental gaps or overlaps.",
+    "s": [
+      "Enter the parent IPv4 CIDR block you plan to carve up.",
+      "Choose your target prefix length or desired number of subnets.",
+      "Copy the list of non overlapping child CIDR blocks."
+    ],
+    "f": [
+      [
+        "Can a CIDR block split into an odd number of subnets?",
+        "Equal CIDR divisions always happen in powers of two because each extra prefix bit doubles the subnet count. To allocate three parts, split into four and reserve one for future growth."
+      ],
+      [
+        "Do cloud providers reserve extra IP addresses per subnet?",
+        "Yes, AWS reserves five addresses in every VPC subnet rather than the standard two. Check your provider documentation before assuming every usable host IP is assignable."
+      ]
+    ]
+  },
+  "ip-range-to-cidr": {
+    "t": "IP Range to CIDR Converter Online",
+    "d": "Convert any start and end IPv4 address pair into the smallest exact list of CIDR blocks covering the full range with zero extra IPs.",
+    "k": [
+      "ip range to cidr",
+      "start end ip to cidr",
+      "cidr aggregation online",
+      "minimal cidr blocks",
+      "firewall range converter"
+    ],
+    "i": "Turn an arbitrary start and end IPv4 address range into the minimal exact set of CIDR prefixes that cover it. Firewalls, cloud security groups, and routing tables often reject raw ranges and require properly aligned CIDR notation.",
+    "s": [
+      "Enter the starting IPv4 address and ending IPv4 address.",
+      "Run the conversion to compute the minimal aligned CIDR list.",
+      "Copy the generated prefixes into your firewall or route table."
+    ],
+    "f": [
+      [
+        "Why can one IP range produce several CIDR blocks?",
+        "CIDR blocks must align to power of two boundaries on both size and starting address. Ranges that cross those boundaries require multiple adjacent prefixes to stay exact."
+      ],
+      [
+        "Does the output include addresses outside my range?",
+        "No, the minimal covering algorithm emits strictly the addresses between start and end inclusive, with zero extra IPs leaked into firewall allowlists."
+      ]
+    ]
+  },
+  "ipv6-calculator": {
+    "t": "IPv6 Calculator to Compress and Expand",
+    "d": "Compress, expand, and analyze IPv6 addresses and prefix blocks to inspect canonical hex forms, subnet bounds, and address scopes locally.",
+    "k": [
+      "ipv6 calculator",
+      "compress ipv6 address",
+      "expand ipv6 full form",
+      "ipv6 subnet prefix tool",
+      "ipv6 address analyzer"
+    ],
+    "i": "Inspect any IPv6 address or CIDR prefix to see its canonical compressed form, full 32 hex digit expansion, network range, and address scope. Handy when comparing ACL entries where identical addresses look completely different in logs.",
+    "s": [
+      "Paste a compressed or expanded IPv6 address with optional prefix.",
+      "View canonical compression, full zero padded form, and prefix bounds.",
+      "Copy the normalized format required by your DNS or firewall config."
+    ],
+    "f": [
+      [
+        "Can the double colon appear twice in one IPv6 address?",
+        "No, RFC 5952 allows the double colon abbreviation only once per address so parsers know how many zero groups to restore without ambiguity."
+      ],
+      [
+        "Why do standard IPv6 LAN subnets use /64?",
+        "Stateless address autoconfiguration expects a 64 bit interface identifier, so giving each subnet a /64 prefix ensures devices configure addresses cleanly."
+      ]
+    ]
+  },
+  "ip-converter": {
+    "t": "IP Address Converter to Int Hex Binary",
+    "d": "Convert IPv4 addresses into 32 bit decimal integers, hex values, dotted binary octets, and IPv4 mapped IPv6 notation with instant sync.",
+    "k": [
+      "ip address converter",
+      "ipv4 to integer online",
+      "ip to binary hex",
+      "ipv4 mapped ipv6",
+      "ip format converter"
+    ],
+    "i": "Translate any dotted IPv4 address between decimal integer, hexadecimal, dotted binary, and IPv4 mapped IPv6 representations. Seeing the raw 32 bit layout makes subnet masks, bitwise ACL logic, and database IP range storage immediately clear.",
+    "s": [
+      "Type an IPv4 address in dotted decimal or integer format.",
+      "Inspect the synchronized decimal, hex, binary, and IPv6 outputs.",
+      "Copy the exact representation needed for SQL queries or logs."
+    ],
+    "f": [
+      [
+        "Why store IPv4 addresses as unsigned integers in SQL?",
+        "A 32 bit integer takes four bytes and compares faster with B tree range queries than text strings, where alphabetical sorting puts 10 before 2."
+      ],
+      [
+        "Where do IPv4 mapped IPv6 addresses appear?",
+        "Dual stack sockets on Linux and macOS often log incoming IPv4 clients with a ::ffff: prefix so a single IPv6 listener handles both families."
+      ]
+    ]
+  },
+  "chmod-calculator": {
+    "t": "chmod Calculator for Octal and Symbolic",
+    "d": "Calculate Unix file permissions interactively with owner, group, and other checkboxes plus octal codes, symbolic strings, and umask values.",
+    "k": [
+      "chmod calculator",
+      "unix permissions calculator",
+      "octal symbolic chmod",
+      "umask calculator online",
+      "linux file permissions"
+    ],
+    "i": "Toggle read, write, and execute boxes for owner, group, and others to compute exact Unix octal and symbolic modes along with umask effects. Verify permission flags visually before running chmod on deployment directories, scripts, or SSH keys.",
+    "s": [
+      "Check read, write, and execute boxes for owner, group, and others.",
+      "Optionally toggle setuid, setgid, or sticky bit flags.",
+      "Copy the octal code or full chmod command for your terminal."
+    ],
+    "f": [
+      [
+        "What permission mode do SSH private keys require?",
+        "SSH clients refuse private keys readable by group or others. Mode 600 restricts both reading and writing to the file owner only."
+      ],
+      [
+        "How does umask change newly created file permissions?",
+        "Linux subtracts umask bits from base modes, typically 666 for files and 777 for directories. A common umask of 022 yields 644 files and 755 folders."
+      ]
+    ]
+  },
+  "code-to-image": {
+    "t": "Code to Image Generator for Screenshots",
+    "d": "Turn code snippets into crisp syntax highlighted PNG or SVG screenshots with custom themes, padding, and backgrounds for slides and docs.",
+    "k": [
+      "code to image",
+      "code screenshot generator",
+      "syntax highlighted png",
+      "share code snippet image",
+      "pretty code card online"
+    ],
+    "i": "Style any code snippet into a clean, high resolution screenshot with syntax highlighting, balanced padding, and window chrome. Export sharp images for slide decks, documentation headers, release posts, or tutorials without leaving your browser.",
+    "s": [
+      "Paste your snippet and pick the matching programming language.",
+      "Adjust theme, background gradient, font size, and frame padding.",
+      "Download or copy the rendered PNG or SVG image."
+    ],
+    "f": [
+      [
+        "Should I export PNG or SVG for technical slides?",
+        "Pick SVG for crisp scaling in docs and slide decks, or PNG when posting to platforms that reject vector uploads or strip embedded styles."
+      ],
+      [
+        "Are snippets sent to an external rendering service?",
+        "No, highlighting and image export run inside your browser so unreleased API examples and internal config snippets stay private."
+      ]
+    ]
+  },
+  "json-to-zod": {
+    "t": "JSON to Zod Schema Generator Online",
+    "d": "Generate Zod runtime validation schemas and inferred TypeScript types from any JSON payload locally with zero uploads or packages.",
+    "k": [
+      "json to zod",
+      "zod schema generator",
+      "json to zod validator",
+      "inferred typescript zod",
+      "convert json to zod"
+    ],
+    "i": "Paste a real API response to generate a typed Zod validation schema plus its inferred TypeScript type alias. Catch unexpected nulls, missing fields, or drifted API shapes at runtime without writing repetitive z.object definitions by hand.",
+    "s": [
+      "Paste a sample JSON object or array into the editor.",
+      "Review the generated Zod schema with nested objects and arrays.",
+      "Copy the schema and z.infer type straight into your module."
+    ],
+    "f": [
+      [
+        "How should I handle fields that might be null or absent?",
+        "A single JSON sample only reveals one snapshot. Chain .nullable() or .optional() on fields where your API can return null or omit keys in other states."
+      ],
+      [
+        "Can Zod detect ISO dates or email strings automatically?",
+        "Raw JSON stores emails, UUIDs, and timestamps as plain strings. Upgrade those generic z.string() calls to z.string().email() or z.string().datetime() where strict validation matters."
+      ]
+    ]
+  },
+  "json-to-go": {
+    "t": "JSON to Go Struct Generator with Tags",
+    "d": "Convert sample JSON payloads into idiomatic Go struct definitions with properly cased exported field names and json struct tags.",
+    "k": [
+      "json to go",
+      "json to go struct",
+      "golang struct generator",
+      "go json tag builder",
+      "convert json to golang"
+    ],
+    "i": "Paste an API response to generate idiomatic Go structs with PascalCase exported fields and accurate json tags. Nested objects, slices, floats, and booleans map cleanly so unmarshaling code is ready without typing boilerplate structs manually.",
+    "s": [
+      "Paste your sample JSON payload into the input editor.",
+      "Choose inline nested structs or separate named struct definitions.",
+      "Copy the generated Go code into your package file."
+    ],
+    "f": [
+      [
+        "When should a generated Go field use a pointer?",
+        "Use a pointer when your code must tell the difference between a missing or null JSON value and Go zero values like 0, false, or an empty string."
+      ],
+      [
+        "Why does Go infer float64 for JSON numbers?",
+        "JSON makes no distinction between integers and floats, so generic decoders favor float64 for safety. Narrow whole number IDs to int or int64 when your API guarantees integers."
+      ]
+    ]
+  },
+  "json-to-go-bson": {
+    "t": "JSON to Go BSON Struct Generator",
+    "d": "Generate Go structs with MongoDB bson tags from JSON samples, ready for the official Go MongoDB driver with clean exported field names.",
+    "k": [
+      "json to go bson",
+      "mongodb go struct generator",
+      "bson tag builder golang",
+      "json to mongodb struct",
+      "go bson struct online"
+    ],
+    "i": "Turn a sample MongoDB document into Go structs annotated with bson struct tags matching the official driver conventions. Skip hand typing field mappings across deeply nested documents, embedded arrays, and snake case database keys.",
+    "s": [
+      "Paste a sample JSON document from your MongoDB collection.",
+      "Inspect the generated Go struct fields and matching bson tags.",
+      "Copy the struct into your repository model package."
+    ],
+    "f": [
+      [
+        "Can I combine json and bson tags on the same struct?",
+        "Yes, many Go services keep both tags separated by a space so one struct marshals API responses as JSON and persists documents to MongoDB via BSON."
+      ],
+      [
+        "How should _id fields be typed in Go MongoDB structs?",
+        "Replace string guesses with primitive.ObjectID or bson.ObjectID depending on your driver version, and add omitempty so MongoDB generates IDs on insert."
+      ]
+    ]
+  },
+  "json-to-rust-serde": {
+    "t": "JSON to Rust Serde Struct Generator",
+    "d": "Generate Rust structs with serde Serialize and Deserialize derives, typed Vec fields, and rename attributes from any JSON sample.",
+    "k": [
+      "json to rust serde",
+      "rust struct generator",
+      "serde deserialize builder",
+      "json to rust structs",
+      "convert json to serde"
+    ],
+    "i": "Paste a JSON object or array to build Rust structs derived with serde Serialize and Deserialize. Snake case field names, serde rename attributes, and nested Vec types are wired automatically so serde_json parses payloads cleanly.",
+    "s": [
+      "Paste your JSON sample into the left editor pane.",
+      "Review the generated Rust structs and serde derive attributes.",
+      "Copy the types into your crate and adjust Option fields as needed."
+    ],
+    "f": [
+      [
+        "Why add rename attributes when Rust uses snake case?",
+        "Serde matches exact JSON key casing by default. Using serde rename or rename_all keeps your Rust field names idiomatic while matching camelCase APIs."
+      ],
+      [
+        "How should I represent fields that can be null?",
+        "Wrap nullable or optional properties in Option<T> so serde_json deserializes null values cleanly instead of returning a missing field error."
+      ]
+    ]
+  },
+  "json-to-java": {
+    "t": "JSON to Java Record Generator Online",
+    "d": "Generate immutable Java record definitions from sample JSON payloads with accurate component types and nested records ready for Jackson or Gson.",
+    "k": [
+      "json to java",
+      "json to java record",
+      "java pojo generator online",
+      "convert json to java",
+      "java dto record builder"
+    ],
+    "i": "Convert sample JSON payloads into concise, immutable Java record definitions with typed components and nested records. Records remove getter, equals, hashCode, and toString boilerplate so API DTOs stay short and readable with Jackson or Gson.",
+    "s": [
+      "Paste a sample JSON object or array into the input box.",
+      "Check the generated record names, component types, and Lists.",
+      "Copy the record files into your Java project package."
+    ],
+    "f": [
+      [
+        "Which Java version supports record definitions?",
+        "Records became a standard language feature in Java 16 and are supported cleanly by modern Jackson, Gson, and Spring Boot serialization stacks."
+      ],
+      [
+        "How are JSON keys that collide with Java keywords handled?",
+        "Reserved names or snake case keys should be mapped to safe camelCase identifiers and paired with your serializer annotation such as @JsonProperty."
+      ]
+    ]
+  },
+  "json-to-kotlin": {
+    "t": "JSON to Kotlin Data Class Generator",
+    "d": "Generate Kotlin data classes from JSON samples with inferred types, List fields, and nested classes ready for Android, Ktor, or Spring.",
+    "k": [
+      "json to kotlin",
+      "kotlin data class generator",
+      "convert json to kotlin",
+      "json to kotlin dto",
+      "android kotlin model tool"
+    ],
+    "i": "Paste an API response to generate clean Kotlin data classes with inferred property types, nested models, and typed lists. Ideal for Android, Ktor, and Spring developers wiring DTOs for kotlinx.serialization, Moshi, or Jackson.",
+    "s": [
+      "Paste your JSON sample into the input pane.",
+      "Review the generated Kotlin data classes and property types.",
+      "Copy the classes and add your serializer annotations or nullability."
+    ],
+    "f": [
+      [
+        "Should generated Kotlin fields be nullable by default?",
+        "If an API can omit keys or return null, mark those properties with a question mark and default value so deserialization fails less often in production."
+      ],
+      [
+        "Can I use these classes with kotlinx.serialization?",
+        "Yes, add the @Serializable annotation above each data class and @SerialName where a JSON key differs from your camelCase Kotlin property name."
+      ]
+    ]
+  },
+  "json-to-scala-case-class": {
+    "t": "JSON to Scala Case Class Generator",
+    "d": "Convert sample JSON payloads into immutable Scala case classes with Seq collections and nested definitions ready for Circe or Play JSON.",
+    "k": [
+      "json to scala",
+      "scala case class generator",
+      "convert json to scala",
+      "json to scala model",
+      "scala dto builder online"
+    ],
+    "i": "Generate immutable Scala case classes from raw JSON payloads without manually writing nested types or field lists. Ready for Circe, Play JSON, or uPickle codecs across Scala 2 and Scala 3 backend services.",
+    "s": [
+      "Paste a sample JSON object or nested array payload.",
+      "Inspect the emitted case class definitions and field types.",
+      "Copy the Scala models and mark optional keys with Option."
+    ],
+    "f": [
+      [
+        "How should empty JSON arrays be typed in Scala?",
+        "An empty array carries no element clue, so replace fallback Any types with your real element case class once you know the full API contract."
+      ],
+      [
+        "Do these case classes work with Circe automatic derivation?",
+        "Yes, clean immutable case classes derive Circe encoders and decoders with minimal code, and Option fields accept both null and missing keys."
+      ]
+    ]
+  },
+  "json-to-graphql": {
+    "t": "JSON to GraphQL SDL Type Generator",
+    "d": "Generate GraphQL SDL object types, lists, and built in scalar mappings from sample JSON payloads to bootstrap schemas fast.",
+    "k": [
+      "json to graphql",
+      "graphql sdl generator",
+      "convert json to graphql",
+      "json to graphql types",
+      "graphql schema from json"
+    ],
+    "i": "Turn an existing REST JSON response into draft GraphQL SDL type definitions complete with nested object types and list fields. Use it as a clean starting point when wrapping legacy REST endpoints in a GraphQL gateway.",
+    "s": [
+      "Paste a representative REST JSON response into the editor.",
+      "Review the generated GraphQL object types and scalar fields.",
+      "Copy the SDL and tighten nullability flags to match your API."
+    ],
+    "f": [
+      [
+        "How are GraphQL scalar types inferred from JSON?",
+        "Whole numbers map to Int, decimals map to Float, booleans map to Boolean, and text maps to String. Upgrade identifier fields to ID manually where appropriate."
+      ],
+      [
+        "Should generated fields be marked non null with exclamation marks?",
+        "Keep fields nullable while drafting from one sample. Add non null markers only after confirming the resolver always guarantees a value."
+      ]
+    ]
+  },
+  "json-to-mysql": {
+    "t": "JSON to MySQL CREATE TABLE Generator",
+    "d": "Convert sample JSON objects into MySQL CREATE TABLE DDL statements with inferred column types, lengths, and nested table hints.",
+    "k": [
+      "json to mysql",
+      "json to create table",
+      "mysql ddl generator",
+      "convert json to sql table",
+      "json schema to mysql"
+    ],
+    "i": "Generate draft MySQL CREATE TABLE statements directly from a JSON payload so you can prototype relational schemas without typing column definitions from scratch. Review primary keys, indexes, and string lengths before running migrations.",
+    "s": [
+      "Paste a sample JSON object or array of records.",
+      "Inspect the inferred MySQL column types and table names.",
+      "Copy the DDL, add primary keys and indexes, and run your migration."
+    ],
+    "f": [
+      [
+        "Should nested JSON arrays become separate tables?",
+        "Yes, if you query or update child items individually, normalize them into a foreign key table. Otherwise a MySQL JSON column can store opaque blobs simply."
+      ],
+      [
+        "Do I still need to review generated VARCHAR sizes?",
+        "Always check string lengths and numeric bounds against real production data. One short sample can understate max text length or decimal precision."
+      ]
+    ]
+  },
+  "json-to-mongoose": {
+    "t": "JSON to Mongoose Schema Generator",
+    "d": "Generate Mongoose MongoDB schemas from sample JSON documents with typed fields, nested subdocuments, and arrays ready for Node.js models.",
+    "k": [
+      "json to mongoose",
+      "mongoose schema generator",
+      "mongodb schema from json",
+      "convert json to mongoose",
+      "node mongoose model tool"
+    ],
+    "i": "Paste a sample MongoDB document to emit a ready to edit Mongoose Schema definition with accurate field types and nested arrays. Cuts out tedious boilerplate when onboarding existing collections into a Node.js or TypeScript API.",
+    "s": [
+      "Paste a JSON document representing your MongoDB collection.",
+      "Review the generated Mongoose schema fields and array definitions.",
+      "Copy the code into your model file and add indexes or validators."
+    ],
+    "f": [
+      [
+        "Are Mongoose timestamps and required flags inferred?",
+        "A raw JSON sample cannot tell which keys are mandatory. Add required, unique, default, and timestamps options once you verify your business rules."
+      ],
+      [
+        "How should references to other collections be updated?",
+        "Convert plain string IDs into mongoose.Schema.Types.ObjectId with a ref property so populate queries work properly."
+      ]
+    ]
+  },
+  "json-to-jsdoc": {
+    "t": "JSON to JSDoc typedef Generator",
+    "d": "Generate JSDoc @typedef comment annotations from sample JSON payloads for editor autocomplete and type checking in plain JavaScript.",
+    "k": [
+      "json to jsdoc",
+      "jsdoc typedef generator",
+      "convert json to jsdoc",
+      "javascript type comments",
+      "jsdoc object annotation"
+    ],
+    "i": "Create clean JSDoc @typedef annotations from sample JSON data so plain JavaScript files gain rich editor autocomplete and TypeScript checkJs checking. No build step or syntax migration required to type API responses accurately.",
+    "s": [
+      "Paste a JSON sample response into the input pane.",
+      "Inspect the generated @typedef blocks and @property tags.",
+      "Copy the comment above your function or module declaration."
+    ],
+    "f": [
+      [
+        "Can editors type check JSDoc without TypeScript files?",
+        "Yes, VS Code and tsc both read JSDoc @typedef blocks inside plain .js files when checkJs is enabled, giving instant autocomplete and typo warnings."
+      ],
+      [
+        "How do I mark optional properties in JSDoc?",
+        "Wrap optional property names in square brackets inside the @property tag and add union types like string or null where the API may omit data."
+      ]
+    ]
+  },
+  "json-to-proptypes": {
+    "t": "JSON to React PropTypes Generator",
+    "d": "Generate React PropTypes.shape validators from sample JSON props so legacy JavaScript React components validate incoming data clearly.",
+    "k": [
+      "json to proptypes",
+      "react proptypes generator",
+      "convert json to proptypes",
+      "proptypes shape builder",
+      "react runtime prop check"
+    ],
+    "i": "Paste a component prop payload to produce nested PropTypes.shape and PropTypes.arrayOf validators without hand coding every field. Helpful when maintaining existing JavaScript React apps that rely on runtime prop warnings during development.",
+    "s": [
+      "Paste the JSON object matching your React component props.",
+      "Inspect the generated PropTypes.shape and arrayOf validators.",
+      "Copy the validator block into your component file."
+    ],
+    "f": [
+      [
+        "Do PropTypes run checks in production React builds?",
+        "No, React strips PropTypes validation warnings in production bundles to keep runtime fast. They serve mainly as development guardrails and component documentation."
+      ],
+      [
+        "Should every generated field include isRequired?",
+        "Add .isRequired only to props your component cannot render without. Leaving fallback driven fields optional avoids noisy console warnings."
+      ]
+    ]
+  },
+  "json-to-io-ts": {
+    "t": "JSON to io ts Codec Generator Online",
+    "d": "Generate io ts runtime codecs and static TypeScript types from JSON samples to decode external API data safely in functional codebases.",
+    "k": [
+      "json to io ts",
+      "io ts codec generator",
+      "fp ts runtime validator",
+      "convert json to io ts",
+      "typescript codec builder"
+    ],
+    "i": "Convert sample JSON payloads into io ts runtime codecs paired with inferred static TypeScript types. Ideal for fp ts codebases where external responses must decode into Either results instead of blindly trusting JSON casts.",
+    "s": [
+      "Paste a sample JSON payload into the input editor.",
+      "Review the generated t.type codecs, arrays, and t.TypeOf aliases.",
+      "Copy the codecs into your decoder module and refine optional keys."
+    ],
+    "f": [
+      [
+        "How are optional keys modeled in io ts?",
+        "Combine t.type for required properties with t.partial for optional ones using t.intersection so unknown or omitted fields decode cleanly."
+      ],
+      [
+        "Why use io ts instead of plain TypeScript interfaces?",
+        "TypeScript interfaces disappear at runtime, whereas io ts codecs validate real HTTP JSON payloads and return typed error details on schema drift."
+      ]
+    ]
+  },
+  "json-to-flow": {
+    "t": "JSON to Flow Type Generator Online",
+    "d": "Generate Flow exact object and array type definitions from sample JSON payloads locally with zero uploads or CLI configuration.",
+    "k": [
+      "json to flow",
+      "flow type generator",
+      "convert json to flow",
+      "json to flow exact type",
+      "react native flow types"
+    ],
+    "i": "Paste an API response to produce Flow type definitions covering nested objects, arrays, and primitive fields. Useful when maintaining Flow typed web or React Native repositories where writing payload annotations by hand slows reviews.",
+    "s": [
+      "Paste a representative JSON payload into the input pane.",
+      "Review the generated Flow object types and array annotations.",
+      "Copy the type definitions into your Flow module file."
+    ],
+    "f": [
+      [
+        "Should object types in Flow be exact by default?",
+        "Modern Flow prefers exact object syntax so unexpected extra properties are flagged during static checking instead of slipping through silently."
+      ],
+      [
+        "How are nullable API fields written in Flow?",
+        "Prefix the type with a question mark for maybe types that accept null or undefined alongside the declared primitive or object shape."
+      ]
+    ]
+  },
+  "json-to-mobx-state-tree": {
+    "t": "JSON to MobX State Tree Model Builder",
+    "d": "Generate MobX State Tree model definitions from sample JSON snapshots for React and React Native stores with nested types wired cleanly.",
+    "k": [
+      "json to mobx state tree",
+      "mst model generator",
+      "mobx state tree builder",
+      "convert json to mst",
+      "snapshot to mst model"
+    ],
+    "i": "Turn a JSON store snapshot into MobX State Tree models using types.model, types.array, and primitive validators. Speeds up modeling deeply nested client state without typing every property descriptor and nested factory by hand.",
+    "s": [
+      "Paste a sample JSON snapshot from your store or API.",
+      "Review the emitted types.model definitions and nested references.",
+      "Copy the models and attach actions or views to suit your app."
+    ],
+    "f": [
+      [
+        "Which fields should be wrapped with types.maybeNull?",
+        "Any property that can legitimately be null in server responses must use types.maybeNull or MST will throw a snapshot validation error at runtime."
+      ],
+      [
+        "When should I replace types.string with types.identifier?",
+        "Use types.identifier on unique entity IDs if other models reference them with types.reference so MST tracks normalized relations automatically."
+      ]
+    ]
+  },
+  "json-to-sarcastic": {
+    "t": "JSON to Sarcastic Shape Generator",
+    "d": "Generate Sarcastic runtime validation shapes from sample JSON payloads for strict boundary checks in TypeScript and JavaScript apps.",
+    "k": [
+      "json to sarcastic",
+      "sarcastic validator builder",
+      "convert json to sarcastic",
+      "sarcastic shape generator",
+      "runtime json shape check"
+    ],
+    "i": "Paste a JSON sample to emit Sarcastic validation shapes covering strings, numbers, booleans, arrays, and nested objects. Helps you guard API boundaries with readable runtime assertions without writing repetitive shape definitions manually.",
+    "s": [
+      "Paste your sample JSON payload into the input panel.",
+      "Inspect the generated Sarcastic shape definitions.",
+      "Copy the validator into your runtime parsing layer."
+    ],
+    "f": [
+      [
+        "How does Sarcastic validate optional fields?",
+        "Wrap any field that may be omitted in is.maybe so missing or undefined values pass cleanly while wrong types still raise readable errors."
+      ],
+      [
+        "Does Sarcastic infer TypeScript types from shapes?",
+        "Yes, Sarcastic exposes type inference utilities so your static TypeScript definitions stay synced with your runtime validation rules."
+      ]
+    ]
+  },
+  "json-schema-to-typescript": {
+    "t": "JSON Schema to TypeScript Generator",
+    "d": "Convert JSON Schema definitions into clean TypeScript interfaces, unions, enums, and optional properties synced to your backend contract.",
+    "k": [
+      "json schema to typescript",
+      "schema to ts interface",
+      "convert schema to ts",
+      "openapi schema typescript",
+      "generate ts from schema"
+    ],
+    "i": "Paste a JSON Schema document to generate idiomatic TypeScript interfaces with required and optional flags, enums, union types, and inline doc comments. Keeps frontend API types synchronized with shared backend contract schemas cleanly.",
+    "s": [
+      "Paste your JSON Schema document into the editor.",
+      "Review the emitted TypeScript interfaces, unions, and enums.",
+      "Copy the types or save them into your shared types package."
+    ],
+    "f": [
+      [
+        "How does required change generated TypeScript properties?",
+        "Properties listed inside the schema required array emit as mandatory fields, while all others gain a question mark so callers handle undefined safely."
+      ],
+      [
+        "Are schema descriptions preserved as comments?",
+        "Yes, description strings on schemas and properties map cleanly to JSDoc comments so editors display contract notes right inside autocomplete popups."
+      ]
+    ]
+  },
+  "json-schema-to-zod": {
+    "t": "JSON Schema to Zod Converter Online",
+    "d": "Convert JSON Schema definitions with string formats, bounds, and enums into chained Zod validation schemas without manual rewriting.",
+    "k": [
+      "json schema to zod",
+      "convert schema to zod",
+      "json schema zod validator",
+      "schema constraints to zod",
+      "generate zod from schema"
+    ],
+    "i": "Translate JSON Schema constraints like minLength, maximum, pattern, enum, and format rules directly into chained Zod validators. Handy when adopting Zod in a TypeScript service that already publishes formal JSON Schema contracts.",
+    "s": [
+      "Paste a JSON Schema document containing types and constraints.",
+      "Inspect the generated Zod validator chains and object rules.",
+      "Copy the schema into your runtime validation module."
+    ],
+    "f": [
+      [
+        "Which JSON Schema constraints map directly to Zod?",
+        "Common rules like minLength, maxLength, minimum, maximum, pattern, enum, required, and email or URI formats translate cleanly to Zod helper methods."
+      ],
+      [
+        "How does additionalProperties affect Zod objects?",
+        "Setting additionalProperties to false translates to strict object mode so unexpected extra keys trigger validation errors instead of getting stripped."
+      ]
+    ]
+  },
+  "json-schema-to-openapi": {
+    "t": "JSON Schema to OpenAPI 3.0 Converter",
+    "d": "Convert JSON Schema Draft 07 or 2020 12 documents into OpenAPI 3.0 compatible component schemas ready for Swagger validators.",
+    "k": [
+      "json schema to openapi",
+      "draft 07 to openapi 3",
+      "convert schema to openapi",
+      "openapi 3 schema adapter",
+      "json schema 2020 openapi"
+    ],
+    "i": "Adapt JSON Schema Draft 07 or Draft 2020 12 files into OpenAPI 3.0 compliant schemas with nullable rewrites, const conversions, and adjusted tuple or exclusive bound keywords. Saves manual debugging against strict Swagger validators.",
+    "s": [
+      "Paste your Draft 07 or 2020 12 JSON Schema into the input pane.",
+      "Review the converted OpenAPI 3.0 schema output and rewrites.",
+      "Copy the result under components.schemas in your API spec."
+    ],
+    "f": [
+      [
+        "Why do Draft 2020 12 schemas fail OpenAPI 3.0 linters?",
+        "OpenAPI 3.0 only understands a subset of Draft 04 rules. Null union types, const keywords, and numeric exclusiveMinimum values must be rewritten for compatibility."
+      ],
+      [
+        "How does a nullable union type translate to OpenAPI 3.0?",
+        "Type arrays containing null are converted into a single type paired with nullable true, which OpenAPI 3.0 code generators handle reliably."
+      ]
+    ]
+  },
+  "json-schema-to-protobuf": {
+    "t": "JSON Schema to Protobuf v3 Converter",
+    "d": "Convert JSON Schema objects into Protocol Buffers v3 message definitions with typed scalar fields, repeated lists, and nested messages.",
+    "k": [
+      "json schema to protobuf",
+      "schema to proto3 online",
+      "generate protobuf messages",
+      "convert json schema proto",
+      "proto3 message builder"
+    ],
+    "i": "Generate Protobuf v3 message syntax from JSON Schema definitions with numbered fields, nested message types, enums, and repeated lists. Gives backend teams a clean draft .proto file when migrating REST contracts onto gRPC services.",
+    "s": [
+      "Paste your JSON Schema object definition into the editor.",
+      "Check the generated proto3 messages, field numbers, and types.",
+      "Copy the draft .proto file and tune numeric widths as needed."
+    ],
+    "f": [
+      [
+        "Should I review generated field numbers before shipping?",
+        "Yes, Protobuf relies on stable numeric tags on the wire. Lock down field numbers carefully and never reuse a retired tag number for a different field."
+      ],
+      [
+        "How do integers map between JSON Schema and proto3?",
+        "JSON integers usually default to int32 or int64. Switch to int64, uint64, or sint32 when IDs or counters exceed 32 bit signed limits."
+      ]
+    ]
+  },
+  "html-to-jsx": {
+    "t": "HTML to JSX Converter for React Online",
+    "d": "Convert raw HTML markup into valid React JSX with camelCase attributes, className renames, self closing tags, and style objects.",
+    "k": [
+      "html to jsx",
+      "convert html to react",
+      "html to jsx converter",
+      "inline style to jsx object",
+      "classname converter online"
+    ],
+    "i": "Paste copied HTML templates or SVG icons to turn them into valid React JSX with className, htmlFor, camelCase event and SVG props, and object style attributes. Self closing tags and JSX comments convert cleanly too.",
+    "s": [
+      "Paste raw HTML or SVG markup into the input pane.",
+      "Review the converted JSX with camelCase props and style objects.",
+      "Copy the markup straight into your React component return block."
+    ],
+    "f": [
+      [
+        "Why does React require className and htmlFor?",
+        "JSX compiles to JavaScript where class and for are reserved keywords. Mapping HTML attributes to their DOM property names avoids syntax conflicts."
+      ],
+      [
+        "Do inline SVG attributes convert automatically too?",
+        "Yes, attributes like stroke width, fill opacity, and clip path turn into camelCase JSX props while data and aria attributes keep their original naming."
+      ]
+    ]
+  },
+  "css-to-js-objects": {
+    "t": "CSS to JS Objects Converter Online",
+    "d": "Translate CSS rules and declarations into camelCase JavaScript style objects ready for React inline styles, Emotion, or JSS.",
+    "k": [
+      "css to js objects",
+      "css to react style object",
+      "convert css to javascript",
+      "css object literal builder",
+      "css to emotion object"
+    ],
+    "i": "Convert standard CSS declarations or selector blocks into camelCase JavaScript style objects with properly quoted values. Saves tedious editing when pasting Figma exports or DevTools tweaks into React inline styles or CSS in JS themes.",
+    "s": [
+      "Paste CSS declarations or full rule blocks into the input box.",
+      "Inspect the generated camelCase JavaScript object literal.",
+      "Copy the object into your React style prop or theme file."
+    ],
+    "f": [
+      [
+        "Why are CSS property names converted to camelCase?",
+        "JavaScript object keys without quotes cannot contain dashes, so browsers and React expose CSS properties like background color as camelCase identifiers."
+      ],
+      [
+        "Should numeric pixel values stay strings or become numbers?",
+        "Properties like line height or z index work safely as numbers, whereas unitless React numbers default to px on length fields. Keep explicit units when using rem or em."
+      ]
+    ]
+  },
+  "css-to-template-literal": {
+    "t": "CSS to Template Literal Converter",
+    "d": "Wrap raw CSS safely as a tagged template literal for styled components or Emotion with backticks and interpolations escaped properly.",
+    "k": [
+      "css to template literal",
+      "styled components converter",
+      "css to emotion literal",
+      "escape css backticks js",
+      "css template string tool"
+    ],
+    "i": "Wrap plain CSS safely inside a JavaScript template literal formatted for styled components or Emotion. Backticks and dollar brace sequences inside content strings or URLs get escaped so pasted stylesheets compile without syntax breaks.",
+    "s": [
+      "Paste raw CSS rules into the input editor.",
+      "Review the wrapped tagged template literal with safe escaping.",
+      "Copy the block into your styled component or Emotion file."
+    ],
+    "f": [
+      [
+        "What characters can break a CSS template literal?",
+        "Unescaped backticks close the template string early, and dollar brace pairs trigger JavaScript expression interpolation. Escaping them keeps CSS strings valid."
+      ],
+      [
+        "Does this work with both styled components and Emotion?",
+        "Yes, both libraries consume tagged template literals containing standard CSS syntax, nested selectors, and media queries."
+      ]
+    ]
+  },
+  "javascript-to-json": {
+    "t": "JavaScript to JSON Converter Without Eval",
+    "d": "Safely parse JavaScript object literals into strict valid JSON without eval, quoting unquoted keys and fixing trailing commas locally.",
+    "k": [
+      "javascript to json",
+      "js object to json online",
+      "convert js literal to json",
+      "quote json keys safely",
+      "parse js object no eval"
+    ],
+    "i": "Convert relaxed JavaScript object literals with unquoted keys, single quotes, comments, and trailing commas into strict RFC 8259 JSON. Parsing runs safely without eval so pasting snippets from console logs or config files stays risk free.",
+    "s": [
+      "Paste a JavaScript object or array literal into the input area.",
+      "Run the safe parser to normalize quotes, keys, and trailing commas.",
+      "Copy the strict formatted JSON into your fixture or config file."
+    ],
+    "f": [
+      [
+        "Why avoid eval when turning JS objects into JSON?",
+        "Calling eval executes arbitrary code hidden inside pasted snippets. A dedicated syntax parser reads object structure safely with zero code execution."
+      ],
+      [
+        "What happens to functions or undefined values?",
+        "Strict JSON only supports objects, arrays, strings, numbers, booleans, and null. Remove functions, BigInts, or comments before expecting strict JSON output."
+      ]
+    ]
+  },
+  "html-to-pug": {
+    "t": "HTML to Pug Template Converter Online",
+    "d": "Convert HTML markup into clean indented Pug templates with shorthand class and ID syntax ready to drop into Express or Node views.",
+    "k": [
+      "html to pug",
+      "convert html to pug",
+      "html to jade converter",
+      "pug template generator",
+      "beautify html as pug"
+    ],
+    "i": "Transform verbose HTML fragments into concise, indentation based Pug templates using dot class and hash ID shorthands. Handy when migrating copied documentation markup or email layouts into Express or Node.js Pug views.",
+    "s": [
+      "Paste your raw HTML fragment or full document.",
+      "Inspect the indented Pug template with class and ID shorthands.",
+      "Copy the converted template into your .pug view file."
+    ],
+    "f": [
+      [
+        "Are closing HTML tags removed automatically?",
+        "Yes, Pug determines nesting strictly from indentation, so closing tags disappear and consistent two space indentation keeps sibling blocks aligned."
+      ],
+      [
+        "How are div elements with classes or IDs simplified?",
+        "Because div is Pug's default tag, a div with only classes or an ID omits the tag name and starts directly with a dot or hash selector."
+      ]
+    ]
+  },
+  "css-to-tailwind": {
+    "t": "CSS to TailwindCSS Class Converter",
+    "d": "Translate standard CSS rules, responsive media queries, and pseudo class selectors into equivalent TailwindCSS utility classes instantly.",
+    "k": [
+      "css to tailwind",
+      "convert css to tailwindcss",
+      "css utility class converter",
+      "tailwind class generator",
+      "css rules to tailwind"
+    ],
+    "i": "Paste CSS declarations, hover selectors, or media queries to map them onto matching TailwindCSS utility classes and responsive prefixes. Cuts down lookup time when migrating legacy stylesheets or design handoff snippets into Tailwind projects.",
+    "s": [
+      "Paste your CSS rules, media queries, or pseudo selectors.",
+      "Review the mapped TailwindCSS utility class list.",
+      "Copy the classes straight into your component className attribute."
+    ],
+    "f": [
+      [
+        "How are exact pixel values absent from the scale handled?",
+        "Non standard dimensions, colors, or gaps fall back to Tailwind arbitrary bracket values so visual output matches the original CSS closely."
+      ],
+      [
+        "Do hover states and media queries convert cleanly?",
+        "Yes, common pseudo classes and standard viewport breakpoints map directly to variant prefixes like hover:, focus:, md:, and lg:."
+      ]
+    ]
+  },
+  "graphql-to-typescript": {
+    "t": "GraphQL to TypeScript Type Generator",
+    "d": "Generate TypeScript interfaces, enums, input types, and argument definitions from GraphQL SDL schemas with no codegen config needed.",
+    "k": [
+      "graphql to typescript",
+      "graphql sdl to ts types",
+      "generate ts from graphql",
+      "graphql enum typescript",
+      "typed graphql schema"
+    ],
+    "i": "Paste a GraphQL SDL schema to emit clean TypeScript interfaces, enums, unions, input objects, and field argument maps. Gives frontend and API developers accurate static types immediately without configuring a full codegen pipeline.",
+    "s": [
+      "Paste your GraphQL SDL schema into the editor pane.",
+      "Review the generated TypeScript types, enums, and argument maps.",
+      "Copy the definitions into your shared API types file."
+    ],
+    "f": [
+      [
+        "How do GraphQL nullability rules map to TypeScript?",
+        "GraphQL fields are nullable by default, so optional or nullable fields include null and undefined. Non null fields marked with an exclamation emit strict required types."
+      ],
+      [
+        "Should custom scalars like DateTime be mapped manually?",
+        "GraphQL SDL does not specify wire types for custom scalars. Update generated scalar aliases from any to string, number, or your serialized format."
+      ]
+    ]
+  },
+  "graphql-to-flow": {
+    "t": "GraphQL to Flow Exact Type Generator",
+    "d": "Convert GraphQL SDL schemas into Flow exact object types, scalar mappings, enums, and input types with zero CLI plugin setup.",
+    "k": [
+      "graphql to flow",
+      "graphql sdl to flow types",
+      "generate flow from graphql",
+      "flow exact graphql types",
+      "convert graphql to flow"
+    ],
+    "i": "Turn GraphQL SDL schemas into Flow exact object types, union definitions, enums, and scalar mappings without setting up CLI plugins. Keeps legacy React and React Native apps type safe against changing GraphQL server contracts.",
+    "s": [
+      "Paste your GraphQL SDL definitions into the input area.",
+      "Inspect the generated Flow exact types and scalar declarations.",
+      "Copy the output into your Flow typed client module."
+    ],
+    "f": [
+      [
+        "How are GraphQL nullable fields represented in Flow?",
+        "Nullable GraphQL fields generate Flow maybe types using a leading question mark so callers handle null values explicitly."
+      ],
+      [
+        "Can I adjust custom scalar types after generation?",
+        "Yes, scalar aliases sit at the top of the output so changing DateTime or JSON from any to a concrete Flow type updates the whole file at once."
+      ]
+    ]
+  },
+  "graphql-to-java": {
+    "t": "GraphQL to Java Class and Enum Generator",
+    "d": "Generate Java classes, enums, and interfaces from GraphQL SDL schemas ready to drop into Spring GraphQL or Netflix DGS services.",
+    "k": [
+      "graphql to java",
+      "graphql sdl to java class",
+      "java pojo from graphql",
+      "spring graphql java types",
+      "convert graphql to java"
+    ],
+    "i": "Convert GraphQL SDL object types, enums, interfaces, and input types into structured Java classes directly in your browser. Ideal for prototyping Spring GraphQL, Netflix DGS, or graphql java backends before wiring build plugins.",
+    "s": [
+      "Paste your GraphQL SDL schema into the left pane.",
+      "Review the emitted Java classes, enums, and interface definitions.",
+      "Copy the types into your Java source package."
+    ],
+    "f": [
+      [
+        "How do GraphQL scalars map to Java types?",
+        "String and ID map to String, Int maps to Integer, Float maps to Double, and Boolean maps to Boolean. Primitive wrappers allow null for nullable fields."
+      ],
+      [
+        "Are GraphQL lists translated to Java List generics?",
+        "Yes, GraphQL list fields convert into parameterized Java List types so nested objects and collections stay strongly typed."
+      ]
+    ]
+  },
+  "graphql-to-introspection-json": {
+    "t": "GraphQL to Introspection JSON Generator",
+    "d": "Build a standard GraphQL introspection JSON response directly from SDL schema text offline without spinning up a live server.",
+    "k": [
+      "graphql to introspection",
+      "sdl to introspection json",
+      "graphql introspection file",
+      "offline graphql schema json",
+      "build introspection json"
+    ],
+    "i": "Generate a full GraphQL introspection JSON payload straight from static SDL text without spinning up a running server. Handy for tooling, IDE plugins, mocks, and CI checks that only accept JSON introspection dumps.",
+    "s": [
+      "Paste your GraphQL SDL schema into the input pane.",
+      "Generate the complete __schema introspection JSON document.",
+      "Copy or download the JSON for your client tooling or IDE."
+    ],
+    "f": [
+      [
+        "When do tools require introspection JSON instead of SDL?",
+        "Many GraphQL IDE extensions, mock servers, and older code generators consume the structured __schema JSON output rather than parsing raw SDL files."
+      ],
+      [
+        "Does introspection generation require a live endpoint?",
+        "No, parsing runs locally in your browser from SDL alone, which is especially helpful when production servers disable introspection for security."
+      ]
+    ]
+  },
+  "graphql-to-schema-ast": {
+    "t": "GraphQL to Schema AST JSON Parser",
+    "d": "Parse GraphQL SDL schemas or query operations into a structured JSON Abstract Syntax Tree for building visitors, linters, or codemods.",
+    "k": [
+      "graphql to schema ast",
+      "graphql ast json parser",
+      "parse graphql sdl to ast",
+      "inspect graphql ast",
+      "graphql operation ast"
+    ],
+    "i": "Parse any GraphQL SDL schema or client operation into its raw JSON Abstract Syntax Tree. Useful when writing custom GraphQL visitors, ESLint rules, schema linters, or build transforms and checking exact node kind names.",
+    "s": [
+      "Paste a GraphQL schema or operation document into the editor.",
+      "Inspect the resulting nested JSON AST nodes and locations.",
+      "Copy the AST output to debug visitors or custom lint rules."
+    ],
+    "f": [
+      [
+        "What is the difference between Schema AST and Introspection JSON?",
+        "Schema AST mirrors exact parsed syntax nodes including directives, descriptions, and source positions, whereas Introspection JSON exposes the runtime type system."
+      ],
+      [
+        "Can I parse queries and fragments as well as SDL?",
+        "Yes, any valid GraphQL document including queries, mutations, subscriptions, and fragments compiles into a DocumentNode JSON tree."
+      ]
+    ]
+  },
+  "graphql-to-resolvers-signature": {
+    "t": "GraphQL to Resolvers Signature Generator",
+    "d": "Generate typed TypeScript GraphQL resolver maps from SDL schemas so Query, Mutation, and field resolvers stay strictly typed.",
+    "k": [
+      "graphql resolvers signature",
+      "typed graphql resolvers",
+      "graphql sdl to resolvers",
+      "typescript resolver map",
+      "apollo resolver types"
+    ],
+    "i": "Turn GraphQL SDL schemas into typed TypeScript resolver signatures for Query, Mutation, Subscription, and nested object fields. Catch wrong argument types or mismatched return values right in your editor instead of at request time.",
+    "s": [
+      "Paste your GraphQL SDL schema into the editor.",
+      "Review the generated resolver map and field signature types.",
+      "Copy the types and bind your Context and parent model types."
+    ],
+    "f": [
+      [
+        "How do parent and context types fit into resolvers?",
+        "Generated resolver signatures accept generic parameters so you can plug in your database entity shape as parent and your auth session as context."
+      ],
+      [
+        "Do resolver signatures support async return values?",
+        "Yes, field resolvers typically allow either a direct value or a Promise resolving to that type, matching how real async data loaders behave."
+      ]
+    ]
+  },
+  "graphql-to-fragment-matcher": {
+    "t": "GraphQL to Fragment Matcher Generator",
+    "d": "Generate Apollo possibleTypes JSON mappings for GraphQL unions and interfaces directly from SDL schemas for InMemoryCache configs.",
+    "k": [
+      "graphql fragment matcher",
+      "apollo possibletypes json",
+      "graphql union interface map",
+      "generate possibletypes",
+      "apollo cache fragment map"
+    ],
+    "i": "Extract Apollo Client possibleTypes JSON straight from your GraphQL SDL unions and interfaces without running an introspection query. Feeding that map to InMemoryCache ensures fragments against polymorphic fields resolve accurately without warnings.",
+    "s": [
+      "Paste your GraphQL SDL containing interfaces or union types.",
+      "Inspect the generated possibleTypes JSON mapping.",
+      "Copy the JSON object into your Apollo InMemoryCache config."
+    ],
+    "f": [
+      [
+        "Why does Apollo Client need possibleTypes JSON?",
+        "Without knowing which concrete object types implement each interface or union, Apollo cache reads cannot match inline fragments reliably across polymorphic queries."
+      ],
+      [
+        "Do object types without interfaces appear in the output?",
+        "No, possibleTypes only lists abstract interface and union names mapped to their concrete implementing object type names."
+      ]
+    ]
+  },
+  "graphql-to-components": {
+    "t": "GraphQL to React Components Generator",
+    "d": "Generate typed Apollo React hook stubs and operation wrappers from GraphQL operations or SDL schemas ready for React feature folders.",
+    "k": [
+      "graphql to react components",
+      "apollo hook generator",
+      "graphql operation to tsx",
+      "typed apollo react hooks",
+      "graphql query hook stub"
+    ],
+    "i": "Paste a GraphQL query, mutation, or SDL document to scaffold typed Apollo React hook stubs complete with result and variable types. Saves repetitive typing when wiring new data fetching components across a TypeScript React frontend.",
+    "s": [
+      "Paste your GraphQL operation or SDL schema into the editor.",
+      "Review the generated typed Apollo hook stubs and types.",
+      "Copy the scaffold into your React feature folder and render UI."
+    ],
+    "f": [
+      [
+        "Do these stubs work with modern Apollo Client hooks?",
+        "Yes, modern React apps prefer useQuery, useLazyQuery, and useMutation hooks over older render prop components while keeping the same typed variables."
+      ],
+      [
+        "Should I edit the generated component markup directly?",
+        "Treat the output as a typed starting scaffold: replace the placeholder loading, error, and data branches with your application components."
+      ]
+    ]
+  },
+  "graphql-to-typescript-mongodb": {
+    "t": "GraphQL to TypeScript MongoDB Generator",
+    "d": "Generate MongoDB DbObject TypeScript interfaces from GraphQL SDL types and directives to align storage models with API contracts.",
+    "k": [
+      "graphql to mongodb ts",
+      "graphql typescript mongodb",
+      "dbobject interface builder",
+      "graphql directive mongodb",
+      "mongo entity from graphql"
+    ],
+    "i": "Convert GraphQL SDL schemas annotated with entity directives into MongoDB DbObject TypeScript interfaces. Aligns your API contract directly with database document shapes so ObjectId references, embedded fields, and optional keys stay consistent.",
+    "s": [
+      "Paste your GraphQL SDL schema with MongoDB entity directives.",
+      "Inspect the generated DbObject TypeScript interfaces.",
+      "Copy the database model interfaces into your server codebase."
+    ],
+    "f": [
+      [
+        "What is the difference between a GraphQL type and a DbObject?",
+        "DbObject interfaces mirror how data is stored in MongoDB, using ObjectId references and internal fields before resolvers transform them for the public GraphQL schema."
+      ],
+      [
+        "How do directives customize MongoDB interface output?",
+        "Common directives mark collection entities, embedded subdocuments, linked foreign references, or custom field names so generated interfaces reflect real storage layout."
+      ]
+    ]
+  },
+  "typescript-to-javascript": {
+    "t": "TypeScript to JavaScript Transpiler",
+    "d": "Strip TypeScript type annotations, interfaces, and generics while lowering enums into clean runnable JavaScript with zero build step.",
+    "k": [
+      "typescript to javascript",
+      "strip typescript types",
+      "ts to js online",
+      "compile ts in browser",
+      "convert ts enum to js"
+    ],
+    "i": "Paste TypeScript code to strip interfaces, type aliases, access modifiers, and generics while lowering enums into clean runnable JavaScript. Useful for quick code sharing, reading compiled output, or dropping snippets into plain JS scripts.",
+    "s": [
+      "Paste your TypeScript source code into the input editor.",
+      "Inspect the emitted clean JavaScript with types stripped.",
+      "Copy the runnable JS into your script, snippet, or browser console."
+    ],
+    "f": [
+      [
+        "Why do TypeScript enums emit runtime JavaScript?",
+        "Unlike interfaces and type aliases that vanish completely, standard enums create JavaScript lookup objects at runtime. Const enums inline differently during full builds."
+      ],
+      [
+        "Does stripping types also perform full type checking?",
+        "No, transpiling focuses on turning valid syntax into clean JS quickly. Run tsc in your project or CI pipeline to catch type errors across files."
+      ]
+    ]
+  },
+  "typescript-to-dts": {
+    "t": "TypeScript to .d.ts Declaration Generator",
+    "d": "Extract clean .d.ts TypeScript declaration files from TypeScript source code with function bodies and private runtime logic stripped.",
+    "k": [
+      "typescript to dts",
+      "generate dts online",
+      "extract declaration file",
+      "ts to type declarations",
+      "create dts from ts"
+    ],
+    "i": "Extract public .d.ts declaration files from any TypeScript source module with function bodies and private runtime logic removed. Great for publishing typed npm helpers, inspecting library signatures, or hand checking public API surfaces.",
+    "s": [
+      "Paste your exported TypeScript module source code.",
+      "Review the emitted .d.ts signatures, interfaces, and exports.",
+      "Copy the declaration file beside your compiled JavaScript module."
+    ],
+    "f": [
+      [
+        "Why ship .d.ts files alongside compiled JavaScript?",
+        "Consumers get full autocomplete, parameter docs, and compile time checking without downloading or recompiling your original TypeScript source files."
+      ],
+      [
+        "Why can inferred return types look verbose in .d.ts output?",
+        "Explicitly annotating exported function return types keeps declaration files shorter, faster for editors to read, and safer against accidental breaking changes."
+      ]
+    ]
+  },
+  "typescript-to-flow": {
+    "t": "TypeScript to Flow Type Converter",
+    "d": "Convert TypeScript interfaces, Record, Partial, Readonly, and enum definitions into equivalent Flow type annotations quickly and cleanly.",
+    "k": [
+      "typescript to flow",
+      "convert ts to flow",
+      "ts utility types to flow",
+      "typescript enum to flow",
+      "interface to flow type"
+    ],
+    "i": "Translate TypeScript interfaces, utility helpers like Record and Partial, and enums into matching Flow syntax directly in your browser. Saves time when sharing typed definitions between a TypeScript backend and a legacy Flow frontend.",
+    "s": [
+      "Paste your TypeScript interfaces, types, or enums.",
+      "Review the mapped Flow type definitions and utility conversions.",
+      "Copy the output into your Flow checked JavaScript module."
+    ],
+    "f": [
+      [
+        "How do TypeScript Partial and Readonly translate to Flow?",
+        "Utility helpers map onto Flow equivalents such as $Shape or $ReadOnly depending on the Flow version your codebase targets."
+      ],
+      [
+        "Do TypeScript string enums work inside Flow?",
+        "Flow lacks native enum syntax matching TypeScript exactly, so enums typically translate into string literal union types or exact Flow enum blocks."
+      ]
+    ]
+  },
+  "typescript-to-json-schema": {
+    "t": "TypeScript to JSON Schema Generator",
+    "d": "Generate JSON Schema 2020 12 documents from TypeScript interfaces and type aliases ready for Ajv validators, OpenAPI, or form builders.",
+    "k": [
+      "typescript to json schema",
+      "ts interface to schema",
+      "generate json schema 2020",
+      "convert ts types schema",
+      "typescript schema export"
+    ],
+    "i": "Generate Draft 2020 12 JSON Schema definitions straight from your TypeScript interfaces, unions, literals, and JSDoc annotations. Handy for feeding OpenAPI specs, Ajv validators, or form builders from a single source of truth.",
+    "s": [
+      "Paste your TypeScript interfaces or type aliases into the editor.",
+      "Inspect the generated JSON Schema 2020 12 properties and required arrays.",
+      "Copy the schema into Ajv, OpenAPI, or your form generator."
+    ],
+    "f": [
+      [
+        "How do optional TypeScript properties affect required?",
+        "Properties without a question mark are placed in the schema required list, while optional fields remain allowed to be omitted."
+      ],
+      [
+        "Can literal unions become JSON Schema enum rules?",
+        "Yes, string and numeric literal unions convert cleanly into enum constraints so validators reject unexpected values at runtime."
+      ]
+    ]
+  },
+  "typescript-to-zod": {
+    "t": "TypeScript to Zod Schema Generator",
+    "d": "Convert TypeScript interfaces, unions, and optional types into Zod runtime validation schemas ready to guard API and form boundaries.",
+    "k": [
+      "typescript to zod",
+      "convert ts interface zod",
+      "generate zod from types",
+      "zod validator from ts",
+      "ts types runtime schema"
+    ],
+    "i": "Turn existing TypeScript interfaces, literal unions, tuples, and optional fields into ready to use Zod runtime schemas. Lets you add strict boundary validation to forms, environment variables, or API handlers without duplicating definitions.",
+    "s": [
+      "Paste your TypeScript interfaces or type aliases into the input box.",
+      "Check the emitted Zod object, union, and array schemas.",
+      "Copy the schemas into your runtime validator module."
+    ],
+    "f": [
+      [
+        "Should I derive TypeScript types back from Zod afterward?",
+        "Yes, once converted, exporting z.infer prevents your static types and runtime validators from drifting apart as fields evolve."
+      ],
+      [
+        "How do TypeScript intersections convert into Zod?",
+        "Intersection types combine using .and() or .merge() so properties from every joined interface are checked together at runtime."
+      ]
+    ]
+  },
+  "flow-to-javascript": {
+    "t": "Flow to JavaScript Type Stripper",
+    "d": "Strip Flow type annotations, opaque types, and @flow pragmas cleanly into plain runnable JavaScript while keeping logic intact.",
+    "k": [
+      "flow to javascript",
+      "strip flow types online",
+      "remove flow annotations",
+      "flow to plain js",
+      "remove @flow pragma"
+    ],
+    "i": "Remove Flow type annotations, imports, opaque declarations, and @flow pragmas to leave clean, plain JavaScript. Ideal when debugging runtime code, moving files out of Flow, or copying snippets into projects without Flow configured.",
+    "s": [
+      "Paste your Flow annotated JavaScript file into the input pane.",
+      "Inspect the stripped plain JavaScript output.",
+      "Copy the clean source file back into your repository."
+    ],
+    "f": [
+      [
+        "Does stripping Flow types keep formatting intact?",
+        "Removing type syntax leaves surrounding runtime logic intact so functions, JSX, and comments stay readable and easy to review in git diffs."
+      ],
+      [
+        "Are type only imports removed as well?",
+        "Yes, import type statements serve only the Flow checker and must be deleted so Node.js or bundlers do not fail resolving nonexistent runtime exports."
+      ]
+    ]
+  },
+  "flow-to-typescript": {
+    "t": "Flow to TypeScript Converter Online",
+    "d": "Convert Flow exact objects, maybe types, and $ utility types into clean idiomatic TypeScript to speed up legacy codebase migrations.",
+    "k": [
+      "flow to typescript",
+      "convert flow to ts",
+      "flow maybe type ts",
+      "migrate flow to typescript",
+      "flow utilities to ts"
+    ],
+    "i": "Translate Flow exact object types, maybe annotations, opaque helpers, and dollar utility types into clean TypeScript syntax. Cuts out mechanical find and replace work when migrating legacy React or React Native files onto TypeScript.",
+    "s": [
+      "Paste a Flow annotated module into the input pane.",
+      "Review the converted TypeScript types, generics, and annotations.",
+      "Copy the file as .ts or .tsx and verify with tsc."
+    ],
+    "f": [
+      [
+        "How does a Flow maybe type map into TypeScript?",
+        "A Flow maybe type accepts null or undefined alongside the base type, so it translates to a union with null and undefined."
+      ],
+      [
+        "Will migrated files still need a quick tsc check?",
+        "Yes, Flow and TypeScript differ around variance, JSX globals, and React event types. Always run tsc after converting a file to fix subtle edge mismatches."
+      ]
+    ]
+  },
+  "flow-to-dts": {
+    "t": "Flow to .d.ts Declaration Generator",
+    "d": "Generate TypeScript .d.ts declaration files directly from Flow annotated source code to bridge mixed Flow and TypeScript repositories.",
+    "k": [
+      "flow to dts",
+      "flow to typescript dts",
+      "generate dts from flow",
+      "flow declaration converter",
+      "bridge flow and typescript"
+    ],
+    "i": "Convert Flow annotated modules into TypeScript .d.ts declaration files with implementation bodies removed. Lets TypeScript consumers safely import shared packages still authored in Flow without rewriting the whole library upfront.",
+    "s": [
+      "Paste your exported Flow module source into the editor.",
+      "Inspect the generated TypeScript .d.ts signatures and types.",
+      "Save the declaration file beside your package JavaScript output."
+    ],
+    "f": [
+      [
+        "When is generating .d.ts better than migrating to .ts?",
+        "When an upstream or internal package must stay in Flow for now, shipping a .d.ts file lets downstream TypeScript apps type check calls immediately."
+      ],
+      [
+        "How should Flow exact objects appear in .d.ts files?",
+        "TypeScript object types allow extra properties structurally, so review strict API boundaries if callers previously relied on Flow exactness errors."
+      ]
+    ]
+  },
+  "javascript-to-typescript": {
+    "t": "JavaScript to TypeScript Type Inferrer",
+    "d": "Convert plain JavaScript into TypeScript by inferring annotations from runtime values, default parameters, and existing JSDoc comments.",
+    "k": [
+      "javascript to typescript",
+      "js to ts converter online",
+      "infer typescript from js",
+      "migrate js file to ts",
+      "jsdoc to typescript types"
+    ],
+    "i": "Jumpstart a JavaScript to TypeScript migration by inferring parameter and variable types from literal values, defaults, and existing JSDoc comments. You get a clean starting draft to tighten further under strict compiler settings.",
+    "s": [
+      "Paste your JavaScript file or helper function into the editor.",
+      "Inspect the inferred TypeScript annotations and converted JSDoc.",
+      "Copy the draft into a .ts file and refine any fallback types."
+    ],
+    "f": [
+      [
+        "Can inference replace running tsc with strict mode?",
+        "No, static samples cannot guess every runtime path a plain JS function accepts. Tighten inferred any or wide union types while checking with tsc."
+      ],
+      [
+        "Does existing JSDoc speed up TypeScript migration?",
+        "Yes, existing @param and @returns tags carry explicit author intent that converts directly into accurate TypeScript signatures."
+      ]
+    ]
+  },
+  "json-to-yaml": {
+    "t": "JSON to YAML Converter Online Free",
+    "d": "Convert JSON objects and API payloads into readable YAML config files with 2 or 4 space indentation and optional key sorting. No upload.",
+    "k": [
+      "json to yaml",
+      "convert json to yaml",
+      "json to yaml converter",
+      "json yaml online",
+      "json to yml"
+    ],
+    "i": "Turn verbose JSON files into clean, human readable YAML ready for Docker Compose, Kubernetes manifests, or CI pipelines. Pick your indentation width, sort keys alphabetically, and validate syntax instantaneously.",
+    "s": [
+      "Paste raw JSON into the input pane or drop a JSON file.",
+      "Choose 2 or 4 spaces and toggle key sorting if desired.",
+      "Copy the converted YAML or download it to your project."
+    ],
+    "f": [
+      [
+        "Does JSON to YAML preserve arrays and nested objects?",
+        "Yes. All JSON arrays, nested maps, numbers, booleans, and null values serialize directly into valid YAML syntax."
+      ],
+      [
+        "Can I switch back from YAML to JSON?",
+        "Yes. Use the mode switch inside the tool to format YAML or convert it back to JSON anytime."
+      ]
+    ]
+  },
+  "base64-to-image": {
+    "t": "Base64 to Image Decoder Online Free",
+    "d": "Decode Base64 strings and data URLs back into downloadable PNG, JPG, GIF, or WebP images locally. No server upload and instant file detection.",
+    "k": [
+      "base64 to image",
+      "decode base64 image",
+      "data url to image",
+      "base64 to png",
+      "base64 image decoder"
+    ],
+    "i": "Paste a raw Base64 image string or full data URL to inspect its binary format and download it as a normal PNG, JPG, GIF, or WebP file. File headers detect automatically inside your browser.",
+    "s": [
+      "Paste a Base64 string or data URL into the input box.",
+      "Check the detected file type and decoded byte size.",
+      "Download the restored image file directly to your device."
+    ],
+    "f": [
+      [
+        "Do I need to strip the data URL prefix first?",
+        "No. The decoder accepts both raw Base64 payloads and full prefixes like data:image/png;base64."
+      ],
+      [
+        "Which image formats are detected automatically?",
+        "Magic byte inspection recognizes PNG, JPEG, GIF, WebP, PDF, and ZIP binary payloads automatically."
+      ]
+    ]
+  },
+  "sha256-generator": {
+    "t": "SHA 256 Hash Generator Online Free",
+    "d": "Generate SHA 256 digests and HMAC signatures for text or local files in hex or Base64. Built with Web Crypto right inside your browser.",
+    "k": [
+      "sha256 generator",
+      "sha 256 hash",
+      "generate sha256",
+      "sha256 checksum online",
+      "text to sha256"
+    ],
+    "i": "Compute cryptographic SHA 256 hashes for strings, tokens, or downloaded installers using your browser Web Crypto API. Compare against an expected checksum to verify file integrity with zero uploads.",
+    "s": [
+      "Type text or switch to the File tab to drop a local file.",
+      "Choose hex or Base64 output and toggle uppercase if needed.",
+      "Copy the SHA 256 digest or paste an expected hash to verify."
+    ],
+    "f": [
+      [
+        "Can I verify a downloaded file against a checksum?",
+        "Yes. Drop the file on the File tab and paste the expected SHA 256 hash to see an instant match check."
+      ],
+      [
+        "Does this also generate HMAC SHA 256?",
+        "Yes. Enable the HMAC toggle on the Text tab and supply your secret key."
+      ]
+    ]
+  },
+  "sha512-generator": {
+    "t": "SHA 512 Hash Generator Online Free",
+    "d": "Create 512 bit SHA 512 hashes and HMAC digests for text or files in hex or Base64. Runs locally with browser Web Crypto and zero uploads.",
+    "k": [
+      "sha512 generator",
+      "sha 512 hash",
+      "generate sha512",
+      "sha512 checksum tool",
+      "sha512 online"
+    ],
+    "i": "Calculate full 512 bit SHA 512 checksums for text inputs or large local files directly on your device. Output formats switch cleanly between lowercase hex, uppercase hex, and Base64.",
+    "s": [
+      "Enter text in the editor or switch to the File tab for binary files.",
+      "Select hex or Base64 encoding and check the SHA 512 row.",
+      "Copy the digest or paste a reference hash to confirm equality."
+    ],
+    "f": [
+      [
+        "How long is a SHA 512 digest?",
+        "A SHA 512 hash is 512 bits long, which prints as 128 hexadecimal characters or 88 Base64 characters."
+      ],
+      [
+        "Are my secrets or files transmitted anywhere?",
+        "No. Hashing runs entirely through window.crypto.subtle inside your browser tab."
+      ]
+    ]
+  },
+  "uuid-v4-generator": {
+    "t": "UUID v4 Generator Random Bulk IDs",
+    "d": "Generate cryptographically random UUID v4 strings in bulk up to 10,000 at once. Toggle uppercase, hyphens, and braces right in your browser.",
+    "k": [
+      "uuid v4 generator",
+      "random uuid v4",
+      "generate uuid v4",
+      "bulk uuid generator",
+      "guid v4 generator"
+    ],
+    "i": "Create random RFC 9562 version 4 UUIDs backed by crypto.randomUUID for API keys, test fixtures, and database records. Generate one ID or thousands at once and customize casing, hyphens, and braces.",
+    "s": [
+      "Choose how many UUID v4 values you want generated.",
+      "Toggle uppercase, hyphens, or curly braces to match your format.",
+      "Copy the full list or download it as a plain text file."
+    ],
+    "f": [
+      [
+        "Are UUID v4 values cryptographically random?",
+        "Yes. Generation uses the browser crypto.randomUUID or crypto.getRandomValues API for strong entropy."
+      ],
+      [
+        "Can I inspect an existing UUID string?",
+        "Yes. Paste any UUID into the inspector section below to check its version, variant, and validity."
+      ]
+    ]
+  },
+  "uuid-v7-generator": {
+    "t": "UUID v7 Generator Time Ordered IDs",
+    "d": "Generate time ordered UUID v7 identifiers for database primary keys and sorted logs. Bulk export locally with optional casing and braces.",
+    "k": [
+      "uuid v7 generator",
+      "generate uuid v7",
+      "time ordered uuid",
+      "uuid v7 online",
+      "sortable uuid generator"
+    ],
+    "i": "Produce RFC 9562 version 7 UUIDs that embed a millisecond Unix timestamp in the leading bits so rows sort naturally in B tree database indexes. Generate batches privately inside your browser.",
+    "s": [
+      "Set the number of UUID v7 IDs needed in your batch.",
+      "Pick lowercase or uppercase, hyphens, or brace wrapping.",
+      "Copy the sorted IDs or save them as a text file."
+    ],
+    "f": [
+      [
+        "Why pick UUID v7 over UUID v4 for databases?",
+        "Leading timestamps keep inserts roughly sequential, reducing index fragmentation compared with random v4 IDs."
+      ],
+      [
+        "Can I read the timestamp inside a UUID v7?",
+        "Yes. Paste any v7 ID into the inspector panel to decode its exact creation date and time."
+      ]
+    ]
+  }
+}

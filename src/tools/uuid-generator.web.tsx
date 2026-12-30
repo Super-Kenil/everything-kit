@@ -74,9 +74,10 @@ function inspectUuid(raw: string) {
 }
 
 export default function UuidGeneratorTool({ preset }: { preset?: ToolPreset }) {
-  const [kind, setKind] = useState<"4" | "7" | "nano">(
-    presetString(preset, "kind") === "nanoid" ? "nano" : "4",
-  );
+  const [kind, setKind] = useState<"4" | "7" | "nano">(() => {
+    const k = presetString(preset, "kind");
+    return k === "nanoid" ? "nano" : k === "7" ? "7" : "4";
+  });
   const [nanoLen, setNanoLen] = useState(21);
   const [count, setCount] = useState(10);
   const [uppercase, setUppercase] = useState(false);

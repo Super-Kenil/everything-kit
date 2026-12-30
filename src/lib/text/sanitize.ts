@@ -3,6 +3,9 @@
 import DOMPurify from "dompurify";
 
 export function sanitizeMarkdownHtml(html: string, opts: { allowRemoteImages?: boolean } = {}): string {
+  if (typeof window === "undefined") {
+    return html.replace(/[&<>"]/g, (ch) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[ch] ?? ch);
+  }
   const allowRemoteImages = opts.allowRemoteImages ?? false;
   const normalized = html.replace(/<input (checked="" )?disabled="" type="checkbox"\s*\/?>/g, (_m, checked) =>
     checked ? "☑\u00A0" : "☐\u00A0"

@@ -16,6 +16,7 @@ import { SegmentedControl } from "@/components/tool/kit/segmented-control";
 import { Slider } from "@/components/tool/kit/slider";
 import { toast } from "@/components/tool/kit/toast";
 import { COMMON_ERRORS, describeError, downloadBlob, formatBytes } from "@/lib/files/helpers";
+import { presetString, type ToolPreset } from "@/lib/design/helpers";
 import { imageEngine } from "@/lib/images/image-engine";
 import { pdfBlob, pdfOps } from "@/lib/pdf/ops";
 import { isAbortError } from "@/lib/workers/client";
@@ -34,7 +35,16 @@ function ImageThumb({ file }: { file: File }) {
   );
 }
 
-export default function ImagesToPdfTool({ initial }: { initial?: { files?: File[] } }) {
+export default function ImagesToPdfTool({
+  initial,
+  preset,
+}: {
+  initial?: { files?: File[] };
+  preset?: ToolPreset;
+}) {
+  const accept = presetString(preset, "accept") ?? "image/*";
+  const dropTitle = presetString(preset, "dropTitle") ?? "Drop images to combine into a PDF";
+  const dropHint = presetString(preset, "dropHint") ?? "One image per page, in the order you choose";
   const [items, setItems] = useState<ImageEntry[]>([]);
   const [size, setSize] = useState<"a4" | "letter" | "legal" | "a5" | "fit">("a4");
   const [orientation, setOrientation] = useState<"auto" | "portrait" | "landscape">("auto");
@@ -59,7 +69,7 @@ export default function ImagesToPdfTool({ initial }: { initial?: { files?: File[
     }
   }, [initial]);
 
-  const { open, input } = useFilePicker({ accept: "image/*", multiple: true, onFiles: addFiles });
+  const { open, input } = useFilePicker({ accept, multiple: true, onFiles: addFiles });
   const { over, handlers } = useDropTarget(addFiles);
 
   const handleCreate = async () => {
@@ -126,9 +136,9 @@ export default function ImagesToPdfTool({ initial }: { initial?: { files?: File[
         <FileDropZone
           onFiles={addFiles}
           multiple
-          accept="image/*"
-          title="Drop images to combine into a PDF"
-          hint="One image per page, in the order you choose"
+          accept={accept}
+          title={dropTitle}
+          hint={dropHint}
           icon={Images}
           className="w-full max-w-xl"
         />

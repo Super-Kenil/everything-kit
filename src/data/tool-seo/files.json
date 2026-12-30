@@ -1,0 +1,299 @@
+{
+  "batch-images": {
+    "t": "Batch Image Processor and ZIP Export",
+    "d": "Resize, convert, and compress multiple images at once in your browser, then save everything as a single ZIP archive with no file uploads required.",
+    "k": [
+      "batch image processor",
+      "bulk image resizer",
+      "batch image converter",
+      "compress images to zip",
+      "resize multiple images online"
+    ],
+    "i": "Drop a pile of photos in, pick your target dimensions, output format, and quality, and process every image in one pass. Everything runs locally on your machine and downloads as a tidy ZIP archive, so private photos never leave your device.",
+    "s": [
+      "Add multiple images by dragging them into the page or browsing your device.",
+      "Choose your resize rules, output image format, and compression quality level.",
+      "Run the batch and download all processed images together inside a single ZIP file."
+    ],
+    "f": [
+      [
+        "Are my photos uploaded to a server during batch processing?",
+        "No. Every image is decoded, resized, and encoded inside your browser memory, and the final ZIP is built locally on your device."
+      ],
+      [
+        "Can I mix PNG, JPEG, and WebP files in the same batch?",
+        "Yes. Drop mixed image formats together and convert the entire set to one consistent output format and size in a single run."
+      ]
+    ]
+  },
+  "hex-viewer": {
+    "t": "Online Hex Viewer and ASCII Inspector",
+    "d": "Inspect raw bytes of any file in hex and ASCII right in your browser, with byte search and a value inspector, and zero uploads to external servers.",
+    "k": [
+      "hex viewer online",
+      "binary file viewer",
+      "hex and ascii inspector",
+      "inspect file bytes",
+      "browser hex reader"
+    ],
+    "i": "Open any binary, image, firmware, or document file to read its raw bytes side by side in hexadecimal and ASCII. Jump straight to matching byte sequences with search and check how selected offsets decode into common numeric types without installing desktop software.",
+    "s": [
+      "Select or drop any local file to load its raw byte layout into the viewer.",
+      "Scroll through hex and ASCII columns or search for specific bytes or text strings.",
+      "Click any byte offset to examine its decoded values in the built in inspector panel."
+    ],
+    "f": [
+      [
+        "Does the hex viewer edit or overwrite my original file?",
+        "No. It works as a read only viewer inside your browser, leaving the source file completely untouched on your drive."
+      ],
+      [
+        "Can I inspect unknown or extensionless files safely?",
+        "Yes. Reading raw bytes does not execute the file, so it is safe for checking headers, corrupted downloads, or mystery blobs."
+      ]
+    ]
+  },
+  "file-inspector": {
+    "t": "File Inspector for Metadata and Signatures",
+    "d": "Examine any file's detected type, magic byte signature, metadata, and raw hex preview inside your browser without sending private files anywhere.",
+    "k": [
+      "file inspector online",
+      "file metadata viewer",
+      "magic bytes checker",
+      "file signature viewer",
+      "inspect file locally"
+    ],
+    "i": "Get a complete technical readout of any file in one place, from its true signature and MIME type to available metadata and a raw hex preview. Because inspection happens locally in your browser, you can safely check sensitive documents or suspicious attachments.",
+    "s": [
+      "Drop a file onto the inspector or choose one from your computer.",
+      "Review the detected format, file signature bytes, size, and extracted metadata fields.",
+      "Switch to the hex preview whenever you want to verify the underlying header bytes."
+    ],
+    "f": [
+      [
+        "What is the difference between a file extension and a signature?",
+        "An extension is just text in the filename that anyone can rename, while a signature lives inside the opening bytes of the file itself."
+      ],
+      [
+        "Will opening a suspicious file here run any code inside it?",
+        "No. The inspector only reads byte data and metadata structures inside your browser sandbox without launching the file."
+      ]
+    ]
+  },
+  "zip-tool": {
+    "t": "ZIP Extractor to Unpack Selected Files",
+    "d": "Open a ZIP archive in your browser, browse every folder inside, and extract only the specific files you need with zero uploads and no software install.",
+    "k": [
+      "zip extractor online",
+      "unzip selected files",
+      "extract zip in browser",
+      "open zip without software",
+      "browser unzip tool"
+    ],
+    "i": "Sometimes you only need one spreadsheet or image buried inside a huge archive. Open the ZIP directly in your browser, browse its folder tree, and download just the files you pick while keeping the entire archive local on your machine.",
+    "s": [
+      "Drop a ZIP archive onto the page or select it from your device.",
+      "Browse the archive contents and tick the specific files or folders you want.",
+      "Download your selected files directly to disk without unpacking everything else."
+    ],
+    "f": [
+      [
+        "Do I have to extract the entire ZIP to grab one file?",
+        "No. You can inspect the archive directory first and pull out only the individual entries you actually need."
+      ],
+      [
+        "Is there a risk of leaking confidential archive contents?",
+        "No. Decompression runs locally inside your browser tab, so neither the archive nor its extracted entries hit a remote server."
+      ]
+    ]
+  },
+  "zip-create": {
+    "t": "ZIP Creator for Files and Folders",
+    "d": "Bundle multiple files and entire folders into a downloadable ZIP archive straight from your browser, keeping every byte private on your own computer.",
+    "k": [
+      "zip creator online",
+      "make zip file in browser",
+      "bundle folders into zip",
+      "create zip archive locally",
+      "free zip maker"
+    ],
+    "i": "Turn scattered files and nested folders into a single ZIP download in seconds without touching a server. It runs completely inside your browser, which makes it handy for packaging client deliverables, screenshots, or project assets on locked down computers.",
+    "s": [
+      "Add individual files or drop whole folders into the archive builder.",
+      "Verify the included paths and file list before building your package.",
+      "Generate and download the finished ZIP archive directly to your device."
+    ],
+    "f": [
+      [
+        "Does it keep my subfolder structure inside the ZIP?",
+        "Yes. When you drop folders, their relative paths are preserved inside the resulting archive so recipients see the same layout."
+      ],
+      [
+        "Do I need to wait for files to upload before zipping?",
+        "No. The archive is compressed and packaged locally inside your browser, so creation starts immediately."
+      ]
+    ]
+  },
+  "file-type-detector": {
+    "t": "File Type Detector by Magic Bytes",
+    "d": "Identify what a file really is by scanning its internal byte signature instead of trusting its extension, running privately right inside your browser.",
+    "k": [
+      "file type detector",
+      "detect file by signature",
+      "identify unknown file",
+      "check real file extension",
+      "magic number detector"
+    ],
+    "i": "Renamed downloads and missing extensions make it hard to know which app should open a file. This detector inspects the actual header bytes inside the file to identify its real format locally in your browser without uploading anything.",
+    "s": [
+      "Drop any mystery, renamed, or extensionless file into the detector.",
+      "Let the tool read its opening bytes and match them against known file signatures.",
+      "Check the reported real format and MIME type before renaming or opening the file."
+    ],
+    "f": [
+      [
+        "Why do some files show the wrong extension?",
+        "Downloads sometimes lose extensions, get saved with generic names, or are renamed by mistake, which fools your operating system."
+      ],
+      [
+        "Can it detect images, archives, audio, and PDFs without names?",
+        "Yes. Because detection checks binary signatures inside the content, a file with no extension can still be recognized accurately."
+      ]
+    ]
+  },
+  "file-size-analyzer": {
+    "t": "Folder File Size Analyzer in Browser",
+    "d": "Scan any folder to see which subfolders and files eat up the most disk space, computed locally in your browser with no uploads or software to install.",
+    "k": [
+      "file size analyzer",
+      "folder size checker",
+      "find largest files in folder",
+      "disk space breakdown",
+      "analyze folder sizes online"
+    ],
+    "i": "Quickly spot bloated assets, stray videos, or oversized exports inside a project folder before shipping or backing it up. Drop a directory in to get a clear space breakdown right in your browser, with zero files leaving your device.",
+    "s": [
+      "Drop a folder or pick one through your browser folder chooser.",
+      "Review the size breakdown across subfolders, file types, and largest individual entries.",
+      "Use the findings to clean up heavy files or move oversized backups elsewhere."
+    ],
+    "f": [
+      [
+        "Will this tool delete or alter any files in my folder?",
+        "No. It only reads file sizes and paths from the browser file picker, so nothing on your disk is ever modified or removed."
+      ],
+      [
+        "Can I scan a folder containing private work documents?",
+        "Yes. Folder scanning happens locally inside your browser and only inspects metadata and byte counts on your device."
+      ]
+    ]
+  },
+  "batch-rename": {
+    "t": "Batch Rename Files with Patterns to ZIP",
+    "d": "Rename dozens of files at once using custom naming patterns, preview every new filename, and download the renamed set as a ZIP right in your browser.",
+    "k": [
+      "batch rename files online",
+      "bulk file renamer",
+      "rename multiple files pattern",
+      "bulk rename download zip",
+      "browser file renamer"
+    ],
+    "i": "Clean up messy camera rolls, exported assets, or client submissions without writing shell scripts. Apply naming patterns across a whole batch of files, confirm the preview matches what you want, and grab the renamed copies inside one ZIP download.",
+    "s": [
+      "Drop all the files you want to rename into the workspace.",
+      "Set your renaming pattern and check the live preview of every new filename.",
+      "Export the batch to download all renamed files together in a ZIP archive."
+    ],
+    "f": [
+      [
+        "Are my original files overwritten on my hard drive?",
+        "No. The browser cannot overwrite your source folder, so it safely packages the renamed copies into a new ZIP archive."
+      ],
+      [
+        "Can I verify the new names before downloading?",
+        "Yes. Always review the generated filename preview first to catch numbering mistakes or duplicate names before exporting."
+      ]
+    ]
+  },
+  "duplicate-files": {
+    "t": "Duplicate File Finder by Content Hash",
+    "d": "Find exact duplicate files by comparing cryptographic content hashes instead of filenames, processed locally in your browser with no file uploads at all.",
+    "k": [
+      "duplicate file finder",
+      "find duplicate files by hash",
+      "compare file hashes batch",
+      "detect identical files browser",
+      "duplicate photo checker"
+    ],
+    "i": "Identical copies often hide under different names like final and copy inside download or backup folders. This tool hashes each file's actual contents in your browser so you can group exact byte matches accurately without sending private files over the network.",
+    "s": [
+      "Select or drop the files or folder you want to scan for duplicates.",
+      "Wait while the tool computes content hashes for every file locally.",
+      "Inspect the grouped matches to see which files share identical content under different names."
+    ],
+    "f": [
+      [
+        "Does it catch duplicates even if the filenames differ?",
+        "Yes. Matches are detected strictly from content hashes, so renamed copies of the exact same file are still grouped together."
+      ],
+      [
+        "Will it automatically delete duplicate files from my computer?",
+        "No. It only reports matching groups inside the browser so you stay in full control of which copies you keep or remove."
+      ]
+    ]
+  },
+  "file-compare": {
+    "t": "File Compare Byte for Byte Checker",
+    "d": "Compare two files byte for byte inside your browser to confirm they are completely identical or spot differences fast, with zero server uploads needed.",
+    "k": [
+      "file compare online",
+      "byte for byte file compare",
+      "check two files identical",
+      "binary file diff checker",
+      "compare files locally"
+    ],
+    "i": "When two downloads, builds, or backups look the same size, checking every byte tells you for sure whether they match. Load both files directly in your browser for an exact binary comparison without uploading proprietary code or documents.",
+    "s": [
+      "Load your first file into slot one by dropping or selecting it.",
+      "Load the second file you want to compare against the first.",
+      "Review the byte for byte result to confirm an exact match or see where they diverge."
+    ],
+    "f": [
+      [
+        "Can I compare non text files like images, ZIPs, or binaries?",
+        "Yes. Because it compares raw bytes directly, it works equally well on executables, media files, archives, and plain text."
+      ],
+      [
+        "If two files have identical sizes, are they always identical?",
+        "No. Even a single flipped byte keeps the file size unchanged, which is why a full byte for byte check matters."
+      ]
+    ]
+  },
+  "folder-inspector": {
+    "t": "Folder Overview and File Type Counter",
+    "d": "Drop a folder to count files by extension and category right in your browser, getting a fast directory summary with zero uploads or scripts needed.",
+    "k": [
+      "folder overview tool",
+      "count files by type",
+      "folder file type summary",
+      "directory inspector online",
+      "scan folder extensions"
+    ],
+    "i": "Get a quick inventory of what sits inside a messy project or archive folder before you organize or hand it off. Drop the folder onto the page to tally files by type locally inside your browser without installing anything.",
+    "s": [
+      "Drag a folder into the drop zone or choose one via the folder picker.",
+      "Wait a moment while the browser walks the directory tree locally.",
+      "Read the summary counts broken down by file type across the entire folder."
+    ],
+    "f": [
+      [
+        "Does the overview include files inside nested subfolders?",
+        "Yes. It walks through the dropped directory tree and aggregates file type counts across nested subfolders."
+      ],
+      [
+        "Is anything from my folder uploaded when counting files?",
+        "No. All directory traversal happens inside your browser tab, so file names and counts remain strictly on your device."
+      ]
+    ]
+  }
+}

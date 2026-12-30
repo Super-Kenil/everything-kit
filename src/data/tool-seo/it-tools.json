@@ -1,0 +1,839 @@
+{
+  "html-wysiwyg-editor": {
+    "t": "HTML WYSIWYG Editor, Live Rich Text",
+    "d": "Edit formatted content visually and grab clean HTML output right away. Runs in your browser with zero uploads, no signup, and instant copy.",
+    "k": [
+      "html wysiwyg editor",
+      "rich text editor",
+      "visual html editor",
+      "html editor online",
+      "rich text to html"
+    ],
+    "i": "Write headings, lists, links, and tables inside a familiar rich text surface while the corresponding HTML updates beside it. Paste straight into a CMS, email template, or static page without cleaning up broken markup by hand.",
+    "s": [
+      "Type or paste your draft into the visual editor pane.",
+      "Apply formatting such as headings, bold text, links, or lists from the toolbar.",
+      "Copy the generated HTML markup from the output box."
+    ],
+    "f": [
+      [
+        "Does pasting from Word or Google Docs keep messy styles?",
+        "The editor strips most extraneous wrapper tags and outputs standard HTML elements so you can drop the markup into a stylesheet cleanly."
+      ],
+      [
+        "Is my draft sent to a server?",
+        "No, formatting and HTML serialization run entirely in your browser, so internal docs and unpublished copy stay on your device."
+      ]
+    ]
+  },
+  "docker-run-to-docker-compose-converter": {
+    "t": "Docker Run to Compose Converter",
+    "d": "Turn long docker run commands into clean compose.yaml files in seconds. Runs locally in your browser with ports, volumes, and env vars mapped.",
+    "k": [
+      "docker run to compose",
+      "docker compose converter",
+      "convert docker run",
+      "compose yaml generator",
+      "docker cli to yaml"
+    ],
+    "i": "Paste a sprawling docker run invocation and get structured Compose YAML with services, ports, mounts, networks, and restart policies already split into fields. Everything parses locally so secrets inside environment flags never leave your machine.",
+    "s": [
+      "Paste one docker run command into the input field.",
+      "Review the mapped ports, volumes, environment entries, and restart flags.",
+      "Copy or save the resulting compose.yaml block for your project."
+    ],
+    "f": [
+      [
+        "Which docker run flags are supported?",
+        "Common flags including port publishing, bind mounts, named volumes, env vars, networks, user, workdir, and restart policies map directly to Compose keys."
+      ],
+      [
+        "Can I safely paste commands with API tokens?",
+        "Yes, parsing runs inside your browser with no upload or backend request, though you should still swap plaintext secrets for an env file before committing."
+      ]
+    ]
+  },
+  "emoji-picker": {
+    "t": "Emoji Picker, Search and Copy Unicode",
+    "d": "Search emojis by keyword, group, or Unicode code point and copy the character or escape sequence fast. Works offline with no signup.",
+    "k": [
+      "emoji picker",
+      "emoji search",
+      "copy emoji",
+      "unicode emoji lookup",
+      "emoji code point"
+    ],
+    "i": "Find the exact emoji you need by name, category, or hex code point instead of scrolling through tiny OS trays. Copy the raw glyph, HTML entity, or Unicode escape straight into docs, chat apps, or source code.",
+    "s": [
+      "Search by keyword, mood, group, or Unicode code point.",
+      "Click the matching emoji card to inspect its details.",
+      "Copy the character or code representation to your clipboard."
+    ],
+    "f": [
+      [
+        "Can I look up an emoji by its code point?",
+        "Yes, enter a hex value like 1F680 to jump straight to that glyph and check its official Unicode name and group."
+      ],
+      [
+        "Why does an emoji look slightly different in my app?",
+        "Each operating system ships its own color font, so the same Unicode code point renders with native Apple, Windows, Linux, or Noto artwork."
+      ]
+    ]
+  },
+  "bcrypt": {
+    "t": "Bcrypt Hash Generator and Verifier",
+    "d": "Hash passwords with custom bcrypt cost rounds and verify plaintext against existing hashes. Runs privately in your browser with no upload.",
+    "k": [
+      "bcrypt generator",
+      "bcrypt hash checker",
+      "verify bcrypt hash",
+      "bcrypt online",
+      "password hash tool"
+    ],
+    "i": "Generate salted bcrypt password hashes with an adjustable cost factor or check whether a plaintext string matches a stored digest. Because hashing runs locally in JavaScript, test credentials and production hashes never cross the network.",
+    "s": [
+      "Pick hash mode and choose a salt round cost factor, or switch to verify mode.",
+      "Enter the password string and, when verifying, paste the full bcrypt hash.",
+      "Copy the generated digest or check the match result immediately."
+    ],
+    "f": [
+      [
+        "Which cost factor should I pick?",
+        "Rounds between 10 and 12 balance security and login speed for most web apps, while higher numbers noticeably slow down each calculation."
+      ],
+      [
+        "Why do two hashes of the same password look different?",
+        "Bcrypt embeds a fresh random salt inside every output string, so identical inputs always produce distinct hashes that still verify against the original password."
+      ]
+    ]
+  },
+  "ulid-generator": {
+    "t": "ULID Generator and Batch Inspector",
+    "d": "Create lexicographically sortable ULIDs with 48 bit timestamps and 80 bits of randomness. Generate batches locally in your browser with zero signup.",
+    "k": [
+      "ulid generator",
+      "sortable unique id",
+      "generate ulid",
+      "ulid vs uuid",
+      "bulk ulid generator"
+    ],
+    "i": "Generate one or many Crockford Base32 ULIDs that stay sortable by creation time across database indexes and log streams. Each identifier encodes a millisecond timestamp plus 80 random bits directly inside your browser.",
+    "s": [
+      "Choose how many ULIDs you want to produce.",
+      "Select plain text, JSON, or raw list formatting if offered.",
+      "Copy the generated batch into your seed script, test fixture, or API payload."
+    ],
+    "f": [
+      [
+        "How does a ULID differ from a UUID v4?",
+        "A UUID v4 is fully random and scatters database B tree inserts, whereas a ULID starts with a 48 bit timestamp so new rows append in rough chronological order."
+      ],
+      [
+        "Are ULIDs safe for URLs and file names?",
+        "Yes, ULIDs use 26 characters from Crockford Base32 without hyphens or symbols, making them case insensitive and safe in paths and query strings."
+      ]
+    ]
+  },
+  "bip39-generator": {
+    "t": "BIP 39 Mnemonic Passphrase Generator",
+    "d": "Generate BIP 39 seed phrases and convert between raw hex entropy and mnemonic words. Runs fully offline in your browser with zero network calls.",
+    "k": [
+      "bip 39 generator",
+      "mnemonic phrase generator",
+      "seed phrase tool",
+      "entropy to mnemonic",
+      "bip39 word list"
+    ],
+    "i": "Create 12 to 24 word BIP 39 recovery phrases or convert back and forth between hexadecimal entropy and the official English wordlist. All randomness uses your browser crypto API so seed material never leaves your machine.",
+    "s": [
+      "Select the language or entropy length, or paste existing entropy or words.",
+      "Generate a fresh mnemonic or inspect the converted counterpart.",
+      "Verify the words carefully and clear the tab when finished."
+    ],
+    "f": [
+      [
+        "Should I generate a live wallet seed in a browser?",
+        "For serious holdings, a hardware wallet or airgapped machine is safer; this tool stays local with no requests, yet browser extensions can still inspect page memory."
+      ],
+      [
+        "What determines the word count of a BIP 39 phrase?",
+        "Entropy length sets it directly: 128 bits plus checksum produces 12 words, while 256 bits plus checksum produces 24 words."
+      ]
+    ]
+  },
+  "password-strength-analyzer": {
+    "t": "Password Strength and Entropy Analyzer",
+    "d": "Measure password entropy, character variety, and estimated crack time locally. Test passwords in your browser with zero uploads and no logging.",
+    "k": [
+      "password strength analyzer",
+      "password entropy calculator",
+      "crack time estimator",
+      "check password strength",
+      "password security test"
+    ],
+    "i": "Type a candidate password or passphrase to inspect its entropy in bits, overall score, and realistic brute force crack time estimates. Analysis happens locally in memory so you never risk typing credentials into a remote server.",
+    "s": [
+      "Enter a password or passphrase into the analysis field.",
+      "Review the entropy bits, score, and crack time across attack speeds.",
+      "Extend length or mix unrelated words until the estimate clears your target."
+    ],
+    "f": [
+      [
+        "Why do long passphrases outscore short complex passwords?",
+        "Entropy grows exponentially with length, so four random words typically beat an eight character password packed with swapped symbols and digits."
+      ],
+      [
+        "Does checking a real password send it anywhere?",
+        "No, scoring executes strictly inside your browser tab and nothing is logged, cached on a server, or transmitted over HTTP."
+      ]
+    ]
+  },
+  "pdf-signature-checker": {
+    "t": "PDF Digital Signature Checker Online",
+    "d": "Inspect embedded PDF digital signatures and X.509 certificate metadata right in your browser. Verify contracts with zero file uploads.",
+    "k": [
+      "pdf signature checker",
+      "verify pdf signature",
+      "inspect pdf certificate",
+      "x509 pdf viewer",
+      "digital signature check"
+    ],
+    "i": "Drop a signed PDF to read its embedded signature entries, signer names, issuing authorities, and X.509 certificate validity dates. File bytes stay inside your browser so confidential contracts and tax forms are never uploaded.",
+    "s": [
+      "Select or drop the signed PDF file from your device.",
+      "Wait a moment while the parser extracts embedded signature dictionaries.",
+      "Inspect the signer details, certificate chain fields, and validity window."
+    ],
+    "f": [
+      [
+        "Does this detect if a PDF was altered after signing?",
+        "It reads signature structures and certificate fields inside the file; for legally binding chain trust checks against root stores, also confirm in a desktop PDF reader."
+      ],
+      [
+        "What if a PDF shows no signatures?",
+        "The document may only contain a drawn image of a signature rather than a cryptographic CMS or PKCS signature dictionary."
+      ]
+    ]
+  },
+  "text-to-nato-alphabet": {
+    "t": "Text to NATO Phonetic Alphabet",
+    "d": "Convert words, serial numbers, and call signs into the NATO phonetic alphabet instantly. Runs locally in your browser with no signup.",
+    "k": [
+      "nato phonetic alphabet",
+      "text to nato alphabet",
+      "phonetic spelling tool",
+      "spell out words nato",
+      "alpha bravo charlie"
+    ],
+    "i": "Turn spellings, license plates, or support confirmation codes into clear Alpha Bravo Charlie words you can read aloud over noisy phone lines. Conversion updates on every keystroke and never leaves your browser.",
+    "s": [
+      "Type or paste the text, code, or name you want to spell.",
+      "Read the word by word NATO phonetic breakdown below.",
+      "Copy the result for call notes, radio scripts, or support tickets."
+    ],
+    "f": [
+      [
+        "How are numbers handled in the output?",
+        "Digits convert to standard spoken NATO forms such as Zero, One, Five, and Niner or standard word labels depending on the character."
+      ],
+      [
+        "Is the NATO alphabet the same as the ICAO alphabet?",
+        "Yes, the international radiotelephony spelling alphabet adopted by NATO, ICAO, and aviation crews shares the same 26 code words from Alfa to Zulu."
+      ]
+    ]
+  },
+  "yaml-to-toml": {
+    "t": "YAML to TOML Converter Online",
+    "d": "Convert YAML configs into valid TOML tables and arrays right in your browser. Fast local parsing with zero uploads and no signup required.",
+    "k": [
+      "yaml to toml",
+      "convert yaml to toml",
+      "yaml toml converter",
+      "config file converter",
+      "pyproject toml converter"
+    ],
+    "i": "Translate nested YAML mappings, lists, and scalar values into clean TOML tables ready for Cargo, pyproject.toml, or Hugo configs. Parsing and serialization run locally in your browser so private settings remain on your machine.",
+    "s": [
+      "Paste your YAML document into the source editor.",
+      "Fix any indentation or syntax notices flagged by the parser.",
+      "Copy the converted TOML output into your project config file."
+    ],
+    "f": [
+      [
+        "What happens to YAML null values when converting?",
+        "TOML has no native null type, so converters either omit null keys, stringify them, or raise an error when encountering empty YAML fields."
+      ],
+      [
+        "Are YAML comments preserved in TOML?",
+        "Standard parsers convert the data tree rather than AST tokens, so inline comments are not carried over automatically."
+      ]
+    ]
+  },
+  "json-to-toml": {
+    "t": "JSON to TOML Converter Online",
+    "d": "Convert JSON objects and arrays into readable TOML configuration tables. Runs directly in your browser with instant validation and no upload.",
+    "k": [
+      "json to toml",
+      "convert json to toml",
+      "json toml converter",
+      "json config to toml",
+      "toml generator"
+    ],
+    "i": "Paste structured JSON payloads and export them as tidy TOML sections with dotted keys and inline tables where appropriate. Conversion executes locally, making it safe for staging configs and environment templates.",
+    "s": [
+      "Paste valid JSON into the input pane.",
+      "Check the live TOML output for nested table headers and array formatting.",
+      "Copy the TOML snippet straight into your repository."
+    ],
+    "f": [
+      [
+        "Can JSON arrays of mixed types convert cleanly to TOML?",
+        "Modern TOML 1.0 supports heterogeneous arrays, though older consumers expect every array element to share a consistent type."
+      ],
+      [
+        "Why does an empty null field cause issues?",
+        "TOML omits a null literal by design, so remove or replace null entries in your JSON before pasting if your target tool rejects them."
+      ]
+    ]
+  },
+  "toml-to-json": {
+    "t": "TOML to JSON Converter Online",
+    "d": "Parse TOML configuration files into formatted JSON for APIs, scripts, and tooling. Instant client side conversion with no signup or upload.",
+    "k": [
+      "toml to json",
+      "convert toml to json",
+      "toml json converter",
+      "parse toml online",
+      "toml validator"
+    ],
+    "i": "Turn Cargo.toml, pyproject.toml, or app config files into indented JSON you can pipe into jq, schemas, or web apps. Syntax errors appear immediately as you edit, and your config never leaves the browser.",
+    "s": [
+      "Paste your TOML config into the input editor.",
+      "Confirm there are no duplicate table keys or syntax errors.",
+      "Copy the formatted JSON output for your script or validator."
+    ],
+    "f": [
+      [
+        "How are TOML dates serialized in JSON?",
+        "Because JSON lacks a date type, TOML timestamps and local dates are emitted as ISO 8601 strings."
+      ],
+      [
+        "Does this validate TOML table nesting rules?",
+        "Yes, invalid redefinitions of tables or inline keys trigger parser errors before output is generated."
+      ]
+    ]
+  },
+  "toml-to-yaml": {
+    "t": "TOML to YAML Converter Online",
+    "d": "Convert TOML tables and arrays into clean indented YAML output. Runs locally in your browser so config files stay private with zero upload.",
+    "k": [
+      "toml to yaml",
+      "convert toml to yaml",
+      "toml yaml converter",
+      "config converter",
+      "toml parser online"
+    ],
+    "i": "Migrate TOML configuration into YAML format for CI pipelines, Kubernetes manifests, or static site generators without installing a CLI package. All parsing runs locally in your browser and produces ready to paste YAML.",
+    "s": [
+      "Paste your TOML source text into the left box.",
+      "Verify nested tables and arrays expanded cleanly into YAML indentation.",
+      "Copy the YAML output directly into your workflow or config file."
+    ],
+    "f": [
+      [
+        "Will comments in my TOML file carry over?",
+        "No, comments are ignored during parsing because YAML serialization builds purely from the parsed key value structure."
+      ],
+      [
+        "Are TOML arrays of tables supported?",
+        "Yes, double bracket table arrays translate directly into YAML lists of mappings."
+      ]
+    ]
+  },
+  "xml-to-json": {
+    "t": "XML to JSON Converter and Parser",
+    "d": "Parse XML feeds, SOAP payloads, and SVG markup into structured JSON. Runs privately in your browser with instant output and zero uploads.",
+    "k": [
+      "xml to json",
+      "convert xml to json",
+      "xml json parser",
+      "parse xml online",
+      "soap xml to json"
+    ],
+    "i": "Drop raw XML documents, RSS feeds, or legacy API responses and inspect them as readable JSON trees right away. Local browser parsing keeps customer records and internal payloads completely off external servers.",
+    "s": [
+      "Paste well formed XML into the input panel.",
+      "Review how elements, attributes, and repeated tags map into JSON keys.",
+      "Copy the resulting JSON for testing, scripts, or API migrations."
+    ],
+    "f": [
+      [
+        "How are XML attributes represented in JSON?",
+        "Parsers commonly prefix attribute keys or group them under an attributes property so they do not collide with child element names."
+      ],
+      [
+        "Why did parsing fail on my XML snippet?",
+        "XML requires a single root element, properly closed tags, and escaped ampersands, so check for stray unclosed tags or raw special characters."
+      ]
+    ]
+  },
+  "json-to-xml": {
+    "t": "JSON to XML Converter Online",
+    "d": "Serialize JSON objects and arrays into properly structured XML markup. Works in your browser with instant formatting and zero uploads.",
+    "k": [
+      "json to xml",
+      "convert json to xml",
+      "json xml converter",
+      "xml generator",
+      "serialize json xml"
+    ],
+    "i": "Transform modern JSON API payloads into clean XML documents for legacy endpoints, ERP imports, or feed generators. Everything converts inside your browser tab so sensitive payloads never travel over the network.",
+    "s": [
+      "Paste valid JSON data into the source editor.",
+      "Inspect the generated XML tags and nested element hierarchy.",
+      "Copy the formatted XML markup for your integration or test suite."
+    ],
+    "f": [
+      [
+        "What if my JSON starts with an array instead of an object?",
+        "XML requires one enclosing root tag, so top level arrays get wrapped inside a parent element during serialization."
+      ],
+      [
+        "Do JSON keys with spaces break XML output?",
+        "XML element names cannot contain spaces or start with digits, so stick to letters, digits, and underscores in keys for valid output."
+      ]
+    ]
+  },
+  "list-converter": {
+    "t": "List Converter, Sort, Dedupe and Join",
+    "d": "Clean, deduplicate, sort, trim, wrap, and join plain text lists in seconds. Runs locally in your browser with instant output and no signup.",
+    "k": [
+      "list converter",
+      "deduplicate list",
+      "sort list online",
+      "comma separated list",
+      "wrap list quotes"
+    ],
+    "i": "Turn messy newline separated dumps into sorted, deduplicated SQL IN clauses, CSV rows, or quoted arrays without firing up spreadsheet formulas. Toggles update the formatted result live while your data stays on device.",
+    "s": [
+      "Paste your raw list items, one per line, into the input field.",
+      "Toggle options to trim spaces, remove duplicates, sort, lowercase, or wrap each item.",
+      "Set your prefix, suffix, and separator, then copy the finished list."
+    ],
+    "f": [
+      [
+        "Can I build a SQL IN clause with single quotes?",
+        "Yes, set the item wrapper to single quotes and the separator to a comma, then wrap the whole list in parentheses."
+      ],
+      [
+        "Does sorting respect numbers or alphabetical order?",
+        "Standard sorting compares items alphabetically as text, while duplicate removal collapses exact repeats after trimming whitespace."
+      ]
+    ]
+  },
+  "basic-auth-generator": {
+    "t": "HTTP Basic Auth Header Generator",
+    "d": "Encode credentials into HTTP Basic Authorization headers or decode existing Base64 tokens. Runs locally in your browser with zero logging.",
+    "k": [
+      "basic auth generator",
+      "http authorization header",
+      "decode basic auth",
+      "base64 auth header",
+      "curl basic auth"
+    ],
+    "i": "Build ready to paste Authorization headers from a username and password, or reverse an existing Basic token back into readable credentials while debugging APIs. Encoding runs purely client side so passwords stay inside your tab.",
+    "s": [
+      "Enter a username and password to generate a header, or paste an existing Basic header to decode.",
+      "Check the Base64 encoded string beside the Basic prefix.",
+      "Copy the header into curl, Postman, or your HTTP client."
+    ],
+    "f": [
+      [
+        "Is HTTP Basic Auth encrypted?",
+        "No, Basic Auth only Base64 encodes the credentials, so anyone intercepting plaintext HTTP can decode them instantly; always pair it with HTTPS."
+      ],
+      [
+        "What format does the encoded payload follow?",
+        "It joins username and password with a single colon, UTF 8 encodes the string, and applies standard Base64 encoding after the Basic prefix."
+      ]
+    ]
+  },
+  "meta-tag-generator": {
+    "t": "Meta Tag Generator for OG and Twitter",
+    "d": "Generate clean HTML SEO, Open Graph, and Twitter Card meta tags with live markup output. Runs locally in your browser with zero signup.",
+    "k": [
+      "meta tag generator",
+      "open graph generator",
+      "twitter card tags",
+      "seo meta tags",
+      "og image meta"
+    ],
+    "i": "Fill in your page title, description, canonical URL, and preview image to produce accurate HTML head tags for search engines and social shares. Copy the block straight into Next.js, Astro, or plain HTML templates.",
+    "s": [
+      "Enter your page title, summary, site URL, and social share image URL.",
+      "Add optional Twitter Card type, author, or handle fields.",
+      "Copy the generated meta tag block into the head section of your page."
+    ],
+    "f": [
+      [
+        "What image ratio works best for Open Graph previews?",
+        "A 1200 by 630 pixel image fits most link cards on Slack, LinkedIn, Discord, and X without awkward cropping."
+      ],
+      [
+        "Do I need both Open Graph and Twitter meta tags?",
+        "Many platforms fall back to og tags automatically, yet setting twitter:card explicitly controls whether X renders a compact or large image preview."
+      ]
+    ]
+  },
+  "safelink-decoder": {
+    "t": "Outlook SafeLink URL Decoder Online",
+    "d": "Extract the clean original URL hidden inside Microsoft Outlook SafeLinks wrappers. Decode links privately in your browser with no requests.",
+    "k": [
+      "safelink decoder",
+      "outlook safelink decoder",
+      "unwrap safelinks url",
+      "decode defender link",
+      "microsoft safelink"
+    ],
+    "i": "Paste a bloated Microsoft Defender SafeLinks redirect and recover the true destination address before clicking or sharing it. Decoding happens strictly inside your browser without loading the target website.",
+    "s": [
+      "Copy the full SafeLinks address from Outlook or Teams.",
+      "Paste it into the decoder input box.",
+      "Inspect and copy the unwrapped original URL safely."
+    ],
+    "f": [
+      [
+        "Does decoding visit the suspicious link?",
+        "No, the tool simply parses and URL decodes the url query parameter locally without sending any HTTP request to the destination."
+      ],
+      [
+        "What if the pasted link is not a SafeLinks URL?",
+        "If no wrapped url parameter exists, the decoder reports an invalid SafeLinks format instead of altering your text."
+      ]
+    ]
+  },
+  "random-port-generator": {
+    "t": "Random Port Generator for Dev Apps",
+    "d": "Generate random unprivileged TCP and UDP port numbers above well known ranges. Pick collision free dev ports in your browser with no signup.",
+    "k": [
+      "random port generator",
+      "tcp port generator",
+      "udp port picker",
+      "dev server port",
+      "ephemeral port number"
+    ],
+    "i": "Pick an unbiased port number outside the reserved system range for local dev servers, Docker containers, or staging services. Refresh until you get a clean number that stays clear of default 3000, 5432, and 8080 conflicts.",
+    "s": [
+      "Click generate to draw a random port number outside well known system ports.",
+      "Re roll if the number matches another service running on your machine.",
+      "Copy the port number into your app config, compose file, or firewall rule."
+    ],
+    "f": [
+      [
+        "Which port range avoids privileged system conflicts?",
+        "Ports 1024 through 49151 are registered user ports and ports 49152 through 65535 are dynamic ephemeral ports, all usable without root access."
+      ],
+      [
+        "Should I check if the port is already bound locally?",
+        "Yes, random selection does not scan your OS, so confirm availability with ss, lsof, or netstat before binding a production listener."
+      ]
+    ]
+  },
+  "email-normalizer": {
+    "t": "Email Address Normalizer and Cleaner",
+    "d": "Normalize email addresses using provider dot and plus alias rules. Deduplicate signups locally in your browser with zero uploads.",
+    "k": [
+      "email normalizer",
+      "canonicalize email",
+      "remove gmail dots",
+      "strip plus alias",
+      "email deduplication"
+    ],
+    "i": "Strip Gmail dots, plus tags, and casing differences to collapse alias addresses down to their canonical mailbox. Helpful for catching duplicate test accounts, cleaning mailing lists, or validating uniqueness logic locally.",
+    "s": [
+      "Paste one email address or a batch of addresses into the input.",
+      "Review how provider specific dot and plus rules rewrite each address.",
+      "Copy the normalized list for database matching or cleanup scripts."
+    ],
+    "f": [
+      [
+        "Does every email provider ignore dots like Gmail?",
+        "No, dot insensitivity is mainly a Gmail rule; other providers treat dots as distinct characters, so normalizing blindly can merge separate accounts."
+      ],
+      [
+        "Should I overwrite the user typed email in my database?",
+        "Store the exact address the user entered for delivery, and keep the normalized value in a separate indexed column for duplicate checks."
+      ]
+    ]
+  },
+  "mac-address-lookup": {
+    "t": "MAC Address Lookup and OUI Vendor",
+    "d": "Look up hardware manufacturers from MAC addresses using the IEEE OUI prefix locally. Private browser lookup with zero uploads or tracking.",
+    "k": [
+      "mac address lookup",
+      "oui vendor lookup",
+      "find mac manufacturer",
+      "mac prefix checker",
+      "ieee oui database"
+    ],
+    "i": "Paste a MAC address from DHCP logs, router tables, or packet captures to identify the hardware vendor behind its OUI prefix. Lookups run client side against bundled prefix data so internal network inventories stay private.",
+    "s": [
+      "Enter a full MAC address or its first six hex characters.",
+      "Use colons, spaces, dots, or plain hex digits.",
+      "Read the registered manufacturer and OUI vendor details returned below."
+    ],
+    "f": [
+      [
+        "Why does a phone or laptop show no vendor match?",
+        "Modern iOS, Android, Windows, and macOS devices randomize MAC addresses on Wi Fi networks by setting the locally administered bit, which has no IEEE vendor entry."
+      ],
+      [
+        "How many characters define the OUI vendor prefix?",
+        "The first three bytes, or six hexadecimal digits, identify the organization registered with IEEE."
+      ]
+    ]
+  },
+  "mac-address-generator": {
+    "t": "MAC Address Generator with Custom OUI",
+    "d": "Generate random valid MAC addresses with optional custom OUI prefixes, casing, and separators. Fast local tool for virtual labs and testing.",
+    "k": [
+      "mac address generator",
+      "random mac address",
+      "custom oui generator",
+      "virtual mac address",
+      "generate mac hex"
+    ],
+    "i": "Produce batches of properly formatted unicast MAC addresses for virtual machines, lab routers, or unit tests. Pin a custom OUI prefix when needed and pick colon, dot, or raw hex formatting without leaving your browser.",
+    "s": [
+      "Set how many MAC addresses you want to create.",
+      "Optionally enter a starting OUI prefix and pick uppercase, lowercase, and separator style.",
+      "Copy the generated list into your hypervisor, simulator, or test fixtures."
+    ],
+    "f": [
+      [
+        "Can I supply a custom prefix for a specific vendor lab?",
+        "Yes, enter the first bytes of the address and the generator fills only the remaining trailing octets randomly."
+      ],
+      [
+        "Will generated addresses collide with real hardware?",
+        "On isolated labs collisions are rare, yet you should check the locally administered bit if you want to guarantee an address is not assigned to a global vendor."
+      ]
+    ]
+  },
+  "ipv6-ula-generator": {
+    "t": "IPv6 ULA Generator for RFC 4193",
+    "d": "Generate RFC 4193 IPv6 Unique Local Addresses in the fd00::/8 range from a MAC address and timestamp. Runs offline in your browser.",
+    "k": [
+      "ipv6 ula generator",
+      "rfc 4193 generator",
+      "unique local address",
+      "fd00 ipv6 prefix",
+      "private ipv6 subnet"
+    ],
+    "i": "Compute globally unique private IPv6 prefixes inside fd00::/8 using the RFC 4193 algorithm seeded from a timestamp and MAC address. Use the output prefix for home labs, VPN tunnels, or internal site routing without colliding subnets.",
+    "s": [
+      "Enter a MAC address from a local interface or lab machine.",
+      "Trigger generation to hash the current NTP style timestamp with your interface ID.",
+      "Copy the resulting /48 prefix, first /64 subnet, and block range."
+    ],
+    "f": [
+      [
+        "Why use RFC 4193 ULA instead of fe80 link local addresses?",
+        "Link local addresses only work on a single network segment, whereas ULA prefixes can be routed across VLANs, tunnels, and internal offices."
+      ],
+      [
+        "Why not pick fd00::/64 by hand?",
+        "Hardcoding a predictable prefix raises collision risk when merging two networks or connecting over VPN; hashing produces a pseudo random 40 bit global ID."
+      ]
+    ]
+  },
+  "eta-calculator": {
+    "t": "ETA Calculator, Duration and Finish Time",
+    "d": "Estimate remaining duration and exact clock finish time from workload size and processing rate. Runs locally in your browser with zero signup.",
+    "k": [
+      "eta calculator",
+      "completion time calculator",
+      "duration estimator",
+      "download eta calculator",
+      "progress time left"
+    ],
+    "i": "Enter total items, units completed per interval, and a start time to calculate how long a job will take and the exact clock time it wraps up. Handy for migrations, uploads, renders, and batch scripts.",
+    "s": [
+      "Enter the total amount of work and when the job started.",
+      "Set how many units finish per time span such as items per minute.",
+      "Read the projected total duration and exact completion timestamp."
+    ],
+    "f": [
+      [
+        "Can I use this for file downloads or data migrations?",
+        "Yes, treat megabytes or database rows as units and enter your observed transfer rate to forecast the finish time."
+      ],
+      [
+        "Does the estimate account for slowdowns or retries?",
+        "It assumes a steady linear rate, so add a small buffer when network throttling, disk flushes, or API limits fluctuate."
+      ]
+    ]
+  },
+  "benchmark-builder": {
+    "t": "Benchmark Builder and Stats Table",
+    "d": "Compare runtime samples with mean, variance, and copy ready Markdown tables. Runs locally in your browser with zero uploads or accounts.",
+    "k": [
+      "benchmark builder",
+      "runtime stats calculator",
+      "benchmark markdown table",
+      "mean variance samples",
+      "compare benchmark runs"
+    ],
+    "i": "Paste timing measurements across multiple implementations to compute averages, spread, and relative comparisons side by side. Export the summary straight to Markdown for pull requests, RFCs, or engineering notes.",
+    "s": [
+      "Add one suite per implementation or test scenario.",
+      "Enter your measured duration samples for each suite.",
+      "Copy the calculated mean, variance, and Markdown table into your doc."
+    ],
+    "f": [
+      [
+        "How many samples should I record per suite?",
+        "Collect at least five to ten runs after warming up caches so a single garbage collection pause does not skew the average."
+      ],
+      [
+        "What does variance tell me about a benchmark?",
+        "Low variance means timings cluster tightly together, while high variance signals noisy hardware, background tasks, or thermal throttling."
+      ]
+    ]
+  },
+  "string-obfuscator": {
+    "t": "String Obfuscator and Secret Masker",
+    "d": "Mask API keys, tokens, emails, and IDs while keeping chosen leading or trailing characters visible. Runs locally with zero data uploads.",
+    "k": [
+      "string obfuscator",
+      "mask sensitive string",
+      "redact api key",
+      "obfuscate text online",
+      "hide characters tool"
+    ],
+    "i": "Redact tokens, account numbers, or personal identifiers for screenshots, bug reports, and documentation while preserving enough prefix or suffix context to recognize the record. Everything executes inside your browser tab.",
+    "s": [
+      "Paste the sensitive string you need to partially mask.",
+      "Set how many starting and ending characters to leave visible and choose whether to keep spaces.",
+      "Copy the obfuscated text into your ticket, slide deck, or log snippet."
+    ],
+    "f": [
+      [
+        "Is obfuscated text safe to share as a reversible secret?",
+        "Masking replaces characters visually and is one way inside the output; still rotate any live credential if you ever share enough characters to guess it."
+      ],
+      [
+        "Can I preserve spacing inside multi word names or card numbers?",
+        "Yes, toggle the keep spaces option so word boundaries stay intact while every inner character turns into a mask symbol."
+      ]
+    ]
+  },
+  "numeronym-generator": {
+    "t": "Numeronym Generator like i18n and k8s",
+    "d": "Shorten long technical terms into compact numeronyms like i18n, l10n, and k8s instantly. Runs in your browser with no signup or upload.",
+    "k": [
+      "numeronym generator",
+      "i18n abbreviation maker",
+      "k8s numeronym tool",
+      "word shortener count",
+      "create numeronym"
+    ],
+    "i": "Convert any word into a classic first letter, middle character count, last letter abbreviation used across software engineering docs. Works instantly on product names, internal codenames, or long localization terms.",
+    "s": [
+      "Type the word or phrase you want to abbreviate.",
+      "Inspect the generated numeronym showing the inner letter count.",
+      "Copy the short label for docs, repo names, or slide headers."
+    ],
+    "f": [
+      [
+        "What counts toward the middle number?",
+        "The number equals the total characters sitting between the first and last letter, which is why Kubernetes yields k8s and internationalization yields i18n."
+      ],
+      [
+        "What happens to very short words?",
+        "Words with three or fewer letters stay unchanged because shortening them saves zero space."
+      ]
+    ]
+  },
+  "ascii-text-drawer": {
+    "t": "ASCII Art Text Generator with FIGlet",
+    "d": "Generate big ASCII banner text using over 300 FIGlet fonts right in your browser. Customize width and copy plain text art with no signup.",
+    "k": [
+      "ascii art generator",
+      "figlet text generator",
+      "ascii banner maker",
+      "cli header generator",
+      "text to ascii art"
+    ],
+    "i": "Render terminal banners, README headers, and CLI startup logos from over 300 classic FIGlet fonts without installing command line packages. Adjust width, switch styles on the fly, and copy clean monospace output.",
+    "s": [
+      "Type the banner text you want to render.",
+      "Pick a FIGlet font and tune the maximum line width.",
+      "Copy the finished ASCII block into a comment, README, or terminal script."
+    ],
+    "f": [
+      [
+        "Why does wide ASCII art look broken inside narrow terminals?",
+        "If lines exceed the terminal column width they wrap mid glyph, so cap the width at 80 columns for safe display in CLI tools and code headers."
+      ],
+      [
+        "Do FIGlet fonts work inside code comments?",
+        "Yes, wrap the output inside a block comment or triple backtick fenced block so proportional fonts never distort character spacing."
+      ]
+    ]
+  },
+  "phone-parser-and-formatter": {
+    "t": "Phone Number Parser and Formatter",
+    "d": "Parse, validate, and format international phone numbers to E.164, national, and URI styles locally. Zero uploads and no tracking.",
+    "k": [
+      "phone number parser",
+      "format phone number",
+      "e164 phone validator",
+      "international phone format",
+      "validate phone online"
+    ],
+    "i": "Inspect any phone number against a chosen country code to verify validity, detect mobile or landline type, and export E.164, national, or tel URI formats. Everything evaluates locally inside your browser without querying lookup services.",
+    "s": [
+      "Pick the default country calling code for the number.",
+      "Paste the raw phone number with or without punctuation.",
+      "Copy the normalized E.164, international, national, or URI format."
+    ],
+    "f": [
+      [
+        "What is E.164 format?",
+        "E.164 is the standard international phone format containing a plus sign, country code, and subscriber digits with no spaces or symbols, up to 15 digits total."
+      ],
+      [
+        "Does a valid format prove the phone line is active?",
+        "No, validation checks official numbering plan patterns and digit length rules; it does not ping carrier networks or check if a SIM is live."
+      ]
+    ]
+  },
+  "iban-validator-and-parser": {
+    "t": "IBAN Validator, Parser and QR Check",
+    "d": "Validate IBAN checksums, extract BBAN, bank code, and account fields, and flag QR IBAN numbers. Runs privately in your browser.",
+    "k": [
+      "iban validator",
+      "iban parser",
+      "check iban checksum",
+      "qr iban checker",
+      "extract bban"
+    ],
+    "i": "Verify international bank account numbers using the MOD 97 checksum algorithm while breaking out the country code, BBAN, bank identifier, and Swiss QR IBAN status. Validation runs strictly locally so account numbers stay private.",
+    "s": [
+      "Paste the IBAN with or without spaces into the validator.",
+      "Confirm whether the length and MOD 97 checksum pass.",
+      "Read the extracted BBAN, bank code, account segment, and QR IBAN flag."
+    ],
+    "f": [
+      [
+        "What is a Swiss QR IBAN?",
+        "It is a special IBAN variant in Switzerland and Liechtenstein with a QR IID between 30000 and 31999 used specifically for QR bill payment references."
+      ],
+      [
+        "Does a passing IBAN checksum guarantee the account exists?",
+        "No, passing MOD 97 only confirms the number has no typos in its structure and check digits; only the bank can confirm an open account."
+      ]
+    ]
+  }
+}

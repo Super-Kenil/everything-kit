@@ -1,0 +1,2756 @@
+{
+  "photo-editor": {
+    "t": "Online Photo Editor with Layers and Filters",
+    "d": "Edit photos right in your browser with crop, color adjustments, filters, annotations, and layers. Export clean results locally without uploading files.",
+    "k": [
+      "online photo editor",
+      "edit photo in browser",
+      "free image editor",
+      "photo editor with layers",
+      "browser photo editor"
+    ],
+    "i": "Open any photo to crop, tweak exposure and color, add text or shapes, apply filters, and organize edits across layers. Everything runs locally on your device, and you can export the finished picture as PNG, JPEG, or WebP.",
+    "s": [
+      "Drop a photo onto the canvas or pick one from your device.",
+      "Use the crop, adjust, filter, annotate, and layer tools to shape your edit.",
+      "Export the final image in your preferred format and quality setting."
+    ],
+    "f": [
+      [
+        "Does this editor modify my original file on disk?",
+        "No. Your source photo stays untouched, and your finished work saves as a new downloaded image when you export."
+      ],
+      [
+        "Can I keep transparency when editing a PNG graphic?",
+        "Yes. Export as PNG or WebP instead of JPEG so transparent areas and sharp layer edges stay intact."
+      ]
+    ]
+  },
+  "screenshot-studio": {
+    "t": "Screenshot Studio with Frames and Shadows",
+    "d": "Turn plain screenshots into polished visuals with gradient backgrounds, drop shadows, rounded corners, and annotations directly inside your browser.",
+    "k": [
+      "screenshot studio",
+      "beautify screenshot",
+      "screenshot background frame",
+      "screenshot mockup tool",
+      "add shadow to screenshot"
+    ],
+    "i": "Wrap raw screen captures inside clean frames with custom backgrounds, padding, rounded corners, and realistic shadows. Add quick callouts or annotations for docs, release notes, and social posts, then download a crisp high resolution image.",
+    "s": [
+      "Paste a screenshot from your clipboard or upload a PNG or JPG capture.",
+      "Pick a background, adjust padding, corner radius, shadow, and add annotations.",
+      "Download the styled image at full sharpness for posts, slides, or documentation."
+    ],
+    "f": [
+      [
+        "Will my text inside the screenshot stay sharp after framing?",
+        "Yes. Exporting as PNG avoids JPEG compression blur around small UI labels, code blocks, and thin borders."
+      ],
+      [
+        "Are private dashboard screenshots uploaded anywhere?",
+        "No. Framing, shadows, and annotation rendering happen locally inside your browser tab, so sensitive captures stay on your computer."
+      ]
+    ]
+  },
+  "image-compress": {
+    "t": "Image Compressor with Live Quality Preview",
+    "d": "Compress PNG, JPEG, WebP, and AVIF images locally with a live quality preview and size readout. Compare output weight before saving the smaller file.",
+    "k": [
+      "image compressor",
+      "compress image online",
+      "reduce image file size",
+      "image size reducer",
+      "shrink photo locally"
+    ],
+    "i": "Drop in photos or graphics to cut file weight while inspecting the live preview and exact byte savings. Adjust output format, quality, and resize limits until the visual detail and final size hit the balance you want.",
+    "s": [
+      "Upload one or more PNG, JPEG, WebP, or AVIF images from your device.",
+      "Move the quality slider, pick an output format, or set a maximum width.",
+      "Check the preview and saved percentage, then download your compressed image."
+    ],
+    "f": [
+      [
+        "Why does JPEG or WebP shrink photos more than PNG?",
+        "JPEG, WebP, and AVIF use lossy encoding that drops subtle color data your eye barely notices, whereas PNG stays lossless."
+      ],
+      [
+        "Should I resize huge camera photos before lowering quality?",
+        "Yes. Cutting a 4000 pixel photo down to web display width saves far more bytes while keeping edges noticeably cleaner."
+      ]
+    ]
+  },
+  "png-compress": {
+    "t": "PNG Compressor Online with Lossless Option",
+    "d": "Compress PNG files in your browser by stripping metadata and resizing, or switch to WebP or AVIF for smaller lossy output. Preview size before saving.",
+    "k": [
+      "png compress",
+      "compress png",
+      "png compressor",
+      "reduce png size",
+      "shrink png online"
+    ],
+    "i": "Shrink PNG files locally with metadata removal and optional dimension limits while keeping pixel quality completely lossless. When you need much smaller files than lossless PNG allows, switch the export format to WebP or AVIF for lossy compression.",
+    "s": [
+      "Add a PNG image to inspect its original dimensions and byte count.",
+      "Keep PNG for lossless metadata stripping and resizing, or select WebP or AVIF.",
+      "Compare the resulting size against the source file and download the output."
+    ],
+    "f": [
+      [
+        "Does keeping PNG selected apply lossy compression?",
+        "No. Exporting back to PNG stays lossless by stripping metadata and applying optional resize limits, while WebP or AVIF handles lossy shrinking."
+      ],
+      [
+        "Will transparency survive when I export to WebP or AVIF?",
+        "Yes. Both WebP and AVIF support alpha transparency, so logos and UI cutouts keep their clear backgrounds at much lower file sizes."
+      ]
+    ]
+  },
+  "jpg-compress": {
+    "t": "JPG Compressor with Live Quality Slider",
+    "d": "Compress JPEG and JPG photos in your browser with a live quality slider and instant size comparison. Tune output weight cleanly without server uploads.",
+    "k": [
+      "jpg compress",
+      "compress jpg",
+      "jpeg compressor",
+      "reduce jpeg size",
+      "shrink jpg photo"
+    ],
+    "i": "Dial down JPEG and JPG photo sizes while watching fine textures and exact kilobyte savings update right away. It works locally in your browser, so personal photos, product shots, and scanned documents never leave your device.",
+    "s": [
+      "Select a JPG or JPEG photo from your computer or phone.",
+      "Slide the quality control while watching artifacts and the updated byte count.",
+      "Download the smaller JPG file once quality and file size match your target."
+    ],
+    "f": [
+      [
+        "What quality setting usually looks best for web photos?",
+        "A range around 75 to 85 cuts most of the file weight while keeping skin tones, foliage, and skies clean to the eye."
+      ],
+      [
+        "Does compressing a JPG repeatedly hurt image quality?",
+        "Yes. Each lossy save discards more detail, so always compress once from the highest quality original you have."
+      ]
+    ]
+  },
+  "webp-compress": {
+    "t": "WebP Compressor with Resize Controls",
+    "d": "Reduce WebP file sizes in your browser using a live quality preview and optional resize caps. Check exact byte savings before downloading the result.",
+    "k": [
+      "webp compress",
+      "compress webp",
+      "webp compressor",
+      "reduce webp size",
+      "optimize webp online"
+    ],
+    "i": "Trim oversized WebP assets for faster page loads using live quality feedback and optional maximum dimensions. Everything processes locally on your machine, keeping transparency intact when needed and avoiding extra quality loss from unnecessary reuploads.",
+    "s": [
+      "Open a WebP image to review its current size and pixel dimensions.",
+      "Lower the quality slider or cap the width to trim extra megabytes.",
+      "Check the visual preview and save the lighter WebP file."
+    ],
+    "f": [
+      [
+        "Why did a heavily compressed WebP get bigger when saved again?",
+        "Reencoding at a higher quality than the source adds data without restoring lost detail, so stop below the original weight."
+      ],
+      [
+        "Does WebP compression keep transparent regions?",
+        "Yes. Transparent pixels remain clear as long as you stay on WebP instead of converting to JPEG."
+      ]
+    ]
+  },
+  "avif-compress": {
+    "t": "AVIF Compressor with Before and After View",
+    "d": "Compress AVIF images privately inside your browser with live quality tuning and a before and after preview. Cut heavy photo weight without any upload.",
+    "k": [
+      "avif compress",
+      "compress avif",
+      "avif compressor",
+      "reduce avif size",
+      "shrink avif online"
+    ],
+    "i": "Fine tune AVIF image compression locally with a quality slider and side by side before and after comparison. AVIF packs strong visual fidelity into tiny files, making it ideal for hero banners, galleries, and high density displays.",
+    "s": [
+      "Drop an AVIF image into the workspace to load the source preview.",
+      "Adjust the quality level and inspect the before and after comparison.",
+      "Download the newly compressed AVIF file when the balance looks sharp."
+    ],
+    "f": [
+      [
+        "Why can AVIF encoding feel slower than JPG?",
+        "AVIF uses more advanced compression math to squeeze more detail into fewer bytes, so encoding larger photos takes a few extra seconds."
+      ],
+      [
+        "Do modern browsers display compressed AVIF files reliably?",
+        "Yes. Current Chrome, Firefox, Safari, and Edge releases render AVIF natively, including transparency for web graphics."
+      ]
+    ]
+  },
+  "image-convert": {
+    "t": "Image Converter for PNG, JPEG, WebP, AVIF",
+    "d": "Convert images between PNG, JPEG, WebP, and AVIF right in your browser. Adjust quality and download cleanly without sending files to remote servers.",
+    "k": [
+      "image converter",
+      "convert image format",
+      "png jpg webp avif converter",
+      "online image converter",
+      "change image format"
+    ],
+    "i": "Switch any image between PNG, JPEG, WebP, and AVIF using local browser encoding with adjustable quality for lossy targets. Use it to replace heavy screenshots with WebP, prepare universal JPEGs, or keep transparent graphics crisp in PNG.",
+    "s": [
+      "Load an image file you want to convert to a new format.",
+      "Choose PNG, JPEG, WebP, or AVIF and set quality if the target is lossy.",
+      "Download the converted file straight to your device."
+    ],
+    "f": [
+      [
+        "What happens to transparency when converting to JPEG?",
+        "JPEG cannot store an alpha channel, so clear areas are filled with a solid background color instead of staying transparent."
+      ],
+      [
+        "Which format works best for screenshots with sharp text?",
+        "PNG keeps text edges lossless and crisp, while WebP at high quality cuts size with minimal ringing around letters."
+      ]
+    ]
+  },
+  "image-resize": {
+    "t": "Image Resizer by Pixels or Percentage",
+    "d": "Resize images by exact pixels or percentage with aspect ratio lock. Scale photos down cleanly in your browser and export at the dimensions you need.",
+    "k": [
+      "image resizer",
+      "resize image online",
+      "resize photo by pixels",
+      "scale image percentage",
+      "change image dimensions"
+    ],
+    "i": "Change image width and height by exact pixel counts or a percentage scale while keeping proportions locked so subjects never stretch. Ideal for blog thumbnails, email headers, product grids, and strict portal upload size limits.",
+    "s": [
+      "Upload the photo or graphic you want to resize.",
+      "Keep aspect lock enabled and enter your target pixels or scale percentage.",
+      "Pick an export format if needed and download the resized image."
+    ],
+    "f": [
+      [
+        "Will unlocking the aspect ratio distort my image?",
+        "Yes. Changing width and height independently stretches or squashes the subject unless you intend to alter its proportions."
+      ],
+      [
+        "Can resizing upward restore missing camera detail?",
+        "No. Enlarging a small image spreads existing pixels wider and softens edges, so start from a larger file when possible."
+      ]
+    ]
+  },
+  "remove-metadata": {
+    "t": "Remove Image Metadata and EXIF Without Loss",
+    "d": "Strip EXIF, camera model, timestamps, and GPS location tags from images without reencoding pixels. Clean files locally before posting them online.",
+    "k": [
+      "remove image metadata",
+      "strip exif data",
+      "remove gps from photo",
+      "exif remover online",
+      "clean photo metadata"
+    ],
+    "i": "Clear hidden EXIF, GPS coordinates, device info, and capture dates from photos directly in your browser without reencoding the underlying image data. Because pixels stay untouched, you protect your privacy with zero added compression loss.",
+    "s": [
+      "Drop a photo containing camera or location metadata into the tool.",
+      "Review or confirm removal of embedded EXIF and GPS headers.",
+      "Download the scrubbed copy with identical pixel quality."
+    ],
+    "f": [
+      [
+        "Does removing metadata lower image sharpness or color quality?",
+        "No. Only the metadata header blocks are stripped, leaving the actual pixel payload untouched with no reencoding loss."
+      ],
+      [
+        "What details can hide inside a phone photo?",
+        "Phone shots often store exact GPS coordinates, capture time, lens model, software version, and sometimes an embedded thumbnail."
+      ]
+    ]
+  },
+  "image-crop": {
+    "t": "Image Cropper with Custom Aspect Ratios",
+    "d": "Crop images to freeform bounds or common aspect ratios right in your browser. Frame subjects cleanly and export your cut photo with no upload required.",
+    "k": [
+      "image cropper",
+      "crop image online",
+      "crop photo aspect ratio",
+      "cut image size",
+      "free photo cropper"
+    ],
+    "i": "Trim away distracting edges or lock the frame to preset ratios for profiles, banners, cards, and social feeds. Adjust the crop rectangle directly over the preview and download the trimmed picture straight from your browser.",
+    "s": [
+      "Upload the image you want to trim or reframe.",
+      "Pick a preset aspect ratio or drag the handles for a freeform crop.",
+      "Confirm the framing and export the cropped image."
+    ],
+    "f": [
+      [
+        "Does cropping shrink resolution or lower clarity?",
+        "The remaining pixels stay at their original sharpness; the total dimensions simply match the rectangle you kept."
+      ],
+      [
+        "Can I crop a PNG without losing transparency?",
+        "Yes. Choose PNG or WebP when exporting so transparent edges around your cropped subject stay clear."
+      ]
+    ]
+  },
+  "image-rotate": {
+    "t": "Image Rotator, Flipper, and Straightener",
+    "d": "Rotate photos 90 degrees, flip horizontally or vertically, or straighten tilted horizons in your browser. Save the corrected image locally in seconds.",
+    "k": [
+      "image rotator",
+      "rotate image online",
+      "straighten tilted photo",
+      "flip and rotate photo",
+      "turn photo upright"
+    ],
+    "i": "Fix sideways phone shots, mirror selfies, or level crooked horizons with exact degree rotation and quick flip controls. Processing happens locally on your device, and you can export a clean upright copy in your chosen format.",
+    "s": [
+      "Select the sideways or tilted image you need to fix.",
+      "Use 90 degree turns, flip buttons, or the straighten angle control.",
+      "Inspect the aligned preview and download the corrected image."
+    ],
+    "f": [
+      [
+        "Why do some photos look sideways on certain websites?",
+        "Some viewers ignore the EXIF orientation tag inside a JPEG; rotating and exporting writes the pixels upright for every app."
+      ],
+      [
+        "Will straightening by a few degrees leave blank corners?",
+        "Tilting a rectangle creates angled edges, so you either keep transparent corners in PNG or crop inward to a clean frame."
+      ]
+    ]
+  },
+  "image-metadata": {
+    "t": "Image Metadata Viewer for EXIF and GPS",
+    "d": "Inspect EXIF tags, camera settings, GPS coordinates, and pixel dimensions right in your browser. Check hidden image details without uploading files.",
+    "k": [
+      "image metadata viewer",
+      "exif viewer online",
+      "check photo gps data",
+      "view camera settings photo",
+      "inspect image info"
+    ],
+    "i": "Read embedded EXIF details including camera make, lens, shutter speed, ISO, timestamps, GPS coordinates, and raw dimensions directly from an image file. Everything parses locally in your browser so private photos stay strictly on your machine.",
+    "s": [
+      "Drop any JPEG, PNG, or WebP file into the metadata reader.",
+      "Browse the decoded dimensions, camera settings, dates, and location tags.",
+      "Copy any field you need or clear metadata separately before sharing."
+    ],
+    "f": [
+      [
+        "Why do screenshots and downloaded social images show few tags?",
+        "Screenshot tools save minimal headers, and social platforms usually strip EXIF and GPS data automatically on upload."
+      ],
+      [
+        "Does viewing a photo reveal its exact capture location?",
+        "If GPS tags are present in the file, yes, you can read the latitude and longitude stored by the camera or phone."
+      ]
+    ]
+  },
+  "image-optimizer": {
+    "t": "Image Optimizer for Fast One Click WebP",
+    "d": "Optimize images for websites with one click WebP conversion and smart sizing right in your browser. Cut page weight quickly with zero server uploads.",
+    "k": [
+      "image optimizer",
+      "optimize images for web",
+      "one click webp optimizer",
+      "web image compression",
+      "speed up website images"
+    ],
+    "i": "Prepare photos and graphics for fast web delivery by converting them to lean WebP files with sensible defaults in a single pass. You get lighter downloads for faster Largest Contentful Paint without digging through complex encoder flags.",
+    "s": [
+      "Drop your website photo or UI asset into the optimizer.",
+      "Run the one click WebP optimization and review the size reduction.",
+      "Download the ready to upload WebP asset for your site."
+    ],
+    "f": [
+      [
+        "Why does WebP help web pages load faster?",
+        "WebP usually cuts file size sharply compared to equivalent PNG or JPEG files, reducing download time on mobile connections."
+      ],
+      [
+        "Will older email clients display WebP images properly?",
+        "Some older desktop email apps lack WebP support, so stick with JPEG or PNG for newsletters and use WebP on web pages."
+      ]
+    ]
+  },
+  "batch-resize": {
+    "t": "Batch Image Resizer for Dozens of Photos",
+    "d": "Resize dozens of images at once inside your browser with consistent pixel or percentage targets. Download all resized files together cleanly as a ZIP.",
+    "k": [
+      "batch resize images",
+      "bulk image resizer",
+      "resize multiple photos",
+      "resize folder of images",
+      "mass image resize"
+    ],
+    "i": "Apply one consistent width, height, or percentage scale across an entire set of product photos, blog thumbnails, or gallery shots at once. Everything runs locally on your computer, and finished files bundle neatly into a single ZIP download.",
+    "s": [
+      "Select or drag dozens of images into the batch queue.",
+      "Choose your target width, height limit, or percentage and export format.",
+      "Run the batch and download every resized file in one ZIP archive."
+    ],
+    "f": [
+      [
+        "What happens when portrait and landscape images are mixed?",
+        "Setting a maximum dimension or fit rule scales each photo proportionally so tall and wide shots keep their natural shapes."
+      ],
+      [
+        "Is there a server upload limit for large image batches?",
+        "No files are uploaded at all; practical batch size only depends on your device memory and browser tab resources."
+      ]
+    ]
+  },
+  "batch-convert": {
+    "t": "Batch Image Converter to One Format",
+    "d": "Convert multiple images into PNG, JPEG, WebP, or AVIF at once inside your browser. Skip manual saving and grab every converted file as a single ZIP.",
+    "k": [
+      "batch image converter",
+      "bulk convert images",
+      "convert multiple images",
+      "mass image format converter",
+      "convert photos to webp bulk"
+    ],
+    "i": "Turn an entire stack of mixed image formats into one uniform target format in a single browser session. Set your output type and quality once, process every queued image locally, and download all results together.",
+    "s": [
+      "Drop a group of PNG, JPEG, WebP, or AVIF files into the converter.",
+      "Pick one output format and adjust the shared quality slider if needed.",
+      "Convert the queue and download the finished images as a ZIP file."
+    ],
+    "f": [
+      [
+        "Will mixed filenames stay easy to tell apart after converting?",
+        "Yes. Each converted file keeps its original base name and updates only the file extension to match the new format."
+      ],
+      [
+        "Can I batch convert transparent PNGs to WebP safely?",
+        "Yes. WebP keeps alpha transparency intact across the whole batch while noticeably reducing file sizes compared to PNG."
+      ]
+    ]
+  },
+  "batch-compress": {
+    "t": "Batch Image Compressor for Whole Folders",
+    "d": "Compress an entire folder of images right in your browser with shared quality and size settings. Save disk space and grab the compressed batch as a ZIP.",
+    "k": [
+      "batch image compressor",
+      "bulk compress images",
+      "compress multiple photos",
+      "compress folder of images",
+      "mass image compression"
+    ],
+    "i": "Shrink dozens of photos or website assets together using one shared quality preset and optional resize limit. Your files stay on your device from start to finish, making it fast to prep galleries, ecommerce catalogs, or client decks.",
+    "s": [
+      "Add a whole folder or multi selection of images to the queue.",
+      "Set your target quality level, output format, or maximum dimension.",
+      "Process the batch and download all compressed images in one ZIP."
+    ],
+    "f": [
+      [
+        "Should I check one sample before compressing a huge catalog?",
+        "Yes. Testing a single detailed photo first lets you confirm the quality slider preserves textures before running the entire set."
+      ],
+      [
+        "How are savings calculated across mixed image sizes?",
+        "You see per file size reductions alongside total output weight, which helps spot outliers that still need resizing."
+      ]
+    ]
+  },
+  "image-redact": {
+    "t": "Blur and Redact Sensitive Image Areas",
+    "d": "Blur or redact faces, names, emails, and account numbers before sharing screenshots. Hide private details locally inside your browser before exporting.",
+    "k": [
+      "blur and redact image",
+      "redact screenshot online",
+      "hide faces in photo",
+      "blur sensitive text image",
+      "black out image info"
+    ],
+    "i": "Cover confidential text, faces, license plates, or billing totals on screenshots and photos using blur or solid redaction blocks. Processing runs locally so unredacted copies never hit a remote server, and exporting flattens the mask permanently.",
+    "s": [
+      "Open the screenshot or photo containing private details.",
+      "Draw blur or solid cover regions over faces, names, or sensitive numbers.",
+      "Export the flattened image so the hidden regions cannot be peeled back."
+    ],
+    "f": [
+      [
+        "Is solid black redaction safer than blur for secret text?",
+        "Yes. Heavy solid blocks destroy the underlying pixels completely, whereas light blur can sometimes be guessed from letter shapes."
+      ],
+      [
+        "Can someone undo the redaction in the downloaded PNG or JPG?",
+        "No. Exported PNG and JPEG files flatten everything into a single pixel layer, so original text underneath is gone."
+      ]
+    ]
+  },
+  "image-pixelate": {
+    "t": "Pixelate Selected Areas of an Image",
+    "d": "Pixelate specific faces, usernames, or objects in any image directly in your browser. Adjust block size and download the flattened result locally.",
+    "k": [
+      "pixelate image area",
+      "pixelate face online",
+      "censor photo pixelate",
+      "blur part of image",
+      "pixelate screenshot"
+    ],
+    "i": "Hide selected parts of a photo or screenshot with crisp mosaic blocks while leaving the rest of the frame untouched. Pick your block size carefully for sensitive text and export a flattened PNG or JPEG right from your browser.",
+    "s": [
+      "Upload the image that needs partial censoring or mosaic styling.",
+      "Select the area to cover and increase the pixel block size until unreadable.",
+      "Download the exported copy with the pixelated regions baked in."
+    ],
+    "f": [
+      [
+        "Can large text still be read through small pixel blocks?",
+        "Sometimes yes. For emails, IDs, or passwords, raise the block size until distinct letter patterns vanish or use solid redaction."
+      ],
+      [
+        "Does this keep my unedited image off external servers?",
+        "Yes. Selection masking and mosaic rendering happen strictly inside your browser tab with no file uploads."
+      ]
+    ]
+  },
+  "image-split": {
+    "t": "Image Splitter into Custom Grid Tiles",
+    "d": "Split any image into an even grid of rows and columns right in your browser. Create carousel slices, sprite tiles, or printable poster panels cleanly.",
+    "k": [
+      "image splitter",
+      "split image into grid",
+      "slice image into tiles",
+      "cut photo into squares",
+      "instagram grid splitter"
+    ],
+    "i": "Cut a single picture into exact rows and columns of evenly sized tiles for social carousels, game maps, or large multi sheet prints. Preview the cut lines across your image before saving every tile cleanly.",
+    "s": [
+      "Upload the wide or tall image you want to divide.",
+      "Set the number of rows and columns and inspect the grid overlay.",
+      "Download the individual cropped tile images from the output list."
+    ],
+    "f": [
+      [
+        "What if the width does not divide evenly by my column count?",
+        "The splitter distributes pixels cleanly across the grid edges so tiles line up smoothly without wide missing strips."
+      ],
+      [
+        "Which format keeps cut tile edges sharp for UI or pixel art?",
+        "Export tiles as PNG so edges stay lossless with zero compression artifacts where neighboring slices meet."
+      ]
+    ]
+  },
+  "image-combine": {
+    "t": "Image Combiner Side by Side or Stacked",
+    "d": "Combine two or more images side by side or stacked vertically inside your browser. Build quick comparisons and collages with clean spacing controls.",
+    "k": [
+      "image combiner",
+      "combine images side by side",
+      "merge photos online",
+      "join images vertically",
+      "stitch two photos"
+    ],
+    "i": "Join multiple photos or screenshots horizontally into a strip or vertically into a column with optional spacing and background fill. Use it for product comparisons, step sequences, or before and after graphics without opening heavy design apps.",
+    "s": [
+      "Upload two or more images and place them in the order you want.",
+      "Choose side by side or stacked layout and adjust gap or background.",
+      "Preview the merged canvas and download the combined image."
+    ],
+    "f": [
+      [
+        "What happens when combining photos of different heights?",
+        "The combiner aligns them onto a shared canvas so nothing gets clipped; adjust sizing or background color to balance the edges."
+      ],
+      [
+        "Should I save combined screenshots as PNG or JPG?",
+        "Use PNG for UI captures containing text and icons, and JPG or WebP when joining large camera photographs."
+      ]
+    ]
+  },
+  "contact-sheet": {
+    "t": "Contact Sheet Maker with Captioned Grid",
+    "d": "Arrange dozens of photos into a printable captioned contact sheet right in your browser. Customize columns, spacing, and labels for quick review proofs.",
+    "k": [
+      "contact sheet maker",
+      "photo contact sheet",
+      "image grid with captions",
+      "thumbnail sheet generator",
+      "printable photo index"
+    ],
+    "i": "Lay out a full set of images in a tidy labeled grid so clients, editors, or teams can review selections at a glance. Adjust column count, padding, background, and captions locally before saving one high resolution proof sheet.",
+    "s": [
+      "Upload the set of images you want arranged on one proof sheet.",
+      "Configure grid columns, spacing, background tone, and filename captions.",
+      "Generate and download the complete contact sheet image."
+    ],
+    "f": [
+      [
+        "What works best for the caption text under each thumbnail?",
+        "Using short filenames or sequence numbers makes it easy for reviewers to call out exact frames during feedback."
+      ],
+      [
+        "Can a contact sheet hold mixed landscape and portrait shots?",
+        "Yes. Each image fits neatly inside its grid cell so vertical and horizontal frames stay readable without awkward cropping."
+      ]
+    ]
+  },
+  "color-extractor": {
+    "t": "Color Extractor from Any Image Online",
+    "d": "Extract dominant colors from any photo or logo directly in your browser. Copy exact HEX values fast to build matching designs, slides, and themes.",
+    "k": [
+      "color extractor",
+      "extract colors from image",
+      "get hex from image",
+      "dominant color finder",
+      "photo color picker"
+    ],
+    "i": "Analyze any uploaded picture to uncover its most prominent colors and balanced accent tones in seconds. Copy individual HEX codes or full sets directly for brand matching, slide decks, UI mockups, and illustration references.",
+    "s": [
+      "Drop a photo, logo, or screenshot into the color extractor.",
+      "Inspect the dominant swatch cards pulled automatically from the image.",
+      "Click any swatch to copy its color code into your clipboard."
+    ],
+    "f": [
+      [
+        "Why do the extracted colors differ slightly from a single pixel click?",
+        "The extractor clusters similar pixels across the whole image to find representative tones rather than one noisy speck."
+      ],
+      [
+        "Do large photos take long to scan for dominant hues?",
+        "No. Images are analyzed locally at a fast sampling resolution inside your browser so palettes appear almost immediately."
+      ]
+    ]
+  },
+  "image-palette": {
+    "t": "Color Palette Generator from Image to CSS",
+    "d": "Turn any photo into a CSS ready color palette right in your browser. Inspect swatches and copy HEX codes or CSS custom properties for your project.",
+    "k": [
+      "palette from image",
+      "image to css palette",
+      "color palette generator",
+      "photo color scheme",
+      "extract css variables from image"
+    ],
+    "i": "Build a usable design palette straight from a reference photo, brand banner, or artwork with copyable CSS variables. It picks cohesive colors locally in your browser so you can drop the generated theme right into stylesheets.",
+    "s": [
+      "Upload a reference image with the mood or brand colors you like.",
+      "Review the generated swatches and adjust the palette if offered.",
+      "Copy the ready CSS variables or individual color values into your code."
+    ],
+    "f": [
+      [
+        "Are extracted image colors guaranteed to pass text contrast checks?",
+        "No. Always verify foreground and background pairs against WCAG contrast targets before shipping buttons or body copy."
+      ],
+      [
+        "Does a photo with a white background skew the palette?",
+        "Large flat backgrounds can dominate clustering, so cropping tightly around the main subject produces richer accent swatches."
+      ]
+    ]
+  },
+  "image-dimensions": {
+    "t": "Image Dimensions, Ratio, and Megapixels",
+    "d": "Check exact image width, height, aspect ratio, and megapixel count inside your browser. Inspect pixel sizes quickly without uploading any files.",
+    "k": [
+      "image dimensions checker",
+      "check image size pixels",
+      "image aspect ratio finder",
+      "photo megapixel calculator",
+      "get image resolution"
+    ],
+    "i": "Read an image file's exact pixel width, height, simplified aspect ratio, megapixel count, and file weight in one glance. Helpful for verifying banner specs, app store assets, print readiness, and responsive layout breakpoints.",
+    "s": [
+      "Select or drag an image file into the dimension checker.",
+      "Read its width, height, aspect ratio, megapixels, and file size.",
+      "Use the exact numbers to verify upload specs or plan a crop or resize."
+    ],
+    "f": [
+      [
+        "Does high megapixel count always mean sharp focus?",
+        "No. Megapixels measure total pixel count only; motion blur, soft lenses, or heavy compression can still reduce sharpness."
+      ],
+      [
+        "Can this check dimensions without altering the original file?",
+        "Yes. It reads image headers and canvas size locally without editing, resaving, or uploading the source file."
+      ]
+    ]
+  },
+  "image-compare": {
+    "t": "Image Compare Slider and Difference View",
+    "d": "Compare two images with an interactive slider or pixel difference view right in your browser. Spot compression artifacts and subtle edits immediately.",
+    "k": [
+      "image compare",
+      "compare two images",
+      "before and after slider",
+      "image diff tool",
+      "pixel difference checker"
+    ],
+    "i": "Load two versions of an image to drag a split slider across them or inspect a highlighted pixel difference view. Useful for testing compression quality, verifying design updates, checking color grades, and spotting tiny retouching changes.",
+    "s": [
+      "Load the original image on one side and the edited or compressed version on the other.",
+      "Switch between the draggable split slider and the difference view mode.",
+      "Zoom in on edges, gradients, or text to spot subtle visual shifts."
+    ],
+    "f": [
+      [
+        "What does the difference view highlight when images match?",
+        "Identical pixels cancel out cleanly, while changed areas light up so even faint JPEG banding or shifts stand out."
+      ],
+      [
+        "Do both images need the exact same pixel dimensions?",
+        "Matching dimensions produce the cleanest pixel diff; resized images are still easiest to judge using the split slider."
+      ]
+    ]
+  },
+  "image-watermark": {
+    "t": "Add Text Watermark to One or Many Images",
+    "d": "Stamp custom text watermarks across one image or an entire batch inside your browser. Adjust opacity, size, angle, and placement before downloading.",
+    "k": [
+      "image watermark",
+      "add watermark to photo",
+      "text watermark generator",
+      "batch watermark images",
+      "protect photos watermark"
+    ],
+    "i": "Place subtle or tiled text watermarks across proofs, product listings, or portfolio images directly in your browser. Control font size, opacity, angle, and position across a single picture or apply the same stamp across a full batch.",
+    "s": [
+      "Upload one photo or multiple images you want to mark.",
+      "Enter your watermark text and adjust size, opacity, color, angle, and position.",
+      "Preview the placement and download the watermarked image or batch."
+    ],
+    "f": [
+      [
+        "Where should a watermark sit so it stays hard to crop out?",
+        "Placing a faint diagonal or tiled watermark across the main subject makes casual cropping much harder than a corner stamp."
+      ],
+      [
+        "Does watermarking overwrite my clean master copy?",
+        "No. The original file stays untouched on your drive while the stamped copy saves separately."
+      ]
+    ]
+  },
+  "image-filters": {
+    "t": "Image Filters with Noir, Warm, and Matte",
+    "d": "Apply curated photo filters like Noir, Warm, and Matte right in your browser. Preview each film style live and download the graded image locally.",
+    "k": [
+      "image filters",
+      "photo filter editor",
+      "film look photo filter",
+      "warm matte photo filter",
+      "online photo filters"
+    ],
+    "i": "Give everyday snapshots a consistent visual mood using ready film inspired presets such as Noir, Warm, and Matte. Preview looks instantly inside your browser tab and adjust intensity until the highlights and shadows feel natural.",
+    "s": [
+      "Drop a photo onto the filter canvas from your device.",
+      "Click through presets like Noir, Warm, and Matte to preview moods.",
+      "Fine tune strength if needed and export the finished filtered image."
+    ],
+    "f": [
+      [
+        "Do these filters alter my original source photo?",
+        "No. Your uploaded image stays unchanged, and downloading creates a fresh image file with the chosen look baked in."
+      ],
+      [
+        "Which format keeps subtle filter fades looking clean?",
+        "JPEG at high quality or WebP works well for photos; PNG is best if you want zero extra compression on graphics."
+      ]
+    ]
+  },
+  "image-effects": {
+    "t": "Image Effects with 21 Creative Filters",
+    "d": "Apply 21 creative effects including duotone, halftone, sketch, emboss, edges, and posterize right in your browser. Export stylized images cleanly.",
+    "k": [
+      "image effects",
+      "photo effects online",
+      "duotone halftone sketch",
+      "creative image filters",
+      "stylize photo browser"
+    ],
+    "i": "Experiment with 21 built in pixel effects ranging from duotone, halftone, and pencil sketch to emboss, edge outlines, and posterize. Process artwork, posters, or profile graphics directly in your browser without installing desktop plugins.",
+    "s": [
+      "Load a photo or illustration you want to stylize.",
+      "Pick any of the 21 effects and adjust its live controls.",
+      "Inspect the preview and download your finished stylized image."
+    ],
+    "f": [
+      [
+        "Can graphic effects make small flat files larger when exported as PNG?",
+        "Yes. Added textures like halftone dots or grain carry more pixel detail than smooth gradients, which raises PNG size."
+      ],
+      [
+        "Which kinds of images respond best to sketch or edge effects?",
+        "Clear high contrast subjects against simple backgrounds produce the cleanest outlines and most recognizable stylized results."
+      ]
+    ]
+  },
+  "grayscale-image": {
+    "t": "Convert Image to Grayscale Black and White",
+    "d": "Convert color photos to clean grayscale black and white inside your browser. Strip hue saturation instantly and download the monochrome image locally.",
+    "k": [
+      "grayscale image",
+      "convert photo to grayscale",
+      "black and white image converter",
+      "make picture black and white",
+      "monochrome photo tool"
+    ],
+    "i": "Transform any color photo or diagram into balanced grayscale using proper luminance weighting so bright yellows and deep blues separate naturally. Great for classic portraits, print ready documents, and clean minimalist blog visuals.",
+    "s": [
+      "Upload the color photo or graphic you want in monochrome.",
+      "Preview the luminance converted grayscale result immediately.",
+      "Download the black and white image in your chosen format."
+    ],
+    "f": [
+      [
+        "Is grayscale smaller in file size than the color version?",
+        "Sometimes slightly for JPEG and WebP, because removing color variation leaves less chroma data for the encoder to store."
+      ],
+      [
+        "What is the difference between grayscale and pure threshold?",
+        "Grayscale preserves smooth shades of gray across shadows and highlights, whereas threshold forces every pixel to solid black or white."
+      ]
+    ]
+  },
+  "sepia-filter": {
+    "t": "Sepia Filter for Warm Vintage Photo Tones",
+    "d": "Add warm vintage sepia tones to any photo directly in your browser. Preview the classic brown monochrome look and save the finished image locally.",
+    "k": [
+      "sepia filter",
+      "add sepia tone",
+      "vintage brown photo filter",
+      "old photo effect online",
+      "sepia image converter"
+    ],
+    "i": "Shift modern digital pictures into nostalgic warm brown tones reminiscent of archival darkroom prints. Apply the sepia matrix straight inside your browser and tweak strength to match subtle warmth or full antique styling.",
+    "s": [
+      "Select the photo you want to warm with a vintage cast.",
+      "Apply the sepia tone and dial the look to suit highlights and shadows.",
+      "Export the styled image to your device in PNG, JPEG, or WebP."
+    ],
+    "f": [
+      [
+        "Does sepia preserve smooth shadow detail from my photo?",
+        "Yes. It shifts hue and tone curves warmly while retaining the full brightness range of your original image."
+      ],
+      [
+        "Which photos work best with a sepia tone?",
+        "Architecture, portraits, street scenes, and textured landscapes tend to carry warm vintage brown tones especially well."
+      ]
+    ]
+  },
+  "invert-image": {
+    "t": "Invert Image Colors to Negative Online",
+    "d": "Invert image colors into a clean negative right in your browser. Flip dark backgrounds to light or inspect color complements without any file upload.",
+    "k": [
+      "invert image colors",
+      "photo negative converter",
+      "flip image colors",
+      "invert png colors",
+      "negative image online"
+    ],
+    "i": "Reverse every red, green, and blue pixel channel to produce an instant color negative of your photo, diagram, or UI asset. Handy for creative poster styling, checking dark mode icon contrast, or previewing inverted film scans.",
+    "s": [
+      "Upload the image or graphic whose colors you want flipped.",
+      "Preview the inverted RGB negative instantaneously on canvas.",
+      "Download the negative image while keeping PNG transparency if present."
+    ],
+    "f": [
+      [
+        "Does inverting colors flip transparent areas to solid?",
+        "No. Only the RGB color channels invert; alpha transparency stays clear when you export as PNG or WebP."
+      ],
+      [
+        "Is color inversion reversible without quality loss?",
+        "If you save as lossless PNG, inverting the result a second time restores your exact original pixel colors."
+      ]
+    ]
+  },
+  "duotone-generator": {
+    "t": "Duotone Effect Generator with Two Colors",
+    "d": "Map photo shadows and highlights to any two custom colors inside your browser. Create bold poster graphics and download the duotone image locally.",
+    "k": [
+      "duotone generator",
+      "duotone effect online",
+      "two color photo effect",
+      "shadow highlight color map",
+      "spotify style duotone"
+    ],
+    "i": "Replace a photo's dark and bright tones with two chosen brand or accent colors for crisp editorial banners, album art, and hero backgrounds. Adjust both shadow and highlight colors live until foreground text reads clearly over the image.",
+    "s": [
+      "Upload a photo with strong light and dark contrast.",
+      "Pick a shadow color and a highlight color to remap the image tones.",
+      "Inspect contrast on the live preview and download your duotone image."
+    ],
+    "f": [
+      [
+        "Which color pairing gives the boldest duotone look?",
+        "Deep saturated shadows paired with bright light highlights maintain strong legibility and avoid muddy midtones."
+      ],
+      [
+        "Do flat low contrast photos look good in duotone?",
+        "Images with clear dark and bright areas always pop more; try increasing contrast first if a photo looks washed out."
+      ]
+    ]
+  },
+  "posterize-image": {
+    "t": "Posterize Image to Fewer Color Levels",
+    "d": "Reduce any photo into bold flat color bands right in your browser. Dial down color levels for screen print art or clean graphic silhouettes.",
+    "k": [
+      "posterize image",
+      "posterize photo online",
+      "reduce color levels",
+      "flat color photo effect",
+      "screen print effect"
+    ],
+    "i": "Quantize smooth color gradients down into a handful of distinct flat steps to mimic silkscreen posters, comic art, and bold vector illustrations. Slide the level count up or down to balance abstraction against recognizable detail.",
+    "s": [
+      "Load a photograph or illustration onto the workspace.",
+      "Lower or raise the color level count to watch banding update live.",
+      "Export the posterized artwork, ideally as PNG to keep flat steps crisp."
+    ],
+    "f": [
+      [
+        "Why should I export posterized art as PNG instead of JPG?",
+        "JPEG adds soft compression smudges along sharp flat color edges, while PNG preserves every posterized band cleanly."
+      ],
+      [
+        "What level count looks closest to a screen print poster?",
+        "Using 3 to 6 levels simplifies photos into bold graphic shapes without turning faces into unreadable blocks."
+      ]
+    ]
+  },
+  "threshold-image": {
+    "t": "Black and White Threshold Image Converter",
+    "d": "Convert images into pure black and white with an adjustable cutoff slider right in your browser. Clean scans, stamps, signatures, and high contrast art.",
+    "k": [
+      "threshold image",
+      "black and white threshold",
+      "binary image converter",
+      "pure black and white photo",
+      "threshold cutoff slider"
+    ],
+    "i": "Turn every pixel strictly black or white based on a tunable brightness cutoff point. Use it to clean faded receipts, prepare crisp laser engraving art, isolate stamped ink, or build bold high contrast stencil graphics.",
+    "s": [
+      "Drop a photo, scan, or line drawing into the tool.",
+      "Slide the threshold cutoff left or right until foreground shapes separate cleanly.",
+      "Save the sharp binary image as PNG for lossless crisp edges."
+    ],
+    "f": [
+      [
+        "How is threshold different from standard grayscale?",
+        "Grayscale keeps smooth midtone shades, while threshold forces every pixel to pure black or pure white with no gray."
+      ],
+      [
+        "Why is PNG best for saving thresholded scans or stencils?",
+        "JPEG blurs sharp black and white transitions with gray halos; PNG locks every edge crisp and exact."
+      ]
+    ]
+  },
+  "emboss-image": {
+    "t": "Emboss Image Effect for Raised Relief Look",
+    "d": "Apply an emboss relief filter to any photo or logo right in your browser. Create carved stone or metallic textures and download the result locally.",
+    "k": [
+      "emboss image",
+      "emboss effect online",
+      "raised relief photo filter",
+      "3d texture photo effect",
+      "carved image filter"
+    ],
+    "i": "Transform edges and textures in a photo into a raised relief surface that looks stamped into clay, foil, or stone. Because processing evaluates neighboring pixel contrast locally, sharp subjects produce crisp directional depth immediately.",
+    "s": [
+      "Upload a photo, logo, or textured graphic to process.",
+      "Apply the emboss filter and fine tune settings if available.",
+      "Download the carved relief image in your preferred output format."
+    ],
+    "f": [
+      [
+        "Which images show the strongest embossed relief?",
+        "Coins, leaves, stone walls, typography, and bold logos stand out clearly because they have crisp internal edges."
+      ],
+      [
+        "Why does an embossed photo look mostly gray?",
+        "Emboss filters flatten smooth areas to neutral gray and highlight only brightness transitions as bright ridges or dark grooves."
+      ]
+    ]
+  },
+  "edge-detection": {
+    "t": "Edge Detection Tool with Sobel Outlines",
+    "d": "Extract crisp outlines from any image using Sobel edge detection inside your browser. Turn photos into structural contours without uploading files.",
+    "k": [
+      "edge detection online",
+      "sobel edge detector",
+      "extract image outlines",
+      "photo contour filter",
+      "image edge finder"
+    ],
+    "i": "Run a Sobel gradient filter over your image to highlight sharp brightness jumps as clean structural outlines. Useful for computer vision previews, stencil prep, architectural studies, or turning photographs into stark line graphics.",
+    "s": [
+      "Upload the photo, diagram, or object shot you want outlined.",
+      "Run Sobel edge detection to view the live contour map.",
+      "Download the outline result as PNG to preserve thin crisp lines."
+    ],
+    "f": [
+      [
+        "Why do noisy low light photos show speckled edges?",
+        "Camera grain creates tiny brightness jumps between adjacent pixels, which the Sobel filter detects as small extra lines."
+      ],
+      [
+        "Is PNG better than JPG for saving thin detected outlines?",
+        "Yes. Thin bright lines on dark backgrounds suffer ringing under JPEG, while PNG renders them cleanly."
+      ]
+    ]
+  },
+  "photo-to-sketch": {
+    "t": "Photo to Pencil Sketch Converter Online",
+    "d": "Turn photos into realistic pencil sketches right in your browser. Generate graphite shading and line art locally without uploading personal pictures.",
+    "k": [
+      "photo to sketch",
+      "photo to pencil sketch",
+      "picture to drawing",
+      "pencil drawing filter",
+      "sketch converter online"
+    ],
+    "i": "Convert portraits, pets, buildings, and travel shots into convincing graphite style drawings with shaded contours and clean paper contrast. Everything renders directly inside your browser so personal portraits stay private on your device.",
+    "s": [
+      "Choose a clear, well lit photo with distinct subjects.",
+      "Apply the pencil sketch effect and inspect lines and shading.",
+      "Save the finished drawing as PNG or high quality JPEG."
+    ],
+    "f": [
+      [
+        "What kind of photo converts into the cleanest pencil sketch?",
+        "Portraits and objects photographed in soft daylight against uncluttered backgrounds give balanced lines without muddy dark patches."
+      ],
+      [
+        "Are my portraits sent to an AI server to generate the sketch?",
+        "No. The sketch effect runs through local image filtering inside your browser tab with no external upload."
+      ]
+    ]
+  },
+  "halftone-generator": {
+    "t": "Halftone Dot Generator for Comic Style Art",
+    "d": "Turn images into classic comic halftone dot screens right in your browser. Adjust dot styling and export crisp retro print graphics locally.",
+    "k": [
+      "halftone generator",
+      "halftone effect online",
+      "comic dot filter",
+      "retro print dots",
+      "photo to halftone"
+    ],
+    "i": "Recreate vintage newspaper, zine, and comic book shading by replacing smooth image tones with patterned dot screens. Larger dots darken shadows while tiny dots preserve light highlights, ready for merch mockups or poster art.",
+    "s": [
+      "Drop a photo or bold graphic into the halftone generator.",
+      "Tune dot size or pattern controls to match the print look you want.",
+      "Export as PNG so every individual circular dot stays razor sharp."
+    ],
+    "f": [
+      [
+        "Why does PNG matter so much for halftone dot art?",
+        "High contrast dot grids confuse JPEG compression and blur round dots together, whereas PNG keeps every circle crisp."
+      ],
+      [
+        "Should I increase contrast before making a halftone screen?",
+        "A slight contrast boost before applying dots helps highlights stay clean white and shadows hold strong visual weight."
+      ]
+    ]
+  },
+  "pixel-art-maker": {
+    "t": "Pixelate Image into Blocky Pixel Art",
+    "d": "Turn any photo into blocky retro pixel art right in your browser. Control pixel scale to build game assets, avatars, and mosaic graphics locally.",
+    "k": [
+      "pixel art maker",
+      "photo to pixel art",
+      "pixelate whole image",
+      "retro pixel converter",
+      "blocky pixel effect"
+    ],
+    "i": "Convert full photographs, icons, or character portraits into crisp chunky pixel art by grouping nearby pixels into uniform square blocks. Great for game prototyping, stream avatars, cross stitch patterns, and nostalgic web graphics.",
+    "s": [
+      "Upload the source photo, illustration, or icon you want pixelated.",
+      "Adjust the block size slider until the pixel grid matches your style.",
+      "Export the result as PNG to keep every square edge completely hard."
+    ],
+    "f": [
+      [
+        "Why do pixelated graphics look blurry when saved as JPG?",
+        "JPEG smooths abrupt square borders between blocks, adding soft smudges. Always save finished pixel art as lossless PNG."
+      ],
+      [
+        "Does this keep transparency on game sprites?",
+        "Yes. When converting transparent PNG sprites and saving back to PNG, empty background areas stay clear."
+      ]
+    ]
+  },
+  "colorize-image": {
+    "t": "Colorize Image with a Single Color Tint",
+    "d": "Tint an entire photo or graphic with one custom color right in your browser. Match brand palettes cleanly and download the colorized image locally.",
+    "k": [
+      "colorize image",
+      "tint image color",
+      "single color photo filter",
+      "monochrome color tint",
+      "recolor photo online"
+    ],
+    "i": "Wash a full photograph, texture, or icon with a single hue while preserving underlying brightness, highlights, and shadow depth. Useful for matching stock photography to a brand accent color or creating cohesive section banners.",
+    "s": [
+      "Upload the photo or monochrome graphic you want to tint.",
+      "Pick a target color and inspect how shadows and bright areas blend.",
+      "Export the tinted copy in PNG, JPEG, or WebP format."
+    ],
+    "f": [
+      [
+        "Will tinting a colorful photo preserve its natural hue differences?",
+        "A uniform tint steers all tones toward your selected hue; grayscale images produce the purest single color wash."
+      ],
+      [
+        "Is this suited for matching icons to a brand color?",
+        "Yes. Tinting dark or neutral assets with one hex value creates fast cohesive graphics across a site or slide deck."
+      ]
+    ]
+  },
+  "vignette-effect": {
+    "t": "Add Vignette Effect to Darken Image Edges",
+    "d": "Darken photo corners softly with a vignette effect inside your browser. Draw focus toward the center subject and download the refined image locally.",
+    "k": [
+      "vignette effect",
+      "add vignette to photo",
+      "darken photo edges",
+      "vignette filter online",
+      "focus center photo"
+    ],
+    "i": "Apply a smooth radial darkening around the outer frame so viewers' eyes settle naturally on the center of your photo. Subtle vignettes frame portraits, food shots, and product photography cleanly without distracting borders.",
+    "s": [
+      "Select the photo you want framed with softer darker edges.",
+      "Dial the vignette intensity and spread to keep the subject bright.",
+      "Preview the mood change and export the finished image."
+    ],
+    "f": [
+      [
+        "How strong should a natural portrait vignette be?",
+        "Keep darkening light enough that corners feel guided rather than boxed inside a heavy black circle."
+      ],
+      [
+        "Does a subtle vignette add visible banding in bright skies?",
+        "Smooth gradients can band under heavy compression, so save the output at high JPEG quality or WebP."
+      ]
+    ]
+  },
+  "film-grain": {
+    "t": "Add Film Grain and Analog Noise to Photos",
+    "d": "Add realistic analog film grain and subtle texture to digital photos inside your browser. Soften sterile gradients and save the styled image locally.",
+    "k": [
+      "film grain effect",
+      "add grain to photo",
+      "analog noise filter",
+      "35mm grain online",
+      "photo texture grain"
+    ],
+    "i": "Layer fine analog style grain across crisp digital photos or flat color gradients to give them organic warmth and subtle depth. Beyond vintage styling, light noise can also mask visible color banding across moody skies and backdrops.",
+    "s": [
+      "Upload the photo or flat backdrop that needs analog texture.",
+      "Adjust the grain strength until texture feels tactile without hiding detail.",
+      "Export your textured photo at strong quality so grain stays sharp."
+    ],
+    "f": [
+      [
+        "Why does heavy JPEG compression erase fine film grain?",
+        "Lossy encoders treat subtle speckles as disposable noise and smear them together, so pick higher quality settings on export."
+      ],
+      [
+        "Can gentle grain reduce ugly banding in dark gradients?",
+        "Yes. Adding a tiny amount of luminance noise breaks up stepped color bands in shadows and smooth sky backdrops."
+      ]
+    ]
+  },
+  "blur-image": {
+    "t": "Blur Image Background and Soften Photos",
+    "d": "Blur an entire image smoothly inside your browser for clean hero backgrounds, banners, and overlays. Control blur strength and export locally.",
+    "k": [
+      "blur image online",
+      "blur whole photo",
+      "background blur generator",
+      "gaussian blur image",
+      "soften photo background"
+    ],
+    "i": "Soften an entire picture evenly into a calm abstract backdrop that lets headline text, cards, or app windows stand out cleanly above it. Adjust blur radius live inside your browser with no waiting on cloud rendering.",
+    "s": [
+      "Drop the photo you want softened into an atmospheric background.",
+      "Increase the blur strength until busy details turn into smooth shapes.",
+      "Download the blurred backdrop in WebP, JPEG, or PNG."
+    ],
+    "f": [
+      [
+        "Why do blurred images compress much smaller than sharp photos?",
+        "Soft gradients hold far less high frequency edge detail, allowing JPEG and WebP to encode large backgrounds in tiny files."
+      ],
+      [
+        "Should I use this or Blur and Redact to hide a face?",
+        "Use this to soften the entire frame as a backdrop, and use Blur and Redact when only specific private regions should be hidden."
+      ]
+    ]
+  },
+  "sharpen-image": {
+    "t": "Sharpen Image Details and Crispness Online",
+    "d": "Sharpen slightly soft photos, product shots, and resized thumbnails inside your browser. Tune edge crispness carefully and save the cleaner image.",
+    "k": [
+      "sharpen image online",
+      "make photo sharper",
+      "boost photo edges",
+      "fix blurry photo slightly",
+      "image sharpening tool"
+    ],
+    "i": "Boost local edge contrast to give resized thumbnails, slightly soft camera shots, and scanned graphics noticeably crisper definition. Apply moderate sharpening locally in your browser while watching carefully for harsh white halos along edges.",
+    "s": [
+      "Upload the slightly soft photo or downscaled graphic.",
+      "Increase sharpening gradually while inspecting fine lines and textures.",
+      "Download the crisper result once edges pop naturally."
+    ],
+    "f": [
+      [
+        "Can sharpening recover a severely out of focus photo?",
+        "No. Sharpening accentuates existing edge contrast rather than inventing lost lens detail, so heavy blur stays soft."
+      ],
+      [
+        "What causes bright glowing outlines around subjects?",
+        "Pushing sharpening strength too far creates overshoot halos along high contrast borders; back the slider down slightly."
+      ]
+    ]
+  },
+  "gamma-correction": {
+    "t": "Gamma Correction for Midtone Brightness",
+    "d": "Adjust image gamma right in your browser to brighten dark midtones or deepen washed out shots. Fix exposure balance locally without clipping highlights.",
+    "k": [
+      "gamma correction online",
+      "adjust image midtones",
+      "brighten dark photo midtones",
+      "fix washed out image",
+      "photo gamma slider"
+    ],
+    "i": "Shift midtone luminance smoothly without pushing pure blacks to gray or blowing out bright white skies the way plain brightness controls do. Useful for rescuing murky indoor photos, dark scans, and overly flat UI captures.",
+    "s": [
+      "Load an underexposed or overly bright washed out image.",
+      "Move the gamma control to lift or deepen midtone values.",
+      "Compare highlights and shadow clarity, then save the balanced image."
+    ],
+    "f": [
+      [
+        "How does gamma differ from a basic brightness slider?",
+        "Brightness shifts every pixel evenly and clips whites or blacks, whereas gamma bends the midtone curve while anchoring the endpoints."
+      ],
+      [
+        "Why do dark screenshots look clearer after a mild gamma lift?",
+        "Raising gamma expands detail inside shadowed panels and subtle dark gray text without turning crisp black frames muddy."
+      ]
+    ]
+  },
+  "hue-shift": {
+    "t": "Hue Shift Tool to Rotate Image Colors",
+    "d": "Rotate every color around the color wheel inside your browser. Recolor backgrounds, illustrations, and graphics live before downloading locally.",
+    "k": [
+      "hue shift online",
+      "rotate image hue",
+      "change photo colors",
+      "color wheel shift image",
+      "recolor graphic hue"
+    ],
+    "i": "Spin all hues in an image simultaneously by degrees around the color wheel while keeping brightness and saturation intact. Great for generating quick icon color variants, wild poster palettes, or shifting blue buttons to teal or purple.",
+    "s": [
+      "Upload the graphic, banner, or photo you want recolored.",
+      "Drag the hue rotation slider around the color wheel until hues click.",
+      "Download the recolored image in PNG, JPEG, or WebP."
+    ],
+    "f": [
+      [
+        "Why did pure white, gray, and black pixels not change?",
+        "Neutral tones have zero saturation, so rotating around the hue wheel leaves grays, blacks, and whites untouched."
+      ],
+      [
+        "Does a full 360 degree shift return the original colors?",
+        "Yes. Rotating one full circle brings every hue right back to its starting position on the color wheel."
+      ]
+    ]
+  },
+  "solarize-image": {
+    "t": "Solarize Image Effect for Surreal Tones",
+    "d": "Apply a classic solarize effect inside your browser to partially invert bright tones. Create surreal high contrast art and export the image locally.",
+    "k": [
+      "solarize image",
+      "solarize effect online",
+      "sabattier photo effect",
+      "partial invert photo",
+      "surreal photo filter"
+    ],
+    "i": "Mimic the classic darkroom Sabattier technique by inverting only pixels above or below a brightness cutoff. The result blends normal tones with metallic flipped highlights for striking album covers, editorial headers, and abstract posters.",
+    "s": [
+      "Upload a photo with distinct light and dark tonal zones.",
+      "Apply the solarize effect and fine tune its inversion behavior.",
+      "Inspect the metallic tone transition and save your finished image."
+    ],
+    "f": [
+      [
+        "How is solarize different from full color inversion?",
+        "Invert flips every pixel unconditionally, while solarize flips only part of the tonal range to leave surreal mixed contours."
+      ],
+      [
+        "Which subjects look strongest with solarization?",
+        "Portraits with bright rim lighting, metallic objects, and dramatic skies create the richest tonal reversals."
+      ]
+    ]
+  },
+  "image-viewer": {
+    "t": "Fast Local Image Viewer with Keyboard Pan",
+    "d": "Open, zoom, pan, and flip through local images using keyboard shortcuts right in your browser. Inspect full resolution photos cleanly with zero uploads.",
+    "k": [
+      "online image viewer",
+      "local photo viewer",
+      "zoom pan image browser",
+      "keyboard image gallery",
+      "inspect photo full size"
+    ],
+    "i": "Browse a set of local photos or UI assets with responsive zoom, smooth panning, and quick keyboard navigation inside a clean browser viewport. Great for reviewing pixel alignment, comparing shots quickly, or inspecting images on locked down computers.",
+    "s": [
+      "Load one image or select several files from your device.",
+      "Zoom in to inspect details and pan around the full frame.",
+      "Use keyboard shortcuts to step smoothly between images in the set."
+    ],
+    "f": [
+      [
+        "Does opening a photo here upload it to any server?",
+        "No. Images render straight from local browser memory so private galleries stay completely offline once loaded."
+      ],
+      [
+        "Why use this viewer when inspecting UI screenshots?",
+        "Crisp zoom controls and fast keyboard flipping make spotting tiny spacing or alignment glitches between captures faster."
+      ]
+    ]
+  },
+  "image-transform": {
+    "t": "Batch Rotate, Flip, Crop, and Frame Images",
+    "d": "Rotate, flip, crop to a fixed ratio, and frame one image or hundreds at once inside your browser. Export consistent assets together without uploads.",
+    "k": [
+      "batch image transform",
+      "rotate flip crop batch",
+      "bulk crop and frame",
+      "batch photo editor",
+      "transform multiple images"
+    ],
+    "i": "Combine rotation, mirroring, ratio cropping, and clean framing into one workflow for a single photo or hundreds of queued images. Ideal for normalizing ecommerce photos, social carousel slides, and documentation screenshots with identical proportions.",
+    "s": [
+      "Drop one image or a large batch of photos into the workspace.",
+      "Configure rotation, flip, target crop ratio, and optional framing settings.",
+      "Apply the transforms across the queue and download the finished output."
+    ],
+    "f": [
+      [
+        "Are transforms applied in a consistent order across every file?",
+        "Yes. Rotating and flipping settle orientation first so ratio cropping and outer frames always align predictably."
+      ],
+      [
+        "Can I use this for a single quick edit too?",
+        "Yes. Drop just one image to transform and download it immediately without needing a batch archive."
+      ]
+    ]
+  },
+  "image-flip": {
+    "t": "Image Flipper Horizontal and Vertical",
+    "d": "Mirror any image horizontally or vertically right in your browser. Fix reversed selfie shots or flip graphics cleanly before downloading locally.",
+    "k": [
+      "image flipper",
+      "flip image horizontally",
+      "mirror photo online",
+      "flip image vertically",
+      "reverse image direction"
+    ],
+    "i": "Mirror photos, icons, or directional arrows left to right or top to bottom in one click without altering pixel dimensions. Useful for fixing backwards webcam selfies, matching UI arrow directions, or balancing layout compositions.",
+    "s": [
+      "Upload the photo, icon, or screenshot you need mirrored.",
+      "Click horizontal flip or vertical flip and check the live preview.",
+      "Download the mirrored file straight from your browser."
+    ],
+    "f": [
+      [
+        "Does flipping an image horizontally make text backwards?",
+        "Yes. Mirroring flips every pixel including signs and shirts, so check written text carefully before saving."
+      ],
+      [
+        "Will flipping reduce image quality or sharpness?",
+        "If you export as PNG, mirroring keeps pixels completely lossless; JPEG only incurs one standard save."
+      ]
+    ]
+  },
+  "batch-rotate": {
+    "t": "Batch Rotate and Flip Multiple Images",
+    "d": "Rotate or flip many images at once inside your browser. Fix entire folders of sideways photos quickly and download all corrected files as one ZIP.",
+    "k": [
+      "batch rotate images",
+      "rotate multiple photos",
+      "bulk flip images",
+      "fix sideways photos batch",
+      "rotate folder of images"
+    ],
+    "i": "Turn an entire group of sideways scans or camera shots upright in one pass, or mirror a full asset pack horizontally or vertically together. Everything executes locally on your machine with no upload queue or wait times.",
+    "s": [
+      "Add all sideways or inverted images into the batch queue.",
+      "Select the rotation angle or horizontal and vertical flip option.",
+      "Process the batch and download the upright files bundled in a ZIP."
+    ],
+    "f": [
+      [
+        "Can this fix photos where every shot is turned 90 degrees left?",
+        "Yes. One shared clockwise turn fixes the entire stack together without opening and saving files individually."
+      ],
+      [
+        "What happens to filenames in the downloaded ZIP?",
+        "Original filenames remain intact inside the archive so it is easy to match corrected images with your folders."
+      ]
+    ]
+  },
+  "batch-crop": {
+    "t": "Batch Crop Images to 1:1, 4:5, and 16:9",
+    "d": "Crop dozens of images to uniform ratios like 1:1, 4:5, or 16:9 right in your browser. Match feed layouts cleanly and grab every cropped file as a ZIP.",
+    "k": [
+      "batch crop images",
+      "bulk crop to ratio",
+      "crop multiple photos 1:1",
+      "batch crop 16:9",
+      "mass image cropper"
+    ],
+    "i": "Standardize mixed aspect ratio photos into matching squares, vertical cards, or widescreen banners in a single local batch. Pick ratios such as 1:1, 4:5, or 16:9 once and export cleanly framed assets ready for feeds or grids.",
+    "s": [
+      "Drop the group of images you want matched to one ratio.",
+      "Select 1:1, 4:5, 16:9, or another preset ratio and check framing options.",
+      "Run the batch crop and download every uniform file in one ZIP."
+    ],
+    "f": [
+      [
+        "How should I avoid cutting heads off in portrait batches?",
+        "Review vertical and horizontal shots carefully; 4:5 keeps more vertical headroom than a tight 16:9 wide crop."
+      ],
+      [
+        "Does batch cropping stretch images to hit the ratio?",
+        "No. Excess edges are trimmed cleanly rather than distorting faces or product proportions."
+      ]
+    ]
+  },
+  "image-border": {
+    "t": "Add Border, Padding, and Frame to Photos",
+    "d": "Add clean borders, padding, soft shadows, and custom background fills around any photo inside your browser. Frame images cleanly before sharing.",
+    "k": [
+      "add border to image",
+      "photo frame generator",
+      "add padding to photo",
+      "image border shadow",
+      "frame picture online"
+    ],
+    "i": "Give raw photos or UI captures breathing room using adjustable borders, even padding, subtle drop shadows, and solid or tinted backdrops. Great for matching portfolio galleries, preparing clean blog visuals, or framing flat white screenshots.",
+    "s": [
+      "Upload the photo or screenshot that needs breathing room.",
+      "Set border thickness, padding, background color, and shadow depth.",
+      "Preview the framed composition and download the finished image."
+    ],
+    "f": [
+      [
+        "Why add padding around light colored screenshots?",
+        "A subtle backdrop or thin border prevents white app windows from blending invisibly into white blog pages or slide decks."
+      ],
+      [
+        "Can I keep a transparent outer background with a shadow?",
+        "Yes. Export as PNG or WebP so soft outer shadows float smoothly above any colored page background."
+      ]
+    ]
+  },
+  "rounded-corners": {
+    "t": "Round Image Corners with Transparent PNG",
+    "d": "Round the corners of any photo or screenshot into a transparent PNG right in your browser. Adjust corner radius smoothly and download cleanly.",
+    "k": [
+      "rounded corners image",
+      "round photo corners online",
+      "transparent rounded png",
+      "corner radius image tool",
+      "soft corner image"
+    ],
+    "i": "Clip sharp rectangular corners off photos, banners, cards, or app icons using an exact corner radius while keeping outer corner triangles transparent. Exports cleanly as PNG so your graphic sits naturally over light or dark backgrounds.",
+    "s": [
+      "Drop a rectangular photo, banner, or UI screenshot into the tool.",
+      "Adjust the corner radius slider until the curve matches your design.",
+      "Download the clipped graphic as a transparent PNG."
+    ],
+    "f": [
+      [
+        "Why must rounded corner images be saved as PNG or WebP?",
+        "JPEG fills transparent corner cutouts with solid white or black, whereas PNG and WebP preserve true clear corners."
+      ],
+      [
+        "Does a slight corner radius keep images looking crisp on dark pages?",
+        "Yes. Smooth edge clipping prevents jagged stair steps where the curved edge meets a dark UI surface."
+      ]
+    ]
+  },
+  "circle-crop": {
+    "t": "Circle Crop Image for Transparent Avatars",
+    "d": "Crop any photo into a clean circle with a transparent background right in your browser. Build sharp avatars and profile pictures in seconds.",
+    "k": [
+      "circle crop image",
+      "round avatar maker",
+      "crop photo to circle",
+      "circular profile picture",
+      "transparent circle png"
+    ],
+    "i": "Cut a square or rectangular portrait into a centered circular avatar with transparent outer corners ready for bios, email signatures, slides, and team pages. Adjust positioning and save as a crisp PNG with zero jagged edges.",
+    "s": [
+      "Upload the portrait or logo you want framed inside a circle.",
+      "Center the subject inside the circular mask preview.",
+      "Download the circular cutout as a transparent PNG file."
+    ],
+    "f": [
+      [
+        "What happens if I convert a circle crop to JPG later?",
+        "JPG drops transparency, filling the four corner triangles behind your circle with a flat solid color."
+      ],
+      [
+        "What source dimensions make the sharpest profile avatar?",
+        "Start with a well lit square photo around 500 pixels or larger so the avatar stays crisp on high density screens."
+      ]
+    ]
+  },
+  "screenshot-stitch-vertical": {
+    "t": "Stitch Screenshots Vertically in One Image",
+    "d": "Combine multiple screenshots top to bottom into one tall scrolling image inside your browser. Merge chat logs, pages, and notes cleanly with no upload.",
+    "k": [
+      "stitch screenshots vertically",
+      "combine scrolling screenshots",
+      "merge screenshots tall image",
+      "vertical screenshot joiner",
+      "stack screenshots online"
+    ],
+    "i": "Stack sequential phone captures, chat threads, or web page slices vertically into one long continuous image strip. Reorder captures cleanly inside your browser and export lossless PNG so small text remains sharp top to bottom.",
+    "s": [
+      "Upload the screenshots you want joined vertically and sort their order.",
+      "Adjust spacing or alignment if frames have slightly different widths.",
+      "Export the single tall stitched image as PNG for sharp text."
+    ],
+    "f": [
+      [
+        "Why use PNG for very tall stitched screenshots?",
+        "Text stays crisp and free of JPEG mosquito noise, making long chat threads and documentation captures easy to read."
+      ],
+      [
+        "Are private chat screenshots uploaded to a stitch server?",
+        "No. Every capture stacks onto a local browser canvas so personal messages never leave your device."
+      ]
+    ]
+  },
+  "screenshot-stitch-horizontal": {
+    "t": "Stitch Images Horizontally Side by Side",
+    "d": "Join screenshots or photos left to right into one wide image inside your browser. Build side by side comparisons and strips with zero uploads.",
+    "k": [
+      "stitch images side by side",
+      "combine screenshots horizontally",
+      "merge images left to right",
+      "horizontal image stitcher",
+      "join photos horizontally"
+    ],
+    "i": "Line up two or more photos, app screens, or UI states horizontally across one wide canvas. Handy for displaying mobile screens together, comparing design drafts side by side, or arranging multi step walkthroughs in a single slide graphic.",
+    "s": [
+      "Upload the images you want arranged from left to right.",
+      "Order the tiles and fine tune spacing or background alignment.",
+      "Download the combined horizontal strip as PNG, JPEG, or WebP."
+    ],
+    "f": [
+      [
+        "What works best when joining tall mobile screenshots together?",
+        "Adding a small gap and neutral backdrop keeps each phone screen distinct so edge UI elements do not blur together."
+      ],
+      [
+        "Will wide stitched strips shrink cleanly inside slide decks?",
+        "Yes. Exporting at full resolution keeps text readable even when presentations scale the image down."
+      ]
+    ]
+  },
+  "browser-mockup": {
+    "t": "Browser Window Mockup Generator Online",
+    "d": "Place any website screenshot inside a clean browser window mockup right in your browser. Customize framing and export crisp product visuals locally.",
+    "k": [
+      "browser mockup generator",
+      "screenshot in browser frame",
+      "website mockup tool",
+      "browser window frame",
+      "wrap screenshot browser"
+    ],
+    "i": "Frame raw web app screenshots inside a polished browser chrome bar with clean spacing and presentation styling. Ideal for landing page hero visuals, changelog announcements, pitch decks, and portfolio case studies without manual Figma templates.",
+    "s": [
+      "Upload a desktop web screenshot or paste directly from your clipboard.",
+      "Adjust browser frame options, background styling, padding, and shadow.",
+      "Download the framed mockup as a sharp PNG ready for launch pages."
+    ],
+    "f": [
+      [
+        "What screenshot aspect ratio looks cleanest inside a browser frame?",
+        "Standard 16:9 or 16:10 desktop captures fill the chrome width naturally without looking overly tall or pinched."
+      ],
+      [
+        "Should I save finished UI mockups as PNG or WebP?",
+        "PNG keeps crisp typography and toolbar borders lossless; WebP works well when embedding directly on fast landing pages."
+      ]
+    ]
+  },
+  "macos-window-frame": {
+    "t": "macOS Window Frame Mockup for Screenshots",
+    "d": "Wrap screenshots in a sleek macOS window frame with traffic light buttons right in your browser. Export sharp presentation graphics without uploads.",
+    "k": [
+      "macos window frame",
+      "mac screenshot mockup",
+      "traffic light window frame",
+      "wrap screenshot mac style",
+      "macos frame generator"
+    ],
+    "i": "Dress up app captures, terminal outputs, or code screenshots inside a classic macOS title bar complete with red, yellow, and green window controls. Tune background and shadow locally for crisp blog posts, docs, and social announcements.",
+    "s": [
+      "Drop your app, terminal, or code screenshot into the frame builder.",
+      "Choose light or dark window chrome and customize padding or backdrop.",
+      "Export the framed macOS mockup as a clean PNG image."
+    ],
+    "f": [
+      [
+        "Which capture looks best with a dark macOS title bar?",
+        "Dark theme code editors, terminals, and analytics dashboards pair cleanly with dark window chrome so the top bar blends naturally."
+      ],
+      [
+        "Do my window screenshots stay private on my computer?",
+        "Yes. Title bar rendering and backdrop compositing run locally inside your browser with zero server uploads."
+      ]
+    ]
+  },
+  "windows-window-frame": {
+    "t": "Windows Window Frame Mockup Generator",
+    "d": "Place screenshots inside a Windows style title bar right in your browser. Style software demos, tutorials, and docs cleanly with no image uploads.",
+    "k": [
+      "windows window frame",
+      "windows screenshot mockup",
+      "windows title bar generator",
+      "pc app frame mockup",
+      "wrap screenshot windows"
+    ],
+    "i": "Frame desktop software captures inside a familiar Windows style title bar with minimize, maximize, and close icons. Helpful for writing user guides, product walkthroughs, and support articles that match the interface Windows users expect.",
+    "s": [
+      "Upload your desktop software screenshot or dialog capture.",
+      "Configure the Windows title bar style, padding, and background fill.",
+      "Preview sharpness and download the framed graphic as PNG."
+    ],
+    "f": [
+      [
+        "Why use a Windows frame instead of cropping tightly to the app?",
+        "A crisp title bar and soft padding anchor floating screenshots cleanly on white help articles and training slides."
+      ],
+      [
+        "What export format prevents blurry window icons?",
+        "Export as PNG so thin minimize, maximize, and close strokes stay razor sharp with zero compression noise."
+      ]
+    ]
+  },
+  "phone-mockup": {
+    "t": "Phone Mockup Frame for Mobile Screenshots",
+    "d": "Drop mobile app screenshots into a modern phone frame right in your browser. Generate crisp store visuals, decks, and social previews with no upload.",
+    "k": [
+      "phone mockup generator",
+      "mobile screenshot frame",
+      "iphone android mockup tool",
+      "app screenshot in phone",
+      "device frame generator"
+    ],
+    "i": "Present vertical app captures inside a sleek modern smartphone bezel complete with clean margins and backdrop options. Ideal for app launch pages, investor slides, onboarding docs, and portfolio grids without heavy PSD files.",
+    "s": [
+      "Upload a tall mobile app screenshot from iOS or Android.",
+      "Adjust the phone frame finish, backdrop, shadow, and spacing.",
+      "Download the polished device mockup at crisp high resolution."
+    ],
+    "f": [
+      [
+        "What size screenshot fits a phone bezel without stretching?",
+        "Use native portrait captures straight from your phone or simulator so UI proportions stay crisp inside the screen cutout."
+      ],
+      [
+        "Can I use the phone mockup on a transparent slide background?",
+        "Yes. Export as PNG with a clear backdrop so the framed device drops directly over any slide or landing page color."
+      ]
+    ]
+  },
+  "laptop-mockup": {
+    "t": "Laptop Mockup Generator for Web Screenshots",
+    "d": "Place website or dashboard screenshots on a clean laptop screen right in your browser. Create sharp hero visuals and demos with zero uploads.",
+    "k": [
+      "laptop mockup generator",
+      "screenshot on laptop",
+      "macbook mockup online",
+      "web app laptop frame",
+      "laptop device mockup"
+    ],
+    "i": "Showcase dashboards, SaaS products, or portfolio websites inside a clean front facing laptop frame. Skip bulky Photoshop smart objects and export ready presentation images directly from your browser in seconds.",
+    "s": [
+      "Upload a widescreen desktop screenshot of your site or product.",
+      "Pick your backdrop, shadow, and laptop framing preferences.",
+      "Download the crisp laptop mockup image for slides or launch pages."
+    ],
+    "f": [
+      [
+        "Which aspect ratio fits a laptop screen most cleanly?",
+        "Landscape captures near 16:10 or 16:9 fill the laptop display naturally without hiding key navigation bars."
+      ],
+      [
+        "Should I save laptop mockups as PNG or WebP for websites?",
+        "WebP keeps hero mockups light for fast loading, while PNG preserves maximum crispness for print decks and editing."
+      ]
+    ]
+  },
+  "jpg-to-png": {
+    "t": "Convert JPG to PNG Single or Bulk Online",
+    "d": "Convert JPG photos to lossless PNG right in your browser, single file or bulk batch. Keep crisp editing copies ready locally without server uploads.",
+    "k": [
+      "jpg to png",
+      "convert jpg to png",
+      "jpeg to png converter",
+      "bulk jpg to png",
+      "change jpg to png"
+    ],
+    "i": "Turn one or many JPG and JPEG photos into lossless PNG files directly inside your browser. Handy when a design tool, slide workflow, or publishing portal requires PNG format, or before making edits you want saved without further JPEG loss.",
+    "s": [
+      "Select one JPG image or drop a batch of JPEG files together.",
+      "Run the local PNG conversion right inside your browser tab.",
+      "Download the PNG file directly or grab a bulk ZIP archive."
+    ],
+    "f": [
+      [
+        "Does converting JPG to PNG restore lost JPEG compression detail?",
+        "No. Converting prevents new lossy degradation during future saves, yet existing JPEG artifacts remain inside the pixels."
+      ],
+      [
+        "Why is the new PNG file much larger than the original JPG?",
+        "PNG stores pixels losslessly without discarding photo color nuance, which naturally produces larger files for camera shots."
+      ]
+    ]
+  },
+  "png-to-jpg": {
+    "t": "Convert PNG to JPG Single or Bulk Online",
+    "d": "Convert heavy PNG files to compact JPG photos inside your browser, one at a time or in bulk. Adjust quality cleanly and save smaller files locally.",
+    "k": [
+      "png to jpg",
+      "convert png to jpg",
+      "png to jpeg converter",
+      "bulk png to jpg",
+      "shrink png to jpg"
+    ],
+    "i": "Shrink oversized PNG images into widely compatible, lightweight JPG files one by one or in bulk. Choose your compression quality to trim megabytes fast when uploading photos to forms, email attachments, or stores that prefer JPEG.",
+    "s": [
+      "Drop one PNG or several PNG images into the converter.",
+      "Adjust the JPEG quality level to balance size against sharpness.",
+      "Download your converted JPG image or the full bulk ZIP."
+    ],
+    "f": [
+      [
+        "What happens to transparent areas inside a PNG when saved as JPG?",
+        "Because JPG lacks transparency support, clear regions fill with a solid background color such as white."
+      ],
+      [
+        "When should I keep PNG instead of converting to JPG?",
+        "Keep PNG for logos, icons, and text heavy screenshots where sharp edges or clear backgrounds matter."
+      ]
+    ]
+  },
+  "jpg-to-webp": {
+    "t": "Convert JPG to WebP Single or Bulk Online",
+    "d": "Convert JPG and JPEG photos to smaller WebP files inside your browser, one or many at once. Cut web page weight cleanly with zero server uploads.",
+    "k": [
+      "jpg to webp",
+      "convert jpg to webp",
+      "jpeg to webp converter",
+      "bulk jpg to webp",
+      "optimize jpg to webp"
+    ],
+    "i": "Upgrade heavy JPEG photos to modern WebP format for noticeably lighter web downloads at comparable visual quality. Convert a single hero banner or a whole gallery folder locally with adjustable quality settings and bulk ZIP output.",
+    "s": [
+      "Add one JPG photo or a batch of JPEG images.",
+      "Pick a WebP quality setting to match your size and clarity goal.",
+      "Download the lighter WebP image or export the entire batch."
+    ],
+    "f": [
+      [
+        "How much smaller is WebP compared to an equivalent JPG?",
+        "WebP commonly cuts roughly 25 to 35 percent off standard photographic JPEGs while preserving similar visual detail."
+      ],
+      [
+        "Can I still upload WebP to modern websites and CMS tools?",
+        "Yes. Current WordPress, Shopify, Next.js, and modern browsers all serve and render WebP smoothly."
+      ]
+    ]
+  },
+  "png-to-webp": {
+    "t": "Convert PNG to WebP with Transparency",
+    "d": "Convert PNG images to lean WebP files inside your browser, single or bulk. Preserve alpha transparency while shrinking file sizes for faster web pages.",
+    "k": [
+      "png to webp",
+      "convert png to webp",
+      "bulk png to webp",
+      "transparent png to webp",
+      "shrink png webp"
+    ],
+    "i": "Swap bulky PNG screenshots, banners, and transparent cutouts for compact WebP assets in one or many files at once. WebP keeps clear alpha backgrounds intact while shedding heavy kilobytes, speeding up web pages without sacrificing clean edges.",
+    "s": [
+      "Upload one transparent PNG or a whole batch of PNG graphics.",
+      "Set your preferred WebP quality slider for balanced sharpness and size.",
+      "Download the converted WebP file or grab every output in one ZIP."
+    ],
+    "f": [
+      [
+        "Does converting PNG to WebP keep transparent backgrounds?",
+        "Yes. WebP carries full alpha transparency, making it a strong lighter substitute for logos, stickers, and UI cutouts."
+      ],
+      [
+        "Will thin text look softer after lossy WebP conversion?",
+        "At high quality settings text stays crisp; inspect small UI labels closely and raise quality if faint halos appear."
+      ]
+    ]
+  },
+  "webp-to-jpg": {
+    "t": "Convert WebP to JPG Single or Bulk Online",
+    "d": "Convert WebP images to universally supported JPG files right in your browser, one or many. Open assets in older apps cleanly with no file uploads.",
+    "k": [
+      "webp to jpg",
+      "convert webp to jpg",
+      "webp to jpeg converter",
+      "bulk webp to jpg",
+      "save webp as jpg"
+    ],
+    "i": "Turn saved WebP downloads into standard JPG files compatible with legacy photo editors, email templates, print kiosks, and upload forms that reject WebP. Process single pictures or large batches locally with quick quality tuning.",
+    "s": [
+      "Load one or multiple WebP images from your computer.",
+      "Choose your target JPG quality level before converting.",
+      "Download the compatible JPG image or bundled ZIP archive."
+    ],
+    "f": [
+      [
+        "What happens if a WebP image contains a transparent background?",
+        "JPG does not store transparency, so clear areas are filled with a solid background tone during conversion."
+      ],
+      [
+        "Why do some upload forms still require JPG instead of WebP?",
+        "Older publishing pipelines, government portals, and print shops often accept only classic JPEG and PNG extensions."
+      ]
+    ]
+  },
+  "webp-to-png": {
+    "t": "Convert WebP to PNG Keeping Transparency",
+    "d": "Convert WebP images to lossless PNG files inside your browser, one or many at once. Preserve transparency cleanly for design tools with zero uploads.",
+    "k": [
+      "webp to png",
+      "convert webp to png",
+      "bulk webp to png",
+      "transparent webp to png",
+      "save webp as png"
+    ],
+    "i": "Convert WebP assets back into universally accepted lossless PNG files without flattening transparent stickers, icons, or cutouts. Ideal when dropping downloaded web graphics into slide software, desktop editors, or design tools that dislike WebP.",
+    "s": [
+      "Select a WebP image or drop a batch of WebP files.",
+      "Convert them locally to lossless PNG inside your browser.",
+      "Download the resulting PNG file or bulk ZIP archive."
+    ],
+    "f": [
+      [
+        "Will clear backgrounds stay transparent after converting to PNG?",
+        "Yes. Both WebP and PNG support alpha channels, so transparent edges transfer across cleanly."
+      ],
+      [
+        "Why is the converted PNG larger than the source WebP?",
+        "PNG uses lossless encoding with less aggressive compression than WebP, trading extra bytes for broad compatibility."
+      ]
+    ]
+  },
+  "avif-to-jpg": {
+    "t": "Convert AVIF to JPG Single or Bulk Online",
+    "d": "Convert AVIF images to widely supported JPG files right in your browser, one or many. Share or upload photos anywhere cleanly without server uploads.",
+    "k": [
+      "avif to jpg",
+      "convert avif to jpg",
+      "avif to jpeg converter",
+      "bulk avif to jpg",
+      "open avif as jpg"
+    ],
+    "i": "Decode modern AVIF downloads into classic JPG photos accepted by older image viewers, slide decks, email clients, and strict upload portals. Convert single shots or full batches privately on your device with adjustable JPEG quality.",
+    "s": [
+      "Add one AVIF image or drop several AVIF files into the converter.",
+      "Pick a JPEG quality setting to protect fine photo detail.",
+      "Download the ready JPG file or save the entire bulk ZIP."
+    ],
+    "f": [
+      [
+        "Why will transparent AVIF graphics lose clear backgrounds in JPG?",
+        "JPEG cannot store an alpha layer, so transparent pixels flatten onto a solid background; use AVIF to PNG instead."
+      ],
+      [
+        "Can this convert modern AVIF files offline in my browser?",
+        "Yes. Once loaded, decoding and JPEG export happen locally on your machine with no external uploads."
+      ]
+    ]
+  },
+  "avif-to-png": {
+    "t": "Convert AVIF to PNG Single or Bulk Online",
+    "d": "Convert AVIF images to lossless PNG files inside your browser, one or many at once. Keep alpha transparency intact for editors with zero uploads.",
+    "k": [
+      "avif to png",
+      "convert avif to png",
+      "bulk avif to png",
+      "transparent avif to png",
+      "save avif as png"
+    ],
+    "i": "Change AVIF graphics into universally editable PNG files while keeping transparent areas and fine UI edges intact. Useful whenever desktop apps, print workflows, or older content management systems refuse to import AVIF directly.",
+    "s": [
+      "Drop one or more AVIF images onto the converter.",
+      "Run lossless PNG conversion locally inside your browser tab.",
+      "Download the compatible PNG file or batch ZIP output."
+    ],
+    "f": [
+      [
+        "Does AVIF to PNG keep alpha transparency intact?",
+        "Yes. Clear regions, soft shadows, and feathered cutouts transfer over intact into the exported PNG."
+      ],
+      [
+        "Is the PNG file usually bigger than the AVIF original?",
+        "Yes. AVIF compresses aggressively, so storing the decoded pixels inside lossless PNG creates a noticeably larger file."
+      ]
+    ]
+  },
+  "bmp-to-png": {
+    "t": "Convert BMP to PNG Single or Bulk Online",
+    "d": "Convert heavy BMP bitmaps to compact lossless PNG files right in your browser, one or many. Cut huge file sizes cleanly with zero quality loss.",
+    "k": [
+      "bmp to png",
+      "convert bmp to png",
+      "bulk bmp to png",
+      "bitmap to png converter",
+      "compress bmp to png"
+    ],
+    "i": "Shrink bulky uncompressed BMP bitmap files into clean lossless PNG images with identical pixel fidelity. Ideal for older Windows captures, scanner outputs, and legacy asset libraries that need modern web friendly sizes without compression artifacts.",
+    "s": [
+      "Select one BMP bitmap or drop multiple BMP files together.",
+      "Convert them locally to lossless PNG inside your browser.",
+      "Download your lighter PNG file or grab the complete ZIP."
+    ],
+    "f": [
+      [
+        "Will converting BMP to PNG lose any sharpness or color data?",
+        "No. Both formats are lossless, so every pixel stays identical while file weight usually shrinks drastically."
+      ],
+      [
+        "Why are raw BMP files so much larger than PNG?",
+        "Standard BMP files save raw pixel grids without compression, whereas PNG packs repeating colors efficiently."
+      ]
+    ]
+  },
+  "gif-to-png": {
+    "t": "Convert GIF to PNG Single or Bulk Online",
+    "d": "Convert static GIF graphics to crisp PNG files right in your browser, one or many at once. Preserve clean edges and transparency with no upload.",
+    "k": [
+      "gif to png",
+      "convert gif to png",
+      "bulk gif to png",
+      "static gif to png",
+      "gif image to png"
+    ],
+    "i": "Upgrade single frame GIF logos, icons, and diagrams into clean modern PNG files with full color depth and smooth transparency. Convert individual files or whole batches locally so legacy graphics work smoothly in modern design workflows.",
+    "s": [
+      "Upload one GIF graphic or drop a batch of GIF files.",
+      "Convert each frame locally into a lossless PNG image.",
+      "Download your saved PNG file or grab the batch as a ZIP."
+    ],
+    "f": [
+      [
+        "Does converting an animated GIF to PNG keep animation?",
+        "No. PNG is a still image format, so only the captured static frame exports; keep GIF or video if you need motion."
+      ],
+      [
+        "Will simple transparent GIF cutouts stay clear in PNG?",
+        "Yes. Binary transparency carries cleanly into PNG while also allowing smoother edits in design software."
+      ]
+    ]
+  },
+  "png-to-avif": {
+    "t": "Convert PNG to AVIF Single or Bulk Online",
+    "d": "Convert PNG images to compact AVIF files right in your browser, single or bulk. Cut web asset weight sharply while keeping transparency and no uploads.",
+    "k": [
+      "png to avif",
+      "convert png to avif",
+      "bulk png to avif",
+      "transparent png to avif",
+      "shrink png to avif"
+    ],
+    "i": "Turn heavy PNG graphics and screenshots into ultra compact AVIF files one by one or in bulk inside your browser. AVIF keeps crisp detail and alpha transparency intact while dramatically trimming download sizes for modern websites.",
+    "s": [
+      "Drop one PNG or several PNG images into the converter.",
+      "Tune the AVIF quality slider to match visual fidelity and byte savings.",
+      "Download the compact AVIF file or export the whole batch as a ZIP."
+    ],
+    "f": [
+      [
+        "Can AVIF replace transparent PNG logos and cutouts?",
+        "Yes. AVIF supports alpha transparency, allowing logos and product cutouts to load at a fraction of typical PNG weight."
+      ],
+      [
+        "Why does AVIF save more bytes than PNG?",
+        "PNG is lossless while AVIF offers strong lossy compression alongside modern coding math that removes hidden redundancy."
+      ]
+    ]
+  },
+  "jpg-to-avif": {
+    "t": "Convert JPG to AVIF with Batch ZIP Download",
+    "d": "Convert JPG and JPEG photos to modern AVIF format right in your browser with batch ZIP download. Shrink photo galleries cleanly with zero uploads.",
+    "k": [
+      "jpg to avif",
+      "convert jpg to avif",
+      "jpeg to avif converter",
+      "bulk jpg to avif",
+      "batch avif converter"
+    ],
+    "i": "Compress JPG and JPEG photo collections into tiny modern AVIF files directly inside your browser without uploading client shots. Export individual images or bundle an entire converted gallery into one clean ZIP download.",
+    "s": [
+      "Upload one JPG photo or a batch of JPEG images.",
+      "Choose your target AVIF quality setting and start local encoding.",
+      "Download each compact AVIF file or grab the batch ZIP archive."
+    ],
+    "f": [
+      [
+        "How does AVIF compare to JPG for large photo galleries?",
+        "AVIF typically delivers visibly smaller files at equivalent photo clarity, saving bandwidth and speeding up mobile galleries."
+      ],
+      [
+        "Should I keep a JPG fallback for older software?",
+        "Yes. While modern browsers support AVIF natively, keeping original JPEGs helps when sharing with legacy email apps."
+      ]
+    ]
+  },
+  "webp-to-avif": {
+    "t": "Convert WebP to AVIF Locally with No Upload",
+    "d": "Convert WebP images to smaller AVIF files right in your browser with zero uploads. Trim modern site assets further and save single or bulk outputs.",
+    "k": [
+      "webp to avif",
+      "convert webp to avif",
+      "bulk webp to avif",
+      "shrink webp to avif",
+      "avif converter browser"
+    ],
+    "i": "Move existing WebP web assets onto compact AVIF compression right inside your browser tab without touching external servers. Useful for shaving extra kilobytes off hero banners, thumbnails, and product grids targeting modern browsers.",
+    "s": [
+      "Select one WebP image or drop a group of WebP files.",
+      "Set your target AVIF quality slider and encode locally.",
+      "Compare the resulting size against WebP and download your AVIF output."
+    ],
+    "f": [
+      [
+        "Does reencoding a heavily compressed WebP into AVIF always shrink it?",
+        "Usually yes for larger photos, though tiny already optimized icons can grow slightly or show minor extra softness."
+      ],
+      [
+        "Will transparency carry across from WebP into AVIF?",
+        "Yes. Alpha channels survive conversion cleanly, preserving clear edges on product cutouts and stickers."
+      ]
+    ]
+  },
+  "avif-to-webp": {
+    "t": "Convert AVIF to WebP Single or Bulk Online",
+    "d": "Convert AVIF images to widely supported WebP files right in your browser, one or many at once. Boost compatibility cleanly with zero server uploads.",
+    "k": [
+      "avif to webp",
+      "convert avif to webp",
+      "bulk avif to webp",
+      "avif webp converter",
+      "change avif to webp"
+    ],
+    "i": "Shift AVIF assets into WebP when a CMS, image CDN, email tool, or editing app supports WebP smoothly but still rejects AVIF. Process one graphic or an entire batch locally while preserving transparency and clean web weight.",
+    "s": [
+      "Drop one AVIF image or a batch of AVIF files into the tool.",
+      "Adjust the WebP quality setting to match your target fidelity.",
+      "Download the converted WebP file or grab every file in a ZIP."
+    ],
+    "f": [
+      [
+        "Will WebP keep transparent areas from my AVIF file?",
+        "Yes. Both formats support alpha transparency, so clear backgrounds remain intact after conversion."
+      ],
+      [
+        "Why switch from AVIF back to WebP?",
+        "Some site builders, chat apps, and older mobile tools handle WebP smoothly while still rejecting newer AVIF uploads."
+      ]
+    ]
+  },
+  "bmp-to-jpg": {
+    "t": "Convert BMP to JPG in Bulk with No Upload",
+    "d": "Convert uncompressed BMP bitmaps to lightweight JPG images right in your browser, single or bulk. Save massive disk space cleanly without uploading files.",
+    "k": [
+      "bmp to jpg",
+      "convert bmp to jpg",
+      "bulk bmp to jpg",
+      "bitmap to jpeg converter",
+      "shrink bmp to jpg"
+    ],
+    "i": "Turn huge raw BMP bitmap photographs and scans into lightweight, shareable JPG files individually or in bulk. Cutting out uncompressed bitmap bloat makes emailing, archiving, and uploading large picture folders fast and painless.",
+    "s": [
+      "Load one BMP file or a batch of uncompressed bitmaps.",
+      "Select your JPEG quality level to balance clarity and file weight.",
+      "Download the compact JPG file or bundled batch ZIP."
+    ],
+    "f": [
+      [
+        "How much smaller does a BMP photo become as JPG?",
+        "Because BMP stores zero compression, photographic JPG output frequently drops file size by 90 percent or more."
+      ],
+      [
+        "Should I convert technical BMP diagrams to JPG or PNG?",
+        "Use BMP to PNG for crisp text, charts, or UI diagrams so JPEG compression does not blur sharp lines."
+      ]
+    ]
+  },
+  "gif-to-jpg": {
+    "t": "Convert GIF to JPG Frame in Your Browser",
+    "d": "Save a static GIF frame as a compact JPG photo inside your browser. Convert legacy graphics quickly for upload forms with zero server uploads.",
+    "k": [
+      "gif to jpg",
+      "convert gif to jpg",
+      "gif to jpeg converter",
+      "save gif frame as jpg",
+      "static gif to jpg"
+    ],
+    "i": "Extract a static frame from a GIF and export it as a compact, widely accepted JPG image straight inside your browser. Useful when legacy portals, slide templates, or print tools ask specifically for JPEG uploads instead of GIF.",
+    "s": [
+      "Select the GIF file you want converted to a still photo.",
+      "Adjust the JPEG quality slider if needed and check the preview.",
+      "Download the compact JPG file straight to your device."
+    ],
+    "f": [
+      [
+        "Does a GIF to JPG file keep moving animation?",
+        "No. JPG supports only still images, so the conversion saves one static frame without animation."
+      ],
+      [
+        "What happens to transparent regions in the original GIF?",
+        "Clear areas cannot exist in JPG, so they fill with a solid background color; use GIF to PNG to keep transparency."
+      ]
+    ]
+  },
+  "favicon-generator": {
+    "t": "Favicon Generator for ICO, PNG, and PWA",
+    "d": "Generate favicon.ico, PNG favicons, Apple touch icons, and PWA icon sizes from one logo inside your browser. Download the full pack cleanly in one go.",
+    "k": [
+      "favicon generator",
+      "create favicon ico",
+      "pwa icon generator",
+      "apple touch icon maker",
+      "website favicon maker"
+    ],
+    "i": "Turn a single square logo or mark into a complete browser icon pack including favicon.ico, standard PNG favicons, Apple touch icons, and PWA launcher sizes. Everything generates locally so unreleased brand marks never leave your machine.",
+    "s": [
+      "Upload your high resolution square logo or icon graphic.",
+      "Inspect the generated sizes across browser tab, mobile home, and PWA previews.",
+      "Download the full favicon bundle and HTML snippet tags."
+    ],
+    "f": [
+      [
+        "What source image looks sharpest when shrunk down to 16x16 pixels?",
+        "Simple bold shapes with strong contrast and minimal thin text stay readable inside tiny browser tabs."
+      ],
+      [
+        "Why do modern sites need both ICO and PNG favicons?",
+        "Legacy tools still check favicon.ico, while modern browsers, iOS home screens, and PWA manifests prefer crisp PNG sizes."
+      ]
+    ]
+  },
+  "text-favicon": {
+    "t": "Letter and Emoji Favicon Generator Online",
+    "d": "Build crisp favicons from a letter, initials, or emoji right in your browser. Customize font, colors, and corner shape before downloading the icon pack.",
+    "k": [
+      "text favicon generator",
+      "emoji favicon maker",
+      "letter favicon online",
+      "initials favicon creator",
+      "quick site favicon"
+    ],
+    "i": "Create clean browser tab icons straight from a single letter, short initials, or an emoji without opening an illustration tool. Pick font, background color, and rounded or square framing to ship side projects and demos faster.",
+    "s": [
+      "Type a letter, short initials, or paste your favorite emoji.",
+      "Adjust background color, text color, font choice, and corner rounding.",
+      "Preview tiny tab readability and download your generated favicon files."
+    ],
+    "f": [
+      [
+        "How many characters stay readable inside a tiny favicon tab?",
+        "One bold letter or two tight initials read clearly at 16x16 pixels, while three or more letters crowd together."
+      ],
+      [
+        "Do emoji favicons look identical on Windows, Mac, and Android?",
+        "No. Each operating system renders emojis using its own native font style, so previewing shapes helps avoid surprises."
+      ]
+    ]
+  },
+  "image-to-ico": {
+    "t": "Image to ICO Multi Size Icon Converter",
+    "d": "Convert PNG, JPG, or SVG images into a single ICO file containing multiple icon sizes inside your browser. Build favicons and Windows icons locally.",
+    "k": [
+      "image to ico",
+      "png to ico converter",
+      "svg to ico",
+      "multi size ico file",
+      "favicon ico converter"
+    ],
+    "i": "Package any PNG, JPG, or SVG logo into a proper Windows and browser compatible .ico file holding multiple embedded pixel sizes. Ideal for desktop app executables, legacy intranet sites, and root favicon.ico files with crisp scaling.",
+    "s": [
+      "Upload a square PNG, JPG, or crisp SVG logo graphic.",
+      "Select the embedded icon sizes you want packed inside the file.",
+      "Download the generated .ico file ready for your site or app."
+    ],
+    "f": [
+      [
+        "Why pack multiple dimensions inside a single .ico file?",
+        "Windows and browsers automatically pick the sharpest embedded layer for tabs, bookmarks, taskbars, and desktop shortcuts."
+      ],
+      [
+        "Does SVG input scale cleanly into tiny icon sizes?",
+        "Yes. Vector SVG renders cleanly at every included pixel size without introducing blur from resizing a tiny bitmap."
+      ]
+    ]
+  },
+  "app-icon-generator": {
+    "t": "App Icon Generator for iOS and Android",
+    "d": "Generate every iOS and Android launcher icon size from one square artwork right in your browser. Export neatly organized app assets with zero uploads.",
+    "k": [
+      "app icon generator",
+      "ios android icon maker",
+      "mobile launcher icon sizes",
+      "create app icons online",
+      "export app icon pack"
+    ],
+    "i": "Save hours of manual resizing by turning one high resolution master logo into every required iOS App Store and Android launcher icon dimension. Generated locally on your device so upcoming mobile app branding stays completely private.",
+    "s": [
+      "Upload a clean square master icon, ideally 1024x1024 pixels or larger.",
+      "Preview how your icon scales across iOS and Android launcher sizes.",
+      "Download the complete organized icon pack for Xcode or Android Studio."
+    ],
+    "f": [
+      [
+        "Should my master iOS app icon include transparent corners?",
+        "No. Apple expects a fully opaque square PNG and applies its own corner mask automatically; transparent areas turn black."
+      ],
+      [
+        "What resolution prevents blurry App Store icons?",
+        "Starting with at least 1024x1024 pixels ensures every exported icon downscales cleanly with sharp details."
+      ]
+    ]
+  },
+  "remove-background": {
+    "t": "Remove Solid Background to Transparent PNG",
+    "d": "Remove plain or white backgrounds from logos, product shots, and signatures inside your browser. Adjust tolerance live and export a transparent PNG.",
+    "k": [
+      "remove solid background",
+      "make logo background transparent",
+      "remove plain background",
+      "transparent png maker",
+      "product cutout browser"
+    ],
+    "i": "Knock out uniform solid colored backgrounds from logos, icons, signatures, and clean studio product cutouts straight inside your browser. Adjust color tolerance to protect light foreground edges, then save a crisp transparent PNG ready for any layout.",
+    "s": [
+      "Upload a logo, signature, or product shot on a plain solid backdrop.",
+      "Sample the background color and fine tune the removal tolerance slider.",
+      "Inspect the checkerboard preview and download your transparent PNG."
+    ],
+    "f": [
+      [
+        "Will this cleanly remove busy outdoor photo backgrounds?",
+        "No. It targets uniform solid backgrounds like studio white or flat colors; complex scenes need manual or AI segmentation."
+      ],
+      [
+        "What if the edges around a logo still show a faint white halo?",
+        "Raise the tolerance slightly until the pale fringe clears without biting into bright text or inner logo highlights."
+      ]
+    ]
+  },
+  "remove-white-background": {
+    "t": "Remove White Background Inside Letters Too",
+    "d": "Turn white pixels transparent across logos and text, including enclosed holes inside letters like O and A. Export a clean PNG right in your browser.",
+    "k": [
+      "remove white background",
+      "make white transparent",
+      "remove white inside letters",
+      "transparent logo png",
+      "white background eraser"
+    ],
+    "i": "Erase white backdrops from logos, stamps, clipart, and scanned graphics, including trapped inner spaces inside letters such as A, B, O, and e. Preview against a checkerboard inside your browser and save a clean transparent PNG.",
+    "s": [
+      "Upload a graphic or logo with a flat white background.",
+      "Adjust the white threshold so pale shadows and trapped letter holes clear.",
+      "Check the transparent preview and download your cutout as PNG."
+    ],
+    "f": [
+      [
+        "Why does clearing enclosed letter counters matter on dark headers?",
+        "Simple edge flood fills leave awkward white triangles trapped inside O or A, whereas global white removal clears them too."
+      ],
+      [
+        "What if my logo itself contains bright white lettering?",
+        "Lower the sensitivity or inspect closely against the checkerboard so intentional white highlights inside the mark stay visible."
+      ]
+    ]
+  },
+  "signature-extractor": {
+    "t": "Signature Extractor to Transparent PNG",
+    "d": "Lift a handwritten signature off paper and turn it into a clean transparent PNG right in your browser. Place crisp ink onto PDFs with zero uploads.",
+    "k": [
+      "signature extractor",
+      "extract signature from photo",
+      "transparent signature png",
+      "remove paper background signature",
+      "digitize handwritten signature"
+    ],
+    "i": "Turn a quick phone photo of your handwritten ink signature into a crisp transparent PNG with gray paper shadows stripped away. Everything runs strictly in your browser, keeping your actual signature private on your own device.",
+    "s": [
+      "Take a bright photo of your signature written in dark ink on plain paper.",
+      "Adjust threshold and cleanup sliders until paper disappears and ink stays bold.",
+      "Download the transparent PNG ready to place on PDF contracts or forms."
+    ],
+    "f": [
+      [
+        "Are photos of my handwritten signature uploaded to a server?",
+        "No. Background removal and ink cleanup execute purely inside your browser tab, so your signature never leaves your device."
+      ],
+      [
+        "What ink gives the cleanest transparent signature cutout?",
+        "Dark blue or black pen ink on bright unlined paper under even daylight yields the sharpest edges with minimal cleanup."
+      ]
+    ]
+  },
+  "green-screen-remover": {
+    "t": "Green Screen Remover with Spill Suppression",
+    "d": "Chroma key green or blue screen backgrounds inside your browser with spill suppression. Create clean transparent cutouts and save them locally as PNG.",
+    "k": [
+      "green screen remover",
+      "chroma key image online",
+      "remove green background",
+      "blue screen cutout tool",
+      "spill suppression online"
+    ],
+    "i": "Key out studio green or blue screens from still portraits, product shoots, or stream overlays using tunable tolerance and color spill suppression. Cleaning out green bounce along hair and shoulders leaves natural edges ready for compositing.",
+    "s": [
+      "Upload a photo shot against a green or blue chroma screen.",
+      "Pick the key color and tune tolerance plus spill suppression controls.",
+      "Check edges against the checkerboard and export a transparent PNG."
+    ],
+    "f": [
+      [
+        "What does spill suppression fix along hair and clothing?",
+        "Bright green backdrops bounce tinted light onto nearby skin and edges; spill suppression neutralizes that greenish fringe."
+      ],
+      [
+        "Why do wrinkles and shadows on a green sheet make keying harder?",
+        "Uneven lighting shifts the backdrop hue across the frame, forcing higher tolerance that can start erasing foreground clothing."
+      ]
+    ]
+  },
+  "meme-generator": {
+    "t": "Meme Generator with Classic Top Bottom Text",
+    "d": "Add classic top and bottom meme text to any image in your browser. Customize font size, outline, and spacing, then download cleanly with no watermark.",
+    "k": [
+      "meme generator",
+      "make a meme online",
+      "top and bottom text image",
+      "classic meme maker",
+      "add meme caption"
+    ],
+    "i": "Stamp bold outlined top and bottom captions onto any uploaded photo, screenshot, or reaction image in seconds. Adjust font size, fill, stroke outline, and alignment locally inside your browser and save clean files without added site watermarks.",
+    "s": [
+      "Upload a photo or reaction image from your device.",
+      "Type your top and bottom text and tune font size, color, and outline.",
+      "Download the finished meme straight to your phone or computer."
+    ],
+    "f": [
+      [
+        "Why does thick black outline text stay readable over busy photos?",
+        "High contrast stroke borders separate bright white lettering clearly from both bright skies and dark foreground textures."
+      ],
+      [
+        "Does this meme maker stamp its own logo on my image?",
+        "No. Your exported meme downloads clean with only the text captions you added."
+      ]
+    ]
+  },
+  "add-caption": {
+    "t": "Add Caption Bar Above or Below an Image",
+    "d": "Place a clean caption bar above or below any photo inside your browser. Label screenshots, charts, or social posts neatly without covering the picture.",
+    "k": [
+      "add caption to image",
+      "image caption bar",
+      "put text below photo",
+      "label screenshot caption",
+      "caption banner generator"
+    ],
+    "i": "Attach a dedicated caption strip above or below an image so your headline, explanation, or credit never obscures key details inside the photo itself. Customize bar color, font size, alignment, and padding before downloading cleanly.",
+    "s": [
+      "Upload the photo, diagram, or UI screenshot you want labeled.",
+      "Choose above or below placement, type your caption, and style the bar.",
+      "Download the expanded image with crisp uncropped content and text."
+    ],
+    "f": [
+      [
+        "Why use a caption bar instead of floating text directly on the photo?",
+        "A separate solid strip guarantees readability and keeps important corners, faces, or interface buttons uncovered."
+      ],
+      [
+        "Does adding a caption bar change the original pixel height?",
+        "Yes. The canvas expands neatly to hold the new bar while leaving the source picture itself uncropped."
+      ]
+    ]
+  },
+  "add-text-to-image": {
+    "t": "Add Text to Image with Font and Outline",
+    "d": "Place custom text anywhere on a photo inside your browser. Adjust font, size, color, outline, and exact position before downloading cleanly.",
+    "k": [
+      "add text to image",
+      "write text on photo",
+      "text overlay image tool",
+      "put label on picture",
+      "photo text editor"
+    ],
+    "i": "Overlay crisp titles, callouts, timestamps, or labels onto any photo or graphic with control over font choice, size, color, outline stroke, and exact positioning. Everything renders directly inside your browser so private drafts stay local.",
+    "s": [
+      "Drop the photo or graphic where you want to place text.",
+      "Type your message, pick a font, adjust outline and color, and drag into place.",
+      "Export the flattened image in PNG, JPEG, or WebP."
+    ],
+    "f": [
+      [
+        "Which format keeps small text overlays crispest?",
+        "Exporting as PNG keeps thin letter strokes and colored outlines lossless, avoiding JPEG blur around letters."
+      ],
+      [
+        "Can I reposition text freely without messing up the background?",
+        "Yes. Move and style text layers cleanly on the live preview before exporting the final flattened file."
+      ]
+    ]
+  },
+  "image-to-ascii": {
+    "t": "Image to ASCII Art, Unicode, and HTML",
+    "d": "Convert images into plain ASCII text, Unicode block art, or colored HTML right in your browser. Copy clean text art fast for READMEs and terminals.",
+    "k": [
+      "image to ascii art",
+      "photo to text art",
+      "ascii art generator",
+      "unicode block art tool",
+      "colored html ascii"
+    ],
+    "i": "Transform logos, portraits, or icons into copyable plain ASCII characters, dense Unicode blocks, or colored HTML snippets inside your browser. Adjust output width and character density for terminal banners, README headers, or retro code comments.",
+    "s": [
+      "Upload a bold, high contrast image, logo, or portrait.",
+      "Choose plain ASCII, Unicode blocks, or colored HTML and tune width.",
+      "Copy the generated text art or HTML directly to your clipboard."
+    ],
+    "f": [
+      [
+        "Why does ASCII art look stretched in normal document fonts?",
+        "Proportional fonts make spaces narrower than letters; always display ASCII output in a monospace code font."
+      ],
+      [
+        "Which kind of image converts into the clearest ASCII text?",
+        "Bold icons, silhouettes, and crisp logos with strong contrast stay far more recognizable than busy wide landscapes."
+      ]
+    ]
+  },
+  "sprite-sheet-generator": {
+    "t": "Sprite Sheet Generator with CSS and JSON",
+    "d": "Pack multiple icons or animation frames into one PNG sprite sheet with matching CSS and JSON coordinates right in your browser. Zero server uploads.",
+    "k": [
+      "sprite sheet generator",
+      "combine sprites to png",
+      "css sprite generator",
+      "game sprite packer",
+      "sprite json atlas"
+    ],
+    "i": "Bundle separate UI icons or 2D game animation frames into one optimized PNG atlas complete with exact CSS background positions and JSON frame metadata. Reducing dozens of tiny image requests speeds up games and icon heavy web pages.",
+    "s": [
+      "Upload all icons or animation frames you want packed together.",
+      "Configure layout spacing or padding to prevent texture bleeding.",
+      "Download the combined PNG sprite sheet plus the generated CSS and JSON."
+    ],
+    "f": [
+      [
+        "Why add a few pixels of padding between packed sprite frames?",
+        "Tiny empty gutters stop neighboring colors from bleeding across frame borders when browsers or game engines scale graphics."
+      ],
+      [
+        "Does the exported sprite sheet keep transparent backgrounds?",
+        "Yes. Output saves as a transparent PNG so every packed icon or animation frame renders cleanly over game scenes."
+      ]
+    ]
+  },
+  "placeholder-image": {
+    "t": "Placeholder Image Generator for Mockups",
+    "d": "Generate dummy placeholder images at any pixel size inside your browser. Customize colors and labels, then export as PNG, JPG, WebP, or SVG instantly.",
+    "k": [
+      "placeholder image generator",
+      "dummy image maker",
+      "wireframe placeholder png",
+      "custom size placeholder",
+      "svg placeholder image"
+    ],
+    "i": "Create clean wireframe or testing placeholder graphics at exact width and height dimensions with custom background colors, text colors, and labels. Export directly as PNG, JPG, WebP, or crisp scalable SVG to test responsive grids locally.",
+    "s": [
+      "Enter your required pixel width, height, and optional label text.",
+      "Pick background and text colors to fit your mockup theme.",
+      "Download the dummy image as PNG, JPG, WebP, or SVG."
+    ],
+    "f": [
+      [
+        "When should I pick SVG over PNG for placeholder boxes?",
+        "SVG scales cleanly at any display density with tiny file size, while PNG and WebP match real raster layout behavior."
+      ],
+      [
+        "Can I generate placeholders to test odd aspect ratios?",
+        "Yes. Enter any custom width and height to preview banners, avatars, cards, or strict ad slot containers."
+      ]
+    ]
+  },
+  "image-to-base64": {
+    "t": "Image to Base64 Data URI for HTML and CSS",
+    "d": "Encode any image into a copyable Base64 data URI for HTML img tags or CSS backgrounds right in your browser. Inline small assets cleanly with no upload.",
+    "k": [
+      "image to base64",
+      "convert image to data uri",
+      "base64 encoder image",
+      "png to base64 css",
+      "inline image html"
+    ],
+    "i": "Convert small icons, logos, or test graphics into Base64 encoded data URIs ready to drop straight into HTML img src attributes, CSS url rules, or self contained templates. Encoding happens locally so private assets stay on your machine.",
+    "s": [
+      "Drop the icon, SVG, or small raster image you want encoded.",
+      "Copy the raw Base64 string, HTML snippet, or CSS data URI output.",
+      "Paste the string directly into your stylesheet, component, or email test."
+    ],
+    "f": [
+      [
+        "Why is Base64 larger than the original image file?",
+        "Base64 turns raw binary bytes into text characters, which adds roughly 33 percent overhead before gzip compression."
+      ],
+      [
+        "Should I Base64 encode large hero photographs?",
+        "No. Inline encoding works best for tiny icons and logos; large photos block HTML parsing and cannot be cached separately."
+      ]
+    ]
+  },
+  "png-to-ico": {
+    "t": "PNG to ICO Converter Free Online",
+    "d": "Convert PNG images into a Windows ICO file with 16 to 256 pixel sizes and preserved transparency. Runs locally in your browser with no upload.",
+    "k": [
+      "png to ico",
+      "convert png to ico",
+      "png to ico converter",
+      "make ico from png",
+      "favicon ico from png"
+    ],
+    "i": "Turn a transparent PNG logo or icon into a Windows ICO bundle containing crisp sizes from 16 to 256 pixels. Everything renders inside your browser so private brand assets stay on your computer.",
+    "s": [
+      "Drop a square PNG image into the picker above.",
+      "Verify the icon preview and padding look balanced at small sizes.",
+      "Download your finished ICO file ready for Windows apps or websites."
+    ],
+    "f": [
+      [
+        "Does PNG to ICO keep transparent corners?",
+        "Yes. Alpha transparency is preserved for each embedded icon size inside the generated ICO file."
+      ],
+      [
+        "What PNG dimensions work best?",
+        "Start with a square PNG at 256 by 256 pixels or larger so downscaling stays sharp at 16 and 32 pixels."
+      ]
+    ]
+  },
+  "jpg-to-ico": {
+    "t": "JPG to ICO Converter for Windows Icons",
+    "d": "Turn JPG or JPEG photos into a Windows ICO file with multiple embedded sizes from 16 to 256 pixels. Fast local conversion with zero uploads.",
+    "k": [
+      "jpg to ico",
+      "jpeg to ico",
+      "convert jpg to ico",
+      "jpg to ico converter",
+      "photo to ico file"
+    ],
+    "i": "Convert any JPG image into a multi size Windows ICO file suitable for desktop shortcuts, folders, and browser favicons. Processing happens locally in your tab without sending files anywhere.",
+    "s": [
+      "Drop a JPG or JPEG image into the upload box above.",
+      "Check the generated icon sizes and adjust padding if needed.",
+      "Save the bundled ICO file straight to your device."
+    ],
+    "f": [
+      [
+        "Should I crop my JPG to a square first?",
+        "Yes. Square images fill the icon frame evenly without stretching or leaving extra blank borders."
+      ],
+      [
+        "Can I use the output as a website favicon?",
+        "Yes. Place the file at your site root as favicon.ico and browsers will pick the best embedded size."
+      ]
+    ]
+  },
+  "svg-to-ico": {
+    "t": "SVG to ICO Converter Free Vector Export",
+    "d": "Export vector SVG logos into a crisp Windows ICO icon across 16 to 256 pixel sizes. Transparent backgrounds stay intact with no file upload.",
+    "k": [
+      "svg to ico",
+      "convert svg to ico",
+      "svg to ico converter",
+      "vector logo to ico",
+      "svg favicon ico"
+    ],
+    "i": "Rasterize a scalable SVG mark directly into every standard ICO dimension from 16 up to 256 pixels. Vector source lines stay sharp at every size because each frame renders fresh inside your browser.",
+    "s": [
+      "Drop a clean SVG file with a square viewBox into the box above.",
+      "Preview how the mark holds up at tiny favicon sizes.",
+      "Download the combined ICO file for desktop or web use."
+    ],
+    "f": [
+      [
+        "Why convert SVG to ICO instead of scaling a small PNG?",
+        "SVG paths stay razor sharp when rasterized individually for 16, 32, 48, and 256 pixel icon frames."
+      ],
+      [
+        "Do SVG gradients and transparency work?",
+        "Standard SVG shapes, fills, and alpha transparency render cleanly through your browser canvas."
+      ]
+    ]
+  },
+  "svg-to-jpg": {
+    "t": "SVG to JPG Converter Online Free",
+    "d": "Rasterize SVG vector graphics into lightweight JPG photos with custom background color and bulk ZIP download. Private browser conversion.",
+    "k": [
+      "svg to jpg",
+      "convert svg to jpg",
+      "svg to jpeg converter",
+      "rasterize svg to jpg",
+      "svg to jpg online"
+    ],
+    "i": "Convert one or many SVG drawings into standard JPG files for email, slides, and platforms that block vector uploads. Because JPG has no transparency, pick the solid fill color shown behind clear areas.",
+    "s": [
+      "Drop one or more SVG files into the converter above.",
+      "Confirm JPG as the output format and adjust quality and background fill.",
+      "Download your converted JPG or grab all files as a ZIP."
+    ],
+    "f": [
+      [
+        "What replaces transparent areas in an SVG?",
+        "JPG does not support alpha transparency, so empty areas fill with the background color selected in the panel."
+      ],
+      [
+        "Can I convert several SVGs at once?",
+        "Yes. Add multiple SVG files together and download every converted JPG in one ZIP archive."
+      ]
+    ]
+  },
+  "svg-to-webp": {
+    "t": "SVG to WebP Converter with Alpha",
+    "d": "Turn SVG graphics into compact WebP images while preserving transparent backgrounds. Batch convert locally in your browser with zero uploads.",
+    "k": [
+      "svg to webp",
+      "convert svg to webp",
+      "svg to webp converter",
+      "rasterize svg webp",
+      "svg to webp online"
+    ],
+    "i": "Export complex SVG illustrations as small, web ready WebP raster files with smooth edges and intact transparency. Converting runs locally in your tab so assets never pass through a remote server.",
+    "s": [
+      "Drop one or multiple SVG files into the area above.",
+      "Choose your WebP quality setting to balance sharpness and file weight.",
+      "Download the finished WebP images individually or as a ZIP."
+    ],
+    "f": [
+      [
+        "Does SVG to WebP keep transparent backgrounds?",
+        "Yes. WebP supports alpha transparency, leaving clear areas intact behind logos and UI icons."
+      ],
+      [
+        "When is WebP better than keeping SVG?",
+        "Use WebP for heavily detailed artwork with thousands of paths that render slowly or exceed CMS upload rules."
+      ]
+    ]
+  },
+  "bmp-to-webp": {
+    "t": "BMP to WebP Converter Fast and Local",
+    "d": "Shrink heavy uncompressed BMP bitmaps into modern WebP images right in your browser. Batch convert files with live quality settings.",
+    "k": [
+      "bmp to webp",
+      "convert bmp to webp",
+      "bmp to webp converter",
+      "compress bmp to webp",
+      "bitmap to webp"
+    ],
+    "i": "Convert bulky uncompressed BMP files into compact WebP images that load quickly on the web and take a fraction of the disk space. Batch processing stays completely inside your browser.",
+    "s": [
+      "Select or drop your BMP images into the box above.",
+      "Set your preferred WebP quality slider to control size savings.",
+      "Save each converted WebP file or download them inside one ZIP."
+    ],
+    "f": [
+      [
+        "How much smaller is WebP compared to BMP?",
+        "Because BMP stores raw pixels with no compression, WebP routinely reduces file weight by over 90 percent."
+      ],
+      [
+        "Is WebP widely supported today?",
+        "Yes. Every modern browser, Android device, and major CMS opens and displays WebP files natively."
+      ]
+    ]
+  },
+  "gif-to-webp": {
+    "t": "GIF to WebP Converter Online Free",
+    "d": "Save a static GIF frame as a compact WebP image in your browser. Keep transparency intact with batch support and no server upload.",
+    "k": [
+      "gif to webp",
+      "convert gif to webp",
+      "static gif to webp",
+      "gif frame to webp",
+      "gif to webp online"
+    ],
+    "i": "Convert single frame GIF images into cleaner, lighter WebP files with better color depth beyond the old 256 color limit. Everything decodes and encodes right on your device.",
+    "s": [
+      "Drop one or more GIF files into the converter above.",
+      "Pick your WebP quality level for crisp edges and smaller output.",
+      "Download the converted WebP file or batch ZIP bundle."
+    ],
+    "f": [
+      [
+        "Does this keep GIF animation frames?",
+        "No. It exports the first frame as a still WebP image. Use GIF Frame Extractor first if you need every frame."
+      ],
+      [
+        "Does transparency stay intact?",
+        "Yes. Transparent pixels from your GIF remain clear in the exported WebP image."
+      ]
+    ]
+  },
+  "color-blindness-simulator": {
+    "t": "Color Blindness Simulator",
+    "d": "Test images and color palettes under protanopia, deuteranopia, tritanopia, and achromatopsia filters right in your browser with no file uploads.",
+    "k": [
+      "color blindness simulator",
+      "color vision simulator",
+      "deuteranopia checker",
+      "protanopia test",
+      "accessible palette test"
+    ],
+    "i": "Preview how photos, UI mockups, and palettes appear to people with different types of color vision deficiency before you ship a design. Catch pairs that blend together early and adjust hue or lightness until key cues stay distinct.",
+    "s": [
+      "Upload an image or enter the colors in your palette.",
+      "Switch between protanopia, deuteranopia, tritanopia, and grayscale simulations.",
+      "Compare the filtered preview with the original and adjust unclear colors."
+    ],
+    "f": [
+      [
+        "Which vision types should I check first?",
+        "Start with deuteranopia and protanopia since red green deficiencies affect the largest share of people, then verify tritanopia for blue yellow pairs."
+      ],
+      [
+        "Should color alone carry meaning in a UI?",
+        "No, pair colors with clear labels, icons, patterns, or lightness shifts so alerts and chart series stay readable under every filter."
+      ]
+    ]
+  }
+}

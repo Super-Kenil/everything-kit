@@ -1,0 +1,542 @@
+{
+  "random-string": {
+    "t": "Random String Generator Custom Charset",
+    "d": "Generate cryptographically random strings from any character set in your browser. Uses Web Crypto with no server calls or signup needed.",
+    "k": [
+      "random string generator",
+      "custom charset random",
+      "crypto random string",
+      "generate random tokens",
+      "secure string maker"
+    ],
+    "i": "Create test tokens, invite codes, or identifiers using exactly the characters you allow. Random values come straight from your browser crypto generator so nothing is predictable and nothing travels over the network.",
+    "s": [
+      "Set the output length and quantity of strings you need.",
+      "Choose a preset or enter your own custom character pool.",
+      "Generate and copy the random strings directly."
+    ],
+    "f": [
+      [
+        "Is this safe for security tokens and API keys?",
+        "Yes. It draws bytes from crypto.getRandomValues inside your browser rather than weak Math.random calls, and never sends results anywhere."
+      ],
+      [
+        "Can I exclude confusing characters like O and 0?",
+        "Yes. Edit the character set directly to omit lookalike letters and digits so human typed codes remain easy to read."
+      ]
+    ]
+  },
+  "secret-generator": {
+    "t": "Secret Key Generator 256 Bit Hex & B64",
+    "d": "Generate 256 bit secret keys as hex, Base64 or Base64URL in your browser using Web Crypto. No upload, no storage and no signup needed.",
+    "k": [
+      "secret key generator",
+      "256 bit secret key",
+      "generate api secret",
+      "jwt secret generator",
+      "random signing key"
+    ],
+    "i": "Stop inventing weak signing secrets by typing keyboard mash into config files. Generate true 256 bit random keys formatted as hex, Base64, or Base64URL directly inside your browser for JWTs, sessions, and webhook secrets.",
+    "s": [
+      "Pick your desired key size and output encoding.",
+      "Generate a fresh cryptographic secret locally in memory.",
+      "Copy the key straight into your environment variables or vault."
+    ],
+    "f": [
+      [
+        "Should I choose hex, Base64, or Base64URL encoding?",
+        "All three carry the same random bytes. Hex is easiest to inspect, Base64 is shorter for env files, and Base64URL avoids plus and slash characters in URLs."
+      ],
+      [
+        "Are generated secrets logged or saved anywhere?",
+        "No. Entropy comes directly from Web Crypto inside your browser tab, and keys vanish as soon as you close or refresh the page."
+      ]
+    ]
+  },
+  "file-hash": {
+    "t": "File Hash & Checksum SHA 256 Verifier",
+    "d": "Calculate SHA 256, SHA 384, SHA 512 and SHA 1 checksums for any file locally in your browser. Verify downloads and export SHA256SUMS.",
+    "k": [
+      "file hash checker",
+      "sha 256 checksum online",
+      "verify file download hash",
+      "calculate file checksum",
+      "export sha256sums file"
+    ],
+    "i": "Confirm that an ISO, installer, or archive arrived intact without uploading gigabytes to a remote server. Compute SHA 256, SHA 384, SHA 512, and legacy SHA 1 digests inside your browser and compare against an expected hash.",
+    "s": [
+      "Drop one or more local files into the checksum area.",
+      "Optionally paste an expected hash to check for an exact match.",
+      "Copy any digest or export a SHA256SUMS text file."
+    ],
+    "f": [
+      [
+        "Does hashing a large file upload it anywhere?",
+        "No. Files are read locally in your browser and processed via Web Crypto, so checksums finish fast without consuming upload bandwidth."
+      ],
+      [
+        "Why is SHA 1 labeled as legacy?",
+        "Collision attacks make SHA 1 unsafe for proving authenticity against tampering. Prefer SHA 256 or SHA 512 whenever verifying software downloads."
+      ]
+    ]
+  },
+  "totp-generator": {
+    "t": "2FA Code Generator TOTP & QR Setup",
+    "d": "Generate live TOTP 2FA codes from a Base32 secret or otpauth URI in your browser. Create setup QR codes privately with zero server calls.",
+    "k": [
+      "totp generator online",
+      "2fa code generator",
+      "otpauth qr code maker",
+      "test totp secret local",
+      "authenticator code tool"
+    ],
+    "i": "Test authenticator integrations or read live six digit codes from a Base32 secret or otpauth link without exposing keys to a cloud site. Everything computes inside your browser with countdown timers and setup QR codes.",
+    "s": [
+      "Paste a Base32 secret key or a full otpauth URI.",
+      "Adjust algorithm, digits, or period if your app uses non default settings.",
+      "Read the live rotating code or scan the generated setup QR code."
+    ],
+    "f": [
+      [
+        "Which TOTP algorithms and periods are supported?",
+        "It uses HMAC SHA 1 with a 30 second period and 6 digits by default, matching Google Authenticator and most standard two factor apps."
+      ],
+      [
+        "Why might my generated code not match my phone?",
+        "TOTP depends on accurate UTC clock time. If your computer clock drifts by more than 30 seconds from network time, codes rotate out of sync."
+      ]
+    ]
+  },
+  "key-pair-generator": {
+    "t": "Key Pair Generator Ed25519, RSA & ECDSA",
+    "d": "Generate Ed25519, RSA and ECDSA key pairs in your browser as OpenSSH, PEM and JWK. Includes SHA 256 fingerprints with zero server calls.",
+    "k": [
+      "key pair generator online",
+      "ed25519 key generator",
+      "ecdsa p256 key pair",
+      "pem and jwk generator",
+      "openssh key maker"
+    ],
+    "i": "Create cryptographic signing and authentication key pairs locally using Web Crypto. Choose Ed25519, RSA, or ECDSA P 256 and P 384, then grab public and private keys formatted as OpenSSH, PEM, or JWK right away.",
+    "s": [
+      "Pick your algorithm from Ed25519, RSA, or ECDSA curves.",
+      "Generate a fresh key pair directly inside your browser.",
+      "Switch between OpenSSH, PEM, and JWK tabs to copy or download files."
+    ],
+    "f": [
+      [
+        "Which algorithm should I pick for new projects?",
+        "Ed25519 produces short fast keys for SSH and modern signing. Pick RSA when legacy systems require it, or ECDSA P 256 for broad JWT and TLS support."
+      ],
+      [
+        "Which formats are used for PEM exports?",
+        "Public keys export as standard SPKI PEM blocks and private keys export as PKCS#8 PEM blocks, ready for OpenSSL, Node, Go, or Python."
+      ]
+    ]
+  },
+  "ssh-key-generator": {
+    "t": "SSH Key Generator Ed25519 & RSA Local",
+    "d": "Generate SSH key pairs like id_ed25519 and id_rsa locally in your browser. Ready for GitHub, GitLab and ~/.ssh with SHA 256 fingerprint.",
+    "k": [
+      "ssh key generator online",
+      "generate id_ed25519",
+      "github ssh key maker",
+      "browser ssh keygen",
+      "openssh key generator"
+    ],
+    "i": "Create ready to paste SSH keys for GitHub, GitLab, or cloud servers without fighting terminal flags. Keys generate locally through Web Crypto in OpenSSH format with a SHA 256 fingerprint so private keys stay on your device.",
+    "s": [
+      "Select Ed25519 or RSA and add an optional key comment.",
+      "Generate the pair inside your browser tab.",
+      "Save the private key inside ~/.ssh and paste the public line into GitHub."
+    ],
+    "f": [
+      [
+        "What permissions should I set on the downloaded private key?",
+        "On Linux or macOS, run chmod 600 on the private key file inside ~/.ssh or the SSH client will refuse to use it for security reasons."
+      ],
+      [
+        "Why is Ed25519 preferred over RSA for GitHub?",
+        "Ed25519 keys are tiny, faster to verify, and offer strong security without needing huge 4096 bit moduli that clutter authorized_keys files."
+      ]
+    ]
+  },
+  "rsa-key-generator": {
+    "t": "RSA Key Generator 2048 to 4096 Bit PEM",
+    "d": "Generate 2048 to 4096 bit RSA key pairs in SPKI and PKCS#8 PEM formats inside your browser. Zero uploads with JWK and OpenSSH views.",
+    "k": [
+      "rsa key generator online",
+      "rsa 2048 pem generator",
+      "rsa 4096 key pair",
+      "spki pkcs8 generator",
+      "generate rsa keys local"
+    ],
+    "i": "Produce standard RSA key pairs from 2048 to 4096 bits using Web Crypto inside your browser. Export public keys in SPKI PEM and private keys in PKCS#8 PEM, or inspect matching JWK and OpenSSH formats immediately.",
+    "s": [
+      "Choose your RSA key size between 2048 and 4096 bits.",
+      "Generate the pair locally inside your browser.",
+      "Download public.pem and private.pem or copy the OpenSSH and JWK views."
+    ],
+    "f": [
+      [
+        "Should I choose 2048 bit or 4096 bit RSA?",
+        "2048 bit is widely compatible and fast for most services. Choose 3072 or 4096 bit when compliance policies or long term certificates call for extra margin."
+      ],
+      [
+        "Why does 4096 bit generation take a moment?",
+        "Finding large probable primes is CPU intensive, and generation runs entirely inside your browser rather than offloading keys to a remote server."
+      ]
+    ]
+  },
+  "text-redactor": {
+    "t": "Text Redactor Hide Emails, Cards & PII",
+    "d": "Redact emails, phone numbers, credit cards, IBANs, IPs, SSNs and custom names locally in your browser. Zero uploads before sharing text.",
+    "k": [
+      "text redactor online",
+      "redact pii from text",
+      "hide emails and phones",
+      "mask credit card numbers",
+      "anonymize logs browser"
+    ],
+    "i": "Strip sensitive details from support tickets, logs, or contracts before pasting them into chat tools or bug reports. Text Redactor finds emails, phones, Luhn verified cards, IBANs, IPs, URLs, SSNs, and custom words locally.",
+    "s": [
+      "Paste the raw text, email thread, or log snippet.",
+      "Toggle detected data types and list any custom names or words to mask.",
+      "Preview highlighted matches and copy or download redacted.txt."
+    ],
+    "f": [
+      [
+        "How does it avoid falsely redacting order IDs as cards?",
+        "Payment card matches pass a Luhn checksum check before redaction, cutting false positives on random long tracking numbers and timestamps."
+      ],
+      [
+        "Can I leave the last digits visible for reference?",
+        "Yes. Partial masking mode works for payment cards, phone numbers, and IBANs so support teams can reference the trailing digits without exposing full numbers."
+      ]
+    ]
+  },
+  "encrypt-text": {
+    "t": "Encrypt Text AES 256 Password Base64",
+    "d": "Encrypt private messages into password locked Base64 with AES 256 GCM and PBKDF2 SHA 256 in your browser. Zero servers see your text.",
+    "k": [
+      "encrypt text online",
+      "password encrypt message",
+      "aes 256 text encryptor",
+      "encrypt note to base64",
+      "browser text encryption"
+    ],
+    "i": "Lock sensitive notes, recovery codes, or credentials into portable Base64 ciphertext before emailing or storing them. Your password stretches via PBKDF2 SHA 256 with 600,000 iterations into an AES 256 GCM key inside your browser.",
+    "s": [
+      "Type or paste the plaintext message you want to protect.",
+      "Enter a strong password known only to you and your recipient.",
+      "Copy the encrypted Base64 output to send or archive safely."
+    ],
+    "f": [
+      [
+        "What happens if someone forgets the password?",
+        "There is no reset or backdoor because nothing leaves your device. Without the exact password, decrypting AES 256 GCM ciphertext is mathematically infeasible."
+      ],
+      [
+        "Will encrypting the same message twice produce the same text?",
+        "No. Every run generates a fresh random 16 byte salt and 12 byte nonce, so identical messages always produce distinct ciphertext strings."
+      ]
+    ]
+  },
+  "decrypt-text": {
+    "t": "Decrypt Text Open AES 256 Messages",
+    "d": "Decrypt password locked Base64 messages created with Encrypt Text right inside your browser. Verifies integrity locally with no upload.",
+    "k": [
+      "decrypt text online",
+      "open encrypted message",
+      "aes 256 text decryptor",
+      "decrypt base64 note",
+      "local message decryption"
+    ],
+    "i": "Open Base64 messages encrypted with Encrypt Text directly inside your browser tab. AES 256 GCM authenticated decryption verifies both your password and header integrity before returning the original plaintext message locally.",
+    "s": [
+      "Paste the encrypted Base64 string into the input box.",
+      "Enter the exact password used when locking the message.",
+      "Read or copy the decrypted plaintext shown locally."
+    ],
+    "f": [
+      [
+        "Why does decryption fail when one character is altered?",
+        "AES 256 GCM checks an authentication tag covering the header and ciphertext, so even a single changed character rejects output instead of showing garbage."
+      ],
+      [
+        "Does this work offline after the page loads?",
+        "Yes. Key derivation and decryption run through built in Web Crypto APIs with zero network requests made to any backend server."
+      ]
+    ]
+  },
+  "encrypt-file": {
+    "t": "Encrypt File AES 256 GCM Password Lock",
+    "d": "Encrypt any file with a password using AES 256 GCM and PBKDF2 SHA 256 inside your browser. Outputs a portable .enc file with no upload.",
+    "k": [
+      "encrypt file online",
+      "password lock file",
+      "aes 256 file encryption",
+      "create encrypted enc file",
+      "encrypt pdf browser"
+    ],
+    "i": "Protect tax PDFs, backups, or private photos before putting them on a USB drive or cloud storage folder. Encrypt File uses PBKDF2 SHA 256 with 600,000 iterations and AES 256 GCM locally, outputting a tamper evident .enc file.",
+    "s": [
+      "Select or drop the file you want to lock.",
+      "Choose a strong password to derive the encryption key.",
+      "Download the encrypted .enc file and store the password separately."
+    ],
+    "f": [
+      [
+        "How does the tool protect against file tampering?",
+        "The file header is bound as associated data inside AES 256 GCM, so altering bytes in storage makes decryption fail cleanly with an integrity error."
+      ],
+      [
+        "Does the original filename leak inside the encrypted blob?",
+        "No. The filename is stored inside the encrypted payload rather than in plaintext headers, keeping file contents and names hidden."
+      ]
+    ]
+  },
+  "decrypt-file": {
+    "t": "Decrypt File Open .enc Files Locally",
+    "d": "Decrypt .enc files created with Encrypt File right in your browser using AES 256 GCM. Restores the original filename with zero uploads.",
+    "k": [
+      "decrypt file online",
+      "open enc file browser",
+      "aes 256 file decryptor",
+      "unlock encrypted backup",
+      "restore enc file free"
+    ],
+    "i": "Open .enc backups safely on any computer without installing extra command line tools. Your password derives the AES 256 GCM key inside your browser, verifies integrity, and restores the original file bytes and filename locally.",
+    "s": [
+      "Drop your encrypted .enc file into the picker.",
+      "Enter the password used when encrypting the archive.",
+      "Download the restored original file after verification passes."
+    ],
+    "f": [
+      [
+        "How does it know if the password is wrong or the file is corrupt?",
+        "AES 256 GCM authentication fails for both cases, rejecting damaged bytes immediately rather than writing a broken file to disk."
+      ],
+      [
+        "Is my unlocked file ever sent back to a server?",
+        "No. Both key derivation via PBKDF2 SHA 256 and file decryption execute completely inside your browser memory."
+      ]
+    ]
+  },
+  "password-generator": {
+    "t": "Password Generator Strong & Entropy Bits",
+    "d": "Generate strong random passwords with live entropy bits and offline crack time estimates. Runs in your browser using Web Crypto locally.",
+    "k": [
+      "password generator",
+      "strong random password",
+      "password entropy calculator",
+      "secure password maker",
+      "crypto password browser"
+    ],
+    "i": "Generate unique random passwords tailored to any site rule while seeing exact entropy bits and estimated offline crack time. Values draw from Web Crypto inside your browser so new logins stay strictly on your device.",
+    "s": [
+      "Choose your password length and required character groups.",
+      "Check the entropy readout and offline crack time estimate.",
+      "Copy the generated password directly into your password manager."
+    ],
+    "f": [
+      [
+        "What entropy score counts as strong for everyday accounts?",
+        "Aim for roughly 70 to 80 bits or higher for important logins. Adding four extra characters raises entropy much faster than forcing obscure symbols alone."
+      ],
+      [
+        "Are generated passwords stored in browser history?",
+        "No. Values exist only in active page memory until you regenerate or close the tab, and nothing is written to cookies or remote logs."
+      ]
+    ]
+  },
+  "passphrase-generator": {
+    "t": "Passphrase Generator Memorable Multi Word",
+    "d": "Create memorable multi word passphrases with live entropy estimates inside your browser. Easy to type on phones with zero server calls.",
+    "k": [
+      "passphrase generator",
+      "diceware password maker",
+      "multi word passphrase",
+      "memorable strong password",
+      "random word password"
+    ],
+    "i": "Build master passwords you can actually remember and type on a phone keyboard without sacrificing cryptographic strength. Pick random words, customize separators, and check the real entropy estimate directly inside your browser.",
+    "s": [
+      "Pick how many words to chain together and choose a separator.",
+      "Toggle capitalization or digits if a service requires extra rules.",
+      "Copy the finished passphrase into your vault or account setup."
+    ],
+    "f": [
+      [
+        "How many words make a safe master passphrase?",
+        "Five or six truly random words provide strong resistance against offline guessing while staying far easier to recall than random symbols."
+      ],
+      [
+        "Why use random words instead of a song lyric?",
+        "Known phrases and lyrics sit inside attacker cracking dictionaries, whereas independently sampled random words preserve mathematical unpredictability."
+      ]
+    ]
+  },
+  "exif-viewer": {
+    "t": "EXIF Viewer Inspect Photo GPS & Camera",
+    "d": "View hidden EXIF metadata, camera settings, dates, software and GPS coordinates inside photos locally in your browser with no upload.",
+    "k": [
+      "exif viewer online",
+      "check photo gps location",
+      "view image metadata free",
+      "inspect camera exif data",
+      "photo privacy checker"
+    ],
+    "i": "Phones quietly embed exact GPS coordinates, timestamps, lens details, and editing software inside image files. Drop any photo here to inspect every hidden metadata field inside your browser before posting it online.",
+    "s": [
+      "Select or drop a photo file from your device.",
+      "Check the top warning badge for embedded GPS location data.",
+      "Browse grouped camera, date, image, and software metadata tags."
+    ],
+    "f": [
+      [
+        "Does checking a photo here upload it to a server?",
+        "No. Metadata parsing runs inside your browser tab, so private location details inside family or home photos never leave your device."
+      ],
+      [
+        "Why do some screenshots show very few metadata fields?",
+        "Screenshots and images downloaded from social platforms usually have camera and GPS tags stripped already, leaving only basic dimensions."
+      ]
+    ]
+  },
+  "exif-remover": {
+    "t": "EXIF Remover Strip GPS & Camera Metadata",
+    "d": "Remove EXIF, GPS location, camera model and editing tags from photos without recompressing pixels. Runs locally in your browser.",
+    "k": [
+      "exif remover online",
+      "remove gps from photo",
+      "strip image metadata free",
+      "delete exif no quality loss",
+      "clean photo metadata"
+    ],
+    "i": "Delete hidden home coordinates, camera serials, and timestamps from photos before uploading to marketplaces, forums, or public drives. Removal strips metadata containers directly inside your browser without recompressing image quality.",
+    "s": [
+      "Drop one or more photos into the metadata remover.",
+      "Let the tool strip EXIF, GPS, camera, and editing tags locally.",
+      "Download your cleaned copies with full original pixel quality intact."
+    ],
+    "f": [
+      [
+        "Does stripping EXIF reduce photo sharpness or resolution?",
+        "No. The remover drops metadata blocks without recompressing the image pixels, so visual quality stays identical to your original file."
+      ],
+      [
+        "Should I strip metadata before selling items online?",
+        "Yes. Phone snapshots taken at home often embed exact street coordinates, which buyers can read if you share the uncleaned original file."
+      ]
+    ]
+  },
+  "random-hex": {
+    "t": "Random Hex Generator Secure Crypto Bytes",
+    "d": "Generate cryptographically secure random hexadecimal strings in your browser using Web Crypto. Ideal for salts, nonces and IDs privately.",
+    "k": [
+      "random hex generator",
+      "secure hex string maker",
+      "generate random nonce hex",
+      "crypto hex bytes online",
+      "hex salt generator"
+    ],
+    "i": "Produce clean lowercase or uppercase hexadecimal strings from real cryptographic entropy whenever you need salts, nonces, trace IDs, or encryption keys. Everything generates locally in your browser with zero tracking or uploads.",
+    "s": [
+      "Pick your desired length and case formatting option.",
+      "Generate fresh random hex bytes with Web Crypto.",
+      "Copy individual strings or grab a batch in one click."
+    ],
+    "f": [
+      [
+        "How many hex characters equal 256 bits of entropy?",
+        "Each hex digit stores 4 bits, so 64 hexadecimal characters represent exactly 32 random bytes, or 256 bits of cryptographic entropy."
+      ],
+      [
+        "Why not use Math.random for hex IDs or salts?",
+        "Math.random is not cryptographically secure and can produce predictable outputs. Web Crypto draws true operating system entropy instead."
+      ]
+    ]
+  },
+  "random-base64": {
+    "t": "Random Base64 Generator Keys & Base64URL",
+    "d": "Generate secure random bytes encoded as Base64, Base64URL or hex in your browser. Uses Web Crypto for API tokens and session keys privately.",
+    "k": [
+      "random base64 generator",
+      "generate base64url key",
+      "random bytes to base64",
+      "secure api token maker",
+      "crypto base64 generator"
+    ],
+    "i": "Create compact random tokens encoded in standard Base64, URL safe Base64URL, or hex without opening a terminal for OpenSSL. Random bytes come directly from Web Crypto inside your browser so keys stay confidential.",
+    "s": [
+      "Choose byte length and select Base64, Base64URL, or hex output.",
+      "Generate a fresh batch of random tokens locally.",
+      "Copy the encoded key directly into your config or secret manager."
+    ],
+    "f": [
+      [
+        "When should I pick Base64URL over standard Base64?",
+        "Use Base64URL whenever a token travels inside a query parameter, cookie, or filename, because it avoids plus, slash, and padding characters."
+      ],
+      [
+        "How many bytes are recommended for session secrets?",
+        "32 random bytes gives 256 bits of security, matching common defaults for HMAC signing secrets, cookie encryption keys, and API bearer tokens."
+      ]
+    ]
+  },
+  "pin-generator": {
+    "t": "PIN Generator Random Numeric PIN Codes",
+    "d": "Generate random numeric PIN codes of any length using Web Crypto inside your browser. Avoids predictable dates and sequences privately.",
+    "k": [
+      "random pin generator",
+      "generate 4 digit pin",
+      "6 digit pin maker",
+      "numeric passcode generator",
+      "secure pin online"
+    ],
+    "i": "People pick birthdays and keypad patterns like 1234 way too often. Generate unbiased numeric PINs of any length using Web Crypto directly inside your browser for lock screens, test accounts, or one time access codes.",
+    "s": [
+      "Set how many digits and how many PINs you want to generate.",
+      "Optionally tweak generation settings for your target system.",
+      "Copy the resulting numeric PIN right away."
+    ],
+    "f": [
+      [
+        "How much safer is a 6 digit PIN than a 4 digit PIN?",
+        "A 4 digit PIN has 10,000 possibilities while a 6 digit PIN has 1,000,000 possibilities, giving you 100 times more resistance against manual guessing."
+      ],
+      [
+        "Why does it use Web Crypto instead of a simple random formula?",
+        "Web Crypto draws uniform operating system randomness inside your browser so digits stay free of modulo bias and predictable patterns."
+      ]
+    ]
+  },
+  "jwt-decoder": {
+    "t": "JWT Decoder & HMAC Signature Verifier",
+    "d": "Decode JWT headers and claims locally in your browser, inspect expiration timestamps, and verify HS256, HS384, or HS512 signatures with your secret.",
+    "k": [
+      "jwt decoder",
+      "decode jwt token",
+      "verify jwt signature",
+      "jwt claims viewer",
+      "check jwt expiration"
+    ],
+    "i": "Inspecting auth tokens should never require pasting live secrets into a third party backend. Decode the header and payload claims locally, read human dates for exp and iat fields, and check HMAC signatures right inside the page.",
+    "s": [
+      "Paste your compact JWT string containing header, payload, and signature segments.",
+      "Read decoded JSON claims and check issued at or expiration timestamps automatically.",
+      "Optionally enter your HMAC secret key to confirm whether the signature matches."
+    ],
+    "f": [
+      [
+        "Does decoding a token prove it is valid or trusted?",
+        "No, anyone can Base64Url decode a JWT payload; always verify the cryptographic signature and exp claim before trusting it."
+      ],
+      [
+        "Are my tokens or HMAC secrets sent over the network?",
+        "No, decoding and Web Crypto signature checks execute strictly on your device inside the browser."
+      ]
+    ]
+  }
+}

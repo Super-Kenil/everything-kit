@@ -1,0 +1,461 @@
+{
+  "og-image-maker": {
+    "t": "Open Graph Image Maker",
+    "d": "Design 1200x630 Open Graph preview images for blog posts, landing pages, and links. Customize colors, headlines, and backgrounds right in your browser.",
+    "k": [
+      "og image maker",
+      "open graph image",
+      "1200x630 image generator",
+      "link preview image",
+      "social share card"
+    ],
+    "i": "Create crisp 1200x630 Open Graph cards that look sharp whenever someone drops your link into Slack, X, Discord, or LinkedIn. Edit your title, accent colors, logo, and background live, then download a clean PNG straight from your browser.",
+    "s": [
+      "Pick a background style, brand color, or upload your own photo.",
+      "Type your headline, subtitle, and site domain with a live preview.",
+      "Export the finished 1200x630 Open Graph image as a PNG."
+    ],
+    "f": [
+      [
+        "Why is 1200x630 the standard Open Graph image size?",
+        "It matches a 1.91 to 1 aspect ratio that Facebook, LinkedIn, Slack, and X display cleanly without awkward side crops."
+      ],
+      [
+        "Where do I put the Open Graph image inside my site HTML?",
+        "Upload the PNG to a public URL and point an og:image meta tag inside the page head element to that exact address."
+      ]
+    ]
+  },
+  "social-image-maker": {
+    "t": "Social Image Maker Online",
+    "d": "Build custom post graphics for every major social platform with photos, gradients, and bold headlines. Runs fast in your browser with no signup.",
+    "k": [
+      "social image maker",
+      "social post creator",
+      "social media graphic",
+      "post image generator",
+      "custom social banner"
+    ],
+    "i": "Put together clean social posts, announcements, and quote cards sized accurately for Instagram, X, LinkedIn, and YouTube without switching apps. Combine photos, backgrounds, and punchy headlines inside one canvas that saves PNGs locally.",
+    "s": [
+      "Select the target social network preset to lock the canvas dimensions.",
+      "Add your photo or background texture and enter your headline text.",
+      "Fine tune spacing and download the ready PNG image."
+    ],
+    "f": [
+      [
+        "Should I design separate images for each platform?",
+        "Yes, vertical stories, square feed posts, and wide banners each crop differently, so exporting matched ratios keeps headlines intact."
+      ],
+      [
+        "What font size stays readable on small phone feeds?",
+        "Keep headlines large with short word counts and high contrast so viewers catch the point immediately while scrolling."
+      ]
+    ]
+  },
+  "social-character-counter": {
+    "t": "Social Media Character Counter",
+    "d": "Track live character limits for X, Instagram, LinkedIn, TikTok, YouTube, SEO titles, and SMS in one box. Runs privately in your browser.",
+    "k": [
+      "social character counter",
+      "character limit checker",
+      "twitter character count",
+      "instagram caption limit",
+      "linkedin post limit"
+    ],
+    "i": "Draft once and instantly see whether your message fits X, Instagram, LinkedIn, TikTok, YouTube descriptions, meta tags, and SMS limits. Every counter updates as you type inside your browser, keeping unpublished drafts completely private.",
+    "s": [
+      "Type or paste your draft post, caption, bio, or headline.",
+      "Check the live remaining character counts across every platform card.",
+      "Trim long phrases until every channel limit stays green."
+    ],
+    "f": [
+      [
+        "Do links count differently on X compared to plain text?",
+        "X wraps URLs to a fixed shortened length regardless of how long the original link is, so keep that buffer in mind."
+      ],
+      [
+        "Should I hit the exact maximum length on Instagram or LinkedIn?",
+        "No, hooks matter far more than max length. Put your strongest sentence in the first line before the fold hides the rest."
+      ]
+    ]
+  },
+  "caption-formatter": {
+    "t": "Instagram Caption Formatter",
+    "d": "Format Instagram captions with clean line breaks that survive pasting plus tidy hashtag spacing. Edit and copy straight from your browser.",
+    "k": [
+      "caption formatter",
+      "instagram caption formatter",
+      "clean caption line breaks",
+      "social caption tool",
+      "tidy hashtag spacing"
+    ],
+    "i": "Stop Instagram from collapsing your carefully spaced paragraphs into one unreadable wall of text. Write or paste your caption here to preserve clean line breaks and separate hashtag groups neatly before copying straight into the app.",
+    "s": [
+      "Paste your draft caption and add paragraphs where you want breathing room.",
+      "Tidy your hashtag block at the bottom with consistent spacing.",
+      "Click copy and paste the formatted caption directly into Instagram."
+    ],
+    "f": [
+      [
+        "Why do blank lines vanish when I paste directly into Instagram?",
+        "Instagram strips ordinary empty lines and trailing spaces. Inserting invisible characters holds each paragraph break cleanly in place."
+      ],
+      [
+        "Should I avoid putting extra spaces at the end of sentences?",
+        "Yes, trailing spaces can confuse mobile editors and collapse breaks, so trimming them first gives the cleanest output."
+      ]
+    ]
+  },
+  "social-image-resizer": {
+    "t": "Social Image Resizer Online",
+    "d": "Resize and fit any photo to exact Instagram, X, LinkedIn, and YouTube dimensions with safe area guides. Runs locally with no server uploads.",
+    "k": [
+      "social image resizer",
+      "resize photo for social",
+      "social media dimensions",
+      "image cropper presets",
+      "safe area image resize"
+    ],
+    "i": "Reframe one photo into crisp exact sizes for every feed, story, header, and thumbnail without guessing pixels or losing key subjects. Built in safe area guides show where mobile UI elements or avatars overlap before you export.",
+    "s": [
+      "Drop your local photo onto the resizer canvas.",
+      "Pick a platform preset and position the image inside the safe area guides.",
+      "Download the resized image sized exactly for that platform."
+    ],
+    "f": [
+      [
+        "Are my photos uploaded anywhere when resizing?",
+        "No, all cropping, scaling, and PNG exporting happen locally inside your browser so private drafts never leave your device."
+      ],
+      [
+        "What is the best way to avoid stretched faces or logos?",
+        "Keep aspect lock enabled and fill or frame extra edges with background color rather than squeezing width and height unevenly."
+      ]
+    ]
+  },
+  "instagram-post-image": {
+    "t": "Instagram Post Maker 1080x1080",
+    "d": "Create square 1080x1080 Instagram feed posts with photos, custom backgrounds, and bold readable text. Download PNGs straight from your browser.",
+    "k": [
+      "instagram post maker",
+      "1080x1080 image creator",
+      "square instagram post",
+      "ig feed graphic maker",
+      "instagram quote card"
+    ],
+    "i": "Design sharp 1080x1080 square posts for Instagram carousels, announcements, quotes, and product spotlights. Drop in a photo or pick a clean background, align your message inside generous margins, and save a ready file right from your browser.",
+    "s": [
+      "Start with a solid color, gradient, pattern, or uploaded photo.",
+      "Add your main headline, caption accent, and optional handle.",
+      "Preview the square framing and download the 1080x1080 PNG."
+    ],
+    "f": [
+      [
+        "Why export Instagram square posts at 1080x1080 pixels?",
+        "That resolution matches Instagram's crisp square target so the app skips aggressive upscaling and keeps text edges clean."
+      ],
+      [
+        "How much margin should text keep from the square edges?",
+        "Leave at least 60 to 90 pixels of padding on every side so headlines never feel cramped inside carousel frames or profile grids."
+      ]
+    ]
+  },
+  "instagram-story-image": {
+    "t": "Instagram Story Maker 1080x1920",
+    "d": "Design 1080x1920 Instagram Stories and Reels covers with safe area guides so top names and bottom replies never block text. Runs in your browser.",
+    "k": [
+      "instagram story maker",
+      "1080x1920 story creator",
+      "reels cover maker",
+      "story safe area guide",
+      "vertical post designer"
+    ],
+    "i": "Build vertical 1080x1920 Story frames and Reels covers without having your headline sliced behind profile bars or reply buttons. Safe area markers highlight the clear center zone so every sticker, CTA, and line of copy stays visible.",
+    "s": [
+      "Upload a vertical photo or choose a custom background color or gradient.",
+      "Keep your title and key visuals inside the marked safe area guide.",
+      "Export the crisp 1080x1920 PNG for Stories or Reels covers."
+    ],
+    "f": [
+      [
+        "Which zones get covered by the Instagram Story interface?",
+        "The top strip holds your profile avatar and progress bars, while the bottom strip holds reply boxes and action buttons."
+      ],
+      [
+        "Does a Reels cover also show up inside the square profile grid?",
+        "Yes, Instagram crops the middle of the 9 to 16 frame on your grid, so placing key title text near the center keeps both views clean."
+      ]
+    ]
+  },
+  "x-post-image": {
+    "t": "X Post Image Maker 1600x900",
+    "d": "Create crisp 1600x900 X and Twitter post images that stay sharp without awkward timeline cropping. Customize and export right in your browser.",
+    "k": [
+      "x post image maker",
+      "twitter post size 1600x900",
+      "x feed graphic",
+      "twitter image creator",
+      "16 by 9 post card"
+    ],
+    "i": "Design wide 1600x900 graphics tailored for X timelines so charts, announcements, and screenshots appear uncropped in the feed. Add clean backgrounds and bold readable text, then export straight from your browser with zero signup.",
+    "s": [
+      "Pick a photo, gradient, or solid background for the 1600x900 frame.",
+      "Add a crisp headline or callout sized for quick timeline scanning.",
+      "Download the PNG ready to attach directly to your X post."
+    ],
+    "f": [
+      [
+        "Why is 1600x900 better than a small square for single X posts?",
+        "A crisp 16 to 9 landscape image fills the full feed card width cleanly and keeps text readable without forcing taps to expand."
+      ],
+      [
+        "Do X previews show the full 1600x900 frame on mobile?",
+        "Yes, single 16 to 9 images render accurately across iOS, Android, and desktop timelines with minimal edge clipping."
+      ]
+    ]
+  },
+  "x-header-image": {
+    "t": "X Header Banner Maker 1500x500",
+    "d": "Design 1500x500 X and Twitter profile banners with a live avatar overlap guide so key text never gets blocked. Runs locally in your browser.",
+    "k": [
+      "x header maker",
+      "twitter banner 1500x500",
+      "x profile header",
+      "twitter cover creator",
+      "header avatar safe zone"
+    ],
+    "i": "Build a clean 1500x500 X profile banner without accidentally hiding your tagline behind the circular avatar in the bottom left corner. A live overlap guide shows the clear space while you arrange logos, gradients, and value propositions.",
+    "s": [
+      "Set a background photo, gradient, or textured banner at 1500x500.",
+      "Align your headline and logo clear of the bottom left avatar guide.",
+      "Export the PNG ready to upload directly to your X profile."
+    ],
+    "f": [
+      [
+        "Where does the profile photo cover an X header?",
+        "Your circular avatar sits over the lower left area, and its exact overlap shifts slightly between desktop and narrow phone screens."
+      ],
+      [
+        "Where should my tagline sit on a Twitter banner?",
+        "Center or slightly right of center gives the safest balance so both desktop browsers and mobile apps display your whole message."
+      ]
+    ]
+  },
+  "linkedin-post-image": {
+    "t": "LinkedIn Post Maker 1200x627",
+    "d": "Design 1200x627 LinkedIn feed images and article cover cards with crisp typography and clean backgrounds. Export PNGs right in your browser.",
+    "k": [
+      "linkedin post image",
+      "linkedin 1200x627 maker",
+      "linkedin article cover",
+      "linkedin graphic tool",
+      "feed card creator"
+    ],
+    "i": "Put together sharp 1200x627 LinkedIn feed graphics and article covers that stand out clearly without messy templates. Pair clean backgrounds with focused headlines and download ready PNG files straight from your browser.",
+    "s": [
+      "Upload a photo or select a clean branded color or gradient canvas.",
+      "Add your post title, key takeaway, or subtle author label.",
+      "Download the finished 1200x627 PNG for your LinkedIn post or article."
+    ],
+    "f": [
+      [
+        "Is 1200x627 good for both LinkedIn feed posts and link cards?",
+        "Yes, that 1.91 to 1 landscape ratio matches LinkedIn's standard link preview and article cover crop cleanly."
+      ],
+      [
+        "How many words fit comfortably on a LinkedIn post graphic?",
+        "Aim for five to ten strong words so readers absorb the message instantly while scrolling fast between updates."
+      ]
+    ]
+  },
+  "linkedin-banner-image": {
+    "t": "LinkedIn Banner Maker 1584x396",
+    "d": "Create 1584x396 LinkedIn profile background banners with clean spacing and readable text. Customize colors or photos right in your browser.",
+    "k": [
+      "linkedin banner maker",
+      "linkedin cover 1584x396",
+      "linkedin background photo",
+      "profile banner creator",
+      "wide linkedin header"
+    ],
+    "i": "Craft a crisp 1584x396 LinkedIn profile banner that clearly states what you do the moment someone opens your page. Keep logos and taglines positioned comfortably to the right so your profile photo never collides with your message.",
+    "s": [
+      "Choose a clean gradient, texture, or wide photo sized to 1584x396.",
+      "Place your role, tagline, or website clear of the left avatar zone.",
+      "Export the high resolution PNG straight to your LinkedIn profile."
+    ],
+    "f": [
+      [
+        "Why do left aligned headlines break on LinkedIn banners?",
+        "On desktop and mobile, your circular profile picture covers the lower left edge, shifting slightly with screen width."
+      ],
+      [
+        "What dimensions give the sharpest LinkedIn cover image?",
+        "Use exactly 1584 by 396 pixels, which is LinkedIn's recommended 4 to 1 banner canvas for crisp rendering."
+      ]
+    ]
+  },
+  "youtube-thumbnail-image": {
+    "t": "YouTube Thumbnail Maker 1280x720",
+    "d": "Make bold 1280x720 YouTube thumbnails with big readable text, vivid backgrounds, and photo framing. Export crisp PNGs fast in your browser.",
+    "k": [
+      "youtube thumbnail maker",
+      "1280x720 thumbnail tool",
+      "youtube cover creator",
+      "video thumbnail text",
+      "bold thumbnail maker"
+    ],
+    "i": "Design high contrast 1280x720 YouTube thumbnails that stay readable even shrunk down beside recommended mobile feeds. Layer strong headlines over sharp photos or clean gradients, leaving the bottom right corner open for the duration badge.",
+    "s": [
+      "Drop in your video frame or choose a bold contrasting background.",
+      "Add three or four big punchy words with clear outline or shadow.",
+      "Keep the bottom right corner empty and export the 1280x720 PNG."
+    ],
+    "f": [
+      [
+        "What sits over the bottom right of a YouTube thumbnail?",
+        "YouTube stamps a dark timestamp pill in that corner, so avoid putting key words, numbers, or faces down there."
+      ],
+      [
+        "How much text belongs on a strong thumbnail?",
+        "Stick to two to four short words that complement your video title instead of repeating the whole sentence verbatim."
+      ]
+    ]
+  },
+  "youtube-banner-image": {
+    "t": "YouTube Banner Maker 2560x1440",
+    "d": "Create 2560x1440 YouTube channel art with live safe area guides for TV, desktop, and mobile crops. Runs locally in your browser with no signup.",
+    "k": [
+      "youtube banner maker",
+      "channel art 2560x1440",
+      "youtube safe area guide",
+      "youtube header creator",
+      "channel banner tool"
+    ],
+    "i": "Build 2560x1440 YouTube channel art that looks complete on a living room TV without chopping your channel name off on phones. Live safe area boxes mark desktop and mobile crop edges so critical text stays centered every time.",
+    "s": [
+      "Upload wide background art or craft a gradient canvas at 2560x1440.",
+      "Place your channel name, schedule, and tagline inside the center safe box.",
+      "Export the PNG ready to upload in YouTube Studio."
+    ],
+    "f": [
+      [
+        "What is the safe area size inside a 2560x1440 YouTube banner?",
+        "The central 1546 by 423 pixel band is guaranteed visible across phones, tablets, desktops, and television screens."
+      ],
+      [
+        "Why upload the full 2560x1440 image if phones crop it?",
+        "Smart TVs show the entire 16 to 9 canvas, so filling the outer area with matching background art keeps big screens clean."
+      ]
+    ]
+  },
+  "profile-picture-maker": {
+    "t": "Profile Picture Maker Online",
+    "d": "Crop and frame any photo into crisp square or round avatars for social profiles, Slack, GitHub, and email. Runs privately in your browser.",
+    "k": [
+      "profile picture maker",
+      "round avatar cropper",
+      "avatar maker online",
+      "pfp generator",
+      "circular profile photo"
+    ],
+    "i": "Turn any snapshot into a clean square or circular profile picture with balanced framing and an optional solid or gradient backdrop. Zoom, nudge, and preview the exact round crop privately inside your browser with zero file uploads.",
+    "s": [
+      "Upload a local portrait or logo photo onto the framing canvas.",
+      "Zoom and center your face inside the square or round avatar guide.",
+      "Optional background tint, then export your finished PNG avatar."
+    ],
+    "f": [
+      [
+        "How big should a reusable profile picture export be?",
+        "Exporting at 512x512 or 1024x1024 pixels stays sharp across Slack, GitHub, X, LinkedIn, and Discord without looking pixelated."
+      ],
+      [
+        "Does a circular avatar work better with close framing?",
+        "Yes, most platforms show avatars tiny in comment threads, so filling the circle clearly with your head and shoulders stays recognizable."
+      ]
+    ]
+  },
+  "line-break-formatter": {
+    "t": "Line Break Formatter Online",
+    "d": "Preserve blank lines and paragraph spacing in Instagram and LinkedIn posts without ugly dots or dashes. Copy clean text from your browser.",
+    "k": [
+      "line break formatter",
+      "instagram line breaks",
+      "linkedin paragraph spacing",
+      "blank line keeper",
+      "clean social spacing"
+    ],
+    "i": "Keep airy paragraph breaks intact when posting to Instagram or LinkedIn without resorting to rows of awkward periods or dashes. Paste your text, convert empty lines using invisible spacing, and copy straight into the composer.",
+    "s": [
+      "Write or paste your social caption with normal empty lines between paragraphs.",
+      "Convert the text to insert clean blank line spacers automatically.",
+      "Copy the result and paste it straight into your post editor."
+    ],
+    "f": [
+      [
+        "Why do people use periods just to force blank lines?",
+        "Social apps often collapse standard double returns on publish. Proper invisible spacing replaces those clunky dots cleanly."
+      ],
+      [
+        "Will invisible spacing hurt screen readers?",
+        "Clean minimal blank line spacers avoid reading out long strings of dots or symbols, making captions much easier to listen to."
+      ]
+    ]
+  },
+  "hashtag-formatter": {
+    "t": "Hashtag Formatter CamelCase",
+    "d": "Turn plain words or messy keyword lists into clean unique CamelCase hashtags ready to paste. Runs fast in your browser with no signup.",
+    "k": [
+      "hashtag formatter",
+      "camelcase hashtag generator",
+      "clean hashtag list",
+      "duplicate hashtag remover",
+      "accessible hashtags"
+    ],
+    "i": "Convert raw phrases or messy comma lists into tidy, deduplicated CamelCase hashtags in one click. Capitalizing each word helps both skimming eyes and screen readers parse compound tags cleanly before you paste them into a post.",
+    "s": [
+      "Paste words, comma separated phrases, or messy existing hashtags.",
+      "Remove duplicates automatically and format tags into clean CamelCase.",
+      "Copy the tidy hashtag block straight into your social caption."
+    ],
+    "f": [
+      [
+        "Why capitalize each word inside a hashtag?",
+        "CamelCase tags let screen readers pronounce separate words accurately instead of mashing them together, and humans scan them faster."
+      ],
+      [
+        "Does removing duplicate tags actually matter?",
+        "Yes, repeating the same tag adds clutter without extra reach and eats away at platform hashtag caps."
+      ]
+    ]
+  },
+  "thread-splitter": {
+    "t": "Thread Splitter for X and More",
+    "d": "Split long articles or notes into clean numbered thread posts sized for X, Threads, Bluesky, or Mastodon. Runs locally in your browser.",
+    "k": [
+      "thread splitter",
+      "twitter thread maker",
+      "bluesky thread splitter",
+      "threads post splitter",
+      "mastodon thread tool"
+    ],
+    "i": "Paste a long draft and automatically slice it at natural sentence or word breaks into numbered posts fitted for X, Threads, Bluesky, or Mastodon. Edit any single card live so every part reads smoothly before you start publishing.",
+    "s": [
+      "Paste your long note or draft text into the editor box.",
+      "Select the target platform limit and toggle optional post numbering.",
+      "Review each split post card and copy them one by one as you publish."
+    ],
+    "f": [
+      [
+        "Does the splitter cut words in half to hit character limits?",
+        "No, it breaks cleanly on sentence or word boundaries so every post reads naturally without awkward mid word splits."
+      ],
+      [
+        "Why do character limits differ across platforms?",
+        "X counts 280 characters on standard posts, Bluesky allows 300, and Threads and Mastodon give 500, so switching presets adjusts chunks immediately."
+      ]
+    ]
+  }
+}

@@ -13,10 +13,12 @@ import { ToolPage } from "@/components/tool/kit/tool-page";
 import { Pane } from "@/components/tool/kit/transform";
 import { downloadText } from "@/lib/files/helpers";
 
-figlet.defaults({ fontPath: "/fonts/figlet" });
-figlet.parseFont("Standard", standardFont);
+if (typeof window !== "undefined") {
+  figlet.defaults({ fontPath: "/fonts/figlet" });
+  figlet.parseFont("Standard", standardFont);
+}
 
-const FONT_LIST = figlet.fontsSync();
+const FONT_LIST = typeof window !== "undefined" ? figlet.fontsSync() : ["Standard"];
 
 export default function AsciiTextDrawerTool() {
   const [text, setText] = useState("Everything Kit");

@@ -128,11 +128,46 @@ export const mostUsed = pick([
   "timestamp-converter",
 ]);
 
-export const relatedTools = (tool: Tool, n = 6) => {
-  const same = toolsIn(tool.cat).filter((t) => t.slug !== tool.slug);
+export const canonicalAliases: Record<string, string> = {};
+
+export const canonicalSlug = (slug: string) => canonicalAliases[slug] ?? slug;
+
+export const relatedTools = (tool: Tool, n = 8) => {
+  const allSame = toolsIn(tool.cat).filter((t) => t.cat === tool.cat);
+  const idx = Math.max(0, allSame.findIndex((t) => t.slug === tool.slug));
+  const same = allSame.filter((t) => t.slug !== tool.slug && !canonicalAliases[t.slug]);
   const words = new Set(tool.name.toLowerCase().split(/\W+/).filter((w) => w.length > 2));
-  const score = (t: Tool) => t.name.toLowerCase().split(/\W+/).filter((w) => words.has(w)).length * 3 + (t.live ? 1 : 0) + (t.featured ? 1 : 0);
-  return [...same].sort((a, b) => score(b) - score(a)).slice(0, n);
+  const semantic = [...same]
+    .map((t) => ({
+      t,
+      score: t.name.toLowerCase().split(/\W+/).filter((w) => words.has(w)).length * 3,
+    }))
+    .filter((x) => x.score > 0)
+    .sort((a, b) => b.score - a.score)
+    .map((x) => x.t);
+
+  const picked: Tool[] = [];
+  const seen = new Set<string>([tool.slug]);
+  const add = (t: Tool | undefined) => {
+    if (!t || seen.has(t.slug) || canonicalAliases[t.slug]) return false;
+    seen.add(t.slug);
+    picked.push(t);
+    return true;
+  };
+
+  // Reserve guaranteed ring neighbors in the tool's primary category so every page receives steady inlinks.
+  const ringTarget = Math.min(4, Math.max(3, Math.floor(n / 2)));
+  for (let offset = 1; picked.length < ringTarget && offset < allSame.length; offset++) {
+    add(allSame[(idx + offset) % allSame.length]);
+  }
+  for (const t of semantic) {
+    if (picked.length >= n) break;
+    add(t);
+  }
+  for (let offset = 1; picked.length < n && offset < allSame.length; offset++) {
+    add(allSame[(idx + offset) % allSame.length]);
+  }
+  return picked;
 };
 
 const norm = (s: string) => s.toLowerCase().normalize("NFKD").replace(/[^\w\s]/g, " ");

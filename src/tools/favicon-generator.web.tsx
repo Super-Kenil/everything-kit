@@ -347,9 +347,9 @@ export default function FaviconGenerator({ preset }: { preset?: ToolPreset }) {
       <div className="flex h-full flex-col items-center justify-center gap-4 p-6">
         <FileDropZone
           onFiles={openFiles}
-          accept="image/*,.svg"
-          title="Drop a logo or image"
-          hint="PNG, SVG, JPG or WebP. Square images with some padding work best."
+          accept={presetString(preset, "accept") ?? "image/*,.svg"}
+          title={presetString(preset, "dropTitle") ?? "Drop a logo or image"}
+          hint={presetString(preset, "dropHint") ?? "PNG, SVG, JPG or WebP. Square images with some padding work best."}
           icon={ImageIcon}
         />
         <Button

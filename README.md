@@ -113,7 +113,6 @@ Edit, convert, optimize and transform images on-device.
 - [Gamma Correction](https://everything.sknl.dev/tools/gamma-correction) — Brighten or darken midtones
 - [Hue Shift](https://everything.sknl.dev/tools/hue-shift) — Rotate every color around the color wheel
 - [Solarize](https://everything.sknl.dev/tools/solarize-image) — Partially inverted, surreal tones
-- [Color Blindness Check (Image)](https://everything.sknl.dev/tools/image-color-blindness) — Preview a screenshot or chart under four types of color blindness
 - [Image Viewer](https://everything.sknl.dev/tools/image-viewer) — Zoom, pan and flip through images with the keyboard
 - [Rotate, Flip & Crop (Batch)](https://everything.sknl.dev/tools/image-transform) — Rotate, flip, crop to a ratio and frame, one image or hundreds
 - [Image Flipper](https://everything.sknl.dev/tools/image-flip) — Mirror an image horizontally or vertically
@@ -536,7 +535,6 @@ Inspect, archive, rename, compare and analyze files.
 - [Duplicate File Finder](https://everything.sknl.dev/tools/duplicate-files) — Find identical files by content hash
 - [File Compare](https://everything.sknl.dev/tools/file-compare) — Check whether two files are byte-for-byte identical
 - [Folder Overview](https://everything.sknl.dev/tools/folder-inspector) — Count files by type across a dropped folder
-- [Archive Browser](https://everything.sknl.dev/tools/zip-browser) — Look inside ZIP files without extracting
 
 </details>
 
@@ -703,7 +701,6 @@ Passwords, secrets, metadata removal and redaction.
 - [Passphrase Generator](https://everything.sknl.dev/tools/passphrase-generator) — Memorable multi-word passphrases
 - [EXIF Viewer](https://everything.sknl.dev/tools/exif-viewer) — See exactly what your photos reveal
 - [EXIF Remover](https://everything.sknl.dev/tools/exif-remover) — Remove location and camera data from photos
-- [Token Inspector](https://everything.sknl.dev/tools/jwt-inspect) — Check a JWT’s claims and expiry before using it
 - [Random Hex Generator](https://everything.sknl.dev/tools/random-hex) — Secure random hexadecimal strings
 - [Random Base64 / Key Generator](https://everything.sknl.dev/tools/random-base64) — Secure random bytes as hex, Base64 and Base64URL
 - [PIN Generator](https://everything.sknl.dev/tools/pin-generator) — Random numeric PINs
@@ -736,7 +733,6 @@ Inspect and trim audio, extract video frames, make GIFs.
 - [Compress Video](https://everything.sknl.dev/tools/video-compress) — Smaller video by lowering resolution and bitrate
 - [Resize Video](https://everything.sknl.dev/tools/video-resize) — Scale a video down to any size
 - [Remove Audio from Video](https://everything.sknl.dev/tools/mute-video) — A silent copy of your video
-- [Images to GIF](https://everything.sknl.dev/tools/gif-maker-media) — Turn a set of images into an animated GIF
 - [Screen Recorder](https://everything.sknl.dev/tools/screen-recorder) — Record your screen, a window or a tab, with mic and system audio
 - [Webcam Recorder](https://everything.sknl.dev/tools/webcam-recorder) — Record video from your camera and microphone
 - [Voice Recorder](https://everything.sknl.dev/tools/voice-recorder) — Record audio from your microphone, save as WebM/M4A or WAV
