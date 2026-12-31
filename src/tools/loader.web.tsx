@@ -233,7 +233,7 @@ const MODULES = {
 
 type ModuleKey = keyof typeof MODULES;
 
-const TOOL_SPECS: Record<string, { mod: ModuleKey; preset?: ToolPreset; flow?: boolean }> = {
+const TOOL_SPECS: Record<string, { mod: ModuleKey; preset?: ToolPreset }> = {
   "photo-editor": { mod: "photo-editor" },
   "screenshot-studio": { mod: "screenshot-studio" },
   "image-compress": { mod: "image-compress" },
@@ -746,7 +746,7 @@ const TOOL_SPECS: Record<string, { mod: ModuleKey; preset?: ToolPreset; flow?: b
   "purchase-order": { mod: "document-generator", preset: {"kind":"purchase"} },
   "proforma-invoice": { mod: "document-generator", preset: {"kind":"proforma"} },
   "credit-note": { mod: "document-generator", preset: {"kind":"credit"} },
-  "ats-resume-checker": { mod: "ats-resume-checker", flow: true },
+  "ats-resume-checker": { mod: "ats-resume-checker" },
   "social-image-maker": { mod: "social-image" },
   "social-character-counter": { mod: "social-text", preset: {"mode":"counter"} },
   "caption-formatter": { mod: "social-text", preset: {"mode":"caption"} },
@@ -921,7 +921,7 @@ export function ToolLoader({ slug }: { slug: string }) {
   const instanceKey = [slug, pendingVer].join("-");
 
   return (
-    <DesignToolShell tool={tool} flow={spec.flow} key={instanceKey}>
+    <DesignToolShell tool={tool} key={instanceKey}>
       <Suspense fallback={<Loading tool={tool} />}>
         <Component key={instanceKey} initial={initial} preset={spec.preset} tool={tool} />
       </Suspense>

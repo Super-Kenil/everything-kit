@@ -4,7 +4,7 @@ import { useEffect, useMemo, useState } from "react";
 import { Download } from "lucide-react";
 import { CopyButton, IconButton } from "@/components/tool/kit/buttons";
 import { Checkbox } from "@/components/tool/kit/checkbox";
-import { useToolStatus } from "@/components/tool/kit/chrome";
+import { ToolViewport, useToolStatus } from "@/components/tool/kit/chrome";
 import { useTextHandoff } from "@/components/tool/kit/files";
 import { Field } from "@/components/tool/kit/inputs";
 import { Select } from "@/components/tool/kit/select";
@@ -116,7 +116,7 @@ export default function JsonLdConvertTool({
   );
 
   return (
-    <div className="flex h-full min-h-0 flex-col gap-3 p-3 md:p-4">
+    <ToolViewport className="gap-3 p-3 md:p-4">
       <div className="flex shrink-0 flex-wrap items-end gap-3">
         <Field label="Operation">
           <Select
@@ -206,6 +206,6 @@ export default function JsonLdConvertTool({
           <PlainTextArea label={meta.outputLabel} value={state.out} readOnly />
         </Pane>
       </div>
-    </div>
+    </ToolViewport>
   );
 }

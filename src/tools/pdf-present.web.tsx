@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 import { ChevronLeft, ChevronRight, Maximize, Presentation, X } from "lucide-react";
 import { Button, IconButton } from "@/components/tool/kit/buttons";
-import { ToolActions, useToolStatus } from "@/components/tool/kit/chrome";
+import { ToolActions, ToolViewport, useToolStatus } from "@/components/tool/kit/chrome";
 import { ErrorNotice } from "@/components/tool/kit/display";
 import { FileDropZone } from "@/components/tool/kit/files";
 import { useHotkey } from "@/components/tool/kit/hooks";
@@ -76,7 +76,7 @@ export default function PdfPresentTool({ initial }: { initial?: { files?: File[]
   }
 
   return (
-    <div className="flex h-full min-h-0 flex-col">
+    <ToolViewport>
       <ToolActions>
         <Button variant="ghost" icon={X} onClick={() => pdf.close()}>
           Close
@@ -108,6 +108,6 @@ export default function PdfPresentTool({ initial }: { initial?: { files?: File[]
           <IconButton icon={ChevronRight} label="Next slide" disabled={slide >= total - 1} onClick={next} />
         </div>
       </div>
-    </div>
+    </ToolViewport>
   );
 }

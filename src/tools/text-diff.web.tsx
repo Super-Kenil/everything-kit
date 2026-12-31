@@ -4,7 +4,7 @@ import { Fragment, useEffect, useRef, useState } from "react";
 import { ArrowLeftRight, Download } from "lucide-react";
 import { Button } from "@/components/tool/kit/buttons";
 import { Checkbox } from "@/components/tool/kit/checkbox";
-import { ToolActions, useToolStatus } from "@/components/tool/kit/chrome";
+import { ToolActions, ToolViewport, useToolStatus } from "@/components/tool/kit/chrome";
 import { Badge } from "@/components/tool/kit/display";
 import { readTextFile } from "@/components/tool/kit/files";
 import { useAsync, useDebounced } from "@/components/tool/kit/hooks";
@@ -223,7 +223,7 @@ export default function TextDiffTool({ preset }: { preset?: ToolPreset }) {
   );
 
   return (
-    <div className="flex h-full min-h-0 flex-col">
+    <ToolViewport>
       <ToolActions>
         <Button size="sm" variant="ghost" icon={ArrowLeftRight} onClick={() => (setLeft(right), setRight(left))} tooltip="Swap original and modified">
           Swap
@@ -310,6 +310,6 @@ export default function TextDiffTool({ preset }: { preset?: ToolPreset }) {
             <UnifiedView rows={res.rows} expanded={expanded} expand={(id) => setExpanded((s) => new Set(s).add(id))} />
           ))}
       </div>
-    </div>
+    </ToolViewport>
   );
 }
