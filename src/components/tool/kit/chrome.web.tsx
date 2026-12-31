@@ -1,8 +1,7 @@
 "use client";
 
-import { createContext, useCallback, useContext, useEffect, useMemo, useState, type ReactNode } from "react";
+import { createContext, useCallback, useContext, useEffect, useMemo, useState, type ComponentProps, type ReactNode } from "react";
 import { createPortal } from "react-dom";
-import { Badge as ShadcnBadge } from "@/components/ui/badge";
 import type { Tool } from "@/lib/registry";
 import { cn } from "@/lib/utils";
 
@@ -19,11 +18,6 @@ interface ToolChromeContextValue {
 }
 
 export const ToolChromeContext = createContext<ToolChromeContextValue | null>(null);
-export const ToolFlowContext = createContext(false);
-
-export function useToolFlow() {
-  return useContext(ToolFlowContext);
-}
 
 export function useToolStatus(status: ToolStatusValue) {
   const ctx = useContext(ToolChromeContext);
@@ -43,13 +37,22 @@ export function ToolActions({ children }: { children: ReactNode }) {
   return createPortal(children, ctx.actionsEl);
 }
 
+/** Declares a tool workspace that fills the remaining desktop viewport and scrolls internally. */
+export function ToolViewport({ className, ...props }: ComponentProps<"div">) {
+  return (
+    <div
+      data-tool-viewport=""
+      className={cn("flex h-full min-h-0 flex-1 flex-col", className)}
+      {...props}
+    />
+  );
+}
+
 export function DesignToolShell({
   tool,
-  flow = false,
   children,
 }: {
   tool?: Tool;
-  flow?: boolean;
   children: ReactNode;
 }) {
   const [actionsEl, setActionsEl] = useState<HTMLDivElement | null>(null);
@@ -73,42 +76,53 @@ export function DesignToolShell({
 
   return (
     <ToolChromeContext.Provider value={ctx}>
-      <ToolFlowContext.Provider value={flow}>
+      {/* Tools flow with the page by default so they never create nested scrollbars; ToolViewport opts studio/split workspaces into a fixed desktop height. */}
+      <div className="flex min-h-[calc(100dvh-var(--header-height))] flex-col bg-background lg:has-[[data-tool-viewport]]:h-[calc(100dvh-var(--header-height))]">
         <div
           className={cn(
-            "flex min-h-[calc(100dvh-var(--header-height))] flex-col bg-background",
-            !flow && "lg:h-[calc(100dvh-var(--header-height))]"
+            "hidden shrink-0 flex-wrap items-center gap-x-4 gap-y-2 border-b border-border bg-muted/25 px-4 py-1.5 sm:px-6",
+            status ? "flex" : "has-[[data-tool-actions]:not(:empty)]:flex"
           )}
         >
-          <div
-            ref={setActionsEl}
-            className="flex shrink-0 flex-wrap items-center justify-end gap-2 border-b border-border bg-card px-4 py-2 empty:hidden"
-          />
-          <div
-            className={cn(
-              "flex min-h-0 flex-1 flex-col",
-              flow ? "overflow-visible" : "overflow-hidden"
-            )}
-          >
-            {children}
-          </div>
-          <footer className="flex shrink-0 flex-wrap items-center justify-between gap-2 border-t border-border bg-card px-4 py-1.5 text-xs text-muted-foreground">
-            <span
+          {status && (
+            <div
+              role="status"
+              aria-live="polite"
               className={cn(
-                "truncate",
-                status?.tone === "error"
+                "flex min-w-0 flex-1 basis-[12rem] items-center gap-2 text-xs",
+                status.tone === "error"
                   ? "text-destructive"
-                  : status?.tone === "busy"
-                    ? "text-muted-foreground"
-                    : "text-foreground"
+                  : status.tone === "busy"
+                    ? "text-foreground"
+                    : "text-muted-foreground"
               )}
             >
-              {status?.text ?? "Ready"}
-            </span>
-            <ShadcnBadge variant="outline" className="shrink-0">Your files stay on this device</ShadcnBadge>
-          </footer>
+              <span
+                aria-hidden="true"
+                className={cn(
+                  "size-1.5 shrink-0 rounded-full",
+                  status.tone === "error"
+                    ? "bg-destructive"
+                    : status.tone === "busy"
+                      ? "animate-pulse bg-foreground"
+                      : status.tone === "ok" || status.tone === "success"
+                        ? "bg-[var(--color-success)]"
+                        : "bg-muted-foreground/50"
+                )}
+              />
+              <span className="truncate tabular-nums">{status.text}</span>
+            </div>
+          )}
+          <div
+            ref={setActionsEl}
+            data-tool-actions=""
+            className="ml-auto flex shrink-0 flex-wrap items-center justify-end gap-2 empty:hidden"
+          />
         </div>
-      </ToolFlowContext.Provider>
+        <div className="flex min-h-0 flex-1 flex-col overflow-visible lg:has-[[data-tool-viewport]]:overflow-hidden [&>.h-full]:grow">
+          {children}
+        </div>
+      </div>
     </ToolChromeContext.Provider>
   );
 }

@@ -1159,5 +1159,32 @@
         "Resize large frames before assembling and use fewer frames with slightly longer pauses between key moments."
       ]
     ]
+  },
+  "x-gif-saver": {
+    "t": "X GIF Saver from Post Link",
+    "d": "Paste a public X or Twitter post link to save its GIF or video as an animated GIF or MP4 file directly in your browser with no account or gallery.",
+    "k": [
+      "x gif saver",
+      "twitter gif downloader",
+      "save gif from x post",
+      "x video to gif",
+      "download twitter gif online"
+    ],
+    "i": "Paste a public X post link to grab the embedded GIF or video and convert it into a downloadable animated GIF right inside your browser tab. Post URLs resolve through public lookup endpoints and encoding runs locally with no login, no server uploads, and no gallery storage.",
+    "s": [
+      "Paste a public x.com or twitter.com post link or numeric post ID into the box.",
+      "Preview the loaded media and adjust width, clip length, frame rate, or colors as needed.",
+      "Click Make GIF to encode in your browser, then download the GIF or save the original MP4."
+    ],
+    "f": [
+      [
+        "Does this tool store downloaded GIFs or require an account?",
+        "No. There is no gallery, no login, and no backend server storing your links or files."
+      ],
+      [
+        "Why do some posts or short links fail to load?",
+        "Private, deleted, and age restricted posts cannot be fetched, and t.co short links are usually blocked by browser rules, so paste the full post URL instead."
+      ]
+    ]
   }
 }

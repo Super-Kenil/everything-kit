@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 import { ChevronLeft, ChevronRight, ImageIcon, Maximize, Minus, Plus, X } from "lucide-react";
 import { Button, IconButton } from "@/components/tool/kit/buttons";
-import { ToolActions, useToolStatus } from "@/components/tool/kit/chrome";
+import { ToolActions, ToolViewport, useToolStatus } from "@/components/tool/kit/chrome";
 import { FileDropZone, useDropTarget, useFilePicker } from "@/components/tool/kit/files";
 import { useHotkey, useObjectUrl } from "@/components/tool/kit/hooks";
 import { SegmentedControl } from "@/components/tool/kit/segmented-control";
@@ -72,7 +72,7 @@ export default function ImageViewerTool({ initial }: { initial?: { files?: File[
   }
 
   return (
-    <div className="flex h-full min-h-0 flex-col" {...handlers}>
+    <ToolViewport {...handlers}>
       {input}
       <ToolActions>
         <IconButton
@@ -196,6 +196,6 @@ export default function ImageViewerTool({ initial }: { initial?: { files?: File[
           ))}
         </ul>
       )}
-    </div>
+    </ToolViewport>
   );
 }

@@ -4,7 +4,7 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import { Play, RotateCcw, Terminal, Trash2 } from "lucide-react";
 import { Button, IconButton } from "@/components/tool/kit/buttons";
 import { Checkbox } from "@/components/tool/kit/checkbox";
-import { ToolActions, useToolStatus } from "@/components/tool/kit/chrome";
+import { ToolActions, ToolViewport, useToolStatus } from "@/components/tool/kit/chrome";
 import { CodeEditor } from "@/components/tool/kit/code-editor";
 import { readTextFile } from "@/components/tool/kit/files";
 import { useDebounced } from "@/components/tool/kit/hooks";
@@ -257,7 +257,7 @@ export default function CodePlayground({ preset }: { preset?: ToolPreset }) {
         </Button>
       </ToolActions>
 
-      <div className="grid h-full min-h-0 flex-1 gap-3 p-3 md:p-4 lg:grid-cols-2">
+      <ToolViewport className="grid gap-3 p-3 md:p-4 lg:grid-cols-2">
         <section className="card-flat flex min-h-[300px] flex-col overflow-hidden">
           <div className="flex items-center justify-between border-b border-border bg-surface px-3">
             <Tabs
@@ -339,7 +339,7 @@ export default function CodePlayground({ preset }: { preset?: ToolPreset }) {
             </div>
           </div>
         </section>
-      </div>
+      </ToolViewport>
     </>
   );
 }

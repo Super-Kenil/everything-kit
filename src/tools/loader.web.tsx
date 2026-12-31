@@ -223,6 +223,7 @@ const MODULES = {
   "video-editor": d(() => import("./video-editor")),
   "video-frames": d(() => import("./video-frames")),
   "video-to-gif": d(() => import("./video-to-gif")),
+  "x-gif-saver": d(() => import("./x-gif-saver")),
   "whitespace-visualizer": d(() => import("./whitespace-visualizer")),
   "xml-formatter": d(() => import("./xml-formatter")),
   "xml-json-converter": d(() => import("./xml-json-converter")),
@@ -232,7 +233,7 @@ const MODULES = {
 
 type ModuleKey = keyof typeof MODULES;
 
-const TOOL_SPECS: Record<string, { mod: ModuleKey; preset?: ToolPreset; flow?: boolean }> = {
+const TOOL_SPECS: Record<string, { mod: ModuleKey; preset?: ToolPreset }> = {
   "photo-editor": { mod: "photo-editor" },
   "screenshot-studio": { mod: "screenshot-studio" },
   "image-compress": { mod: "image-compress" },
@@ -745,7 +746,7 @@ const TOOL_SPECS: Record<string, { mod: ModuleKey; preset?: ToolPreset; flow?: b
   "purchase-order": { mod: "document-generator", preset: {"kind":"purchase"} },
   "proforma-invoice": { mod: "document-generator", preset: {"kind":"proforma"} },
   "credit-note": { mod: "document-generator", preset: {"kind":"credit"} },
-  "ats-resume-checker": { mod: "ats-resume-checker", flow: true },
+  "ats-resume-checker": { mod: "ats-resume-checker" },
   "social-image-maker": { mod: "social-image" },
   "social-character-counter": { mod: "social-text", preset: {"mode":"counter"} },
   "caption-formatter": { mod: "social-text", preset: {"mode":"caption"} },
@@ -806,6 +807,7 @@ const TOOL_SPECS: Record<string, { mod: ModuleKey; preset?: ToolPreset; flow?: b
   "video-converter": { mod: "video-editor", preset: {"focus":"convert"} },
   "mp4-to-webm": { mod: "video-editor", preset: {"focus":"convert","format":"webm","accept":"video/mp4,.mp4","dropTitle":"Drop an MP4 video to convert to WebM","dropHint":"Re encodes MP4 locally into WebM inside your browser"} },
   "webm-to-mp4": { mod: "video-editor", preset: {"focus":"convert","format":"mp4","accept":"video/webm,.webm","dropTitle":"Drop a WebM video to convert to MP4","dropHint":"Re encodes WebM locally where your browser supports MP4 recording"} },
+  "x-gif-saver": { mod: "x-gif-saver" },
   "html-wysiwyg-editor": { mod: "html-wysiwyg-editor" },
   "docker-run-to-docker-compose-converter": { mod: "docker-run-to-compose" },
   "emoji-picker": { mod: "emoji-picker" },
@@ -919,7 +921,7 @@ export function ToolLoader({ slug }: { slug: string }) {
   const instanceKey = [slug, pendingVer].join("-");
 
   return (
-    <DesignToolShell tool={tool} flow={spec.flow} key={instanceKey}>
+    <DesignToolShell tool={tool} key={instanceKey}>
       <Suspense fallback={<Loading tool={tool} />}>
         <Component key={instanceKey} initial={initial} preset={spec.preset} tool={tool} />
       </Suspense>

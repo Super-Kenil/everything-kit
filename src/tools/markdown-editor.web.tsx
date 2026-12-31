@@ -4,7 +4,7 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import { Columns2, Download, Eye, FileCode2, PenLine } from "lucide-react";
 import { marked } from "marked";
 import { Button, CopyButton } from "@/components/tool/kit/buttons";
-import { ToolActions, useToolStatus } from "@/components/tool/kit/chrome";
+import { ToolActions, ToolViewport, useToolStatus } from "@/components/tool/kit/chrome";
 import { useTextHandoff } from "@/components/tool/kit/files";
 import { useDebounced, useHotkey, useIsDesktop } from "@/components/tool/kit/hooks";
 import { SegmentedControl } from "@/components/tool/kit/segmented-control";
@@ -88,7 +88,7 @@ export default function MarkdownEditor({ preset }: { preset?: ToolPreset }) {
   const activeLayout: Layout = isDesktop || layout !== "split" ? layout : "edit";
 
   return (
-    <div className="flex h-full min-h-0 flex-col">
+    <ToolViewport>
       <ToolActions>
         <SegmentedControl
           label="Layout"
@@ -154,6 +154,6 @@ ${html}
           </Pane>
         )}
       </div>
-    </div>
+    </ToolViewport>
   );
 }

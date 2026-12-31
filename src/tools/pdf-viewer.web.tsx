@@ -4,7 +4,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import type { PDFDocumentProxy } from "pdfjs-dist";
 import { BookOpen, Camera, ChevronDown, ChevronUp, Maximize2, Minus, Plus, Search, X } from "lucide-react";
 import { Button, IconButton } from "@/components/tool/kit/buttons";
-import { ToolActions, useToolStatus } from "@/components/tool/kit/chrome";
+import { ToolActions, ToolViewport, useToolStatus } from "@/components/tool/kit/chrome";
 import { ErrorNotice } from "@/components/tool/kit/display";
 import { FileDropZone } from "@/components/tool/kit/files";
 import { useHotkey } from "@/components/tool/kit/hooks";
@@ -281,7 +281,7 @@ export default function PdfViewerTool({
   }
 
   return (
-    <div className="flex h-full min-h-0 flex-col">
+    <ToolViewport>
       <ToolActions>
         <Button
           size="sm"
@@ -387,6 +387,6 @@ export default function PdfViewerTool({
           </aside>
         )}
       </div>
-    </div>
+    </ToolViewport>
   );
 }

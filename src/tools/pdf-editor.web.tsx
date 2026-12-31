@@ -26,7 +26,7 @@ import {
 import { Menubar } from "@/components/ui/menubar";
 import { Toolbar, ToolbarButton, ToolbarSeparator } from "@/components/ui/toolbar";
 import { Button, IconButton } from "@/components/tool/kit/buttons";
-import { ToolActions, useToolStatus } from "@/components/tool/kit/chrome";
+import { ToolActions, ToolViewport, useToolStatus } from "@/components/tool/kit/chrome";
 import { ErrorNotice, Notice } from "@/components/tool/kit/display";
 import { FileDropZone, useFilePicker, usePasteFiles } from "@/components/tool/kit/files";
 import { Input } from "@/components/tool/kit/inputs";
@@ -1245,7 +1245,7 @@ export default function PdfEditorTool({ initial }: { initial?: { files?: File[] 
   }
 
   return (
-    <div className="flex h-full min-h-0 flex-col" data-pdf-editor>
+    <ToolViewport data-pdf-editor>
       {replacePdfPicker.input}
       {appendPdfPicker.input}
       {imgPicker.input}
@@ -1742,6 +1742,6 @@ export default function PdfEditorTool({ initial }: { initial?: { files?: File[] 
         onSubmit={(pw) => pwPrompt?.resolve(pw)}
         onCancel={() => pwPrompt?.resolve(null)}
       />
-    </div>
+    </ToolViewport>
   );
 }

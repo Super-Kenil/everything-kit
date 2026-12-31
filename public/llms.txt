@@ -1,12 +1,12 @@
 # Everything Kit
 
-> Everything Kit is a free collection of 657 browser-based tools across 13 categories: Images, PDF, Data, Developer, Text, Design, Files, Utilities, Business, Social, Security, Media, IT Tools. Every tool is privacy-first and runs in your browser—we don't know who you are or what you open, nothing is uploaded, there is no sign-up, and tools keep working offline after the first visit.
+> Everything Kit is a free collection of 658 browser-based tools across 13 categories: Images, PDF, Data, Developer, Text, Design, Files, Utilities, Business, Social, Security, Media, IT Tools. Every tool is privacy-first and runs in your browser—we don't know who you are or what you open, nothing is uploaded, there is no sign-up, and tools keep working offline after the first visit.
 
 ## Key facts
 
 - Price: Free. No account, no watermark, no daily limits.
 - Privacy: Files and text are processed on the user's device; nothing is uploaded.
-- Tools: 657 tools in 13 categories (657 implemented and live).
+- Tools: 658 tools in 13 categories (658 implemented and live).
 - Offline: Works offline after the first load.
 - Platforms: Any modern browser (Chrome, Safari, Edge, Firefox) on phone, tablet or desktop.
 - Android: Native Android app is in development; the web app is the current production release.
@@ -35,7 +35,7 @@
 - [Business Tools](https://everything.sknl.dev/business): Invoices, receipts, quotes and the numbers behind a business. (33 tools)
 - [Social Media Tools](https://everything.sknl.dev/social): Post images, captions, hashtags and character limits for every platform. (33 tools)
 - [Privacy & Security](https://everything.sknl.dev/security): Passwords, secrets, metadata removal and redaction. (35 tools)
-- [Media Tools](https://everything.sknl.dev/media): Inspect and trim audio, extract video frames, make GIFs. (43 tools)
+- [Media Tools](https://everything.sknl.dev/media): Inspect and trim audio, extract video frames, make GIFs. (44 tools)
 - [IT Tools](https://everything.sknl.dev/it-tools): Bcrypt, ULID, BIP39, TOML/XML converters, MAC/IPv6 network, phone, IBAN and developer utilities. (31 tools)
 
 ## Tools
@@ -804,7 +804,7 @@
 - [JWT Generator / Signer](https://everything.sknl.dev/tools/jwt-generator): Sign JWTs with HS256, RS256, PS256, ES256 or EdDSA
 - [File Inspector](https://everything.sknl.dev/tools/file-inspector): Type, signature, metadata and hex for any file
 
-### Media Tools (43 tools)
+### Media Tools (44 tools)
 
 - [Audio Inspector](https://everything.sknl.dev/tools/audio-inspector): Format, duration, sample rate, tags and waveform
 - [Audio Trimmer](https://everything.sknl.dev/tools/audio-trimmer): Cut a section of audio and save it as WAV
@@ -849,6 +849,7 @@
 - [MP3 to WAV](https://everything.sknl.dev/tools/mp3-to-wav): Decode MP3 tracks locally and export uncompressed PCM WAV audio
 - [MP4 to WebM](https://everything.sknl.dev/tools/mp4-to-webm): Convert MP4 videos into WebM format right inside your browser
 - [WebM to MP4](https://everything.sknl.dev/tools/webm-to-mp4): Re encode WebM recordings into MP4 files when your browser supports MP4
+- [X GIF Saver](https://everything.sknl.dev/tools/x-gif-saver): Save GIFs and videos from public X posts as animated GIF or MP4
 
 ### IT Tools (31 tools)
 

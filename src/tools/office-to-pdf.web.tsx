@@ -7,7 +7,7 @@
 import { useRef, useState } from "react";
 import { FileText, Printer, RotateCcw } from "lucide-react";
 import { Button } from "@/components/tool/kit/buttons";
-import { ToolActions, useToolStatus } from "@/components/tool/kit/chrome";
+import { ToolActions, ToolViewport, useToolStatus } from "@/components/tool/kit/chrome";
 import { FileDropZone } from "@/components/tool/kit/files";
 import { toast } from "@/components/tool/kit/toast";
 
@@ -217,7 +217,7 @@ export default function WordToPdfTool() {
           Save as PDF
         </Button>
       </ToolActions>
-      <div className="flex min-h-0 flex-1 flex-col gap-2 p-3">
+      <ToolViewport className="gap-2 p-3">
         <p className="text-[13px] font-semibold">
           Click <b>Save as PDF</b>, then choose <b>Save as PDF</b> (or Microsoft Print to PDF) as the printer.
         </p>
@@ -227,7 +227,7 @@ export default function WordToPdfTool() {
           srcDoc={rendered.html}
           className="card min-h-[420px] w-full flex-1 bg-white p-0"
         />
-      </div>
+      </ToolViewport>
       <iframe
         ref={printFrameRef}
         title="Print"

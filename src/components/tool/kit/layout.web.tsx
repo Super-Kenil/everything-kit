@@ -13,6 +13,7 @@ import {
   DrawerTitle,
 } from "@/components/ui/drawer";
 import { cn } from "@/lib/utils";
+import { ToolViewport } from "./chrome";
 import { useIsDesktop } from "./hooks";
 
 function BottomSheet({
@@ -73,7 +74,7 @@ export function ToolLayout({
 
   if (isDesktop) {
     return (
-      <div className={cn("flex min-h-0 flex-1", className)}>
+      <ToolViewport className={cn("flex-row", className)}>
         {rail && (
           <nav
             aria-label="Tools"
@@ -94,12 +95,12 @@ export function ToolLayout({
             {panel}
           </aside>
         )}
-      </div>
+      </ToolViewport>
     );
   }
 
   return (
-    <div className={cn("flex min-h-0 flex-1 flex-col", className)}>
+    <ToolViewport className={className}>
       <div className={cn("relative min-h-0 flex-1 overflow-auto", workspaceClassName)}>
         {children}
       </div>
@@ -128,6 +129,6 @@ export function ToolLayout({
           {panel}
         </BottomSheet>
       )}
-    </div>
+    </ToolViewport>
   );
 }

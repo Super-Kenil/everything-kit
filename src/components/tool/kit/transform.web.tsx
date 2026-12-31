@@ -6,6 +6,7 @@ import { Textarea as ShadcnTextarea } from "@/components/ui/textarea";
 import { downloadText } from "@/lib/design/helpers";
 import { cn } from "@/lib/utils";
 import { CopyButton, IconButton } from "./buttons";
+import { ToolViewport } from "./chrome";
 import { readTextFile, useFilePicker } from "./files";
 
 export function Pane({
@@ -136,7 +137,7 @@ export function TransformLayout({
   below?: ReactNode;
 }) {
   return (
-    <div className="flex h-full min-h-0 flex-col gap-3 p-3 md:p-4">
+    <ToolViewport className="gap-3 p-3 md:p-4">
       {options && <div className="flex shrink-0 flex-wrap items-end gap-3">{options}</div>}
       <div className="grid min-h-0 flex-1 gap-3 lg:grid-cols-2">
         <Pane
@@ -185,6 +186,6 @@ export function TransformLayout({
         </Pane>
       </div>
       {below}
-    </div>
+    </ToolViewport>
   );
 }
