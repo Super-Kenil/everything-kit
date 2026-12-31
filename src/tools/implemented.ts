@@ -657,4 +657,5 @@ export const implementedSlugs = new Set<string>([
   "mp3-to-wav",
   "mp4-to-webm",
   "webm-to-mp4",
+  "x-gif-saver",
 ]);

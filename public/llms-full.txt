@@ -8588,6 +8588,17 @@ Category page: https://everything.sknl.dev/media
 - Offline: Works after first visit
 - Live: Yes
 
+### X GIF Saver
+
+- URL: https://everything.sknl.dev/tools/x-gif-saver
+- Category: Media
+- What it does: Save GIFs and videos from public X posts as animated GIF or MP4
+- Cost: Free
+- Account: Not required
+- Processing: Local in the browser (no upload)
+- Offline: Works after first visit
+- Live: Yes
+
 ## IT Tools
 
 Bcrypt, ULID, BIP39, TOML/XML converters, MAC/IPv6 network, phone, IBAN and developer utilities.
