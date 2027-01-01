@@ -54,3 +54,4 @@ next-env.d.ts
 /agent-memory
 .agents
 skills-lock.json
+TOOLS_TO_KILL.md
