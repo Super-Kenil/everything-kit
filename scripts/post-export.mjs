@@ -93,7 +93,7 @@ async function buildServiceWorker() {
 
   const coreShell = [
     "/",
-    "/offline.html",
+    "/offline",
     "/manifest.webmanifest",
     "/favicon.ico",
     "/favicon.svg",
@@ -110,7 +110,12 @@ async function buildServiceWorker() {
   const candidates = [...new Set([...coreShell, ...referencedChunks])];
   const precacheUrls = [];
   for (const url of candidates) {
-    const filePath = url === "/" ? join(outDir, "index.html") : join(outDir, url.slice(1));
+    const filePath =
+      url === "/"
+        ? join(outDir, "index.html")
+        : url === "/offline"
+          ? join(outDir, "offline.html")
+          : join(outDir, url.slice(1));
     await access(filePath);
     precacheUrls.push(url);
   }

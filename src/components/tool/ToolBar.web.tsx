@@ -2,7 +2,7 @@
 
 import { Link } from "one";
 import { Shuffle, Star } from "lucide-react";
-import { LocalBadge, NavButtons, ThemeButton } from "@/components/shell/TopBar";
+import { InstallButton, LocalBadge, NavButtons, ThemeButton } from "@/components/shell/TopBar";
 import { Button } from "@/components/ui/button";
 import { CatIcon } from "@/components/ui/icons";
 import { Menu, MenuContent, MenuItem, MenuTrigger } from "@/components/ui/menu";
@@ -101,6 +101,7 @@ export function ToolBar({
       </div>
       <div className="ml-auto flex items-center gap-1.5">
         <LocalBadge />
+        <InstallButton />
         <ThemeButton />
       </div>
     </header>
