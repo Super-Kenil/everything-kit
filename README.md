@@ -67,7 +67,7 @@ Browse all 629 tools by category:
 <details>
 <summary><strong>Image Tools</strong> (86)</summary>
 
-Edit, convert, optimize and transform images on-device.
+Edit, convert, optimize and transform images, on-device.
 
 - [Photo Editor](https://everything.sknl.dev/tools/photo-editor) — Crop, adjust, filter, annotate and layer photos
 - [Screenshot Studio](https://everything.sknl.dev/tools/screenshot-studio) — Frame screenshots with backgrounds, shadows and annotations
@@ -170,8 +170,8 @@ Work with PDFs privately. Merge, split, organize, sign and convert.
 - [Merge PDF](https://everything.sknl.dev/tools/pdf-merge) — Combine multiple PDFs in any order
 - [PDF Editor](https://everything.sknl.dev/tools/pdf-editor) — Add text, images and signatures, fill forms, organize pages and redact PDFs
 - [Split PDF](https://everything.sknl.dev/tools/pdf-split) — Split by ranges, every page or every N pages
-- [Unlock PDF](https://everything.sknl.dev/tools/pdf-unlock) — Remove a PDF’s password or printing/copying restrictions
-- [Redact PDF (secure)](https://everything.sknl.dev/tools/pdf-redact) — Black out text so it’s truly removed, search or draw, then flatten
+- [Unlock PDF](https://everything.sknl.dev/tools/pdf-unlock) — Remove a PDF's password or printing/copying restrictions
+- [Redact PDF (secure)](https://everything.sknl.dev/tools/pdf-redact) — Black out text so it's truly removed, search or draw, then flatten
 - [PDF Viewer](https://everything.sknl.dev/tools/pdf-viewer) — Fast, private PDF reading with zoom and search
 - [Extract Pages](https://everything.sknl.dev/tools/pdf-extract) — Pick pages and save them as a new PDF
 - [Delete Pages](https://everything.sknl.dev/tools/pdf-delete-pages) — Remove unwanted pages
@@ -192,7 +192,7 @@ Work with PDFs privately. Merge, split, organize, sign and convert.
 - [Remove Pages by Range](https://everything.sknl.dev/tools/pdf-delete-blank) — Drop page ranges like 2-4, 9
 - [Compare PDFs](https://everything.sknl.dev/tools/pdf-compare) — Side-by-side, overlay, blink and difference views with per-page change scores
 - [PDF Header & Footer](https://everything.sknl.dev/tools/pdf-header-footer) — Add file name, dates and page numbers to the top and bottom
-- [Add Date to PDF](https://everything.sknl.dev/tools/pdf-add-date) — Stamp today’s (or any) date on every page
+- [Add Date to PDF](https://everything.sknl.dev/tools/pdf-add-date) — Stamp today's (or any) date on every page
 - [Bates Numbering](https://everything.sknl.dev/tools/pdf-bates) — Sequential legal numbering like ACME-000001
 - [Flatten PDF Form](https://everything.sknl.dev/tools/pdf-flatten) — Turn filled-in form fields into fixed page content
 - [PDF Structure Inspector](https://everything.sknl.dev/tools/pdf-structure) — Version, pages, fonts, attachments, color spaces and annotations
@@ -667,7 +667,7 @@ Post images, captions, hashtags and character limits for every platform.
 - [Social Image Resizer](https://everything.sknl.dev/tools/social-image-resizer) — Fit a photo to any platform size with safe areas
 - [Instagram Post (1080x1080)](https://everything.sknl.dev/tools/instagram-post-image) — Square posts
 - [Instagram Story (1080x1920)](https://everything.sknl.dev/tools/instagram-story-image) — Stories and Reels covers with safe areas
-- [X / Twitter Post Image (1600x900)](https://everything.sknl.dev/tools/x-post-image) — In-feed images that don’t get cropped
+- [X / Twitter Post Image (1600x900)](https://everything.sknl.dev/tools/x-post-image) — In-feed images that don't get cropped
 - [X / Twitter Header (1500x500)](https://everything.sknl.dev/tools/x-header-image) — Profile header with avatar overlap guide
 - [LinkedIn Post (1200x627)](https://everything.sknl.dev/tools/linkedin-post-image) — Feed images and article covers
 - [LinkedIn Banner (1584x396)](https://everything.sknl.dev/tools/linkedin-banner-image) — Profile background banner
@@ -701,6 +701,7 @@ Passwords, secrets, metadata removal and redaction.
 - [Passphrase Generator](https://everything.sknl.dev/tools/passphrase-generator) — Memorable multi-word passphrases
 - [EXIF Viewer](https://everything.sknl.dev/tools/exif-viewer) — See exactly what your photos reveal
 - [EXIF Remover](https://everything.sknl.dev/tools/exif-remover) — Remove location and camera data from photos
+- [Token Inspector](https://everything.sknl.dev/tools/jwt-inspect) — Check a JWT's claims and expiry before using it
 - [Random Hex Generator](https://everything.sknl.dev/tools/random-hex) — Secure random hexadecimal strings
 - [Random Base64 / Key Generator](https://everything.sknl.dev/tools/random-base64) — Secure random bytes as hex, Base64 and Base64URL
 - [PIN Generator](https://everything.sknl.dev/tools/pin-generator) — Random numeric PINs
@@ -726,7 +727,7 @@ Inspect and trim audio, extract video frames, make GIFs.
 - [Video Thumbnails](https://everything.sknl.dev/tools/video-thumbnails) — A grid of evenly spaced thumbnails from a video
 - [Video to GIF](https://everything.sknl.dev/tools/video-to-gif) — Turn a short clip into an animated GIF
 - [Audio Spectrogram](https://everything.sknl.dev/tools/audio-spectrogram) — See frequencies over time; find the dominant pitch
-- [Extract Audio from Video](https://everything.sknl.dev/tools/extract-audio) — Save a video’s soundtrack as WAV (trim and fade optional)
+- [Extract Audio from Video](https://everything.sknl.dev/tools/extract-audio) — Save a video's soundtrack as WAV (trim and fade optional)
 - [Change Audio Volume](https://everything.sknl.dev/tools/audio-volume) — Make audio louder or quieter, with fades
 - [Audio Fade In / Out](https://everything.sknl.dev/tools/audio-fade) — Add smooth fades to a clip
 - [Crop Video](https://everything.sknl.dev/tools/video-crop) — Crop to 1:1, 9:16, 4:5 or 16:9

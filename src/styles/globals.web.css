@@ -452,10 +452,16 @@
   [data-slot="toast-list"] {
     display: flex;
     flex-direction: column-reverse;
+    align-items: flex-end;
     gap: 0.5rem;
     margin: 0;
     padding: 0;
     list-style: none;
+  }
+
+  [data-slot="toast"][data-swiping] {
+    transition: none;
+    translate: var(--toast-swipe-x, 0px) var(--toast-swipe-y, 0px);
   }
 
   input[type="color"].swatch-input {
