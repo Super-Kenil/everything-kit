@@ -115,7 +115,7 @@ function handleNavigation(request, pathname) {
       const cachedShell = await shellCache.match(pathname);
       if (cachedShell) return cachedShell;
 
-      const offline = await shellCache.match("/offline.html");
+      const offline = await shellCache.match("/offline");
       if (offline) return offline;
 
       return new Response("Offline", {

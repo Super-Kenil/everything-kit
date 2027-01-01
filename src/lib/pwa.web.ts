@@ -20,6 +20,8 @@ interface LaunchQueue {
 declare global {
   interface Window {
     launchQueue?: LaunchQueue;
+    __ekDeferredInstallPrompt?: BeforeInstallPromptEvent | null;
+    __ekPwaReady?: boolean;
   }
   interface Navigator {
     standalone?: boolean;
@@ -104,6 +106,9 @@ export async function installPwa(): Promise<"accepted" | "dismissed" | "unavaila
   if (!deferredPrompt) return "unavailable";
   const promptEvent = deferredPrompt;
   deferredPrompt = null;
+  if (typeof window !== "undefined") {
+    window.__ekDeferredInstallPrompt = null;
+  }
   setState({ canInstall: false });
   try {
     await promptEvent.prompt();
@@ -130,9 +135,16 @@ export interface InitPwaCallbacks {
 export function initPwa(callbacks: InitPwaCallbacks = {}): () => void {
   if (typeof window === "undefined") return () => {};
 
+  if (!deferredPrompt && window.__ekDeferredInstallPrompt) {
+    deferredPrompt = window.__ekDeferredInstallPrompt;
+    window.__ekDeferredInstallPrompt = null;
+  }
+  window.__ekPwaReady = true;
+
+  const installedNow = isInstalledPwa();
   setState({
-    installed: isInstalledPwa(),
-    canInstall: deferredPrompt !== null,
+    installed: installedNow,
+    canInstall: !installedNow && deferredPrompt !== null,
     isIos: detectIos(),
     isMacSafari: detectMacSafari(),
     offline: !navigator.onLine,
@@ -146,11 +158,13 @@ export function initPwa(callbacks: InitPwaCallbacks = {}): () => void {
     window.addEventListener("beforeinstallprompt", (event) => {
       event.preventDefault();
       deferredPrompt = event as BeforeInstallPromptEvent;
+      window.__ekDeferredInstallPrompt = null;
       setState({ canInstall: !isInstalledPwa() });
     });
 
     window.addEventListener("appinstalled", () => {
       deferredPrompt = null;
+      window.__ekDeferredInstallPrompt = null;
       setState({ installed: true, canInstall: false });
     });
 
@@ -171,7 +185,10 @@ export function initPwa(callbacks: InitPwaCallbacks = {}): () => void {
 
       const register = async () => {
         try {
-          const registration = await navigator.serviceWorker.register("/sw.js", { scope: "/" });
+          const registration = await navigator.serviceWorker.register("/sw.js", {
+            scope: "/",
+            updateViaCache: "none",
+          });
 
           const markWaiting = (worker: ServiceWorker | null) => {
             if (!worker || !navigator.serviceWorker.controller) return;

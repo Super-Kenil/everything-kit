@@ -9,6 +9,7 @@ import { site } from "@/lib/site";
 import { ogImageAlt, ogImageUrl, siteJsonLd, twitterCreator } from "@/lib/seo";
 
 const themeScript = `(function(){try{var r=localStorage.getItem("ek:theme");var p=r?JSON.parse(r):"system";var d=p==="dark"||(p!=="light"&&window.matchMedia("(prefers-color-scheme:dark)").matches);document.documentElement.setAttribute("data-theme",d?"dark":"light")}catch(e){}})();`;
+const pwaPromptScript = `(function(){window.addEventListener("beforeinstallprompt",function(e){if(window.__ekPwaReady)return;e.preventDefault();window.__ekDeferredInstallPrompt=e});window.addEventListener("appinstalled",function(){window.__ekDeferredInstallPrompt=null})})();`;
 
 export default function RootLayout() {
   return (
@@ -42,6 +43,7 @@ export default function RootLayout() {
         <link rel="manifest" href="/manifest.webmanifest" />
         <JsonLd data={siteJsonLd()} />
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />
+        <script dangerouslySetInnerHTML={{ __html: pwaPromptScript }} />
       </head>
       <body className="antialiased">
         <GoogleAnalytics />

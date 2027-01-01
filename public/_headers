@@ -48,6 +48,10 @@
   Content-Type: application/javascript; charset=utf-8
   Cache-Control: no-cache
 
+/offline
+  Cache-Control: public, max-age=3600
+  X-Robots-Tag: noindex
+
 /offline.html
   Cache-Control: public, max-age=3600
   X-Robots-Tag: noindex
